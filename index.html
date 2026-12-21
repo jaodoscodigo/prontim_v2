@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prontim v2 — Atendimento & Prescrição</title>
+  <title>Prontim - Adulto — Atendimento & Prescrição</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,6 +17,200 @@
       border-color: #0d9488 !important;
       background-color: #f0fdfa !important;
     }
+
+    /* Contraste aprimorado (Modo Claro) */
+    input:not([type="checkbox"]):not([type="radio"]):not(#preview-content *):not(#print-area *),
+    select:not(#preview-content *):not(#print-area *),
+    textarea:not(#preview-content *):not(#print-area *) {
+      border-color: #cbd5e1;
+      color: #0f172a;
+    }
+    input::placeholder,
+    textarea::placeholder {
+      color: #64748b;
+    }
+    main label {
+      color: #334155;
+    }
+
+    /* Modo Noturno — hierarquia de contraste em 4 níveis */
+    html.dark body {
+      background-color: #070c16 !important;
+      color: #e2e8f0 !important;
+    }
+    html.dark header {
+      background-color: #0c1322 !important;
+      border-color: #2b3c55 !important;
+    }
+    html.dark .bg-white:not(#preview-content):not(#print-area) {
+      background-color: #162033 !important;
+      border-color: #334560 !important;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+    html.dark .bg-slate-50:not(#preview-content *):not(#print-area *) {
+      background-color: #1f2e47 !important;
+      border-color: #3d5270 !important;
+    }
+    html.dark .bg-slate-100:not(#preview-content *):not(#print-area *) {
+      background-color: #243550 !important;
+      border-color: #475f80 !important;
+    }
+    html.dark button.bg-slate-100:not(#preview-content *):not(#print-area *),
+    html.dark button.tpl-filter-btn.bg-slate-100 {
+      background-color: #273957 !important;
+      border: 1px solid #4c6487 !important;
+      color: #f1f5f9 !important;
+    }
+    html.dark .hover\:bg-slate-200:hover:not(#preview-content *):not(#print-area *),
+    html.dark button.bg-slate-100:hover:not(#preview-content *):not(#print-area *) {
+      background-color: #344a6e !important;
+    }
+    html.dark .hover\:bg-slate-100:hover:not(#preview-content *):not(#print-area *) {
+      background-color: #273957 !important;
+    }
+    html.dark .hover\:bg-slate-50:hover:not(#preview-content *):not(#print-area *) {
+      background-color: #253652 !important;
+    }
+    html.dark .rx-mode-btn[aria-pressed="false"] {
+      background-color: #24344d !important;
+      border-color: #4c6487 !important;
+      color: #e2e8f0 !important;
+    }
+    html.dark .rx-mode-btn[aria-pressed="false"]:hover {
+      background-color: #324766 !important;
+      color: #ffffff !important;
+    }
+    html.dark main button.bg-slate-900,
+    html.dark main button.tpl-filter-btn.bg-slate-900,
+    html.dark [id$="-modal"] button.bg-slate-900 {
+      background-color: #334155 !important;
+      border: 1px solid #64748b !important;
+      color: #ffffff !important;
+    }
+    html.dark main button.bg-slate-900:hover,
+    html.dark [id$="-modal"] button.bg-slate-900:hover {
+      background-color: #475569 !important;
+    }
+    html.dark button.bg-blue-950 {
+      background-color: #1e3a8a !important;
+      border: 1px solid #60a5fa !important;
+      color: #ffffff !important;
+    }
+    html.dark button.bg-blue-950:hover {
+      background-color: #1d4ed8 !important;
+    }
+    html.dark .border-slate-100:not(#preview-content *):not(#print-area *) {
+      border-color: #2c3e58 !important;
+    }
+    html.dark .border-slate-200:not(#preview-content *):not(#print-area *) {
+      border-color: #3d5270 !important;
+    }
+    html.dark main h2,
+    html.dark main h3,
+    html.dark [id$="-modal"] h3 {
+      color: #ffffff !important;
+    }
+    html.dark main label,
+    html.dark [id$="-modal"] label {
+      color: #d1fae5 !important;
+    }
+    html.dark .text-slate-900:not(#preview-content):not(#preview-content *):not(#print-area):not(#print-area *),
+    html.dark .text-slate-800:not(#preview-content):not(#preview-content *):not(#print-area):not(#print-area *) {
+      color: #f8fafc !important;
+    }
+    html.dark .text-slate-700:not(#preview-content *):not(#print-area *) {
+      color: #e2e8f0 !important;
+    }
+    html.dark .text-slate-600:not(#preview-content *):not(#print-area *) {
+      color: #cbd5e1 !important;
+    }
+    html.dark .text-slate-500:not(#preview-content *):not(#print-area *) {
+      color: #94a3b8 !important;
+    }
+    html.dark input:not([type="checkbox"]):not([type="radio"]),
+    html.dark select,
+    html.dark textarea {
+      background-color: #090f1b !important;
+      border-color: #4f6789 !important;
+      color: #f8fafc !important;
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.4);
+    }
+    html.dark input:not([type="checkbox"]):not([type="radio"]):focus,
+    html.dark select:focus,
+    html.dark textarea:focus {
+      border-color: #2dd4bf !important;
+      outline: none !important;
+      box-shadow: 0 0 0 2px rgba(45, 212, 191, 0.35), inset 0 1px 2px rgba(0, 0, 0, 0.4) !important;
+    }
+    html.dark #rx-internar-preview {
+      background-color: #080d17 !important;
+      border-color: #d97706 !important;
+      color: #fef3c7 !important;
+    }
+    html.dark input::placeholder,
+    html.dark textarea::placeholder {
+      color: #64748b !important;
+    }
+    html.dark .bg-teal-50:not(#preview-content *):not(#print-area *) {
+      background-color: rgba(20, 184, 166, 0.2) !important;
+    }
+    html.dark .border-teal-100,
+    html.dark .border-teal-200 {
+      border-color: rgba(45, 212, 191, 0.45) !important;
+    }
+    html.dark .text-teal-700:not(#preview-content *):not(#print-area *),
+    html.dark .text-teal-800:not(#preview-content *):not(#print-area *) {
+      color: #5eead4 !important;
+    }
+    html.dark .hover\:bg-teal-100:hover {
+      background-color: rgba(20, 184, 166, 0.32) !important;
+    }
+    html.dark .bg-emerald-50:not(#preview-content *):not(#print-area *) {
+      background-color: rgba(16, 185, 129, 0.2) !important;
+    }
+    html.dark .border-emerald-200 {
+      border-color: rgba(52, 211, 153, 0.45) !important;
+    }
+    html.dark .text-emerald-700:not(#preview-content *):not(#print-area *),
+    html.dark .text-emerald-800:not(#preview-content *):not(#print-area *) {
+      color: #6ee7b7 !important;
+    }
+    html.dark .hover\:bg-emerald-100:hover {
+      background-color: rgba(16, 185, 129, 0.32) !important;
+    }
+    html.dark .bg-red-50:not(#preview-content *):not(#print-area *) {
+      background-color: rgba(239, 68, 68, 0.2) !important;
+      border: 1px solid rgba(248, 113, 113, 0.4) !important;
+    }
+    html.dark .hover\:bg-red-100:hover {
+      background-color: rgba(239, 68, 68, 0.32) !important;
+    }
+    html.dark .text-red-700:not(#preview-content *):not(#print-area *),
+    html.dark .text-red-600:not(#preview-content *):not(#print-area *) {
+      color: #fca5a5 !important;
+    }
+    html.dark .drag-over {
+      border-color: #14b8a6 !important;
+      background-color: rgba(13, 148, 136, 0.25) !important;
+    }
+    html.dark #rx-items-list > div.border-dashed {
+      background-color: #101828 !important;
+      border-color: #3d5270 !important;
+      color: #94a3b8 !important;
+    }
+    html.dark #preview-content {
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+    }
+    html.dark footer {
+      background-color: #0c1322 !important;
+      border-color: #2b3c55 !important;
+      color: #94a3b8 !important;
+    }
+    html.dark footer code {
+      color: #e2e8f0 !important;
+    }
+
     @media print {
       body * {
         visibility: hidden;
@@ -30,6 +224,7 @@
         width: 100%;
         padding: 16mm;
         background: #ffffff;
+        color: #0f172a;
         z-index: 99999;
       }
       .no-print {
@@ -37,6 +232,13 @@
       }
     }
   </style>
+  <script>
+    try {
+      if (localStorage.getItem('prontim_theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (_) {}
+  </script>
 </head>
 <body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
 
@@ -48,7 +250,7 @@
           <i data-lucide="stethoscope" class="w-5 h-5 text-white"></i>
         </div>
         <div>
-          <h1 class="text-base font-extrabold tracking-tight leading-none">Prontim v2</h1>
+          <h1 class="text-base font-extrabold tracking-tight leading-none">Prontim - Adulto</h1>
           <p class="text-[11px] text-slate-400 mt-0.5">Atendimento, Prescrição & Protocolos</p>
         </div>
       </div>
@@ -71,18 +273,24 @@
     </div>
 
     <!-- Navegação por Abas -->
-    <nav class="max-w-7xl mx-auto px-4 flex items-center gap-1 overflow-x-auto pb-2">
-      <button id="tab-atendimento" onclick="switchTab('atendimento')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white whitespace-nowrap transition">
-        Atendimento & Prescrição
-      </button>
-      <button id="tab-templates" onclick="switchTab('templates')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
-        Receituários Padrões
-      </button>
-      <button id="tab-meds" onclick="switchTab('meds')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
-        Medicações
-      </button>
-      <button id="tab-diseases" onclick="switchTab('diseases')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
-        Doenças & Protocolos
+    <nav class="max-w-7xl mx-auto px-4 flex items-center justify-between gap-2 pb-2">
+      <div class="flex items-center gap-1 overflow-x-auto">
+        <button id="tab-atendimento" onclick="switchTab('atendimento')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white whitespace-nowrap transition">
+          Atendimento & Prescrição
+        </button>
+        <button id="tab-templates" onclick="switchTab('templates')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+          Receituários Padrões
+        </button>
+        <button id="tab-meds" onclick="switchTab('meds')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+          Medicações
+        </button>
+        <button id="tab-diseases" onclick="switchTab('diseases')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+          Doenças & Protocolos
+        </button>
+      </div>
+      <button type="button" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Alternar modo noturno" title="Alternar modo noturno" class="shrink-0 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold flex items-center gap-1.5 whitespace-nowrap transition">
+        <span id="theme-toggle-icon-wrap" class="inline-flex"><i data-lucide="moon" class="w-4 h-4 text-teal-400"></i></span>
+        <span id="theme-toggle-label">Modo Noturno</span>
       </button>
     </nav>
   </header>
@@ -110,8 +318,9 @@
                 <i data-lucide="printer" class="w-3.5 h-3.5"></i>
                 Imprimir
               </button>
-              <button onclick="clearClinicalForm()" class="px-2.5 py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-red-700 text-xs font-semibold transition">
-                Limpar
+              <button onclick="openModal('confirm-clear-clinical-modal')" class="px-2.5 py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-red-700 text-xs font-semibold flex items-center gap-1 whitespace-nowrap transition">
+                <span>🗑️</span>
+                <span>Apagar tudo</span>
               </button>
             </div>
           </div>
@@ -119,13 +328,8 @@
           <!-- Carregar Protocolo -->
           <div>
             <label class="block text-xs font-semibold text-slate-600 mb-1">Carregar Doença / Protocolo</label>
-            <div class="flex gap-2">
-              <input id="atend-disease-select" list="datalist-diseases" placeholder="Digite para pesquisar ou selecionar..." onchange="onSelectDiseaseInput()" class="flex-1 px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              <datalist id="datalist-diseases"></datalist>
-              <button onclick="sendDiseaseMedsToRx()" class="px-3 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold whitespace-nowrap transition">
-                Enviar Receita
-              </button>
-            </div>
+            <input id="atend-disease-select" list="datalist-diseases" placeholder="Digite para pesquisar ou selecionar..." oninput="onSelectDiseaseInput()" onchange="onSelectDiseaseInput()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            <datalist id="datalist-diseases"></datalist>
           </div>
 
           <!-- Identificação do Paciente -->
@@ -201,32 +405,35 @@
           </div>
         </div>
 
-        <!-- Coluna Direita: Montar Prescrição -->
+        <!-- Coluna Direita: Prescrição -->
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
-            <div>
-              <h2 class="text-sm font-extrabold text-slate-900">Montar Prescrição</h2>
-              <p class="text-[11px] text-slate-500">Arraste os itens para reordenar</p>
+          <div class="flex items-stretch gap-2 border-b border-slate-100 pb-3">
+            <div class="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-3 gap-2" role="group" aria-label="Tipo de prescrição">
+              <button type="button" id="rx-mode-comum" data-rx-type="comum" onclick="setRxType('comum')" class="rx-mode-btn px-3 py-2.5 rounded-xl text-xs font-extrabold border transition flex items-center justify-center gap-1.5 text-center leading-tight">
+                <span>Receituário comum</span>
+                <span id="rx-count-comum" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-white/25">0</span>
+              </button>
+              <button type="button" id="rx-mode-especial" data-rx-type="especial" onclick="setRxType('especial')" class="rx-mode-btn px-3 py-2.5 rounded-xl text-xs font-extrabold border transition flex items-center justify-center gap-1.5 text-center leading-tight">
+                <span>Receituário especial (2 vias)</span>
+                <span id="rx-count-especial" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-white/25">0</span>
+              </button>
+              <button type="button" id="rx-mode-internamento" data-rx-type="internamento" onclick="setRxType('internamento')" class="rx-mode-btn px-3 py-2.5 rounded-xl text-xs font-extrabold border transition flex items-center justify-center gap-1.5 text-center leading-tight">
+                <span>Internar</span>
+                <span id="rx-count-internamento" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-white/25">0</span>
+              </button>
             </div>
-            <button onclick="saveCurrentRxAsTemplate()" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
-              Salvar como Padrão
+            <button type="button" onclick="saveCurrentRxAsTemplate()" class="shrink-0 px-3 py-2 rounded-xl bg-blue-950 hover:bg-blue-900 text-white text-[11px] font-semibold leading-tight flex flex-col items-center justify-center gap-0.5 transition whitespace-nowrap">
+              <span class="text-base leading-none">💾</span>
+              <span>Salvar</span>
             </button>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label class="block text-xs font-semibold text-slate-600 mb-1">Tipo de Documento</label>
-              <select id="rx-type" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none">
-                <option value="comum">Receituário Comum</option>
-                <option value="especial">Controle Especial (2 Vias)</option>
-                <option value="internamento">Prescrição de Internamento</option>
-              </select>
-            </div>
-            <div>
-              <label class="block text-xs font-semibold text-slate-600 mb-1">Aplicar Modelo Padrão</label>
-              <input id="rx-template-select" list="datalist-templates" placeholder="Digite para buscar modelo..." onchange="onSelectTemplateInput()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              <datalist id="datalist-templates"></datalist>
-            </div>
+          <input type="hidden" id="rx-type" value="comum" />
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Aplicar Modelo Padrão</label>
+            <input id="rx-template-select" list="datalist-templates" placeholder="Digite para buscar modelo..." onchange="onSelectTemplateInput()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            <datalist id="datalist-templates"></datalist>
           </div>
 
           <!-- Adicionar Item -->
@@ -258,13 +465,25 @@
           <!-- Observações -->
           <div>
             <label class="block text-xs font-semibold text-slate-600 mb-1">Observações / Orientações</label>
-            <textarea id="rx-obs" rows="2" placeholder="Orientações gerais, retorno, cuidados..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+            <textarea id="rx-obs" rows="2" oninput="renderInternarPreview()" placeholder="Orientações gerais, retorno, cuidados..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+
+          <!-- Pré-visualização para copiar e colar (modo Internar) -->
+          <div id="rx-internar-preview-box" class="hidden space-y-2 pt-1">
+            <div class="flex items-center justify-between gap-2">
+              <label for="rx-internar-preview" class="text-xs font-bold text-slate-700">Pré-visualização para copiar e colar</label>
+              <button type="button" onclick="copyInternarPrescription()" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold flex items-center gap-1.5 transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                Copiar Prescrição
+              </button>
+            </div>
+            <textarea id="rx-internar-preview" readonly rows="7" placeholder="Adicione itens acima para gerar o texto da prescrição..." class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-mono text-slate-800 leading-relaxed focus:ring-2 focus:ring-amber-500 focus:outline-none"></textarea>
           </div>
 
           <!-- Botão Único de Pré-visualizar e Imprimir -->
-          <button onclick="openRxPreviewModal()" class="w-full py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-sm font-extrabold shadow flex items-center justify-center gap-2 transition">
+          <button type="button" id="rx-print-btn" onclick="openRxPreviewModal()" class="w-full py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-sm font-extrabold shadow flex items-center justify-center gap-2 transition">
             <i data-lucide="printer" class="w-4 h-4"></i>
-            Pré-visualizar e Imprimir Receita
+            <span id="rx-print-btn-label">Pré-visualizar e Imprimir Receita</span>
           </button>
         </div>
       </div>
@@ -523,12 +742,26 @@
         <textarea id="disease-form-conduta" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
       </div>
 
-      <!-- Vínculo com Receituário Padrão -->
-      <div>
-        <label class="block text-xs font-semibold text-slate-600 mb-1">Receituário Padrão Vinculado</label>
-        <select id="disease-linked-template" onchange="syncDiseaseTemplateLink(this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm">
-          <option value="">-- Nenhum receituário vinculado --</option>
-        </select>
+      <!-- Vínculos com Receituários Padrões por Categoria -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Receituário Comum</label>
+          <select id="disease-linked-comum" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs">
+            <option value="">-- Nenhum --</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Especial (2 vias)</label>
+          <select id="disease-linked-especial" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs">
+            <option value="">-- Nenhum --</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Internar</label>
+          <select id="disease-linked-internamento" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs">
+            <option value="">-- Nenhum --</option>
+          </select>
+        </div>
       </div>
 
       <!-- Medicações extras / vinculadas ao protocolo -->
@@ -575,11 +808,28 @@
     </div>
   </div>
 
+  <!-- MODAL: CONFIRMAR APAGAR TUDO -->
+  <div id="confirm-clear-clinical-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50 no-print" role="dialog" aria-modal="true" aria-labelledby="confirm-clear-title">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 space-y-4 shadow-xl border border-slate-200">
+      <div class="flex items-start justify-between gap-2">
+        <div>
+          <h3 id="confirm-clear-title" class="text-base font-extrabold text-slate-900">Tem certeza disso?</h3>
+          <p class="text-xs text-slate-600 mt-1">Todos os campos preenchidos no atendimento clínico e nas prescrições (Receituário comum, Especial e Internar) serão apagados.</p>
+        </div>
+        <button onclick="closeModal('confirm-clear-clinical-modal')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" onclick="closeModal('confirm-clear-clinical-modal')" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">Cancelar</button>
+        <button type="button" onclick="confirmClearClinicalForm()" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-bold transition">Sim, apagar tudo</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast -->
   <div id="toast" class="fixed bottom-5 right-5 bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-lg hidden z-50 no-print"></div>
 
   <script>
-    const STORAGE_KEY = 'plantaomed_data_v1';
+    const STORAGE_KEY = 'plantaomed_data_v2';
 
     const DEFAULT_DATA = {
       doctor: {
@@ -588,85 +838,86 @@
         clinic: 'Unidade de Pronto Atendimento (UPA)',
         city: 'Ceará • Tel: (00) 0000-0000'
       },
-      medications: [
-        { id: 'm1', name: 'Dipirona Sódica 500mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h se dor ou febre.', cls: 'Analgésico / Antitérmico' },
-        { id: 'm2', name: 'Lavagem Nasal com SF 0,9%', via: 'Nasal', qty: '1 frasco', poso: 'Realizar lavagem nasal abundante 4 a 6x ao dia.', cls: 'Descongestionante' },
-        { id: 'm3', name: 'Sais de Reidratação Oral (SRO)', via: 'VO', qty: '5 envelopes', poso: 'Diluir 1 envelope em 1L de água filtrada. Beber após cada evacuação líquida.', cls: 'Hidratação' },
-        { id: 'm4', name: 'Ondansetrona 4mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 8/8h se náuseas ou vômitos.', cls: 'Antiemético' },
-        { id: 'm5', name: 'Nitrofurantoína 100mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h por 5 dias.', cls: 'Antibiótico' }
-      ],
-      diseases: [
-        {
-          id: 'd1',
-          name: 'IVAS / Gripe',
-          cid: 'J06.9',
-          templateId: 't1',
-          hda: 'Paciente refere coriza hialina, obstrução nasal, odinofagia leve e mialgia há 2 dias. Nega dispneia ou dor torácica.',
-          ef: 'BEG, LOTE, corado, hidratado, acianótico, anictérico, afebril ao toque. Oroscopia: hiperemia leve sem placas. AR: MV+ bilateral sem ruídos adventícios.',
-          conduta: 'Sintomáticos domiciliares, hidratação oral vigorosa, lavagem nasal com SF 0,9%. Orientados sinais de alarme.',
-          meds: []
-        },
-        {
-          id: 'd2',
-          name: 'GECA / Gastroenterite Aguda',
-          cid: 'A09',
-          templateId: 't1',
-          hda: 'Paciente refere episódios de diarreia líquida sem sangue ou muco e náuseas desde ontem.',
-          ef: 'BEG, LOTE, hidratado, mucosas úmidas. Abdome flácido, RHA aumentados, indolor à palpação profunda.',
-          conduta: 'Hidratação oral com SRO, antiemético se náuseas, dieta leve. Orientados sinais de alarme.',
-          meds: []
-        },
-        {
-          id: 'd3',
-          name: 'ITU Não Complicada (Cistite)',
-          cid: 'N30.0',
-          templateId: 't2',
-          hda: 'Paciente refere disúria, polaciúria e urgência miccional há 2 dias. Nega febre ou dor lombar.',
-          ef: 'BEG, LOTE, afebril, hidratada. Abdome flácido, leve dor em hipogástrio. Giordano negativo.',
-          conduta: 'Antibioticoterapia empírica, hidratação oral vigorosa, analgesia.',
-          meds: []
-        }
-      ],
-      templates: [
-        {
-          id: 't1',
-          name: 'Receituário IVAS / Sintomáticos',
-          type: 'comum',
-          obs: 'Hidratação oral abundante. Retornar em caso de falta de ar ou febre persistente.',
-          items: [
-            { name: 'Dipirona Sódica 500mg', via: 'VO', qty: '1 caixa', poso: '1 cp de 6/6h se dor ou febre.' },
-            { name: 'Lavagem Nasal com SF 0,9%', via: 'Nasal', qty: '1 frasco', poso: 'Lavagem nasal 4 a 6x ao dia.' }
-          ]
-        },
-        {
-          id: 't2',
-          name: 'Controle Especial - Exemplo',
-          type: 'especial',
-          obs: 'Uso conforme orientação médica.',
-          items: [
-            { name: 'Nitrofurantoína 100mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h por 5 dias.' }
-          ]
-        },
-        {
-          id: 't3',
-          name: 'Prescrição de Internamento - Hidratação',
-          type: 'internamento',
-          obs: 'Aferir sinais vitais de 6/6h.',
-          items: [
-            { name: 'Soro Fisiológico 0,9% 1000mL', via: 'EV', qty: '1 frasco', poso: 'Correr EV de 12/12h.' }
-          ]
-        }
-      ]
+      medications: [],
+      diseases: [],
+      templates: []
     };
+
+    const RX_CATEGORIES = ['comum', 'especial', 'internamento'];
+    const RX_CATEGORY_LABELS = {
+      comum: 'Receituário Comum',
+      especial: 'Controle Especial',
+      internamento: 'Internar'
+    };
+
+    function createEmptyDraft() {
+      return { templateName: '', obs: '', items: [] };
+    }
 
     const state = {
       data: JSON.parse(JSON.stringify(DEFAULT_DATA)),
+      rxType: 'comum',
       rxItems: [],
+      rxDrafts: {
+        comum: createEmptyDraft(),
+        especial: createEmptyDraft(),
+        internamento: createEmptyDraft()
+      },
       templateFilter: 'all',
       templateFormItems: [],
       diseaseFormMeds: [],
       dragIndex: null
     };
+
+    function getDiseaseTemplateIds(d) {
+      const ids = { comum: '', especial: '', internamento: '' };
+      if (!d) return ids;
+      if (d.templateIds && typeof d.templateIds === 'object') {
+        RX_CATEGORIES.forEach((cat) => {
+          ids[cat] = d.templateIds[cat] || '';
+        });
+      }
+      if (d.templateId) {
+        const legacyTpl = (state.data.templates || []).find((t) => t.id === d.templateId);
+        const cat = legacyTpl && RX_CATEGORIES.includes(legacyTpl.type) ? legacyTpl.type : 'comum';
+        if (!ids[cat]) ids[cat] = d.templateId;
+      }
+      return ids;
+    }
+
+    function syncCurrentDraftFromUI() {
+      const cat = RX_CATEGORIES.includes(state.rxType) ? state.rxType : 'comum';
+      const tplEl = document.getElementById('rx-template-select');
+      const obsEl = document.getElementById('rx-obs');
+      state.rxDrafts[cat] = {
+        templateName: tplEl ? tplEl.value : (state.rxDrafts[cat]?.templateName || ''),
+        obs: obsEl ? obsEl.value : (state.rxDrafts[cat]?.obs || ''),
+        items: (state.rxItems || []).map((it) => ({ ...it }))
+      };
+    }
+
+    function loadDraftIntoUI(cat) {
+      const draft = state.rxDrafts[cat] || createEmptyDraft();
+      state.rxItems = (draft.items || []).map((it) => ({ ...it }));
+      const tplEl = document.getElementById('rx-template-select');
+      const obsEl = document.getElementById('rx-obs');
+      if (tplEl) tplEl.value = draft.templateName || '';
+      if (obsEl) obsEl.value = draft.obs || '';
+    }
+
+    function updateRxModeBadges() {
+      RX_CATEGORIES.forEach((cat) => {
+        const badge = document.getElementById(`rx-count-${cat}`);
+        if (!badge) return;
+        const count = cat === state.rxType
+          ? (state.rxItems || []).length
+          : ((state.rxDrafts[cat] && state.rxDrafts[cat].items) ? state.rxDrafts[cat].items.length : 0);
+        badge.textContent = String(count);
+        badge.classList.toggle('hidden', count === 0);
+        const isActive = cat === state.rxType;
+        badge.className = `${count === 0 ? 'hidden ' : ''}text-[10px] font-bold px-1.5 py-0.5 rounded-full ${isActive ? 'bg-white/25 text-white' : 'bg-teal-600 text-white'}`;
+      });
+    }
 
     function generateId(prefix) {
       return `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
@@ -759,8 +1010,14 @@
           const loaded = await loadExternalDataJson();
           if (!loaded) {
             state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
-            saveData();
           }
+          try {
+            const oldCached = JSON.parse(localStorage.getItem('plantaomed_data_v1') || 'null');
+            if (oldCached && oldCached.doctor) {
+              state.data.doctor = { ...DEFAULT_DATA.doctor, ...oldCached.doctor };
+            }
+          } catch (_) {}
+          saveData();
         }
       } catch (e) {
         state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
@@ -770,12 +1027,102 @@
 
     function renderAll() {
       updateDoctorHeader();
+      setRxType(state.rxType, { preserveCurrent: false });
       populateDatalists();
       renderRxItems();
       renderTemplatesGrid();
       renderMedLibrary();
       renderDiseasesGrid();
       refreshIcons();
+    }
+
+    function setRxType(type, options = {}) {
+      const { preserveCurrent = true } = options;
+      const normalized = RX_CATEGORIES.includes(type) ? type : 'comum';
+      if (preserveCurrent && state.rxType !== normalized) {
+        syncCurrentDraftFromUI();
+      }
+      state.rxType = normalized;
+      loadDraftIntoUI(normalized);
+      const hiddenInput = document.getElementById('rx-type');
+      if (hiddenInput) hiddenInput.value = normalized;
+
+      document.querySelectorAll('.rx-mode-btn').forEach((btn) => {
+        const isActive = btn.dataset.rxType === normalized;
+        if (isActive) {
+          btn.className = normalized === 'internamento'
+            ? 'rx-mode-btn px-3 py-2.5 rounded-xl text-xs font-extrabold border border-amber-600 bg-amber-600 text-white shadow-sm transition flex items-center justify-center gap-1.5 text-center leading-tight'
+            : 'rx-mode-btn px-3 py-2.5 rounded-xl text-xs font-extrabold border border-teal-600 bg-teal-600 text-white shadow-sm transition flex items-center justify-center gap-1.5 text-center leading-tight';
+        } else {
+          btn.className = 'rx-mode-btn px-3 py-2.5 rounded-xl text-xs font-extrabold border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition flex items-center justify-center gap-1.5 text-center leading-tight';
+        }
+        btn.setAttribute('aria-pressed', String(isActive));
+      });
+
+      const isInternar = normalized === 'internamento';
+
+      const previewBox = document.getElementById('rx-internar-preview-box');
+      if (previewBox) previewBox.classList.toggle('hidden', !isInternar);
+
+      const printBtn = document.getElementById('rx-print-btn');
+      const printLabel = document.getElementById('rx-print-btn-label');
+      if (printBtn) {
+        printBtn.disabled = isInternar;
+        printBtn.classList.toggle('hidden', isInternar);
+      }
+      if (printLabel) {
+        printLabel.textContent = normalized === 'especial'
+          ? 'Pré-visualizar e Imprimir Receituário Especial (2 vias)'
+          : 'Pré-visualizar e Imprimir Receita';
+      }
+      populateTemplateDatalist();
+      renderRxItems();
+    }
+
+    function buildInternarPreviewText() {
+      const blocks = [];
+      if (state.rxItems.length) {
+        const itemsText = state.rxItems.map((it, idx) => {
+          const headerParts = [`${idx + 1}. ${it.name || ''}`.trim()];
+          if (it.via) headerParts.push(`(${it.via})`);
+          if (it.qty && it.qty !== '-') headerParts.push(`- ${it.qty}`);
+          const line1 = headerParts.join(' ');
+          return it.poso ? `${line1}\n   ${it.poso}` : line1;
+        }).join('\n');
+        blocks.push(itemsText);
+      }
+      const obs = (document.getElementById('rx-obs')?.value || '').trim();
+      if (obs) blocks.push(`Observações: ${obs}`);
+      return blocks.join('\n\n');
+    }
+
+    function renderInternarPreview() {
+      const el = document.getElementById('rx-internar-preview');
+      if (el) el.value = buildInternarPreviewText();
+    }
+
+    function copyInternarPrescription() {
+      const text = buildInternarPreviewText();
+      if (!text) {
+        showToast('Nada para copiar.', 'error');
+        return;
+      }
+      const fallbackCopy = () => {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('Prescrição copiada!');
+      };
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast('Prescrição copiada!'))
+          .catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
     }
 
     function switchTab(tab) {
@@ -828,11 +1175,18 @@
       showToast('Dados do médico salvos!');
     }
 
+    function populateTemplateDatalist() {
+      const el = document.getElementById('datalist-templates');
+      if (!el) return;
+      const activeType = state.rxType || 'comum';
+      const filtered = (state.data.templates || []).filter((t) => (t.type || 'comum') === activeType);
+      el.innerHTML = filtered.map((t) => `<option value="${escapeHtml(t.name)}"></option>`).join('');
+    }
+
     function populateDatalists() {
       document.getElementById('datalist-diseases').innerHTML =
         (state.data.diseases || []).map((d) => `<option value="${escapeHtml(d.name)}"></option>`).join('');
-      document.getElementById('datalist-templates').innerHTML =
-        (state.data.templates || []).map((t) => `<option value="${escapeHtml(t.name)}"></option>`).join('');
+      populateTemplateDatalist();
       document.getElementById('datalist-meds').innerHTML =
         (state.data.medications || []).map((m) => `<option value="${escapeHtml(m.name)}"></option>`).join('');
     }
@@ -848,9 +1202,27 @@
     }
 
     function clearClinicalForm() {
-      ['pat-name', 'pat-age', 'sv-pa', 'sv-fc', 'sv-fr', 'sv-tax', 'sv-spo2', 'sv-hgt', 'atend-disease-select', 'atend-hda', 'atend-ef', 'atend-conduta']
-        .forEach((id) => { document.getElementById(id).value = ''; });
+      [
+        'pat-name', 'pat-age', 'sv-pa', 'sv-fc', 'sv-fr', 'sv-tax', 'sv-spo2', 'sv-hgt',
+        'atend-disease-select', 'atend-hda', 'atend-ef', 'atend-conduta',
+        'rx-template-select', 'rx-med-search', 'rx-item-name', 'rx-item-via', 'rx-item-qty', 'rx-item-poso', 'rx-obs'
+      ].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
       document.getElementById('pat-sex').value = '';
+      RX_CATEGORIES.forEach((cat) => {
+        state.rxDrafts[cat] = createEmptyDraft();
+      });
+      state.rxItems = [];
+      onSelectDiseaseInput._lastId = null;
+      renderRxItems();
+    }
+
+    function confirmClearClinicalForm() {
+      clearClinicalForm();
+      closeModal('confirm-clear-clinical-modal');
+      showToast('Tudo apagado!');
     }
 
     function buildEvolutionText() {
@@ -894,49 +1266,56 @@
       showToast('Evolução copiada!');
     }
 
-    function onSelectDiseaseInput() {
-      const val = document.getElementById('atend-disease-select').value.trim().toLowerCase();
-      const d = (state.data.diseases || []).find((item) => item.name.toLowerCase() === val);
-      if (!d) return;
+    function applyDiseaseToForm(d) {
       document.getElementById('atend-hda').value = d.hda || '';
       document.getElementById('atend-ef').value = d.ef || '';
       document.getElementById('atend-conduta').value = d.conduta || '';
+
+      const tids = getDiseaseTemplateIds(d);
+      RX_CATEGORIES.forEach((cat) => {
+        const linkedTpl = tids[cat] ? (state.data.templates || []).find((t) => t.id === tids[cat]) : null;
+        if (linkedTpl) {
+          state.rxDrafts[cat] = {
+            templateName: linkedTpl.name,
+            obs: linkedTpl.obs || '',
+            items: (linkedTpl.items || []).map((it) => ({ ...it }))
+          };
+        } else {
+          state.rxDrafts[cat] = createEmptyDraft();
+        }
+      });
+
+      const currentHasItems = state.rxDrafts[state.rxType] && state.rxDrafts[state.rxType].items.length > 0;
+      const firstLinked = RX_CATEGORIES.find((cat) => state.rxDrafts[cat].items.length > 0);
+      const targetType = currentHasItems ? state.rxType : (firstLinked || state.rxType);
+      setRxType(targetType, { preserveCurrent: false });
     }
 
-    function sendDiseaseMedsToRx() {
+    function onSelectDiseaseInput() {
       const val = document.getElementById('atend-disease-select').value.trim().toLowerCase();
-      const d = (state.data.diseases || []).find((item) => item.name.toLowerCase() === val);
+      const d = (state.data.diseases || []).find((item) => (item.name || '').trim().toLowerCase() === val);
       if (!d) {
-        showToast('Selecione um protocolo.', 'error');
+        onSelectDiseaseInput._lastId = null;
         return;
       }
-      const linkedTpl = d.templateId ? (state.data.templates || []).find((t) => t.id === d.templateId) : null;
-      if (linkedTpl) {
-        document.getElementById('rx-template-select').value = linkedTpl.name;
-        document.getElementById('rx-type').value = linkedTpl.type || 'comum';
-        document.getElementById('rx-obs').value = linkedTpl.obs || '';
-        state.rxItems = (linkedTpl.items || []).map((it) => ({ ...it }));
-        renderRxItems();
-        showToast(`Receituário "${linkedTpl.name}" carregado!`);
-        return;
-      }
-      if (Array.isArray(d.meds) && d.meds.length > 0) {
-        state.rxItems = d.meds.map((m) => ({ ...m }));
-        renderRxItems();
-        showToast(`Medicações de "${d.name}" carregadas!`);
-      } else {
-        showToast('Protocolo sem receituário vinculado.', 'error');
-      }
+      if (onSelectDiseaseInput._lastId === d.id) return;
+      onSelectDiseaseInput._lastId = d.id;
+      applyDiseaseToForm(d);
     }
 
     function onSelectTemplateInput() {
       const val = document.getElementById('rx-template-select').value.trim().toLowerCase();
-      const tpl = (state.data.templates || []).find((t) => t.name.toLowerCase() === val);
+      const activeType = state.rxType || 'comum';
+      const tpl = (state.data.templates || []).find((t) => (t.name || '').toLowerCase() === val && (t.type || 'comum') === activeType)
+        || (state.data.templates || []).find((t) => (t.name || '').toLowerCase() === val);
       if (!tpl) return;
-      document.getElementById('rx-type').value = tpl.type || 'comum';
-      document.getElementById('rx-obs').value = tpl.obs || '';
-      state.rxItems = (tpl.items || []).map((it) => ({ ...it }));
-      renderRxItems();
+      const cat = RX_CATEGORIES.includes(tpl.type) ? tpl.type : 'comum';
+      state.rxDrafts[cat] = {
+        templateName: tpl.name,
+        obs: tpl.obs || '',
+        items: (tpl.items || []).map((it) => ({ ...it }))
+      };
+      setRxType(cat, { preserveCurrent: false });
       showToast(`Modelo "${tpl.name}" aplicado!`);
     }
 
@@ -964,16 +1343,22 @@
       });
       ['rx-med-search', 'rx-item-name', 'rx-item-via', 'rx-item-qty', 'rx-item-poso']
         .forEach((id) => { document.getElementById(id).value = ''; });
+      syncCurrentDraftFromUI();
       renderRxItems();
     }
 
     function removeRxItem(index) {
       state.rxItems.splice(index, 1);
+      syncCurrentDraftFromUI();
       renderRxItems();
     }
 
     function clearRxItems() {
       state.rxItems = [];
+      state.rxDrafts[state.rxType] = {
+        ...state.rxDrafts[state.rxType],
+        items: []
+      };
       renderRxItems();
     }
 
@@ -981,6 +1366,8 @@
       const box = document.getElementById('rx-items-list');
       if (!state.rxItems.length) {
         box.innerHTML = '<div class="text-xs text-slate-400 italic py-6 text-center border border-dashed border-slate-200 rounded-xl">Nenhum item adicionado.</div>';
+        updateRxModeBadges();
+        renderInternarPreview();
         return;
       }
       box.innerHTML = state.rxItems.map((it, idx) => `
@@ -1001,6 +1388,8 @@
           <button onclick="removeRxItem(${idx})" class="text-slate-400 hover:text-red-600 p-1"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
         </div>
       `).join('');
+      updateRxModeBadges();
+      renderInternarPreview();
       refreshIcons();
     }
 
@@ -1025,12 +1414,13 @@
       const [moved] = state.rxItems.splice(fromIdx, 1);
       state.rxItems.splice(targetIdx, 0, moved);
       state.dragIndex = null;
+      syncCurrentDraftFromUI();
       renderRxItems();
     }
 
     function buildRxPreviewHtml() {
       const doc = state.data.doctor || {};
-      const type = document.getElementById('rx-type').value;
+      const type = state.rxType || 'comum';
       const typeLabel = type === 'especial' ? 'RECEITUÁRIO DE CONTROLE ESPECIAL (2 VIAS)' : type === 'internamento' ? 'PRESCRIÇÃO DE INTERNAMENTO' : 'RECEITUÁRIO COMUM';
       const patName = document.getElementById('pat-name').value.trim() || '___________________________';
       const obs = document.getElementById('rx-obs').value.trim();
@@ -1072,6 +1462,10 @@
     }
 
     function openRxPreviewModal() {
+      if (state.rxType === 'internamento') {
+        showToast('Impressão habilitada apenas para receituário comum ou especial.', 'error');
+        return;
+      }
       const html = buildRxPreviewHtml();
       document.getElementById('preview-content').innerHTML = html;
       document.getElementById('print-area').innerHTML = html;
@@ -1103,22 +1497,97 @@
     }
 
     function saveCurrentPageAsProtocol() {
-      openDiseaseModal(null, {
-        name: document.getElementById('atend-disease-select').value.trim(),
-        cid: '',
-        templateId: '',
-        hda: document.getElementById('atend-hda').value.trim(),
-        ef: document.getElementById('atend-ef').value.trim(),
-        conduta: document.getElementById('atend-conduta').value.trim(),
-        meds: state.rxItems.map((m) => ({ ...m }))
+      const diseaseInput = document.getElementById('atend-disease-select');
+      const name = (diseaseInput.value || '').trim();
+      if (!name) {
+        showToast('Informe o nome em "Carregar Doença / Protocolo".', 'error');
+        diseaseInput.focus();
+        return;
+      }
+
+      syncCurrentDraftFromUI();
+
+      const hda = document.getElementById('atend-hda').value.trim();
+      const ef = document.getElementById('atend-ef').value.trim();
+      const conduta = document.getElementById('atend-conduta').value.trim();
+      const nameLower = name.toLowerCase();
+
+      if (!Array.isArray(state.data.templates)) state.data.templates = [];
+      if (!Array.isArray(state.data.diseases)) state.data.diseases = [];
+
+      const existingDiseaseIdx = state.data.diseases.findIndex((d) => (d.name || '').trim().toLowerCase() === nameLower);
+      const existingDisease = existingDiseaseIdx >= 0 ? state.data.diseases[existingDiseaseIdx] : null;
+      const templateIds = getDiseaseTemplateIds(existingDisease);
+      const savedCategories = [];
+
+      RX_CATEGORIES.forEach((cat) => {
+        const draft = state.rxDrafts[cat] || createEmptyDraft();
+        if (!draft.items || draft.items.length === 0) return;
+
+        const existingTplIdx = state.data.templates.findIndex((t) =>
+          (templateIds[cat] && t.id === templateIds[cat]) ||
+          ((t.name || '').trim().toLowerCase() === nameLower && (t.type || 'comum') === cat)
+        );
+
+        const tplPayload = {
+          id: existingTplIdx >= 0 ? state.data.templates[existingTplIdx].id : generateId('t'),
+          name,
+          type: cat,
+          obs: (draft.obs || '').trim(),
+          items: draft.items.map((it) => ({ ...it }))
+        };
+
+        if (existingTplIdx >= 0) {
+          state.data.templates[existingTplIdx] = tplPayload;
+        } else {
+          state.data.templates.push(tplPayload);
+        }
+
+        templateIds[cat] = tplPayload.id;
+        state.rxDrafts[cat].templateName = name;
+        savedCategories.push(RX_CATEGORY_LABELS[cat]);
       });
+
+      const primaryTemplateId = templateIds.comum || templateIds.especial || templateIds.internamento || '';
+      const diseasePayload = {
+        id: existingDisease ? existingDisease.id : generateId('d'),
+        name,
+        cid: existingDisease ? (existingDisease.cid || '') : '',
+        templateId: primaryTemplateId,
+        templateIds,
+        hda,
+        ef,
+        conduta,
+        meds: (state.rxDrafts.comum.items || []).map((it) => ({ ...it }))
+      };
+
+      if (existingDiseaseIdx >= 0) {
+        state.data.diseases[existingDiseaseIdx] = diseasePayload;
+      } else {
+        state.data.diseases.push(diseasePayload);
+      }
+
+      saveData();
+      populateDatalists();
+      renderTemplatesGrid();
+      renderDiseasesGrid();
+      loadDraftIntoUI(state.rxType);
+      updateRxModeBadges();
+
+      if (savedCategories.length > 0) {
+        showToast(`Protocolo "${name}" salvo (${savedCategories.join(', ')})!`);
+      } else {
+        showToast(`Protocolo "${name}" salvo!`);
+      }
     }
 
     function saveCurrentRxAsTemplate() {
+      syncCurrentDraftFromUI();
+      const activeType = state.rxType || 'comum';
       state.templateFormItems = state.rxItems.map((m) => ({ ...m }));
       openTemplateModal(null, {
-        name: '',
-        type: document.getElementById('rx-type').value,
+        name: document.getElementById('atend-disease-select').value.trim(),
+        type: activeType,
         obs: document.getElementById('rx-obs').value.trim(),
         items: state.templateFormItems
       });
@@ -1149,7 +1618,7 @@
             <div class="flex items-start justify-between gap-2">
               <div>
                 <h3 class="text-sm font-bold text-slate-900">${escapeHtml(t.name)}</h3>
-                <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded uppercase">${escapeHtml(t.type || 'comum')}</span>
+                <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded uppercase">${escapeHtml(RX_CATEGORY_LABELS[t.type] || RX_CATEGORY_LABELS.comum)}</span>
               </div>
               <div class="flex gap-1">
                 <button onclick="openTemplateModal('${t.id}')" class="p-1.5 text-slate-400 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
@@ -1169,12 +1638,14 @@
     function applyTemplateById(id) {
       const tpl = (state.data.templates || []).find((t) => t.id === id);
       if (!tpl) return;
+      const cat = RX_CATEGORIES.includes(tpl.type) ? tpl.type : 'comum';
+      state.rxDrafts[cat] = {
+        templateName: tpl.name,
+        obs: tpl.obs || '',
+        items: (tpl.items || []).map((it) => ({ ...it }))
+      };
       switchTab('atendimento');
-      document.getElementById('rx-template-select').value = tpl.name;
-      document.getElementById('rx-type').value = tpl.type || 'comum';
-      document.getElementById('rx-obs').value = tpl.obs || '';
-      state.rxItems = (tpl.items || []).map((it) => ({ ...it }));
-      renderRxItems();
+      setRxType(cat, { preserveCurrent: false });
       showToast(`Modelo "${tpl.name}" aplicado!`);
     }
 
@@ -1353,7 +1824,12 @@
         return;
       }
       grid.innerHTML = list.map((d) => {
-        const linkedTpl = d.templateId ? (state.data.templates || []).find((t) => t.id === d.templateId) : null;
+        const tids = getDiseaseTemplateIds(d);
+        const linkedBadges = RX_CATEGORIES.map((cat) => {
+          const tpl = tids[cat] ? (state.data.templates || []).find((t) => t.id === tids[cat]) : null;
+          if (!tpl) return '';
+          return `<span class="text-[11px] font-semibold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">${escapeHtml(RX_CATEGORY_LABELS[cat])}: ${(tpl.items || []).length} item(ns)</span>`;
+        }).filter(Boolean).join('');
         return `
           <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between gap-4">
             <div class="space-y-2">
@@ -1362,7 +1838,7 @@
                   <h3 class="text-sm font-bold text-slate-900">${escapeHtml(d.name)}</h3>
                   <div class="flex flex-wrap gap-1.5 mt-1">
                     ${d.cid ? `<span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded border border-teal-100">CID: ${escapeHtml(d.cid)}</span>` : ''}
-                    ${linkedTpl ? `<span class="text-[11px] font-semibold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Receita: ${escapeHtml(linkedTpl.name)}</span>` : ''}
+                    ${linkedBadges}
                   </div>
                 </div>
                 <div class="flex gap-1">
@@ -1386,19 +1862,8 @@
       if (!d) return;
       switchTab('atendimento');
       document.getElementById('atend-disease-select').value = d.name;
-      document.getElementById('atend-hda').value = d.hda || '';
-      document.getElementById('atend-ef').value = d.ef || '';
-      document.getElementById('atend-conduta').value = d.conduta || '';
-      const linkedTpl = d.templateId ? (state.data.templates || []).find((t) => t.id === d.templateId) : null;
-      if (linkedTpl) {
-        document.getElementById('rx-template-select').value = linkedTpl.name;
-        document.getElementById('rx-type').value = linkedTpl.type || 'comum';
-        document.getElementById('rx-obs').value = linkedTpl.obs || '';
-        state.rxItems = (linkedTpl.items || []).map((it) => ({ ...it }));
-      } else {
-        state.rxItems = (d.meds || []).map((m) => ({ ...m }));
-      }
-      renderRxItems();
+      onSelectDiseaseInput._lastId = d.id;
+      applyDiseaseToForm(d);
       showToast(`Protocolo "${d.name}" carregado!`);
     }
 
@@ -1412,10 +1877,15 @@
       document.getElementById('disease-form-ef').value = d ? (d.ef || '') : '';
       document.getElementById('disease-form-conduta').value = d ? (d.conduta || '') : '';
 
-      const linkedSel = document.getElementById('disease-linked-template');
-      linkedSel.innerHTML = '<option value="">-- Nenhum receituário vinculado --</option>' +
-        (state.data.templates || []).map((t) => `<option value="${t.id}">${escapeHtml(t.name)}</option>`).join('');
-      linkedSel.value = d ? (d.templateId || '') : '';
+      const tids = getDiseaseTemplateIds(d);
+      RX_CATEGORIES.forEach((cat) => {
+        const sel = document.getElementById(`disease-linked-${cat}`);
+        if (!sel) return;
+        const catTpls = (state.data.templates || []).filter((t) => (t.type || 'comum') === cat);
+        sel.innerHTML = '<option value="">-- Nenhum --</option>' +
+          catTpls.map((t) => `<option value="${t.id}">${escapeHtml(t.name)}</option>`).join('');
+        sel.value = tids[cat] || '';
+      });
 
       document.getElementById('disease-med-select').innerHTML =
         '<option value="">-- Da biblioteca --</option>' +
@@ -1474,11 +1944,17 @@
         return;
       }
       const id = document.getElementById('disease-form-id').value;
+      const templateIds = {
+        comum: document.getElementById('disease-linked-comum')?.value || '',
+        especial: document.getElementById('disease-linked-especial')?.value || '',
+        internamento: document.getElementById('disease-linked-internamento')?.value || ''
+      };
       const payload = {
         id: id || generateId('d'),
         name,
         cid: document.getElementById('disease-form-cid').value.trim(),
-        templateId: document.getElementById('disease-linked-template').value || '',
+        templateId: templateIds.comum || templateIds.especial || templateIds.internamento || '',
+        templateIds,
         hda: document.getElementById('disease-form-hda').value.trim(),
         ef: document.getElementById('disease-form-ef').value.trim(),
         conduta: document.getElementById('disease-form-conduta').value.trim(),
@@ -1569,7 +2045,38 @@
       event.target.value = '';
     }
 
-    window.addEventListener('DOMContentLoaded', init);
+    const THEME_KEY = 'prontim_theme';
+
+    function applyTheme(isDark) {
+      document.documentElement.classList.toggle('dark', isDark);
+      const label = document.getElementById('theme-toggle-label');
+      const btn = document.getElementById('theme-toggle-btn');
+      const iconWrap = document.getElementById('theme-toggle-icon-wrap');
+      if (label) label.textContent = isDark ? 'Modo Claro' : 'Modo Noturno';
+      if (btn) {
+        btn.setAttribute('aria-pressed', String(isDark));
+        btn.title = isDark ? 'Alternar para modo claro' : 'Alternar para modo noturno';
+      }
+      if (iconWrap) {
+        iconWrap.innerHTML = isDark
+          ? '<i data-lucide="sun" class="w-4 h-4 text-amber-400"></i>'
+          : '<i data-lucide="moon" class="w-4 h-4 text-teal-400"></i>';
+      }
+      refreshIcons();
+    }
+
+    function toggleTheme() {
+      const nextIsDark = !document.documentElement.classList.contains('dark');
+      try {
+        localStorage.setItem(THEME_KEY, nextIsDark ? 'dark' : 'light');
+      } catch (_) {}
+      applyTheme(nextIsDark);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      applyTheme(document.documentElement.classList.contains('dark'));
+      init();
+    });
   </script>
 </body>
 </html>
