@@ -1,1 +1,292 @@
-[]
+[
+  {
+    "id": "tpl_scasst_cate_internamento",
+    "name": "Síndrome coronariana aguda com supra de ST (Angioplastia Primária / CATE)",
+    "type": "internamento",
+    "obs": "NÃO realizar anticoagulação (heparina) na emergência — será feita HNF na hemodinâmica. Acionar hemodinâmica com urgência (meta porta-balão ≤ 2h). Alternativa ao Clopidogrel: Ticagrelor 180 mg VO imediato (preferência se disponível) ou Prasugrel 60 mg VO (na hemodinâmica). Estatina alternativa: Atorvastatina 40–80 mg VO 1x/dia. Morfina (10 mg/mL: 1 mL + 9 mL SF 0,9%, 2–4 mL EV) NÃO usar de rotina — apenas se dor refratária a nitratos e BB. Espironolactona 25 mg VO 1x/dia se FE < 40% e insuficiência cardíaca. Referência: Manual do Plantão Laranja/Vermelha (págs. 51, 53–54).",
+    "items": [
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero até realização da ICP."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "3 comprimidos (300 mg)",
+        "poso": "Mastigar imediatamente (dose de ataque)."
+      },
+      {
+        "name": "Clopidogrel 75 mg",
+        "via": "VO",
+        "qty": "8 comprimidos (600 mg)",
+        "poso": "Fazer imediatamente (independente da idade)."
+      },
+      {
+        "name": "Dinitrato de Isossorbida 5 mg",
+        "via": "SL",
+        "qty": "1 comprimido SL",
+        "poso": "Fazer 5 mg SL imediatamente se angina; repetir até mais 2x de 5/5 min. CI: hipotensão, IAM de VD, Sildenafil (< 24h) ou Tadalafila (< 48h)."
+      },
+      {
+        "name": "Nitroglicerina 25 mg/5 mL (Tridil)",
+        "via": "EV em BIC",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Iniciar a 3 mL/h e reavaliar se ausência de resposta à isossorbida (mesmas contraindicações dos nitratos)."
+      },
+      {
+        "name": "Rosuvastatina 40 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Fazer imediatamente e manter 1x/dia."
+      },
+      {
+        "name": "Enalapril 10 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "5 a 40 mg VO de 12/12h (DM, HAS ou ICFEr; se intolerância, usar BRA)."
+      },
+      {
+        "name": "Succinato de Metoprolol 25 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "25 a 100 mg VO de 24/24h (alvo FC ~60 bpm). CI: PR > 240 ms, BAV complexo, broncoespasmo, risco de choque cardiogênico, cocaína."
+      },
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "EV / VO",
+        "qty": "1 ampola / comprimido",
+        "poso": "De 24/24h (pacientes em DAPT com risco de sangramento digestivo)."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "Em caso de dor ou febre."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "Em caso de náuseas ou vômitos."
+      },
+      {
+        "name": "Monitorização contínua + Cabeceira 30° a 45°",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "SSVV contínuos e 2 acessos venosos calibrosos."
+      },
+      {
+        "name": "Cateter nasal de O2",
+        "via": "Inalatório",
+        "qty": "2 a 3 L/min ACM",
+        "poso": "Iniciar apenas se SatO2 < 90%."
+      },
+      {
+        "name": "HGT capilar",
+        "via": "Capilar",
+        "qty": "4/4h",
+        "poso": "Tratar hipo e hiperglicemia conforme protocolo glicêmico."
+      }
+    ]
+  },
+  {
+    "id": "tpl_scasst_cate_alta",
+    "name": "Síndrome coronariana aguda com supra de ST (Angioplastia Primária / CATE)",
+    "type": "comum",
+    "obs": "Elaborado com as doses de manutenção do Manual do Plantão Laranja/Vermelha (pág. 53) — o manual não traz modelo isolado de alta. Alternativa ao Clopidogrel (conforme alta da hemodinâmica): Ticagrelor 90 mg VO 12/12h ou Prasugrel 10 mg VO 1x/dia. Estatina alternativa: Atorvastatina 40–80 mg VO 1x/dia. Avaliar Espironolactona 25 mg VO 1x/dia se FE < 40% e insuficiência cardíaca. Retorno precoce com cardiologia; procurar emergência imediatamente se dor torácica, falta de ar, sudorese fria, desmaio ou sangramento.",
+    "items": [
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia, após o almoço."
+      },
+      {
+        "name": "Clopidogrel 75 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia."
+      },
+      {
+        "name": "Rosuvastatina 40 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia, à noite."
+      },
+      {
+        "name": "Succinato de Metoprolol 25 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia (faixa: 25–100 mg/dia; alvo FC ~60 bpm, se sem contraindicações)."
+      },
+      {
+        "name": "Enalapril 10 mg",
+        "via": "VO",
+        "qty": "60 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral de 12/12 horas (faixa: 5–40 mg 2x/dia; DM, HAS ou ICFEr; se intolerância, usar BRA)."
+      },
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia, em jejum."
+      }
+    ]
+  },
+  {
+    "id": "tpl_scasst_trombolise_internamento",
+    "name": "Síndrome coronariana aguda com supra de ST (Trombólise)",
+    "type": "internamento",
+    "obs": "Trombolítico alternativo — Tenecteplase EV bólus 5 s (< 60 kg: 30 mg | 60–<70 kg: 35 mg | 70–<80 kg: 40 mg | 80–<90 kg: 45 mg | ≥ 90 kg: 50 mg). Anticoagulação alternativa — HNF: 60 UI/kg EV bólus (máx. 5000 UI) + 12 UI/kg/h (PTTa 6/6h, alvo 1,5–2,5x). Novo ECG em 60–90 min pós-trombólise: se critérios de reperfusão (melhora da dor + queda ≥ 50% do supra em até 4h) -> CATE em 2–24h; se não -> angioplastia de resgate < 1h. Contraindicações absolutas: sangramento intracraniano prévio, AVCi < 3 meses, neoplasia/lesão vascular SNC, TCE/trauma facial < 3 meses, sangramento ativo/diátese hemorrágica, dissecção de aorta. Estatina alternativa: Atorvastatina 40–80 mg VO 1x/dia. Morfina NÃO usar de rotina. Espironolactona 25 mg VO 1x/dia se FE < 40% e IC. Referência: Manual do Plantão Laranja/Vermelha (págs. 51–54).",
+    "items": [
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero até estabilização / ICP."
+      },
+      {
+        "name": "Alteplase (Actilyse) 50 mg (1 mg/mL)",
+        "via": "EV",
+        "qty": "Conforme peso (máx. 100 mg)",
+        "poso": "Acesso periférico calibroso. > 65 kg: 15 mg bólus (2 min) + 50 mg em 30 min + 35 mg em 60 min. < 65 kg: 15 mg bólus (2 min) + 0,75 mg/kg em 30 min (máx. 50 mg) + 0,50 mg/kg em 60 min (máx. 35 mg)."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "3 comprimidos (300 mg)",
+        "poso": "Mastigar imediatamente (dose de ataque)."
+      },
+      {
+        "name": "Clopidogrel 75 mg",
+        "via": "VO",
+        "qty": "4 comprimidos (300 mg)",
+        "poso": "Fazer imediatamente. Se idade > 75 anos: fazer apenas 75 mg VO (1 comprimido)."
+      },
+      {
+        "name": "Enoxaparina (ataque EV)",
+        "via": "EV",
+        "qty": "30 mg",
+        "poso": "Fazer em bólus EV imediato (se idade > 75 anos: OMITIR o bólus EV)."
+      },
+      {
+        "name": "Enoxaparina (manutenção SC)",
+        "via": "SC",
+        "qty": "1 mg/kg",
+        "poso": "Iniciar 15 min após o bólus EV, de 12/12h (se > 75 anos: 0,75 mg/kg SC 12/12h; se ClCr < 30 mL/min: 1 mg/kg SC 24/24h)."
+      },
+      {
+        "name": "Dinitrato de Isossorbida 5 mg",
+        "via": "SL",
+        "qty": "1 comprimido SL",
+        "poso": "Fazer 5 mg SL imediatamente se angina; repetir até mais 2x de 5/5 min. CI: hipotensão, IAM de VD, Sildenafil (< 24h) ou Tadalafila (< 48h)."
+      },
+      {
+        "name": "Nitroglicerina 25 mg/5 mL (Tridil)",
+        "via": "EV em BIC",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Iniciar a 3 mL/h e reavaliar se ausência de resposta à isossorbida (mesmas contraindicações dos nitratos)."
+      },
+      {
+        "name": "Rosuvastatina 40 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Fazer imediatamente e manter 1x/dia."
+      },
+      {
+        "name": "Enalapril 10 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "5 a 40 mg VO de 12/12h (DM, HAS ou ICFEr; se intolerância, usar BRA)."
+      },
+      {
+        "name": "Succinato de Metoprolol 25 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "25 a 100 mg VO de 24/24h (alvo FC ~60 bpm). CI: PR > 240 ms, BAV complexo, broncoespasmo, risco de choque cardiogênico, cocaína."
+      },
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "EV / VO",
+        "qty": "1 ampola / comprimido",
+        "poso": "De 24/24h (pacientes em DAPT com risco de sangramento digestivo)."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "Em caso de dor ou febre."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "Em caso de náuseas ou vômitos."
+      },
+      {
+        "name": "Monitorização contínua + Cabeceira 30° a 45°",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "SSVV contínuos e 2 acessos venosos calibrosos."
+      },
+      {
+        "name": "Cateter nasal de O2",
+        "via": "Inalatório",
+        "qty": "2 a 3 L/min ACM",
+        "poso": "Iniciar apenas se SatO2 < 90%."
+      },
+      {
+        "name": "HGT capilar",
+        "via": "Capilar",
+        "qty": "4/4h",
+        "poso": "Tratar hipo e hiperglicemia conforme protocolo glicêmico."
+      }
+    ]
+  },
+  {
+    "id": "tpl_scasst_trombolise_alta",
+    "name": "Síndrome coronariana aguda com supra de ST (Trombólise)",
+    "type": "comum",
+    "obs": "Elaborado com as doses de manutenção do Manual do Plantão Laranja/Vermelha (pág. 53) — o manual não traz modelo isolado de alta. Estatina alternativa: Atorvastatina 40–80 mg VO 1x/dia. Avaliar Espironolactona 25 mg VO 1x/dia se FE < 40% e insuficiência cardíaca. Retorno precoce com cardiologia e seguimento pós-estratificação invasiva; procurar emergência imediatamente se dor torácica, falta de ar, sudorese fria, desmaio ou sangramento.",
+    "items": [
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia, após o almoço."
+      },
+      {
+        "name": "Clopidogrel 75 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia."
+      },
+      {
+        "name": "Rosuvastatina 40 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia, à noite."
+      },
+      {
+        "name": "Succinato de Metoprolol 25 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia (faixa: 25–100 mg/dia; alvo FC ~60 bpm, se sem contraindicações)."
+      },
+      {
+        "name": "Enalapril 10 mg",
+        "via": "VO",
+        "qty": "60 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral de 12/12 horas (faixa: 5–40 mg 2x/dia; DM, HAS ou ICFEr; se intolerância, usar BRA)."
+      },
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "VO",
+        "qty": "30 comprimidos (uso contínuo)",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia, em jejum."
+      }
+    ]
+  }
+]
