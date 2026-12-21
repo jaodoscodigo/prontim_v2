@@ -1,1 +1,74 @@
-
+[
+{
+"id": "m1",
+"name": "Dipirona Sódica 500mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "Tomar 1 comprimido de 6/6h se dor ou febre.",
+"cls": "Analgésico / Antitérmico"
+},
+{
+"id": "m2",
+"name": "Paracetamol 750mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "Tomar 1 comprimido de 6/6h se dor ou febre.",
+"cls": "Analgésico / Antitérmico"
+},
+{
+"id": "m3",
+"name": "Ibuprofeno 600mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "Tomar 1 comprimido de 8/8h por 3 a 5 dias, após as refeições.",
+"cls": "AINE"
+},
+{
+"id": "m4",
+"name": "Sais de Reidratação Oral (SRO)",
+"via": "VO",
+"qty": "5 envelopes",
+"poso": "Diluir 1 envelope em 1L de água filtrada. Beber após cada evacuação líquida.",
+"cls": "Hidratação"
+},
+{
+"id": "m5",
+"name": "Ondansetrona 4mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "Tomar 1 comprimido sublingual ou VO de 8/8h se náuseas ou vômitos.",
+"cls": "Antiemético"
+},
+{
+"id": "m6",
+"name": "Nitrofurantoína 100mg",
+"via": "VO",
+"qty": "1 caixa (28 cps)",
+"poso": "Tomar 1 comprimido de 6/6h por 5 dias.",
+"cls": "Antibiótico"
+},
+{
+"id": "m7",
+"name": "Amoxicilina + Clavulanato 875/125mg",
+"via": "VO",
+"qty": "1 caixa (14 cps)",
+"poso": "Tomar 1 comprimido de 12/12h por 7 dias.",
+"cls": "Antibiótico"
+},
+{
+"id": "m8",
+"name": "Soro Fisiológico 0,9% 1000mL",
+"via": "EV",
+"qty": "1 frasco",
+"poso": "Correr EV conforme avaliação clínica.",
+"cls": "Hidratação Venosa"
+},
+{
+"id": "m9",
+"name": "Lavagem Nasal com SF 0,9%",
+"via": "Nasal",
+"qty": "1 frasco",
+"poso": "Realizar lavagem nasal abundante 4 a 6x ao dia.",
+"cls": "Descongestionante"
+}
+]
