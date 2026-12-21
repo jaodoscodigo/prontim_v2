@@ -108,5 +108,50 @@
         "poso": "Alternativa à Rosuvastatina: iniciar na admissão e manter 1x/dia."
       }
     ]
+  },
+  {
+    "id": "d_asma_leve",
+    "name": "Crise de asma leve (adulto)",
+    "cid": "J45",
+    "templateId": "tpl_asma_leve_alta",
+    "templateIds": {
+      "comum": "tpl_asma_leve_alta",
+      "especial": "",
+      "internamento": "tpl_asma_leve_ps"
+    },
+    "hda": "Crise de asma iniciada há __. Desencadeante provável: __. Uso de medicação de resgate: __. Medicação de manutenção/adesão: __. Internações, UTI ou IOT prévias: __. Alergias/anafilaxia: __.",
+    "ef": "Critérios (todos): fala frases completas, deita sem dificuldade, FR normal ou pouco aumentada, poucos ou nenhum sibilo, pouca ou nenhuma musculatura acessória, SpO2 ≥ 94%, PFE > 70%.\nSpO2 em ar ambiente: __%. FR: __ irpm. FC: __ bpm. PFE/VEF1: __.\nAR: __",
+    "conduta": "Broncodilatador de resgate. Reavaliar em 1h ou antes (SpO2, FR, musculatura acessória, PFE). Alta se melhora sustentada por 1–2h, SpO2 ≥ 92%, PFE > 70% e suporte adequado em casa.",
+    "meds": []
+  },
+  {
+    "id": "d_asma_mod",
+    "name": "Crise de asma moderada (adulto)",
+    "cid": "J45",
+    "templateId": "tpl_asma_mod_alta",
+    "templateIds": {
+      "comum": "tpl_asma_mod_alta",
+      "especial": "",
+      "internamento": "tpl_asma_mod_ps"
+    },
+    "hda": "Crise de asma iniciada há __. Desencadeante provável: __. Uso de medicação de resgate: __. Medicação de manutenção/adesão: __. Internações, UTI ou IOT prévias: __. Alergias/anafilaxia: __.",
+    "ef": "Critérios: fala frases curtas, prefere ficar sentado, FR aumentada, usa musculatura acessória, sibilos expiratórios, SpO2 ≥ 92%, PFE 50–70%.\nSpO2 em ar ambiente: __%. FR: __ irpm. FC: __ bpm. PFE/VEF1: __.\nAR: __",
+    "conduta": "SABA + ipratrópio + corticoide sistêmico; O2 se SpO2 < 92%. Reavaliar em 1h ou antes (SpO2, FR, musculatura acessória, PFE). Alta se melhora sustentada por 1–2h, SpO2 ≥ 92%, PFE > 70% e suporte adequado em casa.",
+    "meds": []
+  },
+  {
+    "id": "d_asma_grave",
+    "name": "Crise de asma grave (adulto)",
+    "cid": "J46",
+    "templateId": "tpl_asma_grave_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_asma_grave_ps"
+    },
+    "hda": "Crise de asma iniciada há __. Desencadeante provável: __. Uso de medicação de resgate: __. Medicação de manutenção/adesão: __. Internações, UTI ou IOT prévias: __. Alergias/anafilaxia: __.",
+    "ef": "Critérios (qualquer um): não consegue falar ou deitar, SpO2 < 92%, FR > 30, musculatura acessória, tórax silencioso, PFE < 50%.\nSpO2 em ar ambiente: __%. FR: __ irpm. FC: __ bpm. PFE/VEF1: __.\nAR: __",
+    "conduta": "Monitorização, O2, SABA + ipratrópio, corticoide sistêmico; magnésio se refratário; considerar UTI/IOT.",
+    "meds": []
   }
 ]

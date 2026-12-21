@@ -288,5 +288,141 @@
         "poso": "Tomar 1 comprimido por via oral 1x ao dia, em jejum."
       }
     ]
+  },
+  {
+    "id": "tpl_asma_leve_ps",
+    "name": "Asma leve - atendimento PS",
+    "type": "internamento",
+    "obs": "Reavaliar em 1h ou antes.",
+    "items": [
+      {
+        "name": "Salbutamol spray 100 mcg/dose",
+        "via": "Inalatória",
+        "qty": "1 frasco",
+        "poso": "4 jatos com espaçador, repetir a cada 30–60 min se necessário."
+      },
+      {
+        "name": "Alternativa: budesonida + formoterol 200/6 mcg",
+        "via": "Inalatória",
+        "qty": "-",
+        "poso": "2 inalações; repetir a cada 30–60 min se necessário. Usar em vez do salbutamol."
+      }
+    ]
+  },
+  {
+    "id": "tpl_asma_mod_ps",
+    "name": "Asma moderada - atendimento PS",
+    "type": "internamento",
+    "obs": "Reavaliar em 1h ou antes. Sem melhora: considerar internação.",
+    "items": [
+      {
+        "name": "Oxigênio",
+        "via": "Cateter nasal ou máscara",
+        "qty": "-",
+        "poso": "Somente se SpO2 < 92%. Alvo 92–95%."
+      },
+      {
+        "name": "Salbutamol spray 100 mcg/dose",
+        "via": "Inalatória",
+        "qty": "1 frasco",
+        "poso": "4–6 jatos com espaçador, a cada 20 min na 1ª hora."
+      },
+      {
+        "name": "Ipratrópio spray 20 mcg/dose",
+        "via": "Inalatória",
+        "qty": "1 frasco",
+        "poso": "4 jatos com espaçador a cada 20 min na 1ª hora. Nebulização (0,25 mg/mL): 20–40 gotas + SF 0,9% 4 mL."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "2 comprimidos",
+        "poso": "40 mg VO agora (faixa 40–50 mg/dia, 5–7 dias)."
+      },
+      {
+        "name": "Hidrocortisona",
+        "via": "EV",
+        "qty": "-",
+        "poso": "Só se VO impossível: 100 mg EV 12/12h (200 mg/dia, dose GINA)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_asma_grave_ps",
+    "name": "Asma grave - atendimento PS",
+    "type": "internamento",
+    "obs": "Monitorização contínua. Considerar UTI. Anafilaxia associada: adrenalina 0,5 mg IM antes de tudo. Cianose, confusão, sonolência ou tórax silencioso: O2 por máscara não reinalante e preparar IOT.",
+    "items": [
+      {
+        "name": "Oxigênio",
+        "via": "Cateter nasal ou máscara",
+        "qty": "-",
+        "poso": "Somente se SpO2 < 92%. Alvo 92–95%."
+      },
+      {
+        "name": "Salbutamol spray 100 mcg/dose",
+        "via": "Inalatória",
+        "qty": "1 frasco",
+        "poso": "10 jatos com espaçador, a cada 20 min na 1ª hora."
+      },
+      {
+        "name": "Ipratrópio spray 20 mcg/dose",
+        "via": "Inalatória",
+        "qty": "1 frasco",
+        "poso": "4 jatos com espaçador a cada 20 min na 1ª hora. Nebulização (0,25 mg/mL): 20–40 gotas + SF 0,9% 4 mL."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "2 comprimidos",
+        "poso": "40 mg VO agora (faixa 40–50 mg/dia, 5–7 dias)."
+      },
+      {
+        "name": "Hidrocortisona",
+        "via": "EV",
+        "qty": "-",
+        "poso": "Só se VO impossível: 100 mg EV 12/12h (200 mg/dia, dose GINA)."
+      },
+      {
+        "name": "Sulfato de magnésio 50%",
+        "via": "EV",
+        "qty": "4 mL (2 g)",
+        "poso": "Se refratário: 4 mL + SF 0,9% 96 mL, correr em 20 min."
+      }
+    ]
+  },
+  {
+    "id": "tpl_asma_leve_alta",
+    "name": "Asma leve - alta",
+    "type": "comum",
+    "obs": "Revisar técnica inalatória e adesão. Retornar se piora ou pouco alívio com a medicação. Reavaliação ambulatorial em 2–7 dias.",
+    "items": [
+      {
+        "name": "Budesonida + formoterol 200/6 mcg",
+        "via": "Inalatória",
+        "qty": "2 inaladores",
+        "poso": "2 inalações de manhã e 2 à noite, e 1 inalação se sintomas. Máximo de 12 inalações em 24h (MART, etapa 4, GINA 2026)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_asma_mod_alta",
+    "name": "Asma moderada - alta",
+    "type": "comum",
+    "obs": "Revisar técnica inalatória e adesão. Retornar se piora ou pouco alívio com a medicação. Reavaliação ambulatorial em 2–7 dias.",
+    "items": [
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "10 a 14 comprimidos",
+        "poso": "Tomar 2 comprimidos (40 mg) pela manhã por 5 a 7 dias."
+      },
+      {
+        "name": "Budesonida + formoterol 200/6 mcg",
+        "via": "Inalatória",
+        "qty": "2 inaladores",
+        "poso": "2 inalações de manhã e 2 à noite, e 1 inalação se sintomas. Máximo de 12 inalações em 24h (MART, etapa 4, GINA 2026)."
+      }
+    ]
   }
 ]
