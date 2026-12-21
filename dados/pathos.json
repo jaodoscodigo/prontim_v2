@@ -183,5 +183,35 @@
     "ef": "PA: __. HGT: __. SpO2: __%. Glasgow: __. NIHSS: __.\nFace: __ Força: __ Fala: __ Campo visual: __",
     "conduta": "TC sem contraste e HGT; angio-TC para avaliar oclusão e trombectomia (critérios na conduta do protocolo com trombólise). Déficit não incapacitante: dupla antiagregação em vez de trombólise. Internar em unidade de AVC. FA: anticoagulação oral precoce é razoável em AVC mais leve; decidir com a neurologia. Glicemia 140–180 mg/dL.",
     "meds": []
+  },
+  {
+    "id": "d_crise_conv",
+    "name": "Crise convulsiva (adulto)",
+    "cid": "R56.8",
+    "templateId": "tpl_crise_alta",
+    "templateIds": {
+      "comum": "tpl_crise_alta",
+      "especial": "",
+      "internamento": "tpl_eme_ps"
+    },
+    "hda": "Crise iniciada há __ min, duração __ min. Primeiro sinal/aura: __. Sequência (focal/generalizada, versão ocular, mordedura de língua, incontinência): __. Pós-ictal: __ min. Primeira crise na vida: __. Epilepsia/anticonvulsivante e adesão: __. Febre, cefaleia, TCE, álcool/drogas, AVC prévio, gestação: __.",
+    "ef": "PA: __. FC: __. SpO2: __%. HGT: __. Tax: __.\nGlasgow: __. Orientação: __. Déficit focal/afasia: __. Rigidez de nuca: __. Sinais de trauma: __.",
+    "conduta": "Decúbito lateral, monitorização, O2 se SpO2 < 94%, 2 acessos, HGT imediato (glicose 50% se < 70).\nPrimeira crise: glicemia, Na, K, Mg, Ca, P, ureia, creatinina, hemograma, PCR, TGO/TGP, gasometria, CPK, beta-HCG; toxicológico e sorologias se indicado; TC de crânio.\nCrise em curso > 5 min = estado de mal: seguir o receituário \"Crise convulsiva / estado de mal epiléptico - PS\".\nInternar se: pós-ictal > 30–60 min, recuperação incompleta, trauma grave, estado de mal, ou suspeita de causa estrutural, infecciosa ou sistêmica. Crise não provocada com recuperação completa e seguimento garantido: alta (modelo \"Crise convulsiva - alta\").",
+    "meds": []
+  },
+  {
+    "id": "d_eme",
+    "name": "Estado de mal epiléptico (adulto)",
+    "cid": "G41",
+    "templateId": "tpl_eme_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_eme_ps"
+    },
+    "hda": "Crise iniciada há __ min, duração __ min. Primeiro sinal/aura: __. Sequência (focal/generalizada, versão ocular, mordedura de língua, incontinência): __. Pós-ictal: __ min. Primeira crise na vida: __. Epilepsia/anticonvulsivante e adesão: __. Febre, cefaleia, TCE, álcool/drogas, AVC prévio, gestação: __.",
+    "ef": "PA: __. FC: __. SpO2: __%. HGT: __. Tax: __.\nGlasgow: __. Orientação: __. Déficit focal/afasia: __. Rigidez de nuca: __. Sinais de trauma: __.",
+    "conduta": "Crise > 5 min ou 2 crises sem recuperação. Estabilizar (ABCDE), HGT, benzodiazepínico em dose plena, 2ª linha se persistir, IOT e anestésico se refratário (receituário \"Crise refratária - IOT e CTI\"). Investigar a causa (metabólica, infecciosa, estrutural, abstinência) e internar em CTI.",
+    "meds": []
   }
 ]

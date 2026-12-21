@@ -574,5 +574,107 @@
         "poso": "Evitar hipo e hipertermia; tratar febre."
       }
     ]
+  },
+  {
+    "id": "tpl_eme_ps",
+    "name": "Crise convulsiva / estado de mal epiléptico - PS",
+    "type": "internamento",
+    "obs": "Estado de mal: crise > 5 min ou 2 crises sem recuperação. Benzodiazepínico em dose plena sem demora (subdose é comum). Se a crise persistir, associar a 2ª linha (fenitoína OU levetiracetam). Mesmo se a crise cessar, fazer ataque de anticonvulsivante de manutenção. Lorazepam 0,1 mg/kg EV (máx. 4 mg) é alternativa onde disponível. Valproato 40 mg/kg (máx. 3.000 mg) é outra opção de 2ª linha. Persistindo a crise: receituário \"Crise refratária - IOT e CTI\".",
+    "items": [
+      {
+        "name": "Monitorização contínua, O2 se SpO2 < 94%, decúbito lateral, 2 acessos venosos",
+        "via": "-",
+        "qty": "-",
+        "poso": "Proteger via aérea e evitar queda."
+      },
+      {
+        "name": "Glicose 50%",
+        "via": "EV",
+        "qty": "5 ampolas (10 mL)",
+        "poso": "Se HGT < 70 mg/dL. Se etilista ou desnutrido, associar tiamina 100 mg EV (dose usual; não consta no manual)."
+      },
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "1 ampola (10 mg)",
+        "poso": "10 mg EV lento (0,15–0,2 mg/kg, máx. 10 mg). Repetir 1 vez em 5 min se a crise persistir. Opção sem acesso venoso: midazolam IM."
+      },
+      {
+        "name": "Midazolam 15 mg/3 mL",
+        "via": "IM",
+        "qty": "2 mL (10 mg)",
+        "poso": "10 mg IM se > 40 kg (5 mg se 13–40 kg), dose única, na falta de acesso venoso."
+      },
+      {
+        "name": "Fenitoína 50 mg/mL (250 mg/5 mL)",
+        "via": "EV",
+        "qty": "20 mg/kg (manual: 15–20)",
+        "poso": "Diluir em SF 0,9% 250 mL (NUNCA em SG 5%). Velocidade máx. 50 mg/min (25 mg/min em idoso ou cardiopata), com ECG e PA. Manutenção 100 mg EV 8/8h."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL",
+        "via": "EV",
+        "qty": "60 mg/kg (máx. 4.500 mg)",
+        "poso": "Ataque em 100 mL de SF 0,9% em 10–15 min. Manutenção 500–1.500 mg 12/12h EV/VO. Alternativa à fenitoína (usar um dos dois como 2ª linha)."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Até estar acordado e com deglutição segura."
+      }
+    ]
+  },
+  {
+    "id": "tpl_eme_refrataria",
+    "name": "Crise refratária - IOT e CTI",
+    "type": "internamento",
+    "obs": "Crise persistente após benzodiazepínico e 2ª linha. Preparar IOT e ventilação mecânica. Fenobarbital como 3º agente se disponível, ou ir direto aos anestésicos. Anestésico em infusão contínua com EEG, RASS e suporte hemodinâmico. Doses do manual; revisar com a UTI.",
+    "items": [
+      {
+        "name": "Fenobarbital 200 mg/2 mL",
+        "via": "EV",
+        "qty": "20 mg/kg (manual: 10 mg/kg)",
+        "poso": "Diluir 10 mL + SF 0,9% 90 mL. Máx. 1 mg/kg/min (50–75 mg/min). Atenção a hipotensão e depressão respiratória."
+      },
+      {
+        "name": "Midazolam 50 mg/10 mL (opção 1)",
+        "via": "EV",
+        "qty": "Bolus + BIC",
+        "poso": "Solução 1 mg/mL (30 mL + SF 0,9% 120 mL). Ataque 0,2 mg/kg, repetir a cada 5 min até cessar (máx. 2 mg/kg). Manutenção 0,1–0,2 mg/kg/h, titulável até 2 mg/kg/h. mL/h = mg/kg/h × peso (kg)."
+      },
+      {
+        "name": "Propofol 10 mg/mL (opção 2)",
+        "via": "EV",
+        "qty": "Bolus + BIC",
+        "poso": "Ataque 1–2 mg/kg. Manutenção 30–200 mcg/kg/min (usual 50). Manual: 20 mL + SG 5% 230 mL (0,8 mg/mL; mL/h = mcg/kg/min × kg × 0,075). Puro: mL/h = mcg/kg/min × kg × 0,006. Cuidado com hipotensão."
+      },
+      {
+        "name": "Tiopental 500 mg (opção 3)",
+        "via": "EV",
+        "qty": "Bolus + BIC",
+        "poso": "2 frascos (1.000 mg) em 40 mL de SF 0,9% = 25 mg/mL (manual; conferir diluição com a farmácia). Ataque 2–7 mg/kg. Manutenção 0,5–5 mg/kg/h."
+      },
+      {
+        "name": "Internação em CTI",
+        "via": "-",
+        "qty": "-",
+        "poso": "VM, RASS, EEG contínuo e suporte hemodinâmico."
+      }
+    ]
+  },
+  {
+    "id": "tpl_crise_alta",
+    "name": "Crise convulsiva - alta",
+    "type": "comum",
+    "obs": "Retornar se nova crise, confusão que não melhora, cefaleia intensa, febre, déficit neurológico ou ferimento. Não dirigir, não nadar sozinho nem trabalhar em altura até avaliação com neurologista. Seguimento ambulatorial com neurologia.",
+    "items": [
+      {
+        "name": "Manter anticonvulsivante de uso habitual",
+        "via": "VO",
+        "qty": "Conforme uso",
+        "poso": "Somente se já em uso. Checar adesão e interações. Não há prescrição de novo anticonvulsivante prevista neste modelo."
+      }
+    ]
   }
 ]
