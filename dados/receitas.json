@@ -1,0 +1,68 @@
+[
+{
+"id": "t1",
+"name": "Receituário IVAS / Sintomáticos",
+"type": "comum",
+"obs": "Hidratação oral abundante. Retornar em caso de falta de ar ou febre persistente.",
+"items": [
+{
+"name": "Dipirona Sódica 500mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "1 cp de 6/6h se dor ou febre."
+},
+{
+"name": "Lavagem Nasal com SF 0,9%",
+"via": "Nasal",
+"qty": "1 frasco",
+"poso": "Lavagem nasal 4 a 6x ao dia."
+}
+]
+},
+{
+"id": "t2",
+"name": "Controle Especial - Exemplo",
+"type": "especial",
+"obs": "Uso conforme orientação médica. Não suspender abruptamente.",
+"items": [
+{
+"name": "Amoxicilina + Clavulanato 875/125mg",
+"via": "VO",
+"qty": "1 caixa (14 cps)",
+"poso": "Tomar 1 comprimido de 12/12h por 7 dias."
+}
+]
+},
+{
+"id": "t3",
+"name": "Prescrição de Internamento - Hidratação",
+"type": "internamento",
+"obs": "Aferir sinais vitais de 6/6h. Comunicar plantonista se febre, hipotensão ou queda de SpO2.",
+"items": [
+{
+"name": "Dieta branda para a idade",
+"via": "VO",
+"qty": "-",
+"poso": "Liberada conforme aceitação."
+},
+{
+"name": "Soro Fisiológico 0,9% 1000mL",
+"via": "EV",
+"qty": "1 frasco",
+"poso": "Correr EV de 12/12h."
+},
+{
+"name": "Dipirona Sódica 1g (2mL)",
+"via": "EV",
+"qty": "1 ampola",
+"poso": "Diluir em AD e aplicar EV de 6/6h se dor ou Tax >= 37,8°C."
+},
+{
+"name": "Ondansetrona 4mg",
+"via": "EV",
+"qty": "1 ampola",
+"poso": "Aplicar EV de 8/8h se náuseas ou vômitos."
+}
+]
+}
+]
