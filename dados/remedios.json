@@ -1,1 +1,138 @@
-[]
+[
+  {
+    "id": "m_aas_100",
+    "name": "AAS 100 mg",
+    "via": "VO",
+    "qty": "3 comprimidos (ataque) / 1 cp (manutenção)",
+    "cls": "Antiplaquetário",
+    "poso": "Ataque: 300 mg VO mastigado imediatamente. Manutenção: 100 mg VO 1x/dia."
+  },
+  {
+    "id": "m_clopidogrel_75",
+    "name": "Clopidogrel 75 mg",
+    "via": "VO",
+    "qty": "8 cp (CATE) / 4 cp (trombólise) / 1 cp (manutenção)",
+    "cls": "Antiplaquetário (Inibidor P2Y12)",
+    "poso": "CATE primário: 600 mg VO imediato. Trombólise: 300 mg VO (se > 75 anos, 75 mg). Manutenção: 75 mg VO 1x/dia."
+  },
+  {
+    "id": "m_ticagrelor_90",
+    "name": "Ticagrelor 90 mg",
+    "via": "VO",
+    "qty": "2 comprimidos (ataque) / 1 cp 12/12h",
+    "cls": "Antiplaquetário (Inibidor P2Y12)",
+    "poso": "CATE primário: 180 mg VO imediato (preferência se disponível). Manutenção: 90 mg VO de 12/12h."
+  },
+  {
+    "id": "m_enoxaparina_sc",
+    "name": "Enoxaparina",
+    "via": "EV / SC",
+    "qty": "30 mg EV bólus + 1 mg/kg SC",
+    "cls": "Anticoagulante (HBPM)",
+    "poso": "Apenas se trombólise (não fazer se CATE primário). Ataque: 30 mg EV bólus. Após 15 min: 1 mg/kg SC 12/12h (se > 75 anos: sem bólus, 0,75 mg/kg SC 12/12h; se ClCr < 30: 1 mg/kg SC 24/24h)."
+  },
+  {
+    "id": "m_isossorbida_5",
+    "name": "Dinitrato de Isossorbida 5 mg",
+    "via": "SL",
+    "qty": "1 comprimido SL (até 3 doses)",
+    "cls": "Nitrato / Antianginoso",
+    "poso": "5 mg SL se angina; repetir até mais 2x de 5/5 min. CI: hipotensão, IAM de VD, Sildenafil (< 24h) ou Tadalafila (< 48h)."
+  },
+  {
+    "id": "m_nitroglicerina_25",
+    "name": "Nitroglicerina 25 mg/5 mL (Tridil)",
+    "via": "EV em BIC",
+    "qty": "10 mL + 240 mL SG 5%",
+    "cls": "Nitrato EV",
+    "poso": "Iniciar a 3 mL/h EV em BIC e reavaliar se dor refratária à isossorbida. CI: hipotensão, IAM de VD, Sildenafil (< 24h) / Tadalafila (< 48h)."
+  },
+  {
+    "id": "m_morfina_10",
+    "name": "Morfina 10 mg/mL",
+    "via": "EV",
+    "qty": "1 mL + 9 mL SF 0,9%",
+    "cls": "Analgésico Opioide",
+    "poso": "Não fazer de rotina. 2 a 4 mL EV em bólus apenas se dor refratária a nitratos e betabloqueador."
+  },
+  {
+    "id": "m_rosuvastatina_40",
+    "name": "Rosuvastatina 40 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Estatina",
+    "poso": "20 a 40 mg VO 1x/dia (iniciar na admissão)."
+  },
+  {
+    "id": "m_atorvastatina_80",
+    "name": "Atorvastatina 80 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Estatina",
+    "poso": "40 a 80 mg VO 1x/dia (iniciar na admissão)."
+  },
+  {
+    "id": "m_enalapril_10",
+    "name": "Enalapril 10 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "iECA",
+    "poso": "5 a 40 mg VO de 12/12h (indicado se DM, HAS ou ICFEr; se intolerância, usar BRA)."
+  },
+  {
+    "id": "m_metoprolol_25",
+    "name": "Succinato de Metoprolol 25 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Betabloqueador",
+    "poso": "25 a 100 mg VO de 24/24h (alvo FC ~60 bpm). CI: PR > 240 ms, BAV complexo, broncoespasmo, risco de choque cardiogênico, cocaína."
+  },
+  {
+    "id": "m_espironolactona_25",
+    "name": "Espironolactona 25 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Antagonista da Aldosterona",
+    "poso": "25 mg VO 1x/dia (indicado se disfunção sistólica FE < 40% e insuficiência cardíaca)."
+  },
+  {
+    "id": "m_pantoprazol_40",
+    "name": "Pantoprazol 40 mg",
+    "via": "EV / VO",
+    "qty": "1 ampola / comprimido",
+    "cls": "Protetor Gástrico (IBP)",
+    "poso": "40 mg EV ou VO 1x/dia (indicado em pacientes em DAPT com risco de sangramento digestivo)."
+  },
+  {
+    "id": "m_dipirona_1g",
+    "name": "Dipirona 1 g (500 mg/mL)",
+    "via": "EV",
+    "qty": "1 ampola (2 mL) ACM",
+    "cls": "Analgésico / Antitérmico",
+    "poso": "1 g EV ACM em caso de dor ou febre."
+  },
+  {
+    "id": "m_ondansetrona_8",
+    "name": "Ondansetrona 8 mg",
+    "via": "EV",
+    "qty": "1 ampola ACM",
+    "cls": "Antiemético",
+    "poso": "8 mg EV ACM em caso de náuseas ou vômitos."
+  },
+  {
+    "id": "m_alteplase_50",
+    "name": "Alteplase (Actilyse) 50 mg",
+    "via": "EV",
+    "qty": "Solução 1 mg/mL (máx. 100 mg)",
+    "cls": "Trombolítico",
+    "poso": "> 65 kg: 15 mg bólus (2 min) + 50 mg em 30 min + 35 mg em 60 min. < 65 kg: 15 mg bólus + 0,75 mg/kg em 30 min (máx. 50 mg) + 0,50 mg/kg em 60 min (máx. 35 mg)."
+  },
+  {
+    "id": "m_tenecteplase_50",
+    "name": "Tenecteplase (Metalyse) 50 mg",
+    "via": "EV (bólus 5 s)",
+    "qty": "Dose única conforme peso",
+    "cls": "Trombolítico",
+    "poso": "< 60 kg: 30 mg | 60–<70 kg: 35 mg | 70–<80 kg: 40 mg | 80–<90 kg: 45 mg | ≥ 90 kg: 50 mg."
+  }
+]
