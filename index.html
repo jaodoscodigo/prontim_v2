@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/lucide@1.84.0/dist/umd/lucide.min.js"></script>
   <style>
     body {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
@@ -1146,16 +1146,29 @@
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state.data));
       } catch (e) {
         console.error('Erro ao salvar no localStorage:', e);
+        setTimeout(() => showToast('Não foi possível salvar. Exporte um backup.', 'error'), 0); // depois do aviso de sucesso
+        return false;
       }
     }
 
+    // Descarta registros inválidos e troca IDs inseguros (eles entram em atributos onclick)
+    function cleanList(list, prefix) {
+      return list
+        .filter((x) => x && typeof x === 'object' && typeof x.name === 'string')
+        .map((x) => (/^[\w-]+$/.test(x.id) ? x : { ...x, id: generateId(prefix) }));
+    }
+
     function normalizeData(raw) {
-      return {
+      const data = {
         doctor: raw && raw.doctor ? { ...DEFAULT_DATA.doctor, ...raw.doctor } : { ...DEFAULT_DATA.doctor },
         medications: Array.isArray(raw && raw.medications) ? raw.medications : JSON.parse(JSON.stringify(DEFAULT_DATA.medications)),
         diseases: Array.isArray(raw && raw.diseases) ? raw.diseases : JSON.parse(JSON.stringify(DEFAULT_DATA.diseases)),
         templates: Array.isArray(raw && raw.templates) ? raw.templates : JSON.parse(JSON.stringify(DEFAULT_DATA.templates))
       };
+      data.medications = cleanList(data.medications, 'm');
+      data.diseases = cleanList(data.diseases, 'd');
+      data.templates = cleanList(data.templates, 't');
+      return data;
     }
 
     async function loadExternalDataJson() {
@@ -1957,6 +1970,7 @@
     }
 
     function deleteTemplate(id) {
+      if (!confirm('Excluir este modelo?')) return;
       state.data.templates = (state.data.templates || []).filter((t) => t.id !== id);
       saveData();
       populateDatalists();
@@ -2034,6 +2048,7 @@
     }
 
     function deleteMed(id) {
+      if (!confirm('Excluir esta medicação?')) return;
       state.data.medications = (state.data.medications || []).filter((m) => m.id !== id);
       saveData();
       populateDatalists();
@@ -2203,6 +2218,7 @@
     }
 
     function deleteDisease(id) {
+      if (!confirm('Excluir este protocolo?')) return;
       state.data.diseases = (state.data.diseases || []).filter((d) => d.id !== id);
       saveData();
       populateDatalists();
@@ -2250,19 +2266,24 @@
         try {
           const parsed = JSON.parse(reader.result);
           const lower = file.name.toLowerCase();
+          let next;
           if (Array.isArray(parsed)) {
-            if (lower.includes('remedio') || lower.includes('medicac')) {
-              state.data.medications = parsed;
-            } else if (lower.includes('receita') || lower.includes('template')) {
-              state.data.templates = parsed;
-            } else if (lower.includes('patho') || lower.includes('doenc')) {
-              state.data.diseases = parsed;
-            } else {
-              state.data.medications = parsed;
+            const key = /remedio|medicac/.test(lower) ? 'medications'
+              : /receita|receituario|template/.test(lower) ? 'templates'
+              : /patho|doenc/.test(lower) ? 'diseases' : null;
+            if (!key) {
+              showToast('Nome de arquivo não reconhecido. Nada foi alterado.', 'error');
+              return;
             }
+            next = { ...state.data, [key]: parsed };
+          } else if (parsed && ['doctor', 'medications', 'diseases', 'templates'].some((k) => k in parsed)) {
+            next = { ...state.data, ...parsed };
           } else {
-            state.data = normalizeData(parsed);
+            showToast('JSON sem dados do Prontim. Nada foi alterado.', 'error');
+            return;
           }
+          if (!confirm('Importar vai substituir os dados atuais desta categoria. Continuar?')) return;
+          state.data = normalizeData(next);
           saveData();
           renderAll();
           showToast('Dados importados com sucesso!');
