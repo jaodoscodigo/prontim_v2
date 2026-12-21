@@ -698,6 +698,61 @@
     </div>
   </div>
 
+  <!-- MODAL: Exportar Dados -->
+  <div id="export-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-md w-full p-6 space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div class="flex items-center gap-2">
+          <i data-lucide="download" class="w-4 h-4 text-teal-600"></i>
+          <h3 class="text-base font-bold text-slate-900">Exportar Dados</h3>
+        </div>
+        <button onclick="closeModal('export-modal')" class="p-1 text-slate-400 hover:text-slate-700">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-500">Selecione quais arquivos JSON você deseja baixar para atualizar o repositório:</p>
+      <div class="space-y-2.5">
+        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+          <div class="flex items-center gap-3">
+            <input id="export-check-meds" type="checkbox" checked class="w-4 h-4 accent-teal-600 rounded" />
+            <div>
+              <span class="text-xs font-bold text-slate-800 block">Medicações</span>
+              <span class="text-[11px] text-slate-500">medicacoes.json</span>
+            </div>
+          </div>
+          <span id="export-count-meds" class="text-[11px] font-semibold text-slate-500">0</span>
+        </label>
+        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+          <div class="flex items-center gap-3">
+            <input id="export-check-tpl" type="checkbox" checked class="w-4 h-4 accent-teal-600 rounded" />
+            <div>
+              <span class="text-xs font-bold text-slate-800 block">Receituários Padrões</span>
+              <span class="text-[11px] text-slate-500">receituario.json</span>
+            </div>
+          </div>
+          <span id="export-count-tpl" class="text-[11px] font-semibold text-slate-500">0</span>
+        </label>
+        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+          <div class="flex items-center gap-3">
+            <input id="export-check-diseases" type="checkbox" checked class="w-4 h-4 accent-teal-600 rounded" />
+            <div>
+              <span class="text-xs font-bold text-slate-800 block">Doenças & Protocolos</span>
+              <span class="text-[11px] text-slate-500">doencas.json</span>
+            </div>
+          </div>
+          <span id="export-count-diseases" class="text-[11px] font-semibold text-slate-500">0</span>
+        </label>
+      </div>
+      <div class="flex items-center justify-between pt-2">
+        <button type="button" onclick="toggleAllExportChecks()" class="text-xs font-semibold text-teal-700 hover:underline">Marcar / Desmarcar todos</button>
+        <div class="flex items-center gap-2">
+          <button onclick="closeModal('export-modal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Cancelar</button>
+          <button onclick="confirmExportData()" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-teal-600 hover:bg-teal-700">Baixar selecionados</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Lógica da Aplicação -->
   <script>
     const STORAGE_KEY = 'plantaomed_data_v2';
@@ -872,12 +927,57 @@
             diseases: Array.isArray(parsed.diseases) ? parsed.diseases : [...DEFAULT_DATA.diseases],
             templates: Array.isArray(parsed.templates) ? parsed.templates : [...DEFAULT_DATA.templates]
           };
-        } else {
-          state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
-          saveData();
+          return true;
         }
+        state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
+        return false;
       } catch (e) {
         state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
+        return false;
+      }
+    }
+
+    async function loadExternalDataJson() {
+      try {
+        if (window.location.protocol === 'file:') return false;
+
+        const fetchJson = async (path) => {
+          const resp = await fetch(path, { cache: 'no-store' });
+          if (!resp.ok) return null;
+          return resp.json();
+        };
+
+        const [medsJson, tplJson, diseasesJson] = await Promise.all([
+          fetchJson('./medicacoes.json'),
+          fetchJson('./receituario.json'),
+          fetchJson('./doencas.json')
+        ]);
+
+        const hasAny = Array.isArray(medsJson) || Array.isArray(tplJson) || Array.isArray(diseasesJson);
+        if (!hasAny) {
+          // Fallback legado para data.json único
+          const legacy = await fetchJson('./data.json');
+          if (!legacy) return false;
+          state.data = {
+            doctor: legacy.doctor ? { ...DEFAULT_DATA.doctor, ...legacy.doctor } : { ...DEFAULT_DATA.doctor },
+            medications: Array.isArray(legacy.medications) ? legacy.medications : JSON.parse(JSON.stringify(DEFAULT_DATA.medications)),
+            diseases: Array.isArray(legacy.diseases) ? legacy.diseases : JSON.parse(JSON.stringify(DEFAULT_DATA.diseases)),
+            templates: Array.isArray(legacy.templates) ? legacy.templates : JSON.parse(JSON.stringify(DEFAULT_DATA.templates))
+          };
+          saveData();
+          return true;
+        }
+
+        state.data = {
+          doctor: { ...DEFAULT_DATA.doctor },
+          medications: Array.isArray(medsJson) ? medsJson : JSON.parse(JSON.stringify(DEFAULT_DATA.medications)),
+          diseases: Array.isArray(diseasesJson) ? diseasesJson : JSON.parse(JSON.stringify(DEFAULT_DATA.diseases)),
+          templates: Array.isArray(tplJson) ? tplJson : JSON.parse(JSON.stringify(DEFAULT_DATA.templates))
+        };
+        saveData();
+        return true;
+      } catch (e) {
+        return false;
       }
     }
 
@@ -885,165 +985,299 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state.data));
       } catch (e) {
-        showToast('Erro ao salvar no navegador.', 'error');
+        showToast('Erro ao salvar dados no navegador.', 'error');
       }
     }
 
-    function init() {
-      loadData();
-      const today = new Date().toISOString().split('T')[0];
-      document.getElementById('rx-date').value = today;
-
-      document.getElementById('doc-name').value = state.data.doctor.name || '';
-      document.getElementById('doc-crm').value = state.data.doctor.crm || '';
-      document.getElementById('doc-clinic').value = state.data.doctor.clinic || '';
-      document.getElementById('doc-city').value = state.data.doctor.city || '';
-
-      renderAll();
+    // ---- BACKUP JSON ----
+    function downloadJsonFile(filename, payload) {
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
     }
 
-    function renderAll() {
-      renderAtendimentoDiseaseOptions();
-      renderRxMedOptions();
-      renderMedLibrary();
-      renderDiseasesGrid();
-      renderTemplatesDropdown();
-      renderTemplatesGrid();
-      renderRxItems();
-      renderPreview();
-      refreshIcons();
+    function exportData() {
+      downloadJsonFile('medicacoes.json', state.data.medications || []);
+      setTimeout(() => downloadJsonFile('receituario.json', state.data.templates || []), 120);
+      setTimeout(() => downloadJsonFile('doencas.json', state.data.diseases || []), 240);
+      showToast('3 arquivos JSON exportados (medicações, receituário e doenças)!');
+    }
+
+    function triggerImport() {
+      const input = document.getElementById('import-file-input');
+      if (input) input.click();
+    }
+
+    function importData(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (Array.isArray(parsed)) {
+            const lower = file.name.toLowerCase();
+            if (lower.includes('medic')) {
+              state.data.medications = parsed;
+            } else if (lower.includes('receit') || lower.includes('model')) {
+              state.data.templates = parsed;
+            } else if (lower.includes('doenc') || lower.includes('protoc')) {
+              state.data.diseases = parsed;
+            } else if (parsed[0] && 'meds' in parsed[0]) {
+              state.data.diseases = parsed;
+            } else if (parsed[0] && 'items' in parsed[0]) {
+              state.data.templates = parsed;
+            } else {
+              state.data.medications = parsed;
+            }
+          } else if (parsed && typeof parsed === 'object') {
+            state.data = {
+              doctor: parsed.doctor ? { ...DEFAULT_DATA.doctor, ...parsed.doctor } : state.data.doctor,
+              medications: Array.isArray(parsed.medications) ? parsed.medications : state.data.medications,
+              diseases: Array.isArray(parsed.diseases) ? parsed.diseases : state.data.diseases,
+              templates: Array.isArray(parsed.templates) ? parsed.templates : state.data.templates
+            };
+          } else {
+            showToast('Arquivo JSON inválido.', 'error');
+            return;
+          }
+
+          saveData();
+          renderAll();
+          showToast('Dados importados com sucesso!');
+        } catch (err) {
+          showToast('Erro ao ler o arquivo JSON.', 'error');
+        } finally {
+          event.target.value = '';
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetToDefaults() {
+      showConfirm(
+        'Restaurar padrões',
+        'Isso substituirá suas medicações, doenças e modelos salvos localmente pelos valores padrão. Deseja continuar?',
+        () => {
+          state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
+          saveData();
+          renderAll();
+          showToast('Dados restaurados para o padrão.', 'info');
+        }
+      );
+    }
+
+    function exportData() {
+      const medsCount = (state.data && Array.isArray(state.data.medications)) ? state.data.medications.length : 0;
+      const tplCount = (state.data && Array.isArray(state.data.templates)) ? state.data.templates.length : 0;
+      const diseasesCount = (state.data && Array.isArray(state.data.diseases)) ? state.data.diseases.length : 0;
+
+      document.getElementById('export-count-meds').textContent = `${medsCount} itens`;
+      document.getElementById('export-count-tpl').textContent = `${tplCount} itens`;
+      document.getElementById('export-count-diseases').textContent = `${diseasesCount} itens`;
+
+      document.getElementById('export-check-meds').checked = true;
+      document.getElementById('export-check-tpl').checked = true;
+      document.getElementById('export-check-diseases').checked = true;
+
+      openModal('export-modal');
+    }
+
+    function toggleAllExportChecks() {
+      const checks = [
+        document.getElementById('export-check-meds'),
+        document.getElementById('export-check-tpl'),
+        document.getElementById('export-check-diseases')
+      ];
+      const allChecked = checks.every((c) => c.checked);
+      checks.forEach((c) => { c.checked = !allChecked; });
+    }
+
+    function confirmExportData() {
+      const targets = [];
+      if (document.getElementById('export-check-meds').checked) {
+        targets.push({ file: 'medicacoes.json', data: state.data.medications || [] });
+      }
+      if (document.getElementById('export-check-tpl').checked) {
+        targets.push({ file: 'receituario.json', data: state.data.templates || [] });
+      }
+      if (document.getElementById('export-check-diseases').checked) {
+        targets.push({ file: 'doencas.json', data: state.data.diseases || [] });
+      }
+
+      if (targets.length === 0) {
+        showToast('Selecione pelo menos um arquivo para exportar.', 'error');
+        return;
+      }
+
+      targets.forEach((item, index) => {
+        setTimeout(() => downloadJsonFile(item.file, item.data), index * 140);
+      });
+
+      closeModal('export-modal');
+      showToast(`${targets.length} arquivo(s) JSON exportado(s)!`);
+    }
+
+    function triggerImport() {
+      const input = document.getElementById('import-file-input');
+      if (input) input.click();
+    }
+
+    function importData(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (Array.isArray(parsed)) {
+            const lower = file.name.toLowerCase();
+            if (lower.includes('medic')) {
+              state.data.medications = parsed;
+            } else if (lower.includes('receit') || lower.includes('model')) {
+              state.data.templates = parsed;
+            } else if (lower.includes('doenc') || lower.includes('protoc')) {
+              state.data.diseases = parsed;
+            } else if (parsed[0] && 'meds' in parsed[0]) {
+              state.data.diseases = parsed;
+            } else if (parsed[0] && 'items' in parsed[0]) {
+              state.data.templates = parsed;
+            } else {
+              state.data.medications = parsed;
+            }
+          } else if (parsed && typeof parsed === 'object') {
+            state.data = {
+              doctor: parsed.doctor ? { ...DEFAULT_DATA.doctor, ...parsed.doctor } : state.data.doctor,
+              medications: Array.isArray(parsed.medications) ? parsed.medications : state.data.medications,
+              diseases: Array.isArray(parsed.diseases) ? parsed.diseases : state.data.diseases,
+              templates: Array.isArray(parsed.templates) ? parsed.templates : state.data.templates
+            };
+          } else {
+            showToast('Arquivo JSON inválido.', 'error');
+            return;
+          }
+
+          saveData();
+          renderAll();
+          showToast('Dados importados com sucesso!');
+        } catch (err) {
+          showToast('Erro ao ler o arquivo JSON.', 'error');
+        } finally {
+          event.target.value = '';
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetToDefaults() {
+      showConfirm(
+        'Restaurar padrões',
+        'Isso substituirá suas medicações, doenças e modelos salvos localmente pelos valores padrão. Deseja continuar?',
+        () => {
+          state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
+          saveData();
+          renderAll();
+          showToast('Dados restaurados para o padrão.', 'info');
+        }
+      );
+    }
+
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.remove('hidden');
+        refreshIcons();
+      }
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
     }
 
     function switchTab(tabName) {
-      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
-      document.getElementById(`tab-${tabName}`).classList.remove('hidden');
+      document.querySelectorAll('.tab-content').forEach((sec) => sec.classList.add('hidden'));
+      const target = document.getElementById(`tab-${tabName}`);
+      if (target) target.classList.remove('hidden');
 
-      document.querySelectorAll('.tab-btn').forEach(btn => {
-        btn.classList.remove('bg-teal-50', 'text-teal-800', 'border', 'border-teal-200');
-        btn.classList.add('text-slate-600', 'hover:bg-slate-100', 'hover:text-slate-900');
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.className = 'tab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition text-slate-600 hover:bg-slate-100 hover:text-slate-900';
       });
-
       const activeBtn = document.getElementById(`tab-btn-${tabName}`);
-      activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100', 'hover:text-slate-900');
-      activeBtn.classList.add('bg-teal-50', 'text-teal-800', 'border', 'border-teal-200');
+      if (activeBtn) {
+        activeBtn.className = 'tab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition bg-teal-50 text-teal-800 border border-teal-200';
+      }
       refreshIcons();
     }
 
-    // ---- ATENDIMENTO ----
-    function getDiseaseLabel(d) {
-      return `${d.name}${d.cid ? ` (${d.cid})` : ''}`;
+    function renderAll() {
+      renderDoctorForm();
+      populateDatalists();
+      renderRxItems();
+      renderTemplatesGrid();
+      renderMedLibrary();
+      renderDiseasesGrid();
+      refreshIcons();
     }
 
-    function findDiseaseByInput(val) {
-      const clean = (val || '').trim().toLowerCase();
-      if (!clean) return null;
-      return state.data.diseases.find(d => d.id === val || getDiseaseLabel(d).toLowerCase() === clean || d.name.toLowerCase() === clean) || null;
+    function renderDoctorForm() {
+      const doc = state.data.doctor || DEFAULT_DATA.doctor;
+      const setVal = (id, v) => {
+        const el = document.getElementById(id);
+        if (el && document.activeElement !== el) el.value = v || '';
+      };
+      setVal('doc-name', doc.name);
+      setVal('doc-crm', doc.crm);
+      setVal('doc-clinic', doc.clinic);
+      setVal('doc-city', doc.city);
     }
 
-    function renderAtendimentoDiseaseOptions() {
-      const datalist = document.getElementById('atend-disease-list');
-      if (!datalist) return;
-      datalist.innerHTML = state.data.diseases
-        .map(d => `<option value="${escapeHtml(getDiseaseLabel(d))}"></option>`)
-        .join('');
+    function saveDoctorInfo() {
+      state.data.doctor = {
+        name: document.getElementById('doc-name').value.trim(),
+        crm: document.getElementById('doc-crm').value.trim(),
+        clinic: document.getElementById('doc-clinic').value.trim(),
+        city: document.getElementById('doc-city').value.trim()
+      };
+      saveData();
+    }
+
+    function populateDatalists() {
+      const diseaseList = document.getElementById('atend-disease-list');
+      if (diseaseList) {
+        diseaseList.innerHTML = (state.data.diseases || [])
+          .map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.cid || '')}</option>`)
+          .join('');
+      }
+
+      const tplList = document.getElementById('rx-template-list');
+      if (tplList) {
+        tplList.innerHTML = (state.data.templates || [])
+          .map((t) => `<option value="${escapeHtml(t.name)}"></option>`)
+          .join('');
+      }
+
+      const medList = document.getElementById('rx-add-med-list');
+      if (medList) {
+        medList.innerHTML = (state.data.medications || [])
+          .map((m) => `<option value="${escapeHtml(m.name)}"></option>`)
+          .join('');
+      }
     }
 
     function onDiseaseInput(val) {
-      const d = findDiseaseByInput(val);
-      if (d) loadDiseaseIntoAtendimento(d.id);
-    }
-
-    function loadDiseaseIntoAtendimento(id) {
-      const d = state.data.diseases.find(item => item.id === id);
+      const d = (state.data.diseases || []).find((item) => item.name.toLowerCase() === String(val || '').trim().toLowerCase());
       if (!d) return;
       document.getElementById('atend-hda').value = d.hda || '';
       document.getElementById('atend-ef').value = d.ef || '';
       document.getElementById('atend-conduta').value = d.conduta || '';
       showToast(`Protocolo "${d.name}" carregado.`);
-    }
-
-    function sendDiseaseMedsToRx() {
-      const val = document.getElementById('atend-disease-select').value;
-      const d = findDiseaseByInput(val);
-      if (!d) {
-        showToast('Selecione uma doença/protocolo primeiro.', 'info');
-        return;
-      }
-      if (!d.meds || d.meds.length === 0) {
-        showToast('Este protocolo não possui medicações cadastradas.', 'info');
-        return;
-      }
-      d.meds.forEach(m => state.rxItems.push({ ...m }));
-      renderRxItems();
-      renderPreview();
-      showToast(`Medicações de "${d.name}" adicionadas à prescrição!`);
-    }
-
-    function copyEvolucao() {
-      const pName = document.getElementById('atend-patient-name').value.trim();
-      const pAge = document.getElementById('atend-patient-age').value.trim();
-      const pSex = document.getElementById('atend-patient-sex').value;
-
-      const pa = document.getElementById('atend-pa').value.trim();
-      const fc = document.getElementById('atend-fc').value.trim();
-      const fr = document.getElementById('atend-fr').value.trim();
-      const tax = document.getElementById('atend-tax').value.trim();
-      const spo2 = document.getElementById('atend-spo2').value.trim();
-      const hgt = document.getElementById('atend-hgt').value.trim();
-
-      const hda = document.getElementById('atend-hda').value.trim();
-      const ef = document.getElementById('atend-ef').value.trim();
-      const conduta = document.getElementById('atend-conduta').value.trim();
-
-      const idParts = [];
-      if (pName) idParts.push(pName);
-      if (pAge) idParts.push(pAge);
-      if (pSex) idParts.push(`Sexo: ${pSex}`);
-
-      const ssvvParts = [];
-      if (pa) ssvvParts.push(`PA: ${pa}`);
-      if (fc) ssvvParts.push(`FC: ${fc}`);
-      if (fr) ssvvParts.push(`FR: ${fr}`);
-      if (tax) ssvvParts.push(`Tax: ${tax}`);
-      if (spo2) ssvvParts.push(`SpO2: ${spo2}`);
-      if (hgt) ssvvParts.push(`HGT: ${hgt}`);
-
-      const sections = [];
-      if (idParts.length > 0) sections.push(`IDENTIFICAÇÃO:\n${idParts.join(' | ')}`);
-      if (ssvvParts.length > 0) sections.push(`SINAIS VITAIS:\n${ssvvParts.join(' | ')}`);
-      sections.push(`HDA:\n${hda || '-'}`);
-      sections.push(`EXAME FÍSICO:\n${ef || '-'}`);
-      sections.push(`CONDUTA:\n${conduta || '-'}`);
-
-      const text = sections.join('\n\n');
-
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        document.execCommand('copy');
-        showToast('Evolução copiada para a área de transferência!');
-      } catch (e) {
-        showToast('Não foi possível copiar automaticamente.', 'error');
-      }
-      document.body.removeChild(ta);
-    }
-
-    function clearAtendimento() {
-      document.getElementById('atend-disease-select').value = '';
-      document.getElementById('atend-patient-name').value = '';
-      document.getElementById('atend-patient-age').value = '';
-      document.getElementById('atend-patient-sex').value = '';
-      document.getElementById('atend-pa').value = '';
-      document.getElementById('atend-fc').value = '';
-      document.getElementById('atend-fr').value = '';
-      document.getElementById('atend-tax').value = '';
-      document.getElementById('atend-spo2').value = '';
-      document.getElementById('atend-hgt').value = '';
-      document.getElementById('atend-hda').value = '';
-      document.getElementById('atend-ef').value = '';
-      document.getElementById('atend-conduta').value = '';
     }
 
     function fillNormalExameFisico() {
@@ -1057,657 +1291,468 @@
       showToast('Exame físico normal preenchido.');
     }
 
-    function saveCurrentPageAsProtocol() {
+    function sendDiseaseMedsToRx() {
+      const val = document.getElementById('atend-disease-select').value.trim().toLowerCase();
+      const d = (state.data.diseases || []).find((item) => item.name.toLowerCase() === val);
+      if (!d || !Array.isArray(d.meds) || d.meds.length === 0) {
+        showToast('Selecione um protocolo com medicações.', 'error');
+        return;
+      }
+      state.rxItems = d.meds.map((m) => ({ ...m }));
+      renderRxItems();
+      showToast(`Receita de "${d.name}" carregada!`);
+    }
+
+    function clearAtendimento() {
+      ['atend-disease-select', 'atend-patient-name', 'atend-patient-age', 'atend-patient-sex',
+       'atend-pa', 'atend-fc', 'atend-fr', 'atend-tax', 'atend-spo2', 'atend-hgt',
+       'atend-hda', 'atend-ef', 'atend-conduta'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      showToast('Atendimento limpo.', 'info');
+    }
+
+    function buildEvolucaoText() {
+      const nome = document.getElementById('atend-patient-name').value.trim();
+      const idade = document.getElementById('atend-patient-age').value.trim();
+      const sexo = document.getElementById('atend-patient-sex').value.trim();
+      const pa = document.getElementById('atend-pa').value.trim();
+      const fc = document.getElementById('atend-fc').value.trim();
+      const fr = document.getElementById('atend-fr').value.trim();
+      const tax = document.getElementById('atend-tax').value.trim();
+      const spo2 = document.getElementById('atend-spo2').value.trim();
+      const hgt = document.getElementById('atend-hgt').value.trim();
       const hda = document.getElementById('atend-hda').value.trim();
       const ef = document.getElementById('atend-ef').value.trim();
       const conduta = document.getElementById('atend-conduta').value.trim();
 
-      if (!hda && !ef && !conduta && state.rxItems.length === 0) {
-        showToast('Preencha HDA, Exame Físico, Conduta ou Prescrição antes de salvar.', 'info');
-        return;
+      const lines = [];
+      if (nome || idade || sexo) {
+        lines.push(`PACIENTE: ${nome || '-'} | Idade: ${idade || '-'} | Sexo: ${sexo || '-'}`);
       }
-
-      document.getElementById('disease-form-id').value = '';
-      document.getElementById('disease-form-name').value = '';
-      document.getElementById('disease-form-cid').value = '';
-      document.getElementById('disease-form-hda').value = hda;
-      document.getElementById('disease-form-ef').value = ef;
-      document.getElementById('disease-form-conduta').value = conduta;
-      document.getElementById('disease-modal-title').textContent = 'Salvar como Protocolo';
-      state.diseaseFormMeds = state.rxItems.map(m => ({ ...m }));
-      renderDiseaseFormMeds();
-      openModal('disease-modal');
+      const vitals = [
+        pa && `PA: ${pa} mmHg`,
+        fc && `FC: ${fc} bpm`,
+        fr && `FR: ${fr} irpm`,
+        tax && `Tax: ${tax} °C`,
+        spo2 && `SpO2: ${spo2}%`,
+        hgt && `HGT: ${hgt} mg/dL`
+      ].filter(Boolean);
+      if (vitals.length) lines.push(`SSVV: ${vitals.join(' | ')}`);
+      if (hda) lines.push(`\nHDA:\n${hda}`);
+      if (ef) lines.push(`\nEXAME FÍSICO:\n${ef}`);
+      if (conduta) lines.push(`\nCONDUTA:\n${conduta}`);
+      return lines.join('\n');
     }
 
-    // ---- PRESCRIÇÃO ----
-    function renderRxMedOptions() {
-      const medList = document.getElementById('rx-add-med-list');
-      if (medList) {
-        medList.innerHTML = state.data.medications
-          .map(m => `<option value="${escapeHtml(m.name)}"></option>`)
-          .join('');
+    function copyEvolucao() {
+      const text = buildEvolucaoText();
+      if (!text) {
+        showToast('Nada para copiar.', 'error');
+        return;
       }
-      const opts = `<option value="">-- Escolher da biblioteca --</option>` +
-        state.data.medications.map(m => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
-      document.getElementById('disease-med-select').innerHTML = opts;
-      document.getElementById('tpl-med-select').innerHTML = opts;
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('Evolução copiada!');
+    }
+
+    function onTemplateInput(val) {
+      const tpl = (state.data.templates || []).find((t) => t.name.toLowerCase() === String(val || '').trim().toLowerCase());
+      if (!tpl) return;
+      document.getElementById('rx-type').value = tpl.type || 'comum';
+      document.getElementById('rx-obs').value = tpl.obs || '';
+      state.rxItems = (tpl.items || []).map((it) => ({ ...it }));
+      renderRxItems();
+      showToast(`Modelo "${tpl.name}" aplicado.`);
     }
 
     function onMedInput(val) {
-      const clean = (val || '').trim().toLowerCase();
-      if (!clean) return;
-      const m = state.data.medications.find(item => item.id === val || (item.name || '').toLowerCase() === clean);
-      if (m) onSelectMedForRx(m.id);
-    }
-
-    function onSelectMedForRx(medId) {
-      const m = state.data.medications.find(item => item.id === medId);
-      if (!m) return;
-      document.getElementById('rx-add-name').value = m.name || '';
-      document.getElementById('rx-add-via').value = m.via || 'VO';
-      document.getElementById('rx-add-qty').value = m.qty || '';
-      document.getElementById('rx-add-poso').value = m.poso || '';
+      const med = (state.data.medications || []).find((m) => m.name.toLowerCase() === String(val || '').trim().toLowerCase());
+      if (!med) return;
+      document.getElementById('rx-add-name').value = med.name || '';
+      document.getElementById('rx-add-via').value = med.via || 'VO';
+      document.getElementById('rx-add-qty').value = med.qty || '';
+      document.getElementById('rx-add-poso').value = med.poso || '';
     }
 
     function addItemToRx() {
       const name = document.getElementById('rx-add-name').value.trim();
-      const via = document.getElementById('rx-add-via').value.trim() || 'VO';
-      const qty = document.getElementById('rx-add-qty').value.trim();
-      const poso = document.getElementById('rx-add-poso').value.trim();
       if (!name) {
-        showToast('Informe o nome da medicação ou item.', 'error');
+        showToast('Informe o nome da medicação.', 'error');
         return;
       }
-      state.rxItems.push({ name, via, qty, poso });
+      state.rxItems.push({
+        name,
+        via: document.getElementById('rx-add-via').value.trim() || 'VO',
+        qty: document.getElementById('rx-add-qty').value.trim(),
+        poso: document.getElementById('rx-add-poso').value.trim()
+      });
       document.getElementById('rx-add-med-select').value = '';
       document.getElementById('rx-add-name').value = '';
       document.getElementById('rx-add-qty').value = '';
       document.getElementById('rx-add-poso').value = '';
       renderRxItems();
-      renderPreview();
-    }
-
-    function updateRxItem(idx, field, value) {
-      if (!state.rxItems[idx]) return;
-      state.rxItems[idx][field] = value;
-      renderPreview();
     }
 
     function removeRxItem(idx) {
       state.rxItems.splice(idx, 1);
       renderRxItems();
-      renderPreview();
-    }
-
-    function handleRxDragStart(e, idx) {
-      state.dragSrcIndex = idx;
-      e.dataTransfer.effectAllowed = 'move';
-      e.dataTransfer.setData('text/plain', String(idx));
-      e.currentTarget.classList.add('opacity-50', 'border-teal-400');
-    }
-
-    function handleRxDragOver(e) {
-      e.preventDefault();
-      e.dataTransfer.dropEffect = 'move';
-      e.currentTarget.classList.add('ring-2', 'ring-teal-400', 'ring-offset-1');
-    }
-
-    function handleRxDragLeave(e) {
-      e.currentTarget.classList.remove('ring-2', 'ring-teal-400', 'ring-offset-1');
-    }
-
-    function handleRxDrop(e, targetIdx) {
-      e.preventDefault();
-      e.currentTarget.classList.remove('ring-2', 'ring-teal-400', 'ring-offset-1');
-      const srcIdx = state.dragSrcIndex;
-      if (srcIdx === null || srcIdx === targetIdx) return;
-
-      const [moved] = state.rxItems.splice(srcIdx, 1);
-      state.rxItems.splice(targetIdx, 0, moved);
-      state.dragSrcIndex = null;
-      renderRxItems();
-      renderPreview();
-    }
-
-    function handleRxDragEnd(e) {
-      state.dragSrcIndex = null;
-      e.currentTarget.classList.remove('opacity-50', 'border-teal-400');
-      document.querySelectorAll('#rx-items-list > div').forEach(el => {
-        el.classList.remove('ring-2', 'ring-teal-400', 'ring-offset-1', 'opacity-50', 'border-teal-400');
-      });
-    }
-
-    function renderRxItems() {
-      const container = document.getElementById('rx-items-list');
-      document.getElementById('rx-items-count').textContent = `${state.rxItems.length} ${state.rxItems.length === 1 ? 'item' : 'itens'}`;
-      if (state.rxItems.length === 0) {
-        container.innerHTML = `<div class="text-xs text-slate-400 text-center py-4 border border-dashed border-slate-200 rounded-xl">Nenhum item adicionado à prescrição.</div>`;
-        return;
-      }
-      container.innerHTML = state.rxItems.map((item, idx) => `
-        <div
-          draggable="true"
-          ondragstart="handleRxDragStart(event, ${idx})"
-          ondragover="handleRxDragOver(event)"
-          ondragleave="handleRxDragLeave(event)"
-          ondrop="handleRxDrop(event, ${idx})"
-          ondragend="handleRxDragEnd(event)"
-          class="p-2.5 rounded-xl border border-slate-200 bg-white space-y-1.5 transition cursor-grab active:cursor-grabbing"
-        >
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-slate-400 hover:text-slate-600 shrink-0" title="Arraste para reordenar"><i data-lucide="grip-vertical" class="w-4 h-4"></i></span>
-            <input type="text" value="${escapeHtml(item.name)}" oninput="updateRxItem(${idx}, 'name', this.value)" class="flex-1 text-xs font-bold text-slate-800 px-2 py-1 rounded-lg border border-transparent hover:border-slate-200 focus:border-teal-500 focus:outline-none cursor-text">
-            <button onclick="removeRxItem(${idx})" class="p-1 text-slate-400 hover:text-red-600 rounded-lg" title="Remover"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
-          </div>
-          <div class="grid grid-cols-12 gap-1.5 pl-6">
-            <input type="text" value="${escapeHtml(item.via || '')}" oninput="updateRxItem(${idx}, 'via', this.value)" placeholder="Via" class="col-span-4 px-2 py-1 text-xs rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:ring-1 focus:ring-teal-500 focus:outline-none cursor-text">
-            <input type="text" value="${escapeHtml(item.qty || '')}" oninput="updateRxItem(${idx}, 'qty', this.value)" placeholder="Qtd" class="col-span-8 px-2 py-1 text-xs rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:ring-1 focus:ring-teal-500 focus:outline-none cursor-text">
-            <input type="text" value="${escapeHtml(item.poso || '')}" oninput="updateRxItem(${idx}, 'poso', this.value)" placeholder="Posologia" class="col-span-12 px-2 py-1 text-xs rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:ring-1 focus:ring-teal-500 focus:outline-none cursor-text">
-          </div>
-        </div>
-      `).join('');
-      refreshIcons();
     }
 
     function clearRx() {
       state.rxItems = [];
-      document.getElementById('rx-obs').value = '';
-      document.getElementById('rx-template-select').value = '';
-      renderRxItems();
-      renderPreview();
-    }
-
-    function saveDoctorInfo() {
-      state.data.doctor = {
-        name: document.getElementById('doc-name').value,
-        crm: document.getElementById('doc-crm').value,
-        clinic: document.getElementById('doc-clinic').value,
-        city: document.getElementById('doc-city').value
-      };
-      saveData();
-      renderPreview();
-    }
-
-    function formatDateBR(iso) {
-      if (!iso) return '';
-      const [y, m, d] = iso.split('-');
-      return `${d}/${m}/${y}`;
-    }
-
-    function buildSingleRxHtml(viaLabel = '') {
-      const type = document.getElementById('rx-type').value;
-      const patient = document.getElementById('rx-patient-name').value.trim() || '________________________________________';
-      const age = document.getElementById('rx-patient-age').value.trim();
-      const address = document.getElementById('rx-patient-address').value.trim();
-      const date = formatDateBR(document.getElementById('rx-date').value);
-      const obs = document.getElementById('rx-obs').value.trim();
-      const doc = state.data.doctor;
-
-      const titleMap = {
-        comum: 'RECEITUÁRIO MÉDICO',
-        especial: 'RECEITUÁRIO DE CONTROLE ESPECIAL',
-        internamento: 'PRESCRIÇÃO DE INTERNAMENTO'
-      };
-
-      const itemsHtml = state.rxItems.length === 0
-        ? `<p class="text-xs text-slate-400 italic py-6 text-center">Os itens da prescrição aparecerão aqui...</p>`
-        : state.rxItems.map((item, idx) => `
-          <div class="mb-3 text-sm">
-            <div class="flex items-baseline justify-between gap-2">
-              <div class="font-bold text-slate-900">${idx + 1}. ${escapeHtml(item.name)} <span class="text-xs font-semibold text-slate-600">(${escapeHtml(item.via || 'VO')})</span></div>
-              ${item.qty ? `<div class="text-xs font-semibold text-slate-700 whitespace-nowrap">${escapeHtml(item.qty)}</div>` : ''}
-            </div>
-            ${item.poso ? `<div class="text-xs text-slate-700 pl-4 mt-0.5 leading-relaxed">${escapeHtml(item.poso)}</div>` : ''}
-          </div>
-        `).join('');
-
-      return `
-        <div class="text-slate-900">
-          <!-- Cabeçalho do Documento -->
-          <div class="border-b-2 border-slate-900 pb-3 mb-4 flex items-start justify-between gap-3">
-            <div>
-              <h3 class="text-sm font-extrabold tracking-wide uppercase">${escapeHtml(doc.clinic || 'Unidade de Saúde')}</h3>
-              <p class="text-[11px] text-slate-600">${escapeHtml(doc.city || '')}</p>
-            </div>
-            <div class="text-right">
-              <div class="text-xs font-extrabold uppercase text-teal-800">${titleMap[type]}</div>
-              ${viaLabel ? `<div class="text-[10px] font-bold text-slate-500 mt-0.5">${viaLabel}</div>` : ''}
-            </div>
-          </div>
-
-          <!-- Dados do Paciente -->
-          <div class="text-xs space-y-1 mb-5 pb-3 border-b border-slate-200">
-            <div class="flex flex-wrap justify-between gap-2">
-              <div><strong>Paciente:</strong> ${escapeHtml(patient)}</div>
-              <div><strong>Data:</strong> ${escapeHtml(date)}</div>
-            </div>
-            ${age ? `<div><strong>Idade / Leito:</strong> ${escapeHtml(age)}</div>` : ''}
-            ${(address || type === 'especial') ? `<div><strong>Endereço / CPF:</strong> ${escapeHtml(address || '________________________________________')}</div>` : ''}
-          </div>
-
-          <!-- Itens -->
-          <div class="min-h-[160px]">
-            ${itemsHtml}
-          </div>
-
-          <!-- Observações -->
-          ${obs ? `
-            <div class="mt-4 pt-3 border-t border-slate-200 text-xs">
-              <strong>Observações / Orientações:</strong>
-              <p class="text-slate-700 mt-1 whitespace-pre-line">${escapeHtml(obs)}</p>
-            </div>
-          ` : ''}
-
-          <!-- Assinatura -->
-          <div class="mt-10 pt-2 flex justify-end">
-            <div class="text-center w-64 border-t border-slate-800 pt-1.5">
-              <div class="text-xs font-bold">${escapeHtml(doc.name || 'Médico(a)')}</div>
-              <div class="text-[11px] text-slate-600">${escapeHtml(doc.crm || 'CRM')}</div>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    function renderPreview() {
-      const type = document.getElementById('rx-type').value;
-      const area = document.getElementById('print-area');
-      if (type === 'especial') {
-        area.innerHTML = buildSingleRxHtml('1ª VIA — RETENÇÃO DA FARMÁCIA') +
-          `<div class="via-divider my-8 border-t border-dashed border-slate-400"></div>` +
-          buildSingleRxHtml('2ª VIA — ORIENTAÇÃO AO PACIENTE');
-      } else {
-        area.innerHTML = buildSingleRxHtml();
-      }
-    }
-
-    // ---- MODELOS PADRÕES ----
-    function getTemplateLabel(t) {
-      return `${t.name} (${t.type})`;
-    }
-
-    function renderTemplatesDropdown() {
-      const datalist = document.getElementById('rx-template-list');
-      if (datalist) {
-        datalist.innerHTML = state.data.templates
-          .map(t => `<option value="${escapeHtml(getTemplateLabel(t))}"></option>`)
-          .join('');
-      }
-      const diseaseTplSelect = document.getElementById('disease-template-select');
-      if (diseaseTplSelect) {
-        diseaseTplSelect.innerHTML = `<option value="">-- Selecione um receituário padrão --</option>` +
-          state.data.templates.map(t => `<option value="${t.id}">${escapeHtml(getTemplateLabel(t))}</option>`).join('');
-      }
-    }
-
-    function onTemplateInput(val) {
-      const clean = (val || '').trim().toLowerCase();
-      if (!clean) return;
-      const t = state.data.templates.find(item => item.id === val || getTemplateLabel(item).toLowerCase() === clean || (item.name || '').toLowerCase() === clean);
-      if (t) applyTemplateById(t.id);
-    }
-
-    function applyTemplateById(id) {
-      const t = state.data.templates.find(item => item.id === id);
-      if (!t) return;
-      document.getElementById('rx-type').value = t.type || 'comum';
-      document.getElementById('rx-obs').value = t.obs || '';
-      state.rxItems = (t.items || []).map(i => ({ ...i }));
-      renderRxItems();
-      renderPreview();
-      switchTab('atendimento');
-      showToast(`Modelo "${t.name}" aplicado!`);
-    }
-
-    function setTemplateFilter(filter) {
-      state.templateFilter = filter;
-      document.querySelectorAll('.tpl-filter-btn').forEach(btn => {
-        btn.classList.remove('bg-slate-900', 'text-white');
-        btn.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-600', 'hover:bg-slate-50');
+      ['rx-patient-name', 'rx-patient-age', 'rx-patient-address', 'rx-obs', 'rx-template-select'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
       });
-      const active = document.getElementById(`tpl-filter-${filter}`);
-      if (active) {
-        active.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-600', 'hover:bg-slate-50');
-        active.classList.add('bg-slate-900', 'text-white');
-      }
-      renderTemplatesGrid();
+      renderRxItems();
+      showToast('Prescrição limpa.', 'info');
     }
 
-    function renderTemplatesGrid() {
-      const grid = document.getElementById('templates-grid');
-      if (!grid) return;
-      const search = (document.getElementById('tpl-search').value || '').toLowerCase();
-      const filtered = state.data.templates.filter(t => {
-        const matchType = state.templateFilter === 'all' || t.type === state.templateFilter;
-        const matchSearch = (t.name || '').toLowerCase().includes(search) || (t.obs || '').toLowerCase().includes(search);
-        return matchType && matchSearch;
-      });
-      if (filtered.length === 0) {
-        grid.innerHTML = `<div class="col-span-full text-center py-10 text-xs text-slate-400 bg-white rounded-2xl border border-dashed border-slate-200">Nenhum modelo encontrado.</div>`;
+    function renderRxItems() {
+      const container = document.getElementById('rx-items-list');
+      const countEl = document.getElementById('rx-items-count');
+      if (countEl) countEl.textContent = `${state.rxItems.length} ${state.rxItems.length === 1 ? 'item' : 'itens'}`;
+
+      if (!state.rxItems.length) {
+        container.innerHTML = '<p class="text-xs text-slate-400 italic py-3 text-center">Nenhum item adicionado à prescrição.</p>';
         return;
       }
-      const badgeMap = {
-        comum: { label: 'Comum', cls: 'bg-teal-50 text-teal-700' },
-        especial: { label: 'Especial', cls: 'bg-amber-50 text-amber-700' },
-        internamento: { label: 'Internamento', cls: 'bg-indigo-50 text-indigo-700' }
-      };
-      grid.innerHTML = filtered.map(t => {
-        const badge = badgeMap[t.type] || badgeMap.comum;
-        return `
-          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between gap-3">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-2">
-                <h3 class="text-sm font-bold text-slate-900">${escapeHtml(t.name)}</h3>
-                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold ${badge.cls} shrink-0">${badge.label}</span>
-              </div>
-              ${t.obs ? `<p class="text-xs text-slate-600 line-clamp-2">${escapeHtml(t.obs)}</p>` : ''}
-              <div class="text-[11px] text-slate-400 font-medium">${(t.items || []).length} ${(t.items || []).length === 1 ? 'item' : 'itens'}</div>
+
+      container.innerHTML = state.rxItems.map((item, idx) => `
+        <div draggable="true"
+          ondragstart="onDragStartRx(${idx})"
+          ondragover="event.preventDefault()"
+          ondrop="onDropRx(${idx})"
+          class="p-2.5 rounded-xl border border-slate-200 bg-white flex items-start gap-2.5 hover:border-teal-300 transition">
+          <button type="button" title="Arraste para reordenar" class="mt-1 text-slate-400 hover:text-slate-700 cursor-grab active:cursor-grabbing">
+            <i data-lucide="grip-vertical" class="w-4 h-4"></i>
+          </button>
+          <div class="flex-1 space-y-1.5">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <input type="text" value="${escapeHtml(item.name)}" onchange="state.rxItems[${idx}].name = this.value" class="flex-1 min-w-[160px] px-2 py-1 rounded-lg border border-slate-200 text-xs font-semibold" />
+              <input type="text" value="${escapeHtml(item.via || '')}" onchange="state.rxItems[${idx}].via = this.value" placeholder="Via" class="w-16 px-2 py-1 rounded-lg border border-slate-200 text-xs" />
+              <input type="text" value="${escapeHtml(item.qty || '')}" onchange="state.rxItems[${idx}].qty = this.value" placeholder="Qtd" class="w-24 px-2 py-1 rounded-lg border border-slate-200 text-xs" />
             </div>
-            <div class="flex items-center justify-between pt-2 border-t border-slate-100">
-              <button onclick="applyTemplateById('${t.id}')" class="px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold transition">Usar modelo</button>
-              <div class="flex items-center gap-1">
-                <button onclick="openTemplateModal('${t.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-teal-700 hover:bg-teal-50 transition" title="Editar"><i data-lucide="pencil" class="w-4 h-4"></i></button>
-                <button onclick="deleteTemplate('${t.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-red-600 hover:bg-red-50 transition" title="Excluir"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
-              </div>
-            </div>
+            <input type="text" value="${escapeHtml(item.poso || '')}" onchange="state.rxItems[${idx}].poso = this.value" placeholder="Posologia" class="w-full px-2 py-1 rounded-lg border border-slate-200 text-xs text-slate-600" />
           </div>
-        `;
-      }).join('');
-      refreshIcons();
-    }
-
-    function saveCurrentRxAsTemplate() {
-      if (state.rxItems.length === 0) {
-        showToast('Adicione pelo menos um item à prescrição primeiro.', 'info');
-        return;
-      }
-      document.getElementById('tpl-form-id').value = '';
-      document.getElementById('tpl-form-name').value = '';
-      document.getElementById('tpl-form-type').value = document.getElementById('rx-type').value;
-      document.getElementById('tpl-form-obs').value = document.getElementById('rx-obs').value;
-      document.getElementById('template-modal-title').textContent = 'Salvar Prescrição como Modelo';
-      state.tplFormItems = state.rxItems.map(i => ({ ...i }));
-      renderTemplateFormItems();
-      openModal('template-modal');
-    }
-
-    function openTemplateModal(id = '') {
-      const t = state.data.templates.find(x => x.id === id);
-      document.getElementById('tpl-form-id').value = t ? t.id : '';
-      document.getElementById('tpl-form-name').value = t ? t.name : '';
-      document.getElementById('tpl-form-type').value = t ? (t.type || 'comum') : 'comum';
-      document.getElementById('tpl-form-obs').value = t ? (t.obs || '') : '';
-      document.getElementById('template-modal-title').textContent = t ? 'Editar Modelo Padrão' : 'Novo Modelo Padrão';
-      state.tplFormItems = t ? (t.items || []).map(i => ({ ...i })) : [];
-      renderTemplateFormItems();
-      openModal('template-modal');
-    }
-
-    function onSelectMedForTemplate(medId) {
-      const m = state.data.medications.find(x => x.id === medId);
-      if (!m) return;
-      document.getElementById('tpl-med-custom').value = m.name || '';
-      document.getElementById('tpl-med-via').value = m.via || 'VO';
-      document.getElementById('tpl-med-qty').value = m.qty || '';
-      document.getElementById('tpl-med-poso').value = m.poso || '';
-    }
-
-    function addItemToTemplateForm() {
-      const name = document.getElementById('tpl-med-custom').value.trim();
-      const via = document.getElementById('tpl-med-via').value.trim() || 'VO';
-      const qty = document.getElementById('tpl-med-qty').value.trim();
-      const poso = document.getElementById('tpl-med-poso').value.trim();
-      if (!name) {
-        showToast('Informe o nome da medicação ou item.', 'error');
-        return;
-      }
-      state.tplFormItems.push({ name, via, qty, poso });
-      document.getElementById('tpl-med-select').value = '';
-      document.getElementById('tpl-med-custom').value = '';
-      document.getElementById('tpl-med-qty').value = '';
-      document.getElementById('tpl-med-poso').value = '';
-      renderTemplateFormItems();
-    }
-
-    function removeItemFromTemplateForm(idx) {
-      state.tplFormItems.splice(idx, 1);
-      renderTemplateFormItems();
-    }
-
-    function renderTemplateFormItems() {
-      const c = document.getElementById('tpl-form-items-list');
-      if (!c) return;
-      if (state.tplFormItems.length === 0) {
-        c.innerHTML = `<div class="text-xs text-slate-400 italic">Nenhum item adicionado.</div>`;
-        return;
-      }
-      c.innerHTML = state.tplFormItems.map((m, idx) => `
-        <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-white border border-slate-200 text-xs">
-          <div class="min-w-0"><strong>${escapeHtml(m.name)}</strong> (${escapeHtml(m.via || 'VO')})${m.qty ? ` • ${escapeHtml(m.qty)}` : ''}${m.poso ? ` — ${escapeHtml(m.poso)}` : ''}</div>
-          <button type="button" onclick="removeItemFromTemplateForm(${idx})" class="text-slate-400 hover:text-red-600 shrink-0"><i data-lucide="x" class="w-4 h-4"></i></button>
+          <button type="button" onclick="removeRxItem(${idx})" class="p-1 text-slate-400 hover:text-red-600">
+            <i data-lucide="trash-2" class="w-4 h-4"></i>
+          </button>
         </div>
       `).join('');
       refreshIcons();
     }
 
-    function deleteTemplate(id) {
-      showConfirm('Excluir modelo?', 'Este modelo padrão será removido permanentemente.', () => {
-        state.data.templates = state.data.templates.filter(t => t.id !== id);
-        saveData();
-        renderTemplatesDropdown();
-        renderTemplatesGrid();
-        showToast('Modelo excluído.');
-      });
+    function onDragStartRx(idx) {
+      state.dragSrcIndex = idx;
     }
 
-    function saveTemplate() {
-      const id = document.getElementById('tpl-form-id').value;
-      const name = document.getElementById('tpl-form-name').value.trim();
-      const type = document.getElementById('tpl-form-type').value;
-      const obs = document.getElementById('tpl-form-obs').value.trim();
-      if (!name) {
-        showToast('Informe o nome do modelo.', 'error');
-        return;
-      }
-      const obj = { id: id || generateId('t'), name, type, obs, items: state.tplFormItems.map(i => ({ ...i })) };
-      if (id) {
-        const idx = state.data.templates.findIndex(x => x.id === id);
-        if (idx >= 0) state.data.templates[idx] = obj;
+    function onDropRx(targetIdx) {
+      const src = state.dragSrcIndex;
+      if (src === null || src === targetIdx) return;
+      const [moved] = state.rxItems.splice(src, 1);
+      state.rxItems.splice(targetIdx, 0, moved);
+      state.dragSrcIndex = null;
+      renderRxItems();
+    }
+
+    function renderPreview() {
+      const area = document.getElementById('print-area');
+      if (!area) return;
+
+      const doc = state.data.doctor || DEFAULT_DATA.doctor;
+      const type = document.getElementById('rx-type').value;
+      const patientName = document.getElementById('rx-patient-name').value.trim() || '___________________________';
+      const patientAge = document.getElementById('rx-patient-age').value.trim() || '____';
+      const patientAddr = document.getElementById('rx-patient-address').value.trim();
+      const dateRaw = document.getElementById('rx-date').value;
+      const dateFormatted = dateRaw ? dateRaw.split('-').reverse().join('/') : new Date().toLocaleDateString('pt-BR');
+      const obs = document.getElementById('rx-obs').value.trim();
+
+      const titleMap = {
+        comum: 'RECEITUÁRIO',
+        especial: 'RECEITUÁRIO DE CONTROLE ESPECIAL',
+        internamento: 'PRESCRIÇÃO MÉDICA — INTERNAMENTO'
+      };
+
+      const itemsHtml = state.rxItems.length
+        ? state.rxItems.map((it, i) => `
+          <div class="mb-3 pb-2 border-b border-slate-100 last:border-none">
+            <div class="flex items-baseline justify-between gap-2">
+              <span class="font-bold text-slate-900 text-sm">${i + 1}. ${escapeHtml(it.name)} ${it.via ? `<span class="text-xs font-semibold text-slate-600">[${escapeHtml(it.via)}]</span>` : ''}</span>
+              ${it.qty ? `<span class="text-xs font-semibold text-slate-700 shrink-0">${escapeHtml(it.qty)}</span>` : ''}
+            </div>
+            ${it.poso ? `<p class="text-xs text-slate-700 mt-0.5 pl-4">${escapeHtml(it.poso)}</p>` : ''}
+          </div>
+        `).join('')
+        : '<p class="text-xs text-slate-400 italic">Nenhum item prescrito.</p>';
+
+      const buildViaHtml = (viaLabel) => `
+        <div>
+          <div class="flex items-start justify-between border-b-2 border-slate-800 pb-3 mb-4">
+            <div>
+              <h4 class="text-base font-extrabold text-slate-900 uppercase tracking-wide">${titleMap[type] || 'RECEITUÁRIO'}</h4>
+              <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(doc.clinic || '')} • ${escapeHtml(doc.city || '')}</p>
+            </div>
+            ${viaLabel ? `<span class="text-[11px] font-bold uppercase px-2 py-0.5 border border-slate-400 rounded text-slate-700">${viaLabel}</span>` : ''}
+          </div>
+          <div class="text-xs text-slate-800 mb-4 space-y-1 bg-slate-50 p-3 rounded-lg border border-slate-200">
+            <div><strong>Paciente:</strong> ${escapeHtml(patientName)} &nbsp;|&nbsp; <strong>Idade/Leito:</strong> ${escapeHtml(patientAge)} &nbsp;|&nbsp; <strong>Data:</strong> ${escapeHtml(dateFormatted)}</div>
+            ${(type === 'especial' || patientAddr) ? `<div><strong>Endereço:</strong> ${escapeHtml(patientAddr || '________________________________________')}</div>` : ''}
+          </div>
+          <div class="min-h-[160px]">${itemsHtml}</div>
+          ${obs ? `<div class="mt-4 p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700"><strong>Observações:</strong> ${escapeHtml(obs)}</div>` : ''}
+          <div class="mt-10 pt-4 flex flex-col items-center text-center">
+            <div class="w-64 border-t border-slate-800 pt-1 text-xs font-bold text-slate-900">${escapeHtml(doc.name || 'Médico(a)')}</div>
+            <div class="text-[11px] text-slate-600">${escapeHtml(doc.crm || '')}</div>
+          </div>
+        </div>
+      `;
+
+      if (type === 'especial') {
+        area.innerHTML = `${buildViaHtml('1ª Via - Farmácia')}<div class="via-divider"></div>${buildViaHtml('2ª Via - Paciente')}`;
       } else {
-        state.data.templates.push(obj);
+        area.innerHTML = buildViaHtml('');
       }
-      saveData();
-      closeModal('template-modal');
-      renderTemplatesDropdown();
-      renderTemplatesGrid();
-      showToast('Modelo padrão salvo!');
     }
 
-    // ---- BIBLIOTECA DE MEDICAÇÕES ----
+    function openPreviewModal() {
+      renderPreview();
+      openModal('preview-modal');
+    }
+
+    function openAtendimentoPreviewModal() {
+      const area = document.getElementById('print-area');
+      const doc = state.data.doctor || DEFAULT_DATA.doctor;
+      const evolucao = buildEvolucaoText() || 'Nenhum dado de atendimento preenchido.';
+      const dateFormatted = new Date().toLocaleDateString('pt-BR');
+
+      area.innerHTML = `
+        <div>
+          <div class="flex items-start justify-between border-b-2 border-slate-800 pb-3 mb-4">
+            <div>
+              <h4 class="text-base font-extrabold text-slate-900 uppercase tracking-wide">EVOLUÇÃO / ATENDIMENTO CLÍNICO</h4>
+              <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(doc.clinic || '')} • ${escapeHtml(doc.city || '')}</p>
+            </div>
+            <span class="text-xs font-semibold text-slate-600">${escapeHtml(dateFormatted)}</span>
+          </div>
+          <pre class="whitespace-pre-wrap font-sans text-xs text-slate-800 leading-relaxed">${escapeHtml(evolucao)}</pre>
+          <div class="mt-10 pt-4 flex flex-col items-center text-center">
+            <div class="w-64 border-t border-slate-800 pt-1 text-xs font-bold text-slate-900">${escapeHtml(doc.name || 'Médico(a)')}</div>
+            <div class="text-[11px] text-slate-600">${escapeHtml(doc.crm || '')}</div>
+          </div>
+        </div>
+      `;
+      openModal('preview-modal');
+    }
+
+    // ---- MEDICAÇÕES ----
     function renderMedLibrary() {
       const tbody = document.getElementById('med-table-body');
       const countEl = document.getElementById('med-count');
-      if (!tbody) return;
-      const search = (document.getElementById('med-search').value || '').toLowerCase();
-      const filtered = state.data.medications.filter(m =>
-        (m.name || '').toLowerCase().includes(search) ||
-        (m.cls || '').toLowerCase().includes(search) ||
-        (m.poso || '').toLowerCase().includes(search)
+      const q = (document.getElementById('med-search')?.value || '').trim().toLowerCase();
+      const meds = (state.data.medications || []).filter((m) =>
+        !q || (m.name || '').toLowerCase().includes(q) || (m.cls || '').toLowerCase().includes(q)
       );
-      if (countEl) {
-        countEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'medicação' : 'medicações'}`;
-      }
-      if (filtered.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="5" class="py-8 text-center text-xs text-slate-400">Nenhuma medicação encontrada.</td></tr>`;
+
+      if (countEl) countEl.textContent = `${meds.length} medicações`;
+      if (!meds.length) {
+        tbody.innerHTML = '<tr><td colspan="5" class="py-6 text-center text-slate-400 italic">Nenhuma medicação encontrada.</td></tr>';
         return;
       }
-      tbody.innerHTML = filtered.map(m => `
-        <tr class="hover:bg-slate-50 transition">
-          <td class="py-3 px-5">
-            <div class="font-bold text-slate-900">${escapeHtml(m.name)}</div>
-            ${m.cls ? `<div class="text-[10px] text-teal-700 font-semibold mt-0.5">${escapeHtml(m.cls)}</div>` : ''}
-          </td>
-          <td class="py-3 px-4 font-semibold text-slate-600">${escapeHtml(m.via || 'VO')}</td>
-          <td class="py-3 px-4 text-slate-600">${escapeHtml(m.qty || '-')}</td>
-          <td class="py-3 px-4 text-slate-600 max-w-xs">${escapeHtml(m.poso || '-')}</td>
+
+      tbody.innerHTML = meds.map((m) => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-3 px-5 font-semibold text-slate-900">${escapeHtml(m.name)}${m.cls ? `<span class="block text-[11px] font-normal text-slate-500">${escapeHtml(m.cls)}</span>` : ''}</td>
+          <td class="py-3 px-4 text-slate-700">${escapeHtml(m.via || '-')}</td>
+          <td class="py-3 px-4 text-slate-700">${escapeHtml(m.qty || '-')}</td>
+          <td class="py-3 px-4 text-slate-600">${escapeHtml(m.poso || '-')}</td>
           <td class="py-3 px-5 text-right whitespace-nowrap">
-            <button onclick="openMedModal('${m.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-teal-700 hover:bg-teal-50 transition" title="Editar"><i data-lucide="pencil" class="w-4 h-4"></i></button>
-            <button onclick="deleteMed('${m.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-red-600 hover:bg-red-50 transition" title="Excluir"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+            <button onclick="openMedModal('${m.id}')" class="p-1.5 text-slate-500 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
+            <button onclick="deleteMed('${m.id}')" class="p-1.5 text-slate-500 hover:text-red-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
           </td>
         </tr>
       `).join('');
       refreshIcons();
     }
 
-    function openMedModal(id = '') {
-      const m = state.data.medications.find(item => item.id === id);
-      document.getElementById('med-form-id').value = m ? m.id : '';
-      document.getElementById('med-form-name').value = m ? m.name : '';
-      document.getElementById('med-form-via').value = m ? (m.via || 'VO') : 'VO';
-      document.getElementById('med-form-qty').value = m ? (m.qty || '') : '';
-      document.getElementById('med-form-poso').value = m ? (m.poso || '') : '';
-      document.getElementById('med-form-class').value = m ? (m.cls || '') : '';
-      document.getElementById('med-modal-title').textContent = m ? 'Editar Medicação' : 'Nova Medicação';
+    function openMedModal(id = null) {
+      const med = id ? (state.data.medications || []).find((m) => m.id === id) : null;
+      document.getElementById('med-modal-title').textContent = med ? 'Editar Medicação' : 'Nova Medicação';
+      document.getElementById('med-form-id').value = med ? med.id : '';
+      document.getElementById('med-form-name').value = med ? med.name : '';
+      document.getElementById('med-form-via').value = med ? (med.via || 'VO') : 'VO';
+      document.getElementById('med-form-qty').value = med ? (med.qty || '') : '';
+      document.getElementById('med-form-poso').value = med ? (med.poso || '') : '';
+      document.getElementById('med-form-class').value = med ? (med.cls || '') : '';
       openModal('med-modal');
     }
 
     function saveMed() {
       const id = document.getElementById('med-form-id').value;
       const name = document.getElementById('med-form-name').value.trim();
-      const via = document.getElementById('med-form-via').value.trim() || 'VO';
-      const qty = document.getElementById('med-form-qty').value.trim();
       const poso = document.getElementById('med-form-poso').value.trim();
-      const cls = document.getElementById('med-form-class').value.trim();
       if (!name) {
-        showToast('Informe o nome e concentração da medicação.', 'error');
+        showToast('Informe o nome da medicação.', 'error');
         return;
       }
-      const obj = { id: id || generateId('m'), name, via, qty, poso, cls };
+      const payload = {
+        id: id || generateId('m'),
+        name,
+        via: document.getElementById('med-form-via').value.trim() || 'VO',
+        qty: document.getElementById('med-form-qty').value.trim(),
+        poso,
+        cls: document.getElementById('med-form-class').value.trim()
+      };
       if (id) {
-        const idx = state.data.medications.findIndex(x => x.id === id);
-        if (idx >= 0) state.data.medications[idx] = obj;
+        const idx = state.data.medications.findIndex((m) => m.id === id);
+        if (idx >= 0) state.data.medications[idx] = payload;
       } else {
-        state.data.medications.push(obj);
+        state.data.medications.push(payload);
       }
       saveData();
       closeModal('med-modal');
-      renderRxMedOptions();
-      renderMedLibrary();
-      showToast('Medicação salva na biblioteca!');
+      renderAll();
+      showToast('Medicação salva!');
     }
 
     function deleteMed(id) {
-      showConfirm('Excluir medicação?', 'Esta medicação será removida da biblioteca.', () => {
-        state.data.medications = state.data.medications.filter(m => m.id !== id);
+      showConfirm('Excluir medicação', 'Deseja remover esta medicação da biblioteca?', () => {
+        state.data.medications = (state.data.medications || []).filter((m) => m.id !== id);
         saveData();
-        renderRxMedOptions();
-        renderMedLibrary();
-        showToast('Medicação excluída.');
+        renderAll();
+        showToast('Medicação removida.', 'info');
       });
     }
 
     // ---- DOENÇAS & PROTOCOLOS ----
     function renderDiseasesGrid() {
       const grid = document.getElementById('diseases-grid');
-      if (!grid) return;
-      const search = (document.getElementById('disease-search').value || '').toLowerCase();
-      const filtered = state.data.diseases.filter(d =>
-        (d.name || '').toLowerCase().includes(search) ||
-        (d.cid || '').toLowerCase().includes(search)
+      const q = (document.getElementById('disease-search')?.value || '').trim().toLowerCase();
+      const list = (state.data.diseases || []).filter((d) =>
+        !q || (d.name || '').toLowerCase().includes(q) || (d.cid || '').toLowerCase().includes(q)
       );
-      if (filtered.length === 0) {
-        grid.innerHTML = `<div class="col-span-full text-center py-10 text-xs text-slate-400 bg-white rounded-2xl border border-dashed border-slate-200">Nenhum protocolo encontrado.</div>`;
+
+      if (!list.length) {
+        grid.innerHTML = '<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-xs text-slate-400 italic">Nenhum protocolo encontrado.</div>';
         return;
       }
-      grid.innerHTML = filtered.map(d => `
-        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between gap-3">
+
+      grid.innerHTML = list.map((d) => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between gap-4">
           <div class="space-y-2">
             <div class="flex items-start justify-between gap-2">
-              <h3 class="text-sm font-bold text-slate-900">${escapeHtml(d.name)}</h3>
-              ${d.cid ? `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 text-slate-600 shrink-0">${escapeHtml(d.cid)}</span>` : ''}
+              <div>
+                <h3 class="text-sm font-bold text-slate-900">${escapeHtml(d.name)}</h3>
+                ${d.cid ? `<span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-md border border-teal-100">CID: ${escapeHtml(d.cid)}</span>` : ''}
+              </div>
+              <div class="flex items-center gap-1">
+                <button onclick="openDiseaseModal('${d.id}')" class="p-1.5 text-slate-400 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
+                <button onclick="deleteDisease('${d.id}')" class="p-1.5 text-slate-400 hover:text-red-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+              </div>
             </div>
-            ${d.conduta ? `<p class="text-xs text-slate-600 line-clamp-2">${escapeHtml(d.conduta)}</p>` : ''}
-            <div class="text-[11px] text-slate-400 font-medium">${(d.meds || []).length} ${(d.meds || []).length === 1 ? 'medicação vinculada' : 'medicações vinculadas'}</div>
+            ${d.hda ? `<p class="text-xs text-slate-600 line-clamp-2"><strong>HDA:</strong> ${escapeHtml(d.hda)}</p>` : ''}
+            ${d.conduta ? `<p class="text-xs text-slate-600 line-clamp-2"><strong>Conduta:</strong> ${escapeHtml(d.conduta)}</p>` : ''}
+            <p class="text-[11px] text-slate-400 font-medium">${(d.meds || []).length} medicação(ões) no protocolo</p>
           </div>
-          <div class="flex items-center justify-between pt-2 border-t border-slate-100">
-            <button onclick="useDiseaseProtocol('${d.id}')" class="px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold transition">Usar protocolo</button>
-            <div class="flex items-center gap-1">
-              <button onclick="openDiseaseModal('${d.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-teal-700 hover:bg-teal-50 transition" title="Editar"><i data-lucide="pencil" class="w-4 h-4"></i></button>
-              <button onclick="deleteDisease('${d.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-red-600 hover:bg-red-50 transition" title="Excluir"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
-            </div>
-          </div>
+          <button onclick="useDiseaseProtocol('${d.id}')" class="w-full py-2 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold transition">
+            Usar no Atendimento
+          </button>
         </div>
       `).join('');
       refreshIcons();
     }
 
     function useDiseaseProtocol(id) {
-      const d = state.data.diseases.find(x => x.id === id);
+      const d = (state.data.diseases || []).find((item) => item.id === id);
       if (!d) return;
-      document.getElementById('atend-disease-select').value = getDiseaseLabel(d);
+      switchTab('atendimento');
+      document.getElementById('atend-disease-select').value = d.name;
       document.getElementById('atend-hda').value = d.hda || '';
       document.getElementById('atend-ef').value = d.ef || '';
       document.getElementById('atend-conduta').value = d.conduta || '';
-      if (d.meds && d.meds.length > 0) {
-        state.rxItems = d.meds.map(m => ({ ...m }));
-        renderRxItems();
-        renderPreview();
-      }
-      switchTab('atendimento');
-      showToast(`Protocolo "${d.name}" carregado no atendimento!`);
+      state.rxItems = (d.meds || []).map((m) => ({ ...m }));
+      renderRxItems();
+      showToast(`Protocolo "${d.name}" carregado!`);
     }
 
-    function openDiseaseModal(id = '') {
-      const d = state.data.diseases.find(x => x.id === id);
-      document.getElementById('disease-form-id').value = d ? d.id : '';
-      document.getElementById('disease-form-name').value = d ? d.name : '';
+    function populateDiseaseModalSelects() {
+      const tplSel = document.getElementById('disease-template-select');
+      if (tplSel) {
+        tplSel.innerHTML = '<option value="">-- Selecione um receituário padrão --</option>' +
+          (state.data.templates || []).map((t) => `<option value="${t.id}">${escapeHtml(t.name)}</option>`).join('');
+      }
+      const medSel = document.getElementById('disease-med-select');
+      if (medSel) {
+        medSel.innerHTML = '<option value="">-- Da biblioteca --</option>' +
+          (state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
+      }
+    }
+
+    function openDiseaseModal(id = null, preset = null) {
+      populateDiseaseModalSelects();
+      const d = id ? (state.data.diseases || []).find((item) => item.id === id) : preset;
+      document.getElementById('disease-modal-title').textContent = id ? 'Editar Protocolo' : 'Nova Doença / Protocolo';
+      document.getElementById('disease-form-id').value = id || '';
+      document.getElementById('disease-form-name').value = d ? (d.name || '') : '';
       document.getElementById('disease-form-cid').value = d ? (d.cid || '') : '';
       document.getElementById('disease-form-hda').value = d ? (d.hda || '') : '';
       document.getElementById('disease-form-ef').value = d ? (d.ef || '') : '';
       document.getElementById('disease-form-conduta').value = d ? (d.conduta || '') : '';
-      document.getElementById('disease-modal-title').textContent = d ? 'Editar Doença / Protocolo' : 'Nova Doença / Protocolo';
-      state.diseaseFormMeds = d ? (d.meds || []).map(m => ({ ...m })) : [];
-      renderTemplatesDropdown();
+      state.diseaseFormMeds = d && Array.isArray(d.meds) ? d.meds.map((m) => ({ ...m })) : [];
       renderDiseaseFormMeds();
       openModal('disease-modal');
     }
 
+    function saveCurrentPageAsProtocol() {
+      openDiseaseModal(null, {
+        name: document.getElementById('atend-disease-select').value.trim(),
+        hda: document.getElementById('atend-hda').value.trim(),
+        ef: document.getElementById('atend-ef').value.trim(),
+        conduta: document.getElementById('atend-conduta').value.trim(),
+        meds: state.rxItems.map((m) => ({ ...m }))
+      });
+    }
+
     function loadTemplateIntoDiseaseForm() {
       const tplId = document.getElementById('disease-template-select').value;
-      if (!tplId) {
-        showToast('Selecione um receituário padrão primeiro.', 'info');
+      const tpl = (state.data.templates || []).find((t) => t.id === tplId);
+      if (!tpl) {
+        showToast('Selecione um receituário padrão.', 'error');
         return;
       }
-      const t = state.data.templates.find(x => x.id === tplId);
-      if (!t || !t.items || t.items.length === 0) {
-        showToast('Este receituário padrão não possui itens.', 'info');
-        return;
-      }
-      t.items.forEach(item => state.diseaseFormMeds.push({ ...item }));
-      document.getElementById('disease-template-select').value = '';
+      state.diseaseFormMeds = state.diseaseFormMeds.concat((tpl.items || []).map((it) => ({ ...it })));
       renderDiseaseFormMeds();
-      showToast(`Itens de "${t.name}" adicionados ao protocolo!`);
+      showToast(`Itens de "${tpl.name}" adicionados.`);
     }
 
     function onSelectMedForDisease(medId) {
-      const m = state.data.medications.find(x => x.id === medId);
-      if (!m) return;
-      document.getElementById('disease-med-custom').value = m.name || '';
-      document.getElementById('disease-med-via').value = m.via || 'VO';
-      document.getElementById('disease-med-qty').value = m.qty || '';
-      document.getElementById('disease-med-poso').value = m.poso || '';
+      const med = (state.data.medications || []).find((m) => m.id === medId);
+      if (!med) return;
+      document.getElementById('disease-med-custom').value = med.name || '';
+      document.getElementById('disease-med-via').value = med.via || 'VO';
+      document.getElementById('disease-med-qty').value = med.qty || '';
+      document.getElementById('disease-med-poso').value = med.poso || '';
     }
 
     function addMedToDiseaseForm() {
       const name = document.getElementById('disease-med-custom').value.trim();
-      const via = document.getElementById('disease-med-via').value.trim() || 'VO';
-      const qty = document.getElementById('disease-med-qty').value.trim();
-      const poso = document.getElementById('disease-med-poso').value.trim();
       if (!name) {
         showToast('Informe o nome da medicação.', 'error');
         return;
       }
-      state.diseaseFormMeds.push({ name, via, qty, poso });
+      state.diseaseFormMeds.push({
+        name,
+        via: document.getElementById('disease-med-via').value.trim() || 'VO',
+        qty: document.getElementById('disease-med-qty').value.trim(),
+        poso: document.getElementById('disease-med-poso').value.trim()
+      });
       document.getElementById('disease-med-select').value = '';
       document.getElementById('disease-med-custom').value = '';
       document.getElementById('disease-med-qty').value = '';
@@ -1715,21 +1760,16 @@
       renderDiseaseFormMeds();
     }
 
-    function removeMedFromDiseaseForm(idx) {
-      state.diseaseFormMeds.splice(idx, 1);
-      renderDiseaseFormMeds();
-    }
-
     function renderDiseaseFormMeds() {
-      const c = document.getElementById('disease-form-meds-list');
-      if (state.diseaseFormMeds.length === 0) {
-        c.innerHTML = `<div class="text-xs text-slate-400 italic">Nenhuma medicação vinculada.</div>`;
+      const list = document.getElementById('disease-form-meds-list');
+      if (!state.diseaseFormMeds.length) {
+        list.innerHTML = '<p class="text-[11px] text-slate-400 italic">Nenhuma medicação vinculada.</p>';
         return;
       }
-      c.innerHTML = state.diseaseFormMeds.map((m, idx) => `
-        <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-slate-50 border border-slate-200 text-xs">
-          <div class="min-w-0"><strong>${escapeHtml(m.name)}</strong> (${escapeHtml(m.via || 'VO')}) — ${escapeHtml(m.poso)}</div>
-          <button onclick="removeMedFromDiseaseForm(${idx})" class="text-slate-400 hover:text-red-600 shrink-0"><i data-lucide="x" class="w-4 h-4"></i></button>
+      list.innerHTML = state.diseaseFormMeds.map((m, idx) => `
+        <div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-white border border-slate-200 text-xs">
+          <div class="truncate"><strong>${escapeHtml(m.name)}</strong> <span class="text-slate-500">${escapeHtml(m.poso || '')}</span></div>
+          <button type="button" onclick="state.diseaseFormMeds.splice(${idx},1); renderDiseaseFormMeds();" class="text-slate-400 hover:text-red-600"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
         </div>
       `).join('');
       refreshIcons();
@@ -1738,170 +1778,227 @@
     function saveDisease() {
       const id = document.getElementById('disease-form-id').value;
       const name = document.getElementById('disease-form-name').value.trim();
-      const cid = document.getElementById('disease-form-cid').value.trim();
-      const hda = document.getElementById('disease-form-hda').value.trim();
-      const ef = document.getElementById('disease-form-ef').value.trim();
-      const conduta = document.getElementById('disease-form-conduta').value.trim();
       if (!name) {
         showToast('Informe o nome da doença.', 'error');
         return;
       }
-      const obj = { id: id || generateId('d'), name, cid, hda, ef, conduta, meds: state.diseaseFormMeds };
+      const payload = {
+        id: id || generateId('d'),
+        name,
+        cid: document.getElementById('disease-form-cid').value.trim(),
+        hda: document.getElementById('disease-form-hda').value.trim(),
+        ef: document.getElementById('disease-form-ef').value.trim(),
+        conduta: document.getElementById('disease-form-conduta').value.trim(),
+        meds: state.diseaseFormMeds.map((m) => ({ ...m }))
+      };
       if (id) {
-        const idx = state.data.diseases.findIndex(x => x.id === id);
-        if (idx >= 0) state.data.diseases[idx] = obj;
+        const idx = state.data.diseases.findIndex((d) => d.id === id);
+        if (idx >= 0) state.data.diseases[idx] = payload;
       } else {
-        state.data.diseases.push(obj);
+        state.data.diseases.push(payload);
       }
       saveData();
       closeModal('disease-modal');
-      renderAtendimentoDiseaseOptions();
-      renderDiseasesGrid();
+      renderAll();
       showToast('Protocolo salvo!');
     }
 
     function deleteDisease(id) {
-      showConfirm('Excluir protocolo?', 'Esta doença será removida da lista.', () => {
-        state.data.diseases = state.data.diseases.filter(d => d.id !== id);
+      showConfirm('Excluir protocolo', 'Deseja remover este protocolo?', () => {
+        state.data.diseases = (state.data.diseases || []).filter((d) => d.id !== id);
         saveData();
-        renderAtendimentoDiseaseOptions();
-        renderDiseasesGrid();
-        showToast('Protocolo excluído.');
+        renderAll();
+        showToast('Protocolo removido.', 'info');
       });
     }
 
-    // ---- BACKUP JSON ----
-    function exportData() {
-      const blob = new Blob([JSON.stringify(state.data, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `plantaomed-backup-${new Date().toISOString().split('T')[0]}.json`;
-      a.click();
-      URL.revokeObjectURL(url);
-      showToast('Backup JSON exportado!');
+    // ---- RECEITUÁRIOS PADRÕES ----
+    function setTemplateFilter(filter) {
+      state.templateFilter = filter;
+      document.querySelectorAll('.tpl-filter-btn').forEach((btn) => {
+        btn.className = 'tpl-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50';
+      });
+      const active = document.getElementById(`tpl-filter-${filter}`);
+      if (active) active.className = 'tpl-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white';
+      renderTemplatesGrid();
     }
 
-    function triggerImport() {
-      document.getElementById('import-file-input').click();
-    }
+    function renderTemplatesGrid() {
+      const grid = document.getElementById('templates-grid');
+      const q = (document.getElementById('tpl-search')?.value || '').trim().toLowerCase();
+      const list = (state.data.templates || []).filter((t) => {
+        const matchType = state.templateFilter === 'all' || t.type === state.templateFilter;
+        const matchQ = !q || (t.name || '').toLowerCase().includes(q);
+        return matchType && matchQ;
+      });
 
-    function importData(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        try {
-          const parsed = JSON.parse(e.target.result);
-          if (!parsed.medications || !parsed.diseases) throw new Error('Formato inválido');
-          state.data = parsed;
-          saveData();
-          init();
-          showToast('Backup importado com sucesso!');
-        } catch (err) {
-          showToast('Arquivo JSON inválido.', 'error');
-        }
+      if (!list.length) {
+        grid.innerHTML = '<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-xs text-slate-400 italic">Nenhum modelo encontrado.</div>';
+        return;
+      }
+
+      const badgeMap = {
+        comum: 'bg-slate-100 text-slate-700',
+        especial: 'bg-amber-50 text-amber-800 border border-amber-200',
+        internamento: 'bg-emerald-50 text-emerald-800 border border-emerald-200'
       };
-      reader.readAsText(file);
-      event.target.value = '';
+      const labelMap = {
+        comum: 'Receituário Comum',
+        especial: 'Controle Especial',
+        internamento: 'Internamento'
+      };
+
+      grid.innerHTML = list.map((t) => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-md ${badgeMap[t.type] || badgeMap.comum}">${labelMap[t.type] || 'Modelo'}</span>
+              <div class="flex items-center gap-1">
+                <button onclick="openTemplateModal('${t.id}')" class="p-1.5 text-slate-400 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
+                <button onclick="deleteTemplate('${t.id}')" class="p-1.5 text-slate-400 hover:text-red-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+              </div>
+            </div>
+            <h3 class="text-sm font-bold text-slate-900">${escapeHtml(t.name)}</h3>
+            <p class="text-[11px] text-slate-500">${(t.items || []).length} item(ns)</p>
+          </div>
+          <button onclick="applyTemplateById('${t.id}')" class="w-full py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold transition">
+            Usar Modelo
+          </button>
+        </div>
+      `).join('');
+      refreshIcons();
     }
 
-    function resetToDefaults() {
-      showConfirm('Restaurar padrões?', 'Isso substituirá todos os seus dados atuais pelos exemplos iniciais.', () => {
-        state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
-        saveData();
-        init();
-        showToast('Dados restaurados para o padrão.');
+    function applyTemplateById(id) {
+      const tpl = (state.data.templates || []).find((t) => t.id === id);
+      if (!tpl) return;
+      switchTab('atendimento');
+      document.getElementById('rx-template-select').value = tpl.name;
+      document.getElementById('rx-type').value = tpl.type || 'comum';
+      document.getElementById('rx-obs').value = tpl.obs || '';
+      state.rxItems = (tpl.items || []).map((it) => ({ ...it }));
+      renderRxItems();
+      showToast(`Modelo "${tpl.name}" carregado!`);
+    }
+
+    function saveCurrentRxAsTemplate() {
+      openTemplateModal(null, {
+        name: '',
+        type: document.getElementById('rx-type').value,
+        obs: document.getElementById('rx-obs').value.trim(),
+        items: state.rxItems.map((it) => ({ ...it }))
       });
     }
 
-    function openModal(id) { document.getElementById(id).classList.remove('hidden'); refreshIcons(); }
-    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
-    function openPreviewModal() { renderPreview(); openModal('preview-modal'); }
+    function openTemplateModal(id = null, preset = null) {
+      const medSel = document.getElementById('tpl-med-select');
+      if (medSel) {
+        medSel.innerHTML = '<option value="">-- Escolher da biblioteca --</option>' +
+          (state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
+      }
+      const tpl = id ? (state.data.templates || []).find((t) => t.id === id) : preset;
+      document.getElementById('template-modal-title').textContent = id ? 'Editar Modelo Padrão' : 'Novo Modelo Padrão';
+      document.getElementById('tpl-form-id').value = id || '';
+      document.getElementById('tpl-form-name').value = tpl ? (tpl.name || '') : '';
+      document.getElementById('tpl-form-type').value = tpl ? (tpl.type || 'comum') : 'comum';
+      document.getElementById('tpl-form-obs').value = tpl ? (tpl.obs || '') : '';
+      state.tplFormItems = tpl && Array.isArray(tpl.items) ? tpl.items.map((it) => ({ ...it })) : [];
+      renderTemplateFormItems();
+      openModal('template-modal');
+    }
 
-    function openAtendimentoPreviewModal() {
-      const pName = document.getElementById('atend-patient-name').value.trim() || '________________________________________';
-      const pAge = document.getElementById('atend-patient-age').value.trim();
-      const pSex = document.getElementById('atend-patient-sex').value;
+    function onSelectMedForTemplate(medId) {
+      const med = (state.data.medications || []).find((m) => m.id === medId);
+      if (!med) return;
+      document.getElementById('tpl-med-custom').value = med.name || '';
+      document.getElementById('tpl-med-via').value = med.via || 'VO';
+      document.getElementById('tpl-med-qty').value = med.qty || '';
+      document.getElementById('tpl-med-poso').value = med.poso || '';
+    }
 
-      const pa = document.getElementById('atend-pa').value.trim();
-      const fc = document.getElementById('atend-fc').value.trim();
-      const fr = document.getElementById('atend-fr').value.trim();
-      const tax = document.getElementById('atend-tax').value.trim();
-      const spo2 = document.getElementById('atend-spo2').value.trim();
-      const hgt = document.getElementById('atend-hgt').value.trim();
+    function addItemToTemplateForm() {
+      const name = document.getElementById('tpl-med-custom').value.trim();
+      if (!name) {
+        showToast('Informe o nome do item.', 'error');
+        return;
+      }
+      state.tplFormItems.push({
+        name,
+        via: document.getElementById('tpl-med-via').value.trim() || 'VO',
+        qty: document.getElementById('tpl-med-qty').value.trim(),
+        poso: document.getElementById('tpl-med-poso').value.trim()
+      });
+      document.getElementById('tpl-med-select').value = '';
+      document.getElementById('tpl-med-custom').value = '';
+      document.getElementById('tpl-med-qty').value = '';
+      document.getElementById('tpl-med-poso').value = '';
+      renderTemplateFormItems();
+    }
 
-      const hda = document.getElementById('atend-hda').value.trim();
-      const ef = document.getElementById('atend-ef').value.trim();
-      const conduta = document.getElementById('atend-conduta').value.trim();
-      const date = formatDateBR(document.getElementById('rx-date').value);
-      const doc = state.data.doctor;
-
-      const ssvvParts = [];
-      if (pa) ssvvParts.push(`PA: ${pa}`);
-      if (fc) ssvvParts.push(`FC: ${fc}`);
-      if (fr) ssvvParts.push(`FR: ${fr}`);
-      if (tax) ssvvParts.push(`Tax: ${tax}`);
-      if (spo2) ssvvParts.push(`SpO₂: ${spo2}`);
-      if (hgt) ssvvParts.push(`HGT: ${hgt}`);
-
-      const area = document.getElementById('print-area');
-      area.innerHTML = `
-        <div class="text-slate-900">
-          <!-- Cabeçalho do Documento -->
-          <div class="border-b-2 border-slate-900 pb-3 mb-4 flex items-start justify-between gap-3">
-            <div>
-              <h3 class="text-sm font-extrabold tracking-wide uppercase">${escapeHtml(doc.clinic || 'Unidade de Saúde')}</h3>
-              <p class="text-[11px] text-slate-600">${escapeHtml(doc.city || '')}</p>
-            </div>
-            <div class="text-right">
-              <div class="text-xs font-extrabold uppercase text-teal-800">ATENDIMENTO CLÍNICO</div>
-              <div class="text-[10px] font-bold text-slate-500 mt-0.5">${escapeHtml(date)}</div>
-            </div>
-          </div>
-
-          <!-- Dados do Paciente -->
-          <div class="text-xs space-y-1 mb-4 pb-3 border-b border-slate-200">
-            <div class="flex flex-wrap justify-between gap-2">
-              <div><strong>Paciente:</strong> ${escapeHtml(pName)}</div>
-              ${pAge ? `<div><strong>Idade:</strong> ${escapeHtml(pAge)}</div>` : ''}
-              ${pSex ? `<div><strong>Sexo:</strong> ${escapeHtml(pSex)}</div>` : ''}
-            </div>
-          </div>
-
-          <!-- Sinais Vitais -->
-          ${ssvvParts.length > 0 ? `
-            <div class="mb-4 p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs">
-              <strong>Sinais Vitais:</strong> ${escapeHtml(ssvvParts.join('  |  '))}
-            </div>
-          ` : ''}
-
-          <!-- Evolução Clínica -->
-          <div class="space-y-4 text-xs leading-relaxed min-h-[220px]">
-            <div>
-              <div class="font-extrabold uppercase text-slate-800 border-b border-slate-200 pb-1 mb-1.5">HDA (História da Doença Atual)</div>
-              <p class="text-slate-700 whitespace-pre-line">${escapeHtml(hda || '-')}</p>
-            </div>
-            <div>
-              <div class="font-extrabold uppercase text-slate-800 border-b border-slate-200 pb-1 mb-1.5">Exame Físico</div>
-              <p class="text-slate-700 whitespace-pre-line">${escapeHtml(ef || '-')}</p>
-            </div>
-            <div>
-              <div class="font-extrabold uppercase text-slate-800 border-b border-slate-200 pb-1 mb-1.5">Conduta</div>
-              <p class="text-slate-700 whitespace-pre-line">${escapeHtml(conduta || '-')}</p>
-            </div>
-          </div>
-
-          <!-- Assinatura -->
-          <div class="mt-10 pt-2 flex justify-end">
-            <div class="text-center w-64 border-t border-slate-800 pt-1.5">
-              <div class="text-xs font-bold">${escapeHtml(doc.name || 'Médico(a)')}</div>
-              <div class="text-[11px] text-slate-600">${escapeHtml(doc.crm || 'CRM')}</div>
-            </div>
-          </div>
+    function renderTemplateFormItems() {
+      const list = document.getElementById('tpl-form-items-list');
+      if (!state.tplFormItems.length) {
+        list.innerHTML = '<p class="text-[11px] text-slate-400 italic">Nenhum item adicionado.</p>';
+        return;
+      }
+      list.innerHTML = state.tplFormItems.map((it, idx) => `
+        <div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-white border border-slate-200 text-xs">
+          <div class="truncate"><strong>${escapeHtml(it.name)}</strong> <span class="text-slate-500">${escapeHtml(it.poso || '')}</span></div>
+          <button type="button" onclick="state.tplFormItems.splice(${idx},1); renderTemplateFormItems();" class="text-slate-400 hover:text-red-600"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
         </div>
-      `;
-      openModal('preview-modal');
+      `).join('');
+      refreshIcons();
+    }
+
+    function saveTemplate() {
+      const id = document.getElementById('tpl-form-id').value;
+      const name = document.getElementById('tpl-form-name').value.trim();
+      if (!name) {
+        showToast('Informe o nome do modelo.', 'error');
+        return;
+      }
+      const payload = {
+        id: id || generateId('t'),
+        name,
+        type: document.getElementById('tpl-form-type').value,
+        obs: document.getElementById('tpl-form-obs').value.trim(),
+        items: state.tplFormItems.map((it) => ({ ...it }))
+      };
+      if (id) {
+        const idx = state.data.templates.findIndex((t) => t.id === id);
+        if (idx >= 0) state.data.templates[idx] = payload;
+      } else {
+        state.data.templates.push(payload);
+      }
+      saveData();
+      closeModal('template-modal');
+      renderAll();
+      showToast('Modelo salvo!');
+    }
+
+    function deleteTemplate(id) {
+      showConfirm('Excluir modelo', 'Deseja remover este modelo padrão?', () => {
+        state.data.templates = (state.data.templates || []).filter((t) => t.id !== id);
+        saveData();
+        renderAll();
+        showToast('Modelo removido.', 'info');
+      });
+    }
+
+    async function init() {
+      const hadLocal = loadData();
+      const dateInput = document.getElementById('rx-date');
+      if (dateInput && !dateInput.value) {
+        dateInput.value = new Date().toISOString().split('T')[0];
+      }
+      renderAll();
+
+      if (!hadLocal) {
+        const loadedExternal = await loadExternalDataJson();
+        if (loadedExternal) {
+          renderAll();
+        }
+      }
     }
 
     window.addEventListener('DOMContentLoaded', init);
