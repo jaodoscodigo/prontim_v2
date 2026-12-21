@@ -3,759 +3,583 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PlantãoMed - Assistente de Plantão Médico</title>
-  <!-- Tailwind CSS -->
+  <title>Prontim v2 — Atendimento & Prescrição</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Lucide Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://unpkg.com/lucide@latest"></script>
   <style>
     body {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
     }
-
-    /* Estilos específicos para impressão limpa em A4 */
+    .drag-over {
+      border-color: #0d9488 !important;
+      background-color: #f0fdfa !important;
+    }
     @media print {
-      @page {
-        size: A4 portrait;
-        margin: 12mm;
+      body * {
+        visibility: hidden;
       }
-      body {
-        background: #ffffff !important;
-        color: #0f172a !important;
-        margin: 0 !important;
-        padding: 0 !important;
+      #print-area, #print-area * {
+        visibility: visible;
+      }
+      #print-area {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        padding: 16mm;
+        background: #ffffff;
+        z-index: 99999;
       }
       .no-print {
         display: none !important;
       }
-      #print-area {
-        display: block !important;
-        position: static !important;
-        width: 100% !important;
-        box-shadow: none !important;
-        border: none !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        background: #ffffff !important;
-      }
-      .rx-paper {
-        box-shadow: none !important;
-        border: none !important;
-        padding: 0 !important;
-        max-width: 100% !important;
-      }
-      .via-divider {
-        border-top: 1px dashed #64748b;
-        margin: 18px 0;
-        page-break-inside: avoid;
-      }
-      .page-break-after {
-        page-break-after: always;
-      }
-    }
-
-    /* Scrollbar sutil */
-    ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #f1f5f9;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #cbd5e1;
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #94a3b8;
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
-
-  <!-- Toast de Notificação (Substitui alert) -->
-  <div id="toast-container" class="no-print fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
-
-  <!-- Modal de Confirmação Customizado (Substitui confirm) -->
-  <div id="confirm-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-md w-full p-6 space-y-4">
-      <div class="flex items-start gap-3">
-        <div class="w-10 h-10 rounded-xl bg-red-50 text-red-600 flex items-center justify-center shrink-0">
-          <i data-lucide="alert-triangle" class="w-5 h-5"></i>
-        </div>
-        <div>
-          <h3 id="confirm-title" class="text-base font-bold text-slate-900">Confirmar ação</h3>
-          <p id="confirm-message" class="text-sm text-slate-600 mt-1">Tem certeza que deseja continuar?</p>
-        </div>
-      </div>
-      <div class="flex items-center justify-end gap-2 pt-2">
-        <button id="confirm-cancel-btn" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition">Cancelar</button>
-        <button id="confirm-ok-btn" class="px-4 py-2 rounded-xl text-sm font-semibold text-white bg-red-600 hover:bg-red-700 transition">Confirmar</button>
-      </div>
-    </div>
-  </div>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
 
   <!-- Cabeçalho -->
-  <header class="no-print bg-white border-b border-slate-200 sticky top-0 z-30">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-      <!-- Logo -->
-      <div class="flex items-center justify-between gap-3">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-600 to-emerald-600 text-white flex items-center justify-center shadow-sm">
-            <i data-lucide="stethoscope" class="w-5 h-5"></i>
-          </div>
-          <div>
-            <h1 class="text-lg font-extrabold text-slate-900 leading-tight">PlantãoMed</h1>
-            <p class="text-xs text-slate-500">Atendimento, Prescrição & Protocolos</p>
-          </div>
+  <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-30 no-print">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-teal-600 flex items-center justify-center shadow">
+          <i data-lucide="stethoscope" class="w-5 h-5 text-white"></i>
         </div>
-        <div class="flex items-center gap-1.5 md:hidden">
-          <button onclick="exportData()" title="Exportar Dados" class="p-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50">
-            <i data-lucide="download" class="w-4 h-4"></i>
-          </button>
-          <button onclick="triggerImport()" title="Importar Dados" class="p-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50">
-            <i data-lucide="upload" class="w-4 h-4"></i>
-          </button>
+        <div>
+          <h1 class="text-base font-extrabold tracking-tight leading-none">Prontim v2</h1>
+          <p class="text-[11px] text-slate-400 mt-0.5">Atendimento, Prescrição & Protocolos</p>
         </div>
       </div>
 
-      <!-- Navegação por Abas -->
-      <nav class="flex items-center gap-1 overflow-x-auto pb-1 md:pb-0">
-        <button id="tab-btn-atendimento" onclick="switchTab('atendimento')" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition bg-teal-50 text-teal-800 border border-teal-200">
-          <i data-lucide="clipboard-plus" class="w-4 h-4"></i>
-          <span>Atendimento & Prescrição</span>
+      <div class="flex items-center gap-2">
+        <button onclick="openModal('doctor-modal')" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold flex items-center gap-1.5 transition">
+          <i data-lucide="user-check" class="w-3.5 h-3.5 text-teal-400"></i>
+          <span id="header-doctor-label">Dados do Médico</span>
         </button>
-        <button id="tab-btn-modelos" onclick="switchTab('modelos')" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-          <i data-lucide="layers" class="w-4 h-4"></i>
-          <span>Receituários Padrões</span>
-        </button>
-        <button id="tab-btn-medicacoes" onclick="switchTab('medicacoes')" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-          <i data-lucide="pill" class="w-4 h-4"></i>
-          <span>Medicações</span>
-        </button>
-        <button id="tab-btn-doencas" onclick="switchTab('doencas')" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-          <i data-lucide="book-open" class="w-4 h-4"></i>
-          <span>Doenças & Protocolos</span>
-        </button>
-      </nav>
-
-      <!-- Backup Desktop -->
-      <div class="hidden md:flex items-center gap-2">
-        <button onclick="exportData()" class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50 flex items-center gap-1.5 transition">
+        <button onclick="openExportModal()" class="px-3 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-xs font-semibold flex items-center gap-1.5 transition">
           <i data-lucide="download" class="w-3.5 h-3.5"></i>
           Exportar Dados
         </button>
-        <button onclick="triggerImport()" class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50 flex items-center gap-1.5 transition">
-          <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+        <label class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold flex items-center gap-1.5 cursor-pointer transition">
+          <i data-lucide="upload" class="w-3.5 h-3.5 text-emerald-400"></i>
           Importar Dados
-        </button>
-        <input id="import-file-input" type="file" accept="application/json,.json" class="hidden" onchange="importData(event)" />
+          <input type="file" accept=".json,application/json" class="hidden" onchange="importDataFile(event)" />
+        </label>
       </div>
     </div>
+
+    <!-- Navegação por Abas -->
+    <nav class="max-w-7xl mx-auto px-4 flex items-center gap-1 overflow-x-auto pb-2">
+      <button id="tab-atendimento" onclick="switchTab('atendimento')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white whitespace-nowrap transition">
+        Atendimento & Prescrição
+      </button>
+      <button id="tab-templates" onclick="switchTab('templates')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+        Receituários Padrões
+      </button>
+      <button id="tab-meds" onclick="switchTab('meds')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+        Medicações
+      </button>
+      <button id="tab-diseases" onclick="switchTab('diseases')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+        Doenças & Protocolos
+      </button>
+    </nav>
   </header>
 
   <!-- Conteúdo Principal -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+  <main class="max-w-7xl w-full mx-auto px-4 py-6 flex-1 space-y-6">
 
-    <!-- ABA 1: ATENDIMENTO & PRESCRIÇÃO (UNIFICADA) -->
-    <section id="tab-atendimento" class="tab-content">
-      <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+    <!-- ABA 1: ATENDIMENTO & PRESCRIÇÃO -->
+    <section id="view-atendimento" class="space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
 
         <!-- Coluna Esquerda: Atendimento Clínico -->
-        <div class="no-print xl:col-span-6 space-y-6">
-
-          <!-- Card: Atendimento Clínico -->
-          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
-              <div class="flex items-center gap-2">
-                <div class="w-8 h-8 rounded-lg bg-teal-50 text-teal-700 flex items-center justify-center">
-                  <i data-lucide="activity" class="w-4 h-4"></i>
-                </div>
-                <h2 class="text-base font-bold text-slate-900">Atendimento Clínico</h2>
-              </div>
-              <div class="flex items-center gap-2">
-                <button onclick="copyEvolucao()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center gap-1.5 transition">
-                  <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                  Copiar Evolução
-                </button>
-                <button onclick="openAtendimentoPreviewModal()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-50 hover:bg-teal-100 text-teal-700 border border-teal-200 flex items-center gap-1.5 transition">
-                  <i data-lucide="printer" class="w-3.5 h-3.5"></i>
-                  Imprimir
-                </button>
-                <button onclick="clearAtendimento()" class="px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-500 hover:text-red-600 hover:bg-red-50 transition">
-                  Limpar
-                </button>
-              </div>
-            </div>
-
-            <!-- Seleção rápida de Doença / Protocolo -->
-            <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-end">
-              <div class="sm:col-span-8">
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Carregar Doença / Protocolo</label>
-                <input id="atend-disease-select" list="atend-disease-list" onchange="onDiseaseInput(this.value)" placeholder="Digite para pesquisar ou selecione..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <datalist id="atend-disease-list"></datalist>
-              </div>
-              <div class="sm:col-span-4">
-                <button onclick="sendDiseaseMedsToRx()" class="w-full px-3 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition shadow-sm">
-                  <i data-lucide="arrow-down-circle" class="w-4 h-4"></i>
-                  Carregar Receita
-                </button>
-              </div>
-            </div>
-
-            <!-- Identificação do Paciente -->
-            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-              <span class="text-xs font-bold text-slate-700 block">Identificação do Paciente</span>
-              <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
-                <div class="sm:col-span-6">
-                  <input id="atend-patient-name" type="text" placeholder="Nome completo" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                </div>
-                <div class="sm:col-span-3">
-                  <input id="atend-patient-age" type="text" placeholder="Idade (ex: 34a)" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                </div>
-                <div class="sm:col-span-3">
-                  <select id="atend-patient-sex" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
-                    <option value="">Sexo</option>
-                    <option value="M">Masculino</option>
-                    <option value="F">Feminino</option>
-                  </select>
-                </div>
-              </div>
-            </div>
-
-            <!-- Sinais Vitais -->
-            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-              <span class="text-xs font-bold text-slate-700 block">Sinais Vitais</span>
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
-                <input id="atend-pa" type="text" placeholder="PA (mmHg)" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <input id="atend-fc" type="text" placeholder="FC (bpm)" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <input id="atend-fr" type="text" placeholder="FR (irpm)" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <input id="atend-tax" type="text" placeholder="Tax (°C)" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <input id="atend-spo2" type="text" placeholder="SpO₂ (%)" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <input id="atend-hgt" type="text" placeholder="HGT (mg/dL)" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              </div>
-            </div>
-
-            <!-- HDA -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
             <div>
-              <label class="block text-xs font-semibold text-slate-600 mb-1">HDA (História da Doença Atual)</label>
-              <textarea id="atend-hda" rows="3" placeholder="Ex: Paciente relata odinofagia, coriza e febre baixa há 2 dias..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+              <h2 class="text-sm font-extrabold text-slate-900">Atendimento Clínico</h2>
+              <p class="text-[11px] text-slate-500">Evolução, sinais vitais e conduta</p>
             </div>
+            <div class="flex items-center gap-1.5">
+              <button onclick="copyEvolution()" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold flex items-center gap-1 transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                Copiar Evolução
+              </button>
+              <button onclick="printClinicalSheet()" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold flex items-center gap-1 transition">
+                <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+                Imprimir
+              </button>
+              <button onclick="clearClinicalForm()" class="px-2.5 py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-red-700 text-xs font-semibold transition">
+                Limpar
+              </button>
+            </div>
+          </div>
 
-            <!-- Exame Físico -->
-            <div>
-              <div class="flex items-center justify-between mb-1">
-                <label class="block text-xs font-semibold text-slate-600">Exame Físico</label>
-                <button type="button" onclick="fillNormalExameFisico()" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-teal-50 hover:bg-teal-100 text-teal-700 border border-teal-200 flex items-center gap-1 transition">
-                  <i data-lucide="check-circle-2" class="w-3 h-3"></i>
-                  Exame Físico Normal
-                </button>
-              </div>
-              <textarea id="atend-ef" rows="3" placeholder="Ex: BEG, LOTE, afebril, corado, hidratado. Oroscopia sem placas..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          <!-- Carregar Protocolo -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Carregar Doença / Protocolo</label>
+            <div class="flex gap-2">
+              <input id="atend-disease-select" list="datalist-diseases" placeholder="Digite para pesquisar ou selecionar..." onchange="onSelectDiseaseInput()" class="flex-1 px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              <datalist id="datalist-diseases"></datalist>
+              <button onclick="sendDiseaseMedsToRx()" class="px-3 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold whitespace-nowrap transition">
+                Enviar Receita
+              </button>
             </div>
+          </div>
 
-            <!-- Conduta -->
-            <div>
-              <label class="block text-xs font-semibold text-slate-600 mb-1">Conduta</label>
-              <textarea id="atend-conduta" rows="3" placeholder="Ex: Sintomáticos, hidratação oral vigorosa, sinais de alarme orientados..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          <!-- Identificação do Paciente -->
+          <div class="grid grid-cols-1 sm:grid-cols-6 gap-2 bg-slate-50 p-3 rounded-xl border border-slate-200">
+            <div class="sm:col-span-3">
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">Paciente</label>
+              <input id="pat-name" type="text" placeholder="Nome completo" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
             </div>
+            <div class="sm:col-span-1">
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">Idade</label>
+              <input id="pat-age" type="text" placeholder="Ex: 32a" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">Sexo</label>
+              <select id="pat-sex" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="">-</option>
+                <option value="Feminino">Feminino</option>
+                <option value="Masculino">Masculino</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Sinais Vitais -->
+          <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">PA</label>
+              <input id="sv-pa" type="text" placeholder="120/80" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">FC</label>
+              <input id="sv-fc" type="text" placeholder="78 bpm" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">FR</label>
+              <input id="sv-fr" type="text" placeholder="16 irpm" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">Tax</label>
+              <input id="sv-tax" type="text" placeholder="36.5°C" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">SpO₂</label>
+              <input id="sv-spo2" type="text" placeholder="98%" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">HGT</label>
+              <input id="sv-hgt" type="text" placeholder="95 mg/dL" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <!-- HDA -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">HDA</label>
+            <textarea id="atend-hda" rows="3" placeholder="História da doença atual..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+
+          <!-- Exame Físico -->
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <label class="block text-xs font-semibold text-slate-600">Exame Físico</label>
+              <button type="button" onclick="fillNormalPhysicalExam()" class="px-2.5 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 text-[11px] font-bold flex items-center gap-1 transition">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                Exame Físico Normal
+              </button>
+            </div>
+            <textarea id="atend-ef" rows="5" placeholder="Achados do exame físico..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+
+          <!-- Conduta -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Conduta</label>
+            <textarea id="atend-conduta" rows="3" placeholder="Conduta, orientações e sinais de alarme..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
           </div>
         </div>
 
         <!-- Coluna Direita: Montar Prescrição -->
-        <div class="no-print xl:col-span-6 space-y-4">
-
-          <!-- Card: Montar Prescrição -->
-          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
-              <div class="flex items-center gap-2">
-                <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center">
-                  <i data-lucide="file-text" class="w-4 h-4"></i>
-                </div>
-                <h2 class="text-base font-bold text-slate-900">Montar Prescrição</h2>
-              </div>
-              <div class="flex items-center gap-2">
-                <button onclick="saveCurrentRxAsTemplate()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 flex items-center gap-1.5 transition">
-                  <i data-lucide="bookmark-plus" class="w-3.5 h-3.5"></i>
-                  Salvar como Modelo
-                </button>
-                <button onclick="clearRx()" class="px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-500 hover:text-red-600 hover:bg-red-50 transition">
-                  Limpar
-                </button>
-              </div>
-            </div>
-
-            <!-- Tipo de Documento e Carregar Modelo -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Tipo de Documento</label>
-                <select id="rx-type" onchange="renderPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-medium focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none">
-                  <option value="comum">Receituário Comum</option>
-                  <option value="especial">Receituário Especial (2 vias)</option>
-                  <option value="internamento">Prescrição de Internamento</option>
-                </select>
-              </div>
-              <div>
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Aplicar Modelo Padrão</label>
-                <input id="rx-template-select" list="rx-template-list" onchange="onTemplateInput(this.value)" placeholder="Digite para pesquisar ou selecione..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <datalist id="rx-template-list"></datalist>
-              </div>
-            </div>
-
-            <!-- Dados do Paciente -->
-            <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
-              <div class="sm:col-span-6">
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Nome do Paciente</label>
-                <input id="rx-patient-name" type="text" oninput="renderPreview()" placeholder="Nome completo" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              </div>
-              <div class="sm:col-span-3">
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Idade / Leito</label>
-                <input id="rx-patient-age" type="text" oninput="renderPreview()" placeholder="Ex: 34a / L.04" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              </div>
-              <div class="sm:col-span-3">
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Data</label>
-                <input id="rx-date" type="date" oninput="renderPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              </div>
-              <div class="sm:col-span-12">
-                <label class="block text-xs font-semibold text-slate-600 mb-1">Endereço / CPF (opcional - usado em Controle Especial)</label>
-                <input id="rx-patient-address" type="text" oninput="renderPreview()" placeholder="Rua, número, bairro, cidade..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              </div>
-            </div>
-
-            <!-- Adicionar Item da Biblioteca -->
-            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
-              <div class="flex items-center justify-between">
-                <span class="text-xs font-bold text-slate-700">Adicionar Medicação / Item</span>
-                <button onclick="openMedModal()" class="text-xs font-semibold text-teal-700 hover:underline flex items-center gap-1">
-                  <i data-lucide="plus" class="w-3 h-3"></i> Nova na biblioteca
-                </button>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
-                <input id="rx-add-med-select" list="rx-add-med-list" onchange="onMedInput(this.value)" placeholder="Pesquisar na biblioteca..." class="sm:col-span-7 px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <datalist id="rx-add-med-list"></datalist>
-                <input id="rx-add-name" type="text" placeholder="Ou digite o nome/concentração" class="sm:col-span-5 px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <input id="rx-add-via" type="text" placeholder="Via (VO, EV...)" value="VO" class="sm:col-span-3 px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <input id="rx-add-qty" type="text" placeholder="Qtd (ex: 1 cx)" class="sm:col-span-3 px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-                <input id="rx-add-poso" type="text" placeholder="Posologia (ex: 1 cp 6/6h por 5 dias)" class="sm:col-span-6 px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              </div>
-              <button onclick="addItemToRx()" class="w-full py-2 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition">
-                <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
-                Adicionar à Prescrição
-              </button>
-            </div>
-
-            <!-- Lista de Itens Atuais (Edição Inline) -->
-            <div class="space-y-2">
-              <div class="flex items-center justify-between">
-                <label class="text-xs font-semibold text-slate-600">Itens na Prescrição</label>
-                <span id="rx-items-count" class="text-xs text-slate-400 font-medium">0 itens</span>
-              </div>
-              <div id="rx-items-list" class="space-y-2 max-h-72 overflow-y-auto pr-1"></div>
-            </div>
-
-            <!-- Observações / Orientações -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
             <div>
-              <label class="block text-xs font-semibold text-slate-600 mb-1">Observações / Orientações Gerais</label>
-              <textarea id="rx-obs" rows="2" oninput="renderPreview()" placeholder="Ex: Retornar ao serviço em caso de febre persistente, dispneia ou piora clínica." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+              <h2 class="text-sm font-extrabold text-slate-900">Montar Prescrição</h2>
+              <p class="text-[11px] text-slate-500">Arraste os itens para reordenar</p>
             </div>
-
-            <!-- Dados do Médico / Unidade (salvos no localStorage) -->
-            <details class="rounded-xl border border-slate-200 bg-slate-50 p-3">
-              <summary class="text-xs font-bold text-slate-700 cursor-pointer flex items-center gap-1.5">
-                <i data-lucide="user-cog" class="w-3.5 h-3.5 text-teal-700"></i>
-                Dados do Médico / Unidade (Salvo automaticamente)
-              </summary>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-3">
-                <input id="doc-name" type="text" oninput="saveDoctorInfo()" placeholder="Nome do Médico(a)" class="px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
-                <input id="doc-crm" type="text" oninput="saveDoctorInfo()" placeholder="CRM / UF" class="px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
-                <input id="doc-clinic" type="text" oninput="saveDoctorInfo()" placeholder="Unidade / Hospital / UPA" class="px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
-                <input id="doc-city" type="text" oninput="saveDoctorInfo()" placeholder="Cidade / Estado / Telefone" class="px-2.5 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
-              </div>
-            </details>
-
-            <!-- Botão único de Pré-visualizar / Imprimir -->
-            <button onclick="openPreviewModal()" class="w-full py-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-sm font-bold flex items-center justify-center gap-2 shadow-sm transition">
-              <i data-lucide="printer" class="w-4 h-4"></i>
-              Pré-visualizar e Imprimir Receita
+            <button onclick="saveCurrentRxAsTemplate()" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+              Salvar como Padrão
             </button>
           </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Tipo de Documento</label>
+              <select id="rx-type" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="comum">Receituário Comum</option>
+                <option value="especial">Controle Especial (2 Vias)</option>
+                <option value="internamento">Prescrição de Internamento</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Aplicar Modelo Padrão</label>
+              <input id="rx-template-select" list="datalist-templates" placeholder="Digite para buscar modelo..." onchange="onSelectTemplateInput()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              <datalist id="datalist-templates"></datalist>
+            </div>
+          </div>
+
+          <!-- Adicionar Item -->
+          <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 space-y-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <input id="rx-med-search" list="datalist-meds" placeholder="Pesquisar na biblioteca..." onchange="onSelectMedInput()" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              <datalist id="datalist-meds"></datalist>
+              <input id="rx-item-name" type="text" placeholder="Nome da medicação / item" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <input id="rx-item-via" type="text" placeholder="Via (VO, EV...)" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              <input id="rx-item-qty" type="text" placeholder="Qtd (1 caixa)" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              <input id="rx-item-poso" type="text" placeholder="Posologia" class="col-span-2 px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <button onclick="addRxItem()" class="w-full py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition">
+              + Adicionar à Prescrição
+            </button>
+          </div>
+
+          <!-- Lista de Itens (Drag & Drop) -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-slate-700">Itens na Prescrição</span>
+              <button onclick="clearRxItems()" class="text-[11px] font-semibold text-red-600 hover:underline">Limpar itens</button>
+            </div>
+            <div id="rx-items-list" class="space-y-2 min-h-[120px]"></div>
+          </div>
+
+          <!-- Observações -->
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Observações / Orientações</label>
+            <textarea id="rx-obs" rows="2" placeholder="Orientações gerais, retorno, cuidados..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+
+          <!-- Botão Único de Pré-visualizar e Imprimir -->
+          <button onclick="openRxPreviewModal()" class="w-full py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-sm font-extrabold shadow flex items-center justify-center gap-2 transition">
+            <i data-lucide="printer" class="w-4 h-4"></i>
+            Pré-visualizar e Imprimir Receita
+          </button>
         </div>
-
       </div>
 
-      <!-- Botão grande para salvar o protocolo completo -->
-      <div class="no-print mt-6">
-        <button onclick="saveCurrentPageAsProtocol()" class="w-full py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-base font-bold flex items-center justify-center gap-2.5 shadow-md transition">
-          <i data-lucide="bookmark-check" class="w-5 h-5 text-emerald-400"></i>
-          Salvar protocolo
-        </button>
-      </div>
+      <!-- Botão Grande Salvar Protocolo -->
+      <button onclick="saveCurrentPageAsProtocol()" class="w-full py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-extrabold shadow-sm flex items-center justify-center gap-2 transition">
+        <i data-lucide="bookmark-plus" class="w-5 h-5 text-teal-400"></i>
+        Salvar protocolo
+      </button>
     </section>
 
-    <!-- ABA 2: MODELOS PADRÕES -->
-    <section id="tab-modelos" class="tab-content hidden space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-        <div>
-          <h2 class="text-lg font-extrabold text-slate-900">Receituários Padrões</h2>
-          <p class="text-xs text-slate-500">Receituários comuns, controle especial e prescrições de internamento prontos para uso.</p>
+    <!-- ABA 2: RECEITUÁRIOS PADRÕES -->
+    <section id="view-templates" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="setTemplateFilter('all')" data-tpl-filter="all" class="tpl-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900 text-white">Todos</button>
+          <button onclick="setTemplateFilter('comum')" data-tpl-filter="comum" class="tpl-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Comum</button>
+          <button onclick="setTemplateFilter('especial')" data-tpl-filter="especial" class="tpl-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Controle Especial</button>
+          <button onclick="setTemplateFilter('internamento')" data-tpl-filter="internamento" class="tpl-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Internamento</button>
         </div>
-        <button onclick="openTemplateModal()" class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition">
-          <i data-lucide="plus" class="w-4 h-4"></i>
-          Novo Modelo Padrão
+        <button onclick="openTemplateModal()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold transition">
+          + Novo Receituário Padrão
         </button>
       </div>
-
-      <!-- Filtros -->
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div class="flex flex-wrap items-center gap-1.5">
-          <button onclick="setTemplateFilter('all')" id="tpl-filter-all" class="tpl-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white">Todos</button>
-          <button onclick="setTemplateFilter('comum')" id="tpl-filter-comum" class="tpl-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">Receituário Comum</button>
-          <button onclick="setTemplateFilter('especial')" id="tpl-filter-especial" class="tpl-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">Controle Especial</button>
-          <button onclick="setTemplateFilter('internamento')" id="tpl-filter-internamento" class="tpl-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">Internamento</button>
-        </div>
-        <input id="tpl-search" type="text" oninput="renderTemplatesGrid()" placeholder="Buscar modelo..." class="w-full sm:w-64 px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-      </div>
-
-      <!-- Grid -->
       <div id="templates-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
-    <!-- ABA 3: BIBLIOTECA DE MEDICAÇÕES -->
-    <section id="tab-medicacoes" class="tab-content hidden space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-        <div>
-          <h2 class="text-lg font-extrabold text-slate-900">Biblioteca de Medicações</h2>
-          <p class="text-xs text-slate-500">Cadastre medicações, apresentações, vias e posologias usuais.</p>
-        </div>
-        <button onclick="openMedModal()" class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition">
-          <i data-lucide="plus" class="w-4 h-4"></i>
-          Nova Medicação
+    <!-- ABA 3: MEDICAÇÕES -->
+    <section id="view-meds" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3">
+        <input id="med-search" type="text" oninput="renderMedLibrary()" placeholder="Buscar medicação por nome ou classe..." class="flex-1 min-w-[220px] px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+        <button onclick="openMedModal()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold transition">
+          + Nova Medicação
         </button>
       </div>
-
-      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-        <div class="p-4 border-b border-slate-100 flex flex-col sm:flex-row gap-3 justify-between">
-          <input id="med-search" type="text" oninput="renderMedLibrary()" placeholder="Buscar por nome ou classe..." class="w-full sm:w-80 px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs focus:bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-          <span id="med-count" class="text-xs text-slate-400 self-center font-medium"></span>
-        </div>
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse">
-            <thead>
-              <tr class="bg-slate-50 text-[11px] uppercase tracking-wider text-slate-500 border-b border-slate-200">
-                <th class="py-3 px-5 font-bold">Medicação / Apresentação</th>
-                <th class="py-3 px-4 font-bold">Via</th>
-                <th class="py-3 px-4 font-bold">Qtd Padrão</th>
-                <th class="py-3 px-4 font-bold">Posologia Usual</th>
-                <th class="py-3 px-5 font-bold text-right">Ações</th>
-              </tr>
-            </thead>
-            <tbody id="med-table-body" class="divide-y divide-slate-100 text-xs"></tbody>
-          </table>
-        </div>
-      </div>
+      <div id="meds-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
     <!-- ABA 4: DOENÇAS & PROTOCOLOS -->
-    <section id="tab-doencas" class="tab-content hidden space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-        <div>
-          <h2 class="text-lg font-extrabold text-slate-900">Doenças & Protocolos</h2>
-          <p class="text-xs text-slate-500">Crie seus próprios protocolos com HDA, Exame Físico, Conduta e tratamento padrão.</p>
-        </div>
-        <button onclick="openDiseaseModal()" class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition">
-          <i data-lucide="plus" class="w-4 h-4"></i>
-          Nova Doença / Protocolo
+    <section id="view-diseases" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3">
+        <input id="disease-search" type="text" oninput="renderDiseasesGrid()" placeholder="Buscar doença ou CID-10..." class="flex-1 min-w-[220px] px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+        <button onclick="openDiseaseModal()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold transition">
+          + Nova Doença / Protocolo
         </button>
       </div>
-
-      <div class="flex justify-end">
-        <input id="disease-search" type="text" oninput="renderDiseasesGrid()" placeholder="Buscar doença..." class="w-full sm:w-72 px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-      </div>
-
       <div id="diseases-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
   </main>
 
   <!-- Rodapé -->
-  <footer class="no-print border-t border-slate-200 bg-white py-4 mt-8">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-      <span>PlantãoMed — Seus dados ficam salvos localmente no navegador (<code>localStorage</code>).</span>
-      <div class="flex items-center gap-3">
-        <button onclick="exportData()" class="hover:text-teal-700 font-medium">Exportar Dados</button>
-        <span>•</span>
-        <button onclick="triggerImport()" class="hover:text-teal-700 font-medium">Importar Dados</button>
-        <span>•</span>
-        <button onclick="resetToDefaults()" class="hover:text-red-600 font-medium">Restaurar Padrões</button>
-      </div>
-    </div>
+  <footer class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs text-slate-500 no-print">
+    Dados salvos localmente no navegador • Base externa opcional em <code class="text-slate-700">dados/remedios.json</code>, <code class="text-slate-700">dados/receitas.json</code> e <code class="text-slate-700">dados/pathos.json</code>.
   </footer>
 
-  <!-- MODAL: Medicação -->
-  <div id="med-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-lg w-full p-6 space-y-4">
-      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
-        <h3 id="med-modal-title" class="text-base font-bold text-slate-900">Nova Medicação</h3>
-        <button onclick="closeModal('med-modal')" class="p-1 text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+  <!-- Área de Impressão -->
+  <div id="print-area" class="hidden"></div>
+
+  <!-- MODAL: DADOS DO MÉDICO -->
+  <div id="doctor-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50 no-print">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 space-y-4 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-extrabold text-slate-900">Dados do Médico / Unidade</h3>
+        <button onclick="closeModal('doctor-modal')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
       </div>
-      <input id="med-form-id" type="hidden" />
       <div class="space-y-3">
         <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Nome e Concentração *</label>
-          <input id="med-form-name" type="text" placeholder="Ex: Dipirona Sódica 500mg" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-        </div>
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-semibold text-slate-600 mb-1">Via</label>
-            <input id="med-form-via" type="text" placeholder="VO, EV, IM, SC..." value="VO" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-600 mb-1">Quantidade Padrão</label>
-            <input id="med-form-qty" type="text" placeholder="Ex: 1 caixa / 10 cp" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-          </div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Nome</label>
+          <input id="doc-name" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Posologia Usual *</label>
-          <textarea id="med-form-poso" rows="2" placeholder="Ex: Tomar 1 comprimido de 6/6h se dor ou febre." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">CRM / UF</label>
+          <input id="doc-crm" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Classe / Categoria (opcional)</label>
-          <input id="med-form-class" type="text" placeholder="Ex: Analgésico / Antitérmico" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Unidade / Clínica</label>
+          <input id="doc-clinic" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Cidade / Contato</label>
+          <input id="doc-city" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
         </div>
       </div>
       <div class="flex justify-end gap-2 pt-2">
-        <button onclick="closeModal('med-modal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Cancelar</button>
-        <button onclick="saveMed()" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-teal-600 hover:bg-teal-700">Salvar Medicação</button>
+        <button onclick="closeModal('doctor-modal')" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100">Cancelar</button>
+        <button onclick="saveDoctorData()" class="px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-500 text-white">Salvar</button>
       </div>
     </div>
   </div>
 
-  <!-- MODAL: Doença / Protocolo -->
-  <div id="disease-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-4">
-      <div class="flex items-center justify-between border-b border-slate-100 pb-3 sticky top-0 bg-white">
-        <h3 id="disease-modal-title" class="text-base font-bold text-slate-900">Nova Doença / Protocolo</h3>
-        <button onclick="closeModal('disease-modal')" class="p-1 text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+  <!-- MODAL: EXPORTAR DADOS -->
+  <div id="export-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50 no-print">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 space-y-4 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-extrabold text-slate-900">Exportar Bases JSON</h3>
+        <button onclick="closeModal('export-modal')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
       </div>
-      <input id="disease-form-id" type="hidden" />
-      <div class="space-y-3">
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div class="sm:col-span-2">
-            <label class="block text-xs font-semibold text-slate-600 mb-1">Nome da Doença *</label>
-            <input id="disease-form-name" type="text" placeholder="Ex: IVAS / Gripe" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-600 mb-1">CID-10 (opcional)</label>
-            <input id="disease-form-cid" type="text" placeholder="Ex: J06.9" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-          </div>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">HDA Padrão</label>
-          <textarea id="disease-form-hda" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Exame Físico Padrão</label>
-          <textarea id="disease-form-ef" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Conduta Padrão</label>
-          <textarea id="disease-form-conduta" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
-        </div>
-
-        <!-- Medicações vinculadas ao protocolo -->
-        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-slate-700">Tratamento / Receituário do Protocolo</span>
-            <button type="button" onclick="openMedModal()" class="text-xs font-semibold text-teal-700 hover:underline flex items-center gap-1">
-              <i data-lucide="plus" class="w-3 h-3"></i> Nova na biblioteca
-            </button>
-          </div>
-
-          <!-- Selecionar Receituário Padrão -->
-          <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-end">
-            <div class="sm:col-span-9">
-              <label class="block text-[11px] font-semibold text-slate-600 mb-1">Carregar de um Receituário Padrão</label>
-              <select id="disease-template-select" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
-                <option value="">-- Selecione um receituário padrão --</option>
-              </select>
-            </div>
-            <button type="button" onclick="loadTemplateIntoDiseaseForm()" class="sm:col-span-3 px-2.5 py-1.5 rounded-lg bg-teal-600 text-white text-xs font-semibold hover:bg-teal-700 transition">Carregar</button>
-          </div>
-
-          <!-- Adicionar novas medicações -->
-          <div class="pt-2 border-t border-slate-200 space-y-2">
-            <label class="block text-[11px] font-semibold text-slate-600">Adicionar novas medicações</label>
-            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
-              <select id="disease-med-select" onchange="onSelectMedForDisease(this.value)" class="sm:col-span-6 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
-                <option value="">-- Da biblioteca --</option>
-              </select>
-              <input id="disease-med-custom" type="text" placeholder="Ou nome da medicação" class="sm:col-span-6 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              <input id="disease-med-via" type="text" placeholder="Via (VO, EV...)" value="VO" class="sm:col-span-3 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              <input id="disease-med-qty" type="text" placeholder="Qtd (ex: 1 cx)" class="sm:col-span-3 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-              <input id="disease-med-poso" type="text" placeholder="Posologia" class="sm:col-span-6 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-            </div>
-            <button type="button" onclick="addMedToDiseaseForm()" class="w-full py-1.5 rounded-lg bg-slate-800 text-white text-xs font-semibold hover:bg-slate-900 flex items-center justify-center gap-1.5 transition">
-              <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
-              Adicionar Medicação
-            </button>
-          </div>
-
-          <div id="disease-form-meds-list" class="space-y-1.5"></div>
-        </div>
-      </div>
-      <div class="flex justify-end gap-2 pt-2">
-        <button onclick="closeModal('disease-modal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Cancelar</button>
-        <button onclick="saveDisease()" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-teal-600 hover:bg-teal-700">Salvar Protocolo</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL: Modelo Padrão -->
-  <div id="template-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-4">
-      <div class="flex items-center justify-between border-b border-slate-100 pb-3 sticky top-0 bg-white">
-        <h3 id="template-modal-title" class="text-base font-bold text-slate-900">Novo Modelo Padrão</h3>
-        <button onclick="closeModal('template-modal')" class="p-1 text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
-      </div>
-      <input id="tpl-form-id" type="hidden" />
-      <div class="space-y-3">
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div class="sm:col-span-2">
-            <label class="block text-xs font-semibold text-slate-600 mb-1">Nome do Modelo *</label>
-            <input id="tpl-form-name" type="text" placeholder="Ex: Internamento Pneumonia Comunitária" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-600 mb-1">Tipo</label>
-            <select id="tpl-form-type" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-teal-500 focus:outline-none">
-              <option value="comum">Receituário Comum</option>
-              <option value="especial">Controle Especial</option>
-              <option value="internamento">Internamento</option>
-            </select>
-          </div>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Observações / Cuidados</label>
-          <textarea id="tpl-form-obs" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
-        </div>
-
-        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-slate-700">Itens do Modelo</span>
-            <button type="button" onclick="openMedModal()" class="text-xs font-semibold text-teal-700 hover:underline flex items-center gap-1">
-              <i data-lucide="plus" class="w-3 h-3"></i> Nova na biblioteca
-            </button>
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
-            <select id="tpl-med-select" onchange="onSelectMedForTemplate(this.value)" class="sm:col-span-6 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
-              <option value="">-- Escolher da biblioteca --</option>
-            </select>
-            <input id="tpl-med-custom" type="text" placeholder="Ou digite o nome/item (ex: Dieta zero)" class="sm:col-span-6 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-            <input id="tpl-med-via" type="text" placeholder="Via (VO, EV...)" value="VO" class="sm:col-span-3 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-            <input id="tpl-med-qty" type="text" placeholder="Qtd (ex: 1 cx)" class="sm:col-span-3 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-            <input id="tpl-med-poso" type="text" placeholder="Posologia / Orientação" class="sm:col-span-6 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
-          </div>
-          <button type="button" onclick="addItemToTemplateForm()" class="w-full py-1.5 rounded-lg bg-slate-800 text-white text-xs font-semibold hover:bg-slate-900 flex items-center justify-center gap-1.5 transition">
-            <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
-            Adicionar ao Modelo
-          </button>
-          <div id="tpl-form-items-list" class="space-y-1.5"></div>
-        </div>
-      </div>
-      <div class="flex justify-end gap-2 pt-2">
-        <button onclick="closeModal('template-modal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Cancelar</button>
-        <button onclick="saveTemplate()" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-teal-600 hover:bg-teal-700">Salvar Modelo</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL: Pré-visualização e Impressão -->
-  <div id="preview-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-3xl w-full max-h-[92vh] flex flex-col overflow-hidden">
-      <div class="no-print flex items-center justify-between px-5 py-3.5 border-b border-slate-200 bg-slate-50">
-        <div class="flex items-center gap-2">
-          <i data-lucide="eye" class="w-4 h-4 text-teal-600"></i>
-          <h3 class="text-sm font-bold text-slate-900">Pré-visualização A4</h3>
-        </div>
-        <div class="flex items-center gap-2">
-          <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm transition">
-            <i data-lucide="printer" class="w-4 h-4"></i>
-            Imprimir
-          </button>
-          <button onclick="closeModal('preview-modal')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/70 transition">
-            <i data-lucide="x" class="w-5 h-5"></i>
-          </button>
-        </div>
-      </div>
-      <div class="overflow-y-auto p-6 sm:p-8 bg-slate-100 flex-1">
-        <div id="print-area" class="bg-white rounded-xl border border-slate-200 shadow-sm p-6 sm:p-8 max-w-2xl mx-auto rx-paper">
-          <!-- Renderizado via JS -->
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL: Exportar Dados -->
-  <div id="export-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-md w-full p-6 space-y-4">
-      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
-        <div class="flex items-center gap-2">
-          <i data-lucide="download" class="w-4 h-4 text-teal-600"></i>
-          <h3 class="text-base font-bold text-slate-900">Exportar Dados</h3>
-        </div>
-        <button onclick="closeModal('export-modal')" class="p-1 text-slate-400 hover:text-slate-700">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-      <p class="text-xs text-slate-500">Selecione quais arquivos JSON você deseja baixar para atualizar o repositório:</p>
       <div class="space-y-2.5">
-        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
           <div class="flex items-center gap-3">
             <input id="export-check-meds" type="checkbox" checked class="w-4 h-4 accent-teal-600 rounded" />
             <div>
               <span class="text-xs font-bold text-slate-800 block">Medicações</span>
-              <span class="text-[11px] text-slate-500">medicacoes.json</span>
+              <span class="text-[11px] text-slate-500">dados/remedios.json</span>
             </div>
           </div>
           <span id="export-count-meds" class="text-[11px] font-semibold text-slate-500">0</span>
         </label>
-        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
           <div class="flex items-center gap-3">
             <input id="export-check-tpl" type="checkbox" checked class="w-4 h-4 accent-teal-600 rounded" />
             <div>
               <span class="text-xs font-bold text-slate-800 block">Receituários Padrões</span>
-              <span class="text-[11px] text-slate-500">receituario.json</span>
+              <span class="text-[11px] text-slate-500">dados/receitas.json</span>
             </div>
           </div>
           <span id="export-count-tpl" class="text-[11px] font-semibold text-slate-500">0</span>
         </label>
-        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
           <div class="flex items-center gap-3">
             <input id="export-check-diseases" type="checkbox" checked class="w-4 h-4 accent-teal-600 rounded" />
             <div>
               <span class="text-xs font-bold text-slate-800 block">Doenças & Protocolos</span>
-              <span class="text-[11px] text-slate-500">doencas.json</span>
+              <span class="text-[11px] text-slate-500">dados/pathos.json</span>
             </div>
           </div>
           <span id="export-count-diseases" class="text-[11px] font-semibold text-slate-500">0</span>
         </label>
       </div>
-      <div class="flex items-center justify-between pt-2">
-        <button type="button" onclick="toggleAllExportChecks()" class="text-xs font-semibold text-teal-700 hover:underline">Marcar / Desmarcar todos</button>
-        <div class="flex items-center gap-2">
-          <button onclick="closeModal('export-modal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Cancelar</button>
-          <button onclick="confirmExportData()" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-teal-600 hover:bg-teal-700">Baixar selecionados</button>
-        </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeModal('export-modal')" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100">Cancelar</button>
+        <button onclick="confirmExportData()" class="px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-500 text-white">Baixar Selecionados</button>
       </div>
     </div>
   </div>
 
-  <!-- Lógica da Aplicação -->
+  <!-- MODAL: MEDICAÇÃO -->
+  <div id="med-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50 no-print">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 space-y-4 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 id="med-modal-title" class="text-base font-extrabold text-slate-900">Nova Medicação</h3>
+        <button onclick="closeModal('med-modal')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <input id="med-form-id" type="hidden" />
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Nome / Concentração *</label>
+          <input id="med-form-name" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Via</label>
+            <input id="med-form-via" type="text" placeholder="VO, EV, IM..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Quantidade</label>
+            <input id="med-form-qty" type="text" placeholder="1 caixa" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Classe Terapêutica</label>
+          <input id="med-form-cls" type="text" placeholder="Analgésico, Antibiótico..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Posologia Padrão</label>
+          <textarea id="med-form-poso" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeModal('med-modal')" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100">Cancelar</button>
+        <button onclick="saveMed()" class="px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-500 text-white">Salvar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: RECEITUÁRIO PADRÃO -->
+  <div id="template-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50 no-print">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 space-y-4 shadow-xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <h3 id="template-modal-title" class="text-base font-extrabold text-slate-900">Novo Receituário Padrão</h3>
+        <button onclick="closeModal('template-modal')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <input id="template-form-id" type="hidden" />
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div class="sm:col-span-2">
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Nome do Modelo *</label>
+          <input id="template-form-name" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Tipo</label>
+          <select id="template-form-type" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm">
+            <option value="comum">Receituário Comum</option>
+            <option value="especial">Controle Especial</option>
+            <option value="internamento">Internamento</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label class="block text-xs font-semibold text-slate-600 mb-1">Observações / Cuidados</label>
+        <textarea id="template-form-obs" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
+      </div>
+      <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 space-y-2.5">
+        <span class="text-xs font-bold text-slate-700 block">Itens do Modelo</span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <select id="template-med-select" onchange="onSelectMedForTemplate()" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs">
+            <option value="">-- Escolher da biblioteca --</option>
+          </select>
+          <input id="template-item-name" type="text" placeholder="Nome do item / medicação" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <input id="template-item-via" type="text" placeholder="Via" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
+          <input id="template-item-qty" type="text" placeholder="Quantidade" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
+          <input id="template-item-poso" type="text" placeholder="Posologia" class="col-span-2 px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
+        </div>
+        <button type="button" onclick="addItemToTemplateForm()" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold">
+          + Adicionar Item
+        </button>
+        <div id="template-form-items" class="space-y-1.5 pt-1"></div>
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeModal('template-modal')" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100">Cancelar</button>
+        <button onclick="saveTemplate()" class="px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-500 text-white">Salvar Modelo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: DOENÇA / PROTOCOLO -->
+  <div id="disease-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50 no-print">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 space-y-4 shadow-xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <h3 id="disease-modal-title" class="text-base font-extrabold text-slate-900">Nova Doença / Protocolo</h3>
+        <button onclick="closeModal('disease-modal')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <input id="disease-form-id" type="hidden" />
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div class="sm:col-span-2">
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Nome da Doença *</label>
+          <input id="disease-form-name" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">CID-10</label>
+          <input id="disease-form-cid" type="text" placeholder="Ex: J06.9" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+        </div>
+      </div>
+      <div>
+        <label class="block text-xs font-semibold text-slate-600 mb-1">HDA Padrão</label>
+        <textarea id="disease-form-hda" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
+      </div>
+      <div>
+        <label class="block text-xs font-semibold text-slate-600 mb-1">Exame Físico Padrão</label>
+        <textarea id="disease-form-ef" rows="3" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
+      </div>
+      <div>
+        <label class="block text-xs font-semibold text-slate-600 mb-1">Conduta Padrão</label>
+        <textarea id="disease-form-conduta" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
+      </div>
+
+      <!-- Vínculo com Receituário Padrão -->
+      <div>
+        <label class="block text-xs font-semibold text-slate-600 mb-1">Receituário Padrão Vinculado</label>
+        <select id="disease-linked-template" onchange="syncDiseaseTemplateLink(this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm">
+          <option value="">-- Nenhum receituário vinculado --</option>
+        </select>
+      </div>
+
+      <!-- Medicações extras / vinculadas ao protocolo -->
+      <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 space-y-2.5">
+        <span class="text-xs font-bold text-slate-700 block">Adicionar Medicações ao Protocolo</span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <select id="disease-med-select" onchange="onSelectMedForDisease()" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs">
+            <option value="">-- Da biblioteca --</option>
+          </select>
+          <input id="disease-med-name" type="text" placeholder="Nome da medicação" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <input id="disease-med-via" type="text" placeholder="Via" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
+          <input id="disease-med-qty" type="text" placeholder="Qtd" class="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
+          <input id="disease-med-poso" type="text" placeholder="Posologia" class="col-span-2 px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs" />
+        </div>
+        <button type="button" onclick="addMedToDiseaseForm()" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold">
+          + Adicionar Medicação
+        </button>
+        <div id="disease-form-meds" class="space-y-1.5 pt-1"></div>
+      </div>
+
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeModal('disease-modal')" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100">Cancelar</button>
+        <button onclick="saveDisease()" class="px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-500 text-white">Salvar Protocolo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: PRÉ-VISUALIZAÇÃO A4 -->
+  <div id="preview-modal" class="fixed inset-0 bg-slate-900/70 hidden items-center justify-center p-4 z-50 no-print">
+    <div class="bg-white rounded-2xl max-w-3xl w-full p-6 space-y-4 shadow-2xl max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="text-base font-extrabold text-slate-900">Pré-visualização para Impressão</h3>
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold flex items-center gap-1.5">
+            <i data-lucide="printer" class="w-4 h-4"></i>
+            Imprimir
+          </button>
+          <button onclick="closeModal('preview-modal')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+      </div>
+      <div id="preview-content" class="bg-white border border-slate-200 rounded-xl p-6 text-slate-900"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-lg hidden z-50 no-print"></div>
+
   <script>
-    const STORAGE_KEY = 'plantaomed_data_v2';
+    const STORAGE_KEY = 'plantaomed_data_v1';
 
     const DEFAULT_DATA = {
       doctor: {
@@ -766,51 +590,41 @@
       },
       medications: [
         { id: 'm1', name: 'Dipirona Sódica 500mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h se dor ou febre.', cls: 'Analgésico / Antitérmico' },
-        { id: 'm2', name: 'Paracetamol 750mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h se dor ou febre.', cls: 'Analgésico / Antitérmico' },
-        { id: 'm3', name: 'Ibuprofeno 600mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 8/8h por 3 a 5 dias, após as refeições.', cls: 'AINE' },
-        { id: 'm4', name: 'Sais de Reidratação Oral (SRO)', via: 'VO', qty: '5 envelopes', poso: 'Diluir 1 envelope em 1L de água filtrada. Beber após cada evacuação líquida.', cls: 'Hidratação' },
-        { id: 'm5', name: 'Ondansetrona 4mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido sublingual ou VO de 8/8h se náuseas ou vômitos.', cls: 'Antiemético' },
-        { id: 'm6', name: 'Nitrofurantoína 100mg', via: 'VO', qty: '1 caixa (28 cps)', poso: 'Tomar 1 comprimido de 6/6h por 5 dias.', cls: 'Antibiótico' },
-        { id: 'm7', name: 'Amoxicilina + Clavulanato 875/125mg', via: 'VO', qty: '1 caixa (14 cps)', poso: 'Tomar 1 comprimido de 12/12h por 7 dias.', cls: 'Antibiótico' },
-        { id: 'm8', name: 'Soro Fisiológico 0,9% 1000mL', via: 'EV', qty: '1 frasco', poso: 'Correr EV conforme avaliação clínica.', cls: 'Hidratação Venosa' },
-        { id: 'm9', name: 'Lavagem Nasal com SF 0,9%', via: 'Nasal', qty: '1 frasco', poso: 'Realizar lavagem nasal abundante 4 a 6x ao dia.', cls: 'Descongestionante' }
+        { id: 'm2', name: 'Lavagem Nasal com SF 0,9%', via: 'Nasal', qty: '1 frasco', poso: 'Realizar lavagem nasal abundante 4 a 6x ao dia.', cls: 'Descongestionante' },
+        { id: 'm3', name: 'Sais de Reidratação Oral (SRO)', via: 'VO', qty: '5 envelopes', poso: 'Diluir 1 envelope em 1L de água filtrada. Beber após cada evacuação líquida.', cls: 'Hidratação' },
+        { id: 'm4', name: 'Ondansetrona 4mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 8/8h se náuseas ou vômitos.', cls: 'Antiemético' },
+        { id: 'm5', name: 'Nitrofurantoína 100mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h por 5 dias.', cls: 'Antibiótico' }
       ],
       diseases: [
         {
           id: 'd1',
           name: 'IVAS / Gripe',
           cid: 'J06.9',
+          templateId: 't1',
           hda: 'Paciente refere coriza hialina, obstrução nasal, odinofagia leve e mialgia há 2 dias. Nega dispneia ou dor torácica.',
           ef: 'BEG, LOTE, corado, hidratado, acianótico, anictérico, afebril ao toque. Oroscopia: hiperemia leve sem placas. AR: MV+ bilateral sem ruídos adventícios.',
-          conduta: 'Sintomáticos domiciliares, hidratação oral vigorosa, lavagem nasal com SF 0,9%. Orientados sinais de alarme para retorno (dispneia, febre > 72h, prostração).',
-          meds: [
-            { name: 'Dipirona Sódica 500mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h se dor ou febre.' },
-            { name: 'Lavagem Nasal com SF 0,9%', via: 'Nasal', qty: '1 frasco', poso: 'Realizar lavagem nasal abundante 4 a 6x ao dia.' }
-          ]
+          conduta: 'Sintomáticos domiciliares, hidratação oral vigorosa, lavagem nasal com SF 0,9%. Orientados sinais de alarme.',
+          meds: []
         },
         {
           id: 'd2',
           name: 'GECA / Gastroenterite Aguda',
           cid: 'A09',
-          hda: 'Paciente refere episódios de diarreia líquida sem sangue ou muco e náuseas desde ontem. Nega febre alta ou oligúria.',
-          ef: 'BEG, LOTE, hidratado (ou desidratação leve), mucosas úmidas. Abdome flácido, ruídos hidroaéreos aumentados, indolor à palpação profunda, sem sinais de peritonite.',
-          conduta: 'Hidratação oral com SRO, antiemético se náuseas, dieta leve e evitar laticínios/gordurosos. Orientados sinais de alarme.',
-          meds: [
-            { name: 'Sais de Reidratação Oral (SRO)', via: 'VO', qty: '5 envelopes', poso: 'Diluir 1 envelope em 1L de água filtrada. Beber após cada evacuação líquida.' },
-            { name: 'Ondansetrona 4mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 8/8h se náuseas ou vômitos.' }
-          ]
+          templateId: 't1',
+          hda: 'Paciente refere episódios de diarreia líquida sem sangue ou muco e náuseas desde ontem.',
+          ef: 'BEG, LOTE, hidratado, mucosas úmidas. Abdome flácido, RHA aumentados, indolor à palpação profunda.',
+          conduta: 'Hidratação oral com SRO, antiemético se náuseas, dieta leve. Orientados sinais de alarme.',
+          meds: []
         },
         {
           id: 'd3',
           name: 'ITU Não Complicada (Cistite)',
           cid: 'N30.0',
-          hda: 'Paciente refere disúria, polaciúria e urgência miccional há 2 dias. Nega febre, calafrios ou dor lombar.',
-          ef: 'BEG, LOTE, afebril, hidratada. Abdome flácido, leve dor em hipogástrio. Giordano negativo bilateralmente.',
-          conduta: 'Antibioticoterapia empírica para cistite não complicada, hidratação oral vigorosa, analgesia. Retornar se febre ou dor lombar.',
-          meds: [
-            { name: 'Nitrofurantoína 100mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h por 5 dias.' },
-            { name: 'Dipirona Sódica 500mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h se dor ou febre.' }
-          ]
+          templateId: 't2',
+          hda: 'Paciente refere disúria, polaciúria e urgência miccional há 2 dias. Nega febre ou dor lombar.',
+          ef: 'BEG, LOTE, afebril, hidratada. Abdome flácido, leve dor em hipogástrio. Giordano negativo.',
+          conduta: 'Antibioticoterapia empírica, hidratação oral vigorosa, analgesia.',
+          meds: []
         }
       ],
       templates: [
@@ -828,396 +642,134 @@
           id: 't2',
           name: 'Controle Especial - Exemplo',
           type: 'especial',
-          obs: 'Uso conforme orientação médica. Não suspender abruptamente.',
+          obs: 'Uso conforme orientação médica.',
           items: [
-            { name: 'Amoxicilina + Clavulanato 875/125mg', via: 'VO', qty: '1 caixa (14 cps)', poso: 'Tomar 1 comprimido de 12/12h por 7 dias.' }
+            { name: 'Nitrofurantoína 100mg', via: 'VO', qty: '1 caixa', poso: 'Tomar 1 comprimido de 6/6h por 5 dias.' }
           ]
         },
         {
           id: 't3',
           name: 'Prescrição de Internamento - Hidratação',
           type: 'internamento',
-          obs: 'Aferir sinais vitais de 6/6h. Comunicar plantonista se febre, hipotensão ou queda de SpO2.',
+          obs: 'Aferir sinais vitais de 6/6h.',
           items: [
-            { name: 'Dieta branda para a idade', via: 'VO', qty: '-', poso: 'Liberada conforme aceitação.' },
-            { name: 'Soro Fisiológico 0,9% 1000mL', via: 'EV', qty: '1 frasco', poso: 'Correr EV de 12/12h.' },
-            { name: 'Dipirona Sódica 1g (2mL)', via: 'EV', qty: '1 ampola', poso: 'Diluir em AD e aplicar EV de 6/6h se dor ou Tax >= 37,8°C.' },
-            { name: 'Ondansetrona 4mg', via: 'EV', qty: '1 ampola', poso: 'Aplicar EV de 8/8h se náuseas ou vômitos.' }
+            { name: 'Soro Fisiológico 0,9% 1000mL', via: 'EV', qty: '1 frasco', poso: 'Correr EV de 12/12h.' }
           ]
         }
       ]
     };
 
     const state = {
-      data: null,
+      data: JSON.parse(JSON.stringify(DEFAULT_DATA)),
       rxItems: [],
       templateFilter: 'all',
+      templateFormItems: [],
       diseaseFormMeds: [],
-      tplFormItems: [],
-      dragSrcIndex: null
+      dragIndex: null
     };
 
-    function generateId(prefix = 'id') {
-      return `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+    function generateId(prefix) {
+      return `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
     }
 
-    function escapeHtml(str) {
-      return String(str || '')
+    function escapeHtml(str = '') {
+      return String(str)
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
+        .replace(/"/g, '&quot;');
     }
 
     function refreshIcons() {
-      if (typeof lucide !== 'undefined' && typeof lucide.createIcons === 'function') {
-        lucide.createIcons();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
       }
     }
 
-    function showToast(message, type = 'success') {
-      const container = document.getElementById('toast-container');
-      const toast = document.createElement('div');
-      const colors = type === 'error'
-        ? 'bg-red-600 text-white'
-        : type === 'info'
-          ? 'bg-slate-900 text-white'
-          : 'bg-teal-700 text-white';
-      toast.className = `${colors} pointer-events-auto px-4 py-3 rounded-xl shadow-lg text-xs font-semibold flex items-center justify-between gap-3 transition-all duration-300`;
-      toast.innerHTML = `<span>${escapeHtml(message)}</span>`;
-      container.appendChild(toast);
-      setTimeout(() => {
-        toast.style.opacity = '0';
-        setTimeout(() => toast.remove(), 300);
-      }, 2800);
-    }
-
-    function showConfirm(title, message, onConfirm) {
-      const modal = document.getElementById('confirm-modal');
-      document.getElementById('confirm-title').textContent = title;
-      document.getElementById('confirm-message').textContent = message;
-      modal.classList.remove('hidden');
-
-      const cancelBtn = document.getElementById('confirm-cancel-btn');
-      const okBtn = document.getElementById('confirm-ok-btn');
-
-      const cleanup = () => {
-        modal.classList.add('hidden');
-        cancelBtn.onclick = null;
-        okBtn.onclick = null;
-      };
-
-      cancelBtn.onclick = cleanup;
-      okBtn.onclick = () => {
-        cleanup();
-        onConfirm();
-      };
-      refreshIcons();
-    }
-
-    function loadData() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          state.data = {
-            doctor: parsed.doctor || { ...DEFAULT_DATA.doctor },
-            medications: Array.isArray(parsed.medications) ? parsed.medications : [...DEFAULT_DATA.medications],
-            diseases: Array.isArray(parsed.diseases) ? parsed.diseases : [...DEFAULT_DATA.diseases],
-            templates: Array.isArray(parsed.templates) ? parsed.templates : [...DEFAULT_DATA.templates]
-          };
-          return true;
-        }
-        state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
-        return false;
-      } catch (e) {
-        state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
-        return false;
-      }
-    }
-
-    async function loadExternalDataJson() {
-      try {
-        if (window.location.protocol === 'file:') return false;
-
-        const fetchJson = async (path) => {
-          const resp = await fetch(path, { cache: 'no-store' });
-          if (!resp.ok) return null;
-          return resp.json();
-        };
-
-        const [medsJson, tplJson, diseasesJson] = await Promise.all([
-          fetchJson('./medicacoes.json'),
-          fetchJson('./receituario.json'),
-          fetchJson('./doencas.json')
-        ]);
-
-        const hasAny = Array.isArray(medsJson) || Array.isArray(tplJson) || Array.isArray(diseasesJson);
-        if (!hasAny) {
-          // Fallback legado para data.json único
-          const legacy = await fetchJson('./data.json');
-          if (!legacy) return false;
-          state.data = {
-            doctor: legacy.doctor ? { ...DEFAULT_DATA.doctor, ...legacy.doctor } : { ...DEFAULT_DATA.doctor },
-            medications: Array.isArray(legacy.medications) ? legacy.medications : JSON.parse(JSON.stringify(DEFAULT_DATA.medications)),
-            diseases: Array.isArray(legacy.diseases) ? legacy.diseases : JSON.parse(JSON.stringify(DEFAULT_DATA.diseases)),
-            templates: Array.isArray(legacy.templates) ? legacy.templates : JSON.parse(JSON.stringify(DEFAULT_DATA.templates))
-          };
-          saveData();
-          return true;
-        }
-
-        state.data = {
-          doctor: { ...DEFAULT_DATA.doctor },
-          medications: Array.isArray(medsJson) ? medsJson : JSON.parse(JSON.stringify(DEFAULT_DATA.medications)),
-          diseases: Array.isArray(diseasesJson) ? diseasesJson : JSON.parse(JSON.stringify(DEFAULT_DATA.diseases)),
-          templates: Array.isArray(tplJson) ? tplJson : JSON.parse(JSON.stringify(DEFAULT_DATA.templates))
-        };
-        saveData();
-        return true;
-      } catch (e) {
-        return false;
-      }
+    function showToast(msg, type = 'ok') {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.className = `fixed bottom-5 right-5 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-lg z-50 no-print ${type === 'error' ? 'bg-red-600' : 'bg-slate-900'}`;
+      el.classList.remove('hidden');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => el.classList.add('hidden'), 2800);
     }
 
     function saveData() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state.data));
       } catch (e) {
-        showToast('Erro ao salvar dados no navegador.', 'error');
+        console.error('Erro ao salvar no localStorage:', e);
       }
     }
 
-    // ---- BACKUP JSON ----
-    function downloadJsonFile(filename, payload) {
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = filename;
-      a.click();
-      URL.revokeObjectURL(url);
-    }
-
-    function exportData() {
-      downloadJsonFile('medicacoes.json', state.data.medications || []);
-      setTimeout(() => downloadJsonFile('receituario.json', state.data.templates || []), 120);
-      setTimeout(() => downloadJsonFile('doencas.json', state.data.diseases || []), 240);
-      showToast('3 arquivos JSON exportados (medicações, receituário e doenças)!');
-    }
-
-    function triggerImport() {
-      const input = document.getElementById('import-file-input');
-      if (input) input.click();
-    }
-
-    function importData(event) {
-      const file = event.target.files && event.target.files[0];
-      if (!file) return;
-
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        try {
-          const parsed = JSON.parse(e.target.result);
-          if (Array.isArray(parsed)) {
-            const lower = file.name.toLowerCase();
-            if (lower.includes('medic')) {
-              state.data.medications = parsed;
-            } else if (lower.includes('receit') || lower.includes('model')) {
-              state.data.templates = parsed;
-            } else if (lower.includes('doenc') || lower.includes('protoc')) {
-              state.data.diseases = parsed;
-            } else if (parsed[0] && 'meds' in parsed[0]) {
-              state.data.diseases = parsed;
-            } else if (parsed[0] && 'items' in parsed[0]) {
-              state.data.templates = parsed;
-            } else {
-              state.data.medications = parsed;
-            }
-          } else if (parsed && typeof parsed === 'object') {
-            state.data = {
-              doctor: parsed.doctor ? { ...DEFAULT_DATA.doctor, ...parsed.doctor } : state.data.doctor,
-              medications: Array.isArray(parsed.medications) ? parsed.medications : state.data.medications,
-              diseases: Array.isArray(parsed.diseases) ? parsed.diseases : state.data.diseases,
-              templates: Array.isArray(parsed.templates) ? parsed.templates : state.data.templates
-            };
-          } else {
-            showToast('Arquivo JSON inválido.', 'error');
-            return;
-          }
-
-          saveData();
-          renderAll();
-          showToast('Dados importados com sucesso!');
-        } catch (err) {
-          showToast('Erro ao ler o arquivo JSON.', 'error');
-        } finally {
-          event.target.value = '';
-        }
+    function normalizeData(raw) {
+      return {
+        doctor: raw && raw.doctor ? { ...DEFAULT_DATA.doctor, ...raw.doctor } : { ...DEFAULT_DATA.doctor },
+        medications: Array.isArray(raw && raw.medications) ? raw.medications : JSON.parse(JSON.stringify(DEFAULT_DATA.medications)),
+        diseases: Array.isArray(raw && raw.diseases) ? raw.diseases : JSON.parse(JSON.stringify(DEFAULT_DATA.diseases)),
+        templates: Array.isArray(raw && raw.templates) ? raw.templates : JSON.parse(JSON.stringify(DEFAULT_DATA.templates))
       };
-      reader.readAsText(file);
     }
 
-    function resetToDefaults() {
-      showConfirm(
-        'Restaurar padrões',
-        'Isso substituirá suas medicações, doenças e modelos salvos localmente pelos valores padrão. Deseja continuar?',
-        () => {
-          state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
-          saveData();
-          renderAll();
-          showToast('Dados restaurados para o padrão.', 'info');
+    async function loadExternalDataJson() {
+      if (window.location.protocol === 'file:') return false;
+      const fetchJson = async (paths) => {
+        for (const p of paths) {
+          try {
+            const res = await fetch(p, { cache: 'no-store' });
+            if (res.ok) return await res.json();
+          } catch (_) {}
         }
-      );
-    }
-
-    function exportData() {
-      const medsCount = (state.data && Array.isArray(state.data.medications)) ? state.data.medications.length : 0;
-      const tplCount = (state.data && Array.isArray(state.data.templates)) ? state.data.templates.length : 0;
-      const diseasesCount = (state.data && Array.isArray(state.data.diseases)) ? state.data.diseases.length : 0;
-
-      document.getElementById('export-count-meds').textContent = `${medsCount} itens`;
-      document.getElementById('export-count-tpl').textContent = `${tplCount} itens`;
-      document.getElementById('export-count-diseases').textContent = `${diseasesCount} itens`;
-
-      document.getElementById('export-check-meds').checked = true;
-      document.getElementById('export-check-tpl').checked = true;
-      document.getElementById('export-check-diseases').checked = true;
-
-      openModal('export-modal');
-    }
-
-    function toggleAllExportChecks() {
-      const checks = [
-        document.getElementById('export-check-meds'),
-        document.getElementById('export-check-tpl'),
-        document.getElementById('export-check-diseases')
-      ];
-      const allChecked = checks.every((c) => c.checked);
-      checks.forEach((c) => { c.checked = !allChecked; });
-    }
-
-    function confirmExportData() {
-      const targets = [];
-      if (document.getElementById('export-check-meds').checked) {
-        targets.push({ file: 'medicacoes.json', data: state.data.medications || [] });
-      }
-      if (document.getElementById('export-check-tpl').checked) {
-        targets.push({ file: 'receituario.json', data: state.data.templates || [] });
-      }
-      if (document.getElementById('export-check-diseases').checked) {
-        targets.push({ file: 'doencas.json', data: state.data.diseases || [] });
-      }
-
-      if (targets.length === 0) {
-        showToast('Selecione pelo menos um arquivo para exportar.', 'error');
-        return;
-      }
-
-      targets.forEach((item, index) => {
-        setTimeout(() => downloadJsonFile(item.file, item.data), index * 140);
-      });
-
-      closeModal('export-modal');
-      showToast(`${targets.length} arquivo(s) JSON exportado(s)!`);
-    }
-
-    function triggerImport() {
-      const input = document.getElementById('import-file-input');
-      if (input) input.click();
-    }
-
-    function importData(event) {
-      const file = event.target.files && event.target.files[0];
-      if (!file) return;
-
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        try {
-          const parsed = JSON.parse(e.target.result);
-          if (Array.isArray(parsed)) {
-            const lower = file.name.toLowerCase();
-            if (lower.includes('medic')) {
-              state.data.medications = parsed;
-            } else if (lower.includes('receit') || lower.includes('model')) {
-              state.data.templates = parsed;
-            } else if (lower.includes('doenc') || lower.includes('protoc')) {
-              state.data.diseases = parsed;
-            } else if (parsed[0] && 'meds' in parsed[0]) {
-              state.data.diseases = parsed;
-            } else if (parsed[0] && 'items' in parsed[0]) {
-              state.data.templates = parsed;
-            } else {
-              state.data.medications = parsed;
-            }
-          } else if (parsed && typeof parsed === 'object') {
-            state.data = {
-              doctor: parsed.doctor ? { ...DEFAULT_DATA.doctor, ...parsed.doctor } : state.data.doctor,
-              medications: Array.isArray(parsed.medications) ? parsed.medications : state.data.medications,
-              diseases: Array.isArray(parsed.diseases) ? parsed.diseases : state.data.diseases,
-              templates: Array.isArray(parsed.templates) ? parsed.templates : state.data.templates
-            };
-          } else {
-            showToast('Arquivo JSON inválido.', 'error');
-            return;
-          }
-
-          saveData();
-          renderAll();
-          showToast('Dados importados com sucesso!');
-        } catch (err) {
-          showToast('Erro ao ler o arquivo JSON.', 'error');
-        } finally {
-          event.target.value = '';
-        }
+        return null;
       };
-      reader.readAsText(file);
+
+      const [meds, tpls, diseases] = await Promise.all([
+        fetchJson(['./dados/remedios.json', './medicacoes.json']),
+        fetchJson(['./dados/receitas.json', './receituario.json']),
+        fetchJson(['./dados/pathos.json', './doencas.json'])
+      ]);
+
+      if (Array.isArray(meds) || Array.isArray(tpls) || Array.isArray(diseases)) {
+        state.data = normalizeData({
+          doctor: state.data.doctor,
+          medications: meds,
+          templates: tpls,
+          diseases
+        });
+        saveData();
+        return true;
+      }
+
+      const legacy = await fetchJson(['./dados/data.json', './data.json']);
+      if (legacy) {
+        state.data = normalizeData(legacy);
+        saveData();
+        return true;
+      }
+      return false;
     }
 
-    function resetToDefaults() {
-      showConfirm(
-        'Restaurar padrões',
-        'Isso substituirá suas medicações, doenças e modelos salvos localmente pelos valores padrão. Deseja continuar?',
-        () => {
-          state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
-          saveData();
-          renderAll();
-          showToast('Dados restaurados para o padrão.', 'info');
+    async function init() {
+      try {
+        const cached = localStorage.getItem(STORAGE_KEY);
+        if (cached) {
+          state.data = normalizeData(JSON.parse(cached));
+        } else {
+          const loaded = await loadExternalDataJson();
+          if (!loaded) {
+            state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
+            saveData();
+          }
         }
-      );
-    }
-
-    function openModal(id) {
-      const el = document.getElementById(id);
-      if (el) {
-        el.classList.remove('hidden');
-        refreshIcons();
+      } catch (e) {
+        state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
       }
-    }
-
-    function closeModal(id) {
-      const el = document.getElementById(id);
-      if (el) el.classList.add('hidden');
-    }
-
-    function switchTab(tabName) {
-      document.querySelectorAll('.tab-content').forEach((sec) => sec.classList.add('hidden'));
-      const target = document.getElementById(`tab-${tabName}`);
-      if (target) target.classList.remove('hidden');
-
-      document.querySelectorAll('.tab-btn').forEach((btn) => {
-        btn.className = 'tab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition text-slate-600 hover:bg-slate-100 hover:text-slate-900';
-      });
-      const activeBtn = document.getElementById(`tab-btn-${tabName}`);
-      if (activeBtn) {
-        activeBtn.className = 'tab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 transition bg-teal-50 text-teal-800 border border-teal-200';
-      }
-      refreshIcons();
+      renderAll();
     }
 
     function renderAll() {
-      renderDoctorForm();
+      updateDoctorHeader();
       populateDatalists();
       renderRxItems();
       renderTemplatesGrid();
@@ -1226,128 +778,109 @@
       refreshIcons();
     }
 
-    function renderDoctorForm() {
-      const doc = state.data.doctor || DEFAULT_DATA.doctor;
-      const setVal = (id, v) => {
-        const el = document.getElementById(id);
-        if (el && document.activeElement !== el) el.value = v || '';
-      };
-      setVal('doc-name', doc.name);
-      setVal('doc-crm', doc.crm);
-      setVal('doc-clinic', doc.clinic);
-      setVal('doc-city', doc.city);
+    function switchTab(tab) {
+      const views = ['atendimento', 'templates', 'meds', 'diseases'];
+      views.forEach((v) => {
+        document.getElementById(`view-${v}`).classList.toggle('hidden', v !== tab);
+        const btn = document.getElementById(`tab-${v}`);
+        if (v === tab) {
+          btn.className = 'tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white whitespace-nowrap transition';
+        } else {
+          btn.className = 'tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition';
+        }
+      });
     }
 
-    function saveDoctorInfo() {
+    function openModal(id) {
+      const el = document.getElementById(id);
+      el.classList.remove('hidden');
+      el.classList.add('flex');
+      if (id === 'doctor-modal') {
+        document.getElementById('doc-name').value = state.data.doctor.name || '';
+        document.getElementById('doc-crm').value = state.data.doctor.crm || '';
+        document.getElementById('doc-clinic').value = state.data.doctor.clinic || '';
+        document.getElementById('doc-city').value = state.data.doctor.city || '';
+      }
+      refreshIcons();
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      el.classList.add('hidden');
+      el.classList.remove('flex');
+    }
+
+    function updateDoctorHeader() {
+      const d = state.data.doctor || {};
+      document.getElementById('header-doctor-label').textContent = `${d.name || 'Médico'} • ${d.crm || ''}`;
+    }
+
+    function saveDoctorData() {
       state.data.doctor = {
-        name: document.getElementById('doc-name').value.trim(),
+        name: document.getElementById('doc-name').value.trim() || 'Dr(a). Plantonista',
         crm: document.getElementById('doc-crm').value.trim(),
         clinic: document.getElementById('doc-clinic').value.trim(),
         city: document.getElementById('doc-city').value.trim()
       };
       saveData();
+      updateDoctorHeader();
+      closeModal('doctor-modal');
+      showToast('Dados do médico salvos!');
     }
 
     function populateDatalists() {
-      const diseaseList = document.getElementById('atend-disease-list');
-      if (diseaseList) {
-        diseaseList.innerHTML = (state.data.diseases || [])
-          .map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.cid || '')}</option>`)
-          .join('');
-      }
-
-      const tplList = document.getElementById('rx-template-list');
-      if (tplList) {
-        tplList.innerHTML = (state.data.templates || [])
-          .map((t) => `<option value="${escapeHtml(t.name)}"></option>`)
-          .join('');
-      }
-
-      const medList = document.getElementById('rx-add-med-list');
-      if (medList) {
-        medList.innerHTML = (state.data.medications || [])
-          .map((m) => `<option value="${escapeHtml(m.name)}"></option>`)
-          .join('');
-      }
+      document.getElementById('datalist-diseases').innerHTML =
+        (state.data.diseases || []).map((d) => `<option value="${escapeHtml(d.name)}"></option>`).join('');
+      document.getElementById('datalist-templates').innerHTML =
+        (state.data.templates || []).map((t) => `<option value="${escapeHtml(t.name)}"></option>`).join('');
+      document.getElementById('datalist-meds').innerHTML =
+        (state.data.medications || []).map((m) => `<option value="${escapeHtml(m.name)}"></option>`).join('');
     }
 
-    function onDiseaseInput(val) {
-      const d = (state.data.diseases || []).find((item) => item.name.toLowerCase() === String(val || '').trim().toLowerCase());
-      if (!d) return;
-      document.getElementById('atend-hda').value = d.hda || '';
-      document.getElementById('atend-ef').value = d.ef || '';
-      document.getElementById('atend-conduta').value = d.conduta || '';
-      showToast(`Protocolo "${d.name}" carregado.`);
-    }
-
-    function fillNormalExameFisico() {
+    function fillNormalPhysicalExam() {
       document.getElementById('atend-ef').value = [
         'Geral: BEG, LOTE, corado, hidratado, acianótico, anictérico, afebril ao toque.',
         'ACV: RCR em 2T, BNF, sem sopros.',
         'AR: MV+ bilateralmente, sem ruídos adventícios.',
-        'Abdome: plano, flácido, indolor à palpação superficial e profunda, RHA+, sem visceromegalias ou sinais de peritonite.',
+        'Abdome: plano, flácido, indolor à palpação, RHA+, sem visceromegalias ou sinais de peritonite.',
         'Extremidades: bem perfundidas, sem edema, panturrilhas livres.'
       ].join('\n');
-      showToast('Exame físico normal preenchido.');
     }
 
-    function sendDiseaseMedsToRx() {
-      const val = document.getElementById('atend-disease-select').value.trim().toLowerCase();
-      const d = (state.data.diseases || []).find((item) => item.name.toLowerCase() === val);
-      if (!d || !Array.isArray(d.meds) || d.meds.length === 0) {
-        showToast('Selecione um protocolo com medicações.', 'error');
-        return;
-      }
-      state.rxItems = d.meds.map((m) => ({ ...m }));
-      renderRxItems();
-      showToast(`Receita de "${d.name}" carregada!`);
+    function clearClinicalForm() {
+      ['pat-name', 'pat-age', 'sv-pa', 'sv-fc', 'sv-fr', 'sv-tax', 'sv-spo2', 'sv-hgt', 'atend-disease-select', 'atend-hda', 'atend-ef', 'atend-conduta']
+        .forEach((id) => { document.getElementById(id).value = ''; });
+      document.getElementById('pat-sex').value = '';
     }
 
-    function clearAtendimento() {
-      ['atend-disease-select', 'atend-patient-name', 'atend-patient-age', 'atend-patient-sex',
-       'atend-pa', 'atend-fc', 'atend-fr', 'atend-tax', 'atend-spo2', 'atend-hgt',
-       'atend-hda', 'atend-ef', 'atend-conduta'].forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.value = '';
-      });
-      showToast('Atendimento limpo.', 'info');
-    }
-
-    function buildEvolucaoText() {
-      const nome = document.getElementById('atend-patient-name').value.trim();
-      const idade = document.getElementById('atend-patient-age').value.trim();
-      const sexo = document.getElementById('atend-patient-sex').value.trim();
-      const pa = document.getElementById('atend-pa').value.trim();
-      const fc = document.getElementById('atend-fc').value.trim();
-      const fr = document.getElementById('atend-fr').value.trim();
-      const tax = document.getElementById('atend-tax').value.trim();
-      const spo2 = document.getElementById('atend-spo2').value.trim();
-      const hgt = document.getElementById('atend-hgt').value.trim();
+    function buildEvolutionText() {
+      const name = document.getElementById('pat-name').value.trim();
+      const age = document.getElementById('pat-age').value.trim();
+      const sex = document.getElementById('pat-sex').value;
+      const pa = document.getElementById('sv-pa').value.trim();
+      const fc = document.getElementById('sv-fc').value.trim();
+      const fr = document.getElementById('sv-fr').value.trim();
+      const tax = document.getElementById('sv-tax').value.trim();
+      const spo2 = document.getElementById('sv-spo2').value.trim();
+      const hgt = document.getElementById('sv-hgt').value.trim();
+      const disease = document.getElementById('atend-disease-select').value.trim();
       const hda = document.getElementById('atend-hda').value.trim();
       const ef = document.getElementById('atend-ef').value.trim();
       const conduta = document.getElementById('atend-conduta').value.trim();
 
       const lines = [];
-      if (nome || idade || sexo) {
-        lines.push(`PACIENTE: ${nome || '-'} | Idade: ${idade || '-'} | Sexo: ${sexo || '-'}`);
-      }
-      const vitals = [
-        pa && `PA: ${pa} mmHg`,
-        fc && `FC: ${fc} bpm`,
-        fr && `FR: ${fr} irpm`,
-        tax && `Tax: ${tax} °C`,
-        spo2 && `SpO2: ${spo2}%`,
-        hgt && `HGT: ${hgt} mg/dL`
-      ].filter(Boolean);
+      if (name || age || sex) lines.push(`Paciente: ${name || '-'} | ${age || '-'} | ${sex || '-'}`);
+      const vitals = [pa && `PA ${pa}`, fc && `FC ${fc}`, fr && `FR ${fr}`, tax && `Tax ${tax}`, spo2 && `SpO2 ${spo2}`, hgt && `HGT ${hgt}`].filter(Boolean);
       if (vitals.length) lines.push(`SSVV: ${vitals.join(' | ')}`);
-      if (hda) lines.push(`\nHDA:\n${hda}`);
-      if (ef) lines.push(`\nEXAME FÍSICO:\n${ef}`);
-      if (conduta) lines.push(`\nCONDUTA:\n${conduta}`);
-      return lines.join('\n');
+      if (disease) lines.push(`HD: ${disease}`);
+      if (hda) lines.push(`HDA: ${hda}`);
+      if (ef) lines.push(`EXAME FÍSICO:\n${ef}`);
+      if (conduta) lines.push(`CONDUTA: ${conduta}`);
+      return lines.join('\n\n');
     }
 
-    function copyEvolucao() {
-      const text = buildEvolucaoText();
+    function copyEvolution() {
+      const text = buildEvolutionText();
       if (!text) {
         showToast('Nada para copiar.', 'error');
         return;
@@ -1361,358 +894,219 @@
       showToast('Evolução copiada!');
     }
 
-    function onTemplateInput(val) {
-      const tpl = (state.data.templates || []).find((t) => t.name.toLowerCase() === String(val || '').trim().toLowerCase());
+    function onSelectDiseaseInput() {
+      const val = document.getElementById('atend-disease-select').value.trim().toLowerCase();
+      const d = (state.data.diseases || []).find((item) => item.name.toLowerCase() === val);
+      if (!d) return;
+      document.getElementById('atend-hda').value = d.hda || '';
+      document.getElementById('atend-ef').value = d.ef || '';
+      document.getElementById('atend-conduta').value = d.conduta || '';
+    }
+
+    function sendDiseaseMedsToRx() {
+      const val = document.getElementById('atend-disease-select').value.trim().toLowerCase();
+      const d = (state.data.diseases || []).find((item) => item.name.toLowerCase() === val);
+      if (!d) {
+        showToast('Selecione um protocolo.', 'error');
+        return;
+      }
+      const linkedTpl = d.templateId ? (state.data.templates || []).find((t) => t.id === d.templateId) : null;
+      if (linkedTpl) {
+        document.getElementById('rx-template-select').value = linkedTpl.name;
+        document.getElementById('rx-type').value = linkedTpl.type || 'comum';
+        document.getElementById('rx-obs').value = linkedTpl.obs || '';
+        state.rxItems = (linkedTpl.items || []).map((it) => ({ ...it }));
+        renderRxItems();
+        showToast(`Receituário "${linkedTpl.name}" carregado!`);
+        return;
+      }
+      if (Array.isArray(d.meds) && d.meds.length > 0) {
+        state.rxItems = d.meds.map((m) => ({ ...m }));
+        renderRxItems();
+        showToast(`Medicações de "${d.name}" carregadas!`);
+      } else {
+        showToast('Protocolo sem receituário vinculado.', 'error');
+      }
+    }
+
+    function onSelectTemplateInput() {
+      const val = document.getElementById('rx-template-select').value.trim().toLowerCase();
+      const tpl = (state.data.templates || []).find((t) => t.name.toLowerCase() === val);
       if (!tpl) return;
       document.getElementById('rx-type').value = tpl.type || 'comum';
       document.getElementById('rx-obs').value = tpl.obs || '';
       state.rxItems = (tpl.items || []).map((it) => ({ ...it }));
       renderRxItems();
-      showToast(`Modelo "${tpl.name}" aplicado.`);
+      showToast(`Modelo "${tpl.name}" aplicado!`);
     }
 
-    function onMedInput(val) {
-      const med = (state.data.medications || []).find((m) => m.name.toLowerCase() === String(val || '').trim().toLowerCase());
+    function onSelectMedInput() {
+      const val = document.getElementById('rx-med-search').value.trim().toLowerCase();
+      const med = (state.data.medications || []).find((m) => m.name.toLowerCase() === val);
       if (!med) return;
-      document.getElementById('rx-add-name').value = med.name || '';
-      document.getElementById('rx-add-via').value = med.via || 'VO';
-      document.getElementById('rx-add-qty').value = med.qty || '';
-      document.getElementById('rx-add-poso').value = med.poso || '';
+      document.getElementById('rx-item-name').value = med.name || '';
+      document.getElementById('rx-item-via').value = med.via || '';
+      document.getElementById('rx-item-qty').value = med.qty || '';
+      document.getElementById('rx-item-poso').value = med.poso || '';
     }
 
-    function addItemToRx() {
-      const name = document.getElementById('rx-add-name').value.trim();
+    function addRxItem() {
+      const name = document.getElementById('rx-item-name').value.trim();
       if (!name) {
         showToast('Informe o nome da medicação.', 'error');
         return;
       }
       state.rxItems.push({
         name,
-        via: document.getElementById('rx-add-via').value.trim() || 'VO',
-        qty: document.getElementById('rx-add-qty').value.trim(),
-        poso: document.getElementById('rx-add-poso').value.trim()
+        via: document.getElementById('rx-item-via').value.trim() || 'VO',
+        qty: document.getElementById('rx-item-qty').value.trim() || '1 caixa',
+        poso: document.getElementById('rx-item-poso').value.trim() || 'Conforme orientação médica.'
       });
-      document.getElementById('rx-add-med-select').value = '';
-      document.getElementById('rx-add-name').value = '';
-      document.getElementById('rx-add-qty').value = '';
-      document.getElementById('rx-add-poso').value = '';
+      ['rx-med-search', 'rx-item-name', 'rx-item-via', 'rx-item-qty', 'rx-item-poso']
+        .forEach((id) => { document.getElementById(id).value = ''; });
       renderRxItems();
     }
 
-    function removeRxItem(idx) {
-      state.rxItems.splice(idx, 1);
+    function removeRxItem(index) {
+      state.rxItems.splice(index, 1);
       renderRxItems();
     }
 
-    function clearRx() {
+    function clearRxItems() {
       state.rxItems = [];
-      ['rx-patient-name', 'rx-patient-age', 'rx-patient-address', 'rx-obs', 'rx-template-select'].forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.value = '';
-      });
       renderRxItems();
-      showToast('Prescrição limpa.', 'info');
     }
 
     function renderRxItems() {
-      const container = document.getElementById('rx-items-list');
-      const countEl = document.getElementById('rx-items-count');
-      if (countEl) countEl.textContent = `${state.rxItems.length} ${state.rxItems.length === 1 ? 'item' : 'itens'}`;
-
+      const box = document.getElementById('rx-items-list');
       if (!state.rxItems.length) {
-        container.innerHTML = '<p class="text-xs text-slate-400 italic py-3 text-center">Nenhum item adicionado à prescrição.</p>';
+        box.innerHTML = '<div class="text-xs text-slate-400 italic py-6 text-center border border-dashed border-slate-200 rounded-xl">Nenhum item adicionado.</div>';
         return;
       }
-
-      container.innerHTML = state.rxItems.map((item, idx) => `
+      box.innerHTML = state.rxItems.map((it, idx) => `
         <div draggable="true"
           ondragstart="onDragStartRx(${idx})"
-          ondragover="event.preventDefault()"
-          ondrop="onDropRx(${idx})"
-          class="p-2.5 rounded-xl border border-slate-200 bg-white flex items-start gap-2.5 hover:border-teal-300 transition">
-          <button type="button" title="Arraste para reordenar" class="mt-1 text-slate-400 hover:text-slate-700 cursor-grab active:cursor-grabbing">
-            <i data-lucide="grip-vertical" class="w-4 h-4"></i>
-          </button>
-          <div class="flex-1 space-y-1.5">
-            <div class="flex flex-wrap items-center gap-1.5">
-              <input type="text" value="${escapeHtml(item.name)}" onchange="state.rxItems[${idx}].name = this.value" class="flex-1 min-w-[160px] px-2 py-1 rounded-lg border border-slate-200 text-xs font-semibold" />
-              <input type="text" value="${escapeHtml(item.via || '')}" onchange="state.rxItems[${idx}].via = this.value" placeholder="Via" class="w-16 px-2 py-1 rounded-lg border border-slate-200 text-xs" />
-              <input type="text" value="${escapeHtml(item.qty || '')}" onchange="state.rxItems[${idx}].qty = this.value" placeholder="Qtd" class="w-24 px-2 py-1 rounded-lg border border-slate-200 text-xs" />
+          ondragover="onDragOverRx(event, ${idx})"
+          ondragleave="onDragLeaveRx(event)"
+          ondrop="onDropRx(event, ${idx})"
+          class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-white transition">
+          <span class="cursor-grab text-slate-400 hover:text-slate-700 pt-0.5"><i data-lucide="grip-vertical" class="w-4 h-4"></i></span>
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-xs font-bold text-slate-900 truncate">${idx + 1}. ${escapeHtml(it.name)}</p>
+              <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded">${escapeHtml(it.via || 'VO')} • ${escapeHtml(it.qty || '')}</span>
             </div>
-            <input type="text" value="${escapeHtml(item.poso || '')}" onchange="state.rxItems[${idx}].poso = this.value" placeholder="Posologia" class="w-full px-2 py-1 rounded-lg border border-slate-200 text-xs text-slate-600" />
+            <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(it.poso || '')}</p>
           </div>
-          <button type="button" onclick="removeRxItem(${idx})" class="p-1 text-slate-400 hover:text-red-600">
-            <i data-lucide="trash-2" class="w-4 h-4"></i>
-          </button>
+          <button onclick="removeRxItem(${idx})" class="text-slate-400 hover:text-red-600 p-1"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
         </div>
       `).join('');
       refreshIcons();
     }
 
     function onDragStartRx(idx) {
-      state.dragSrcIndex = idx;
+      state.dragIndex = idx;
     }
 
-    function onDropRx(targetIdx) {
-      const src = state.dragSrcIndex;
-      if (src === null || src === targetIdx) return;
-      const [moved] = state.rxItems.splice(src, 1);
+    function onDragOverRx(e, idx) {
+      e.preventDefault();
+      e.currentTarget.classList.add('drag-over');
+    }
+
+    function onDragLeaveRx(e) {
+      e.currentTarget.classList.remove('drag-over');
+    }
+
+    function onDropRx(e, targetIdx) {
+      e.preventDefault();
+      e.currentTarget.classList.remove('drag-over');
+      const fromIdx = state.dragIndex;
+      if (fromIdx === null || fromIdx === targetIdx) return;
+      const [moved] = state.rxItems.splice(fromIdx, 1);
       state.rxItems.splice(targetIdx, 0, moved);
-      state.dragSrcIndex = null;
+      state.dragIndex = null;
       renderRxItems();
     }
 
-    function renderPreview() {
-      const area = document.getElementById('print-area');
-      if (!area) return;
-
-      const doc = state.data.doctor || DEFAULT_DATA.doctor;
+    function buildRxPreviewHtml() {
+      const doc = state.data.doctor || {};
       const type = document.getElementById('rx-type').value;
-      const patientName = document.getElementById('rx-patient-name').value.trim() || '___________________________';
-      const patientAge = document.getElementById('rx-patient-age').value.trim() || '____';
-      const patientAddr = document.getElementById('rx-patient-address').value.trim();
-      const dateRaw = document.getElementById('rx-date').value;
-      const dateFormatted = dateRaw ? dateRaw.split('-').reverse().join('/') : new Date().toLocaleDateString('pt-BR');
+      const typeLabel = type === 'especial' ? 'RECEITUÁRIO DE CONTROLE ESPECIAL (2 VIAS)' : type === 'internamento' ? 'PRESCRIÇÃO DE INTERNAMENTO' : 'RECEITUÁRIO COMUM';
+      const patName = document.getElementById('pat-name').value.trim() || '___________________________';
       const obs = document.getElementById('rx-obs').value.trim();
-
-      const titleMap = {
-        comum: 'RECEITUÁRIO',
-        especial: 'RECEITUÁRIO DE CONTROLE ESPECIAL',
-        internamento: 'PRESCRIÇÃO MÉDICA — INTERNAMENTO'
-      };
+      const dateStr = new Date().toLocaleDateString('pt-BR');
 
       const itemsHtml = state.rxItems.length
         ? state.rxItems.map((it, i) => `
-          <div class="mb-3 pb-2 border-b border-slate-100 last:border-none">
-            <div class="flex items-baseline justify-between gap-2">
-              <span class="font-bold text-slate-900 text-sm">${i + 1}. ${escapeHtml(it.name)} ${it.via ? `<span class="text-xs font-semibold text-slate-600">[${escapeHtml(it.via)}]</span>` : ''}</span>
-              ${it.qty ? `<span class="text-xs font-semibold text-slate-700 shrink-0">${escapeHtml(it.qty)}</span>` : ''}
+          <div class="py-2 border-b border-slate-100">
+            <div class="flex justify-between text-xs font-bold">
+              <span>${i + 1}. ${escapeHtml(it.name)} (${escapeHtml(it.via || 'VO')})</span>
+              <span>${escapeHtml(it.qty || '')}</span>
             </div>
-            ${it.poso ? `<p class="text-xs text-slate-700 mt-0.5 pl-4">${escapeHtml(it.poso)}</p>` : ''}
+            <p class="text-xs text-slate-700 mt-0.5">${escapeHtml(it.poso || '')}</p>
           </div>
         `).join('')
-        : '<p class="text-xs text-slate-400 italic">Nenhum item prescrito.</p>';
+        : '<p class="text-xs text-slate-400 italic py-4">Nenhum item prescrito.</p>';
 
-      const buildViaHtml = (viaLabel) => `
-        <div>
-          <div class="flex items-start justify-between border-b-2 border-slate-800 pb-3 mb-4">
+      return `
+        <div class="space-y-4">
+          <div class="border-b-2 border-slate-900 pb-3 flex justify-between items-start">
             <div>
-              <h4 class="text-base font-extrabold text-slate-900 uppercase tracking-wide">${titleMap[type] || 'RECEITUÁRIO'}</h4>
-              <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(doc.clinic || '')} • ${escapeHtml(doc.city || '')}</p>
+              <h4 class="text-sm font-extrabold uppercase">${escapeHtml(doc.clinic || 'Unidade de Saúde')}</h4>
+              <p class="text-xs text-slate-600">${escapeHtml(doc.city || '')}</p>
             </div>
-            ${viaLabel ? `<span class="text-[11px] font-bold uppercase px-2 py-0.5 border border-slate-400 rounded text-slate-700">${viaLabel}</span>` : ''}
+            <span class="text-[11px] font-extrabold px-2.5 py-1 border border-slate-900 rounded">${typeLabel}</span>
           </div>
-          <div class="text-xs text-slate-800 mb-4 space-y-1 bg-slate-50 p-3 rounded-lg border border-slate-200">
-            <div><strong>Paciente:</strong> ${escapeHtml(patientName)} &nbsp;|&nbsp; <strong>Idade/Leito:</strong> ${escapeHtml(patientAge)} &nbsp;|&nbsp; <strong>Data:</strong> ${escapeHtml(dateFormatted)}</div>
-            ${(type === 'especial' || patientAddr) ? `<div><strong>Endereço:</strong> ${escapeHtml(patientAddr || '________________________________________')}</div>` : ''}
+          <div class="text-xs flex justify-between">
+            <span><strong>Paciente:</strong> ${escapeHtml(patName)}</span>
+            <span><strong>Data:</strong> ${dateStr}</span>
           </div>
-          <div class="min-h-[160px]">${itemsHtml}</div>
-          ${obs ? `<div class="mt-4 p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700"><strong>Observações:</strong> ${escapeHtml(obs)}</div>` : ''}
-          <div class="mt-10 pt-4 flex flex-col items-center text-center">
-            <div class="w-64 border-t border-slate-800 pt-1 text-xs font-bold text-slate-900">${escapeHtml(doc.name || 'Médico(a)')}</div>
-            <div class="text-[11px] text-slate-600">${escapeHtml(doc.crm || '')}</div>
+          <div>${itemsHtml}</div>
+          ${obs ? `<div class="text-xs bg-slate-50 p-3 rounded border border-slate-200"><strong>Observações:</strong> ${escapeHtml(obs)}</div>` : ''}
+          <div class="pt-10 text-center text-xs">
+            <div class="w-64 mx-auto border-t border-slate-800 pt-1 font-bold">${escapeHtml(doc.name || '')}</div>
+            <div class="text-slate-600">${escapeHtml(doc.crm || '')}</div>
           </div>
         </div>
       `;
-
-      if (type === 'especial') {
-        area.innerHTML = `${buildViaHtml('1ª Via - Farmácia')}<div class="via-divider"></div>${buildViaHtml('2ª Via - Paciente')}`;
-      } else {
-        area.innerHTML = buildViaHtml('');
-      }
     }
 
-    function openPreviewModal() {
-      renderPreview();
+    function openRxPreviewModal() {
+      const html = buildRxPreviewHtml();
+      document.getElementById('preview-content').innerHTML = html;
+      document.getElementById('print-area').innerHTML = html;
       openModal('preview-modal');
     }
 
-    function openAtendimentoPreviewModal() {
-      const area = document.getElementById('print-area');
-      const doc = state.data.doctor || DEFAULT_DATA.doctor;
-      const evolucao = buildEvolucaoText() || 'Nenhum dado de atendimento preenchido.';
-      const dateFormatted = new Date().toLocaleDateString('pt-BR');
-
-      area.innerHTML = `
-        <div>
-          <div class="flex items-start justify-between border-b-2 border-slate-800 pb-3 mb-4">
+    function printClinicalSheet() {
+      const doc = state.data.doctor || {};
+      const evo = buildEvolutionText() || 'Sem dados preenchidos.';
+      const html = `
+        <div class="space-y-4">
+          <div class="border-b-2 border-slate-900 pb-3 flex justify-between items-start">
             <div>
-              <h4 class="text-base font-extrabold text-slate-900 uppercase tracking-wide">EVOLUÇÃO / ATENDIMENTO CLÍNICO</h4>
-              <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(doc.clinic || '')} • ${escapeHtml(doc.city || '')}</p>
+              <h4 class="text-sm font-extrabold uppercase">${escapeHtml(doc.clinic || 'Unidade de Saúde')}</h4>
+              <p class="text-xs text-slate-600">${escapeHtml(doc.city || '')}</p>
             </div>
-            <span class="text-xs font-semibold text-slate-600">${escapeHtml(dateFormatted)}</span>
+            <span class="text-[11px] font-extrabold px-2.5 py-1 border border-slate-900 rounded">ATENDIMENTO CLÍNICO</span>
           </div>
-          <pre class="whitespace-pre-wrap font-sans text-xs text-slate-800 leading-relaxed">${escapeHtml(evolucao)}</pre>
-          <div class="mt-10 pt-4 flex flex-col items-center text-center">
-            <div class="w-64 border-t border-slate-800 pt-1 text-xs font-bold text-slate-900">${escapeHtml(doc.name || 'Médico(a)')}</div>
-            <div class="text-[11px] text-slate-600">${escapeHtml(doc.crm || '')}</div>
+          <pre class="whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-900">${escapeHtml(evo)}</pre>
+          <div class="pt-10 text-center text-xs">
+            <div class="w-64 mx-auto border-t border-slate-800 pt-1 font-bold">${escapeHtml(doc.name || '')}</div>
+            <div class="text-slate-600">${escapeHtml(doc.crm || '')}</div>
           </div>
         </div>
       `;
+      document.getElementById('preview-content').innerHTML = html;
+      document.getElementById('print-area').innerHTML = html;
       openModal('preview-modal');
-    }
-
-    // ---- MEDICAÇÕES ----
-    function renderMedLibrary() {
-      const tbody = document.getElementById('med-table-body');
-      const countEl = document.getElementById('med-count');
-      const q = (document.getElementById('med-search')?.value || '').trim().toLowerCase();
-      const meds = (state.data.medications || []).filter((m) =>
-        !q || (m.name || '').toLowerCase().includes(q) || (m.cls || '').toLowerCase().includes(q)
-      );
-
-      if (countEl) countEl.textContent = `${meds.length} medicações`;
-      if (!meds.length) {
-        tbody.innerHTML = '<tr><td colspan="5" class="py-6 text-center text-slate-400 italic">Nenhuma medicação encontrada.</td></tr>';
-        return;
-      }
-
-      tbody.innerHTML = meds.map((m) => `
-        <tr class="hover:bg-slate-50">
-          <td class="py-3 px-5 font-semibold text-slate-900">${escapeHtml(m.name)}${m.cls ? `<span class="block text-[11px] font-normal text-slate-500">${escapeHtml(m.cls)}</span>` : ''}</td>
-          <td class="py-3 px-4 text-slate-700">${escapeHtml(m.via || '-')}</td>
-          <td class="py-3 px-4 text-slate-700">${escapeHtml(m.qty || '-')}</td>
-          <td class="py-3 px-4 text-slate-600">${escapeHtml(m.poso || '-')}</td>
-          <td class="py-3 px-5 text-right whitespace-nowrap">
-            <button onclick="openMedModal('${m.id}')" class="p-1.5 text-slate-500 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
-            <button onclick="deleteMed('${m.id}')" class="p-1.5 text-slate-500 hover:text-red-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
-          </td>
-        </tr>
-      `).join('');
-      refreshIcons();
-    }
-
-    function openMedModal(id = null) {
-      const med = id ? (state.data.medications || []).find((m) => m.id === id) : null;
-      document.getElementById('med-modal-title').textContent = med ? 'Editar Medicação' : 'Nova Medicação';
-      document.getElementById('med-form-id').value = med ? med.id : '';
-      document.getElementById('med-form-name').value = med ? med.name : '';
-      document.getElementById('med-form-via').value = med ? (med.via || 'VO') : 'VO';
-      document.getElementById('med-form-qty').value = med ? (med.qty || '') : '';
-      document.getElementById('med-form-poso').value = med ? (med.poso || '') : '';
-      document.getElementById('med-form-class').value = med ? (med.cls || '') : '';
-      openModal('med-modal');
-    }
-
-    function saveMed() {
-      const id = document.getElementById('med-form-id').value;
-      const name = document.getElementById('med-form-name').value.trim();
-      const poso = document.getElementById('med-form-poso').value.trim();
-      if (!name) {
-        showToast('Informe o nome da medicação.', 'error');
-        return;
-      }
-      const payload = {
-        id: id || generateId('m'),
-        name,
-        via: document.getElementById('med-form-via').value.trim() || 'VO',
-        qty: document.getElementById('med-form-qty').value.trim(),
-        poso,
-        cls: document.getElementById('med-form-class').value.trim()
-      };
-      if (id) {
-        const idx = state.data.medications.findIndex((m) => m.id === id);
-        if (idx >= 0) state.data.medications[idx] = payload;
-      } else {
-        state.data.medications.push(payload);
-      }
-      saveData();
-      closeModal('med-modal');
-      renderAll();
-      showToast('Medicação salva!');
-    }
-
-    function deleteMed(id) {
-      showConfirm('Excluir medicação', 'Deseja remover esta medicação da biblioteca?', () => {
-        state.data.medications = (state.data.medications || []).filter((m) => m.id !== id);
-        saveData();
-        renderAll();
-        showToast('Medicação removida.', 'info');
-      });
-    }
-
-    // ---- DOENÇAS & PROTOCOLOS ----
-    function renderDiseasesGrid() {
-      const grid = document.getElementById('diseases-grid');
-      const q = (document.getElementById('disease-search')?.value || '').trim().toLowerCase();
-      const list = (state.data.diseases || []).filter((d) =>
-        !q || (d.name || '').toLowerCase().includes(q) || (d.cid || '').toLowerCase().includes(q)
-      );
-
-      if (!list.length) {
-        grid.innerHTML = '<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-xs text-slate-400 italic">Nenhum protocolo encontrado.</div>';
-        return;
-      }
-
-      grid.innerHTML = list.map((d) => `
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <div class="flex items-start justify-between gap-2">
-              <div>
-                <h3 class="text-sm font-bold text-slate-900">${escapeHtml(d.name)}</h3>
-                ${d.cid ? `<span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-md border border-teal-100">CID: ${escapeHtml(d.cid)}</span>` : ''}
-              </div>
-              <div class="flex items-center gap-1">
-                <button onclick="openDiseaseModal('${d.id}')" class="p-1.5 text-slate-400 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
-                <button onclick="deleteDisease('${d.id}')" class="p-1.5 text-slate-400 hover:text-red-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
-              </div>
-            </div>
-            ${d.hda ? `<p class="text-xs text-slate-600 line-clamp-2"><strong>HDA:</strong> ${escapeHtml(d.hda)}</p>` : ''}
-            ${d.conduta ? `<p class="text-xs text-slate-600 line-clamp-2"><strong>Conduta:</strong> ${escapeHtml(d.conduta)}</p>` : ''}
-            <p class="text-[11px] text-slate-400 font-medium">${(d.meds || []).length} medicação(ões) no protocolo</p>
-          </div>
-          <button onclick="useDiseaseProtocol('${d.id}')" class="w-full py-2 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold transition">
-            Usar no Atendimento
-          </button>
-        </div>
-      `).join('');
-      refreshIcons();
-    }
-
-    function useDiseaseProtocol(id) {
-      const d = (state.data.diseases || []).find((item) => item.id === id);
-      if (!d) return;
-      switchTab('atendimento');
-      document.getElementById('atend-disease-select').value = d.name;
-      document.getElementById('atend-hda').value = d.hda || '';
-      document.getElementById('atend-ef').value = d.ef || '';
-      document.getElementById('atend-conduta').value = d.conduta || '';
-      state.rxItems = (d.meds || []).map((m) => ({ ...m }));
-      renderRxItems();
-      showToast(`Protocolo "${d.name}" carregado!`);
-    }
-
-    function populateDiseaseModalSelects() {
-      const tplSel = document.getElementById('disease-template-select');
-      if (tplSel) {
-        tplSel.innerHTML = '<option value="">-- Selecione um receituário padrão --</option>' +
-          (state.data.templates || []).map((t) => `<option value="${t.id}">${escapeHtml(t.name)}</option>`).join('');
-      }
-      const medSel = document.getElementById('disease-med-select');
-      if (medSel) {
-        medSel.innerHTML = '<option value="">-- Da biblioteca --</option>' +
-          (state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
-      }
-    }
-
-    function openDiseaseModal(id = null, preset = null) {
-      populateDiseaseModalSelects();
-      const d = id ? (state.data.diseases || []).find((item) => item.id === id) : preset;
-      document.getElementById('disease-modal-title').textContent = id ? 'Editar Protocolo' : 'Nova Doença / Protocolo';
-      document.getElementById('disease-form-id').value = id || '';
-      document.getElementById('disease-form-name').value = d ? (d.name || '') : '';
-      document.getElementById('disease-form-cid').value = d ? (d.cid || '') : '';
-      document.getElementById('disease-form-hda').value = d ? (d.hda || '') : '';
-      document.getElementById('disease-form-ef').value = d ? (d.ef || '') : '';
-      document.getElementById('disease-form-conduta').value = d ? (d.conduta || '') : '';
-      state.diseaseFormMeds = d && Array.isArray(d.meds) ? d.meds.map((m) => ({ ...m })) : [];
-      renderDiseaseFormMeds();
-      openModal('disease-modal');
     }
 
     function saveCurrentPageAsProtocol() {
       openDiseaseModal(null, {
         name: document.getElementById('atend-disease-select').value.trim(),
+        cid: '',
+        templateId: '',
         hda: document.getElementById('atend-hda').value.trim(),
         ef: document.getElementById('atend-ef').value.trim(),
         conduta: document.getElementById('atend-conduta').value.trim(),
@@ -1720,148 +1114,51 @@
       });
     }
 
-    function loadTemplateIntoDiseaseForm() {
-      const tplId = document.getElementById('disease-template-select').value;
-      const tpl = (state.data.templates || []).find((t) => t.id === tplId);
-      if (!tpl) {
-        showToast('Selecione um receituário padrão.', 'error');
-        return;
-      }
-      state.diseaseFormMeds = state.diseaseFormMeds.concat((tpl.items || []).map((it) => ({ ...it })));
-      renderDiseaseFormMeds();
-      showToast(`Itens de "${tpl.name}" adicionados.`);
-    }
-
-    function onSelectMedForDisease(medId) {
-      const med = (state.data.medications || []).find((m) => m.id === medId);
-      if (!med) return;
-      document.getElementById('disease-med-custom').value = med.name || '';
-      document.getElementById('disease-med-via').value = med.via || 'VO';
-      document.getElementById('disease-med-qty').value = med.qty || '';
-      document.getElementById('disease-med-poso').value = med.poso || '';
-    }
-
-    function addMedToDiseaseForm() {
-      const name = document.getElementById('disease-med-custom').value.trim();
-      if (!name) {
-        showToast('Informe o nome da medicação.', 'error');
-        return;
-      }
-      state.diseaseFormMeds.push({
-        name,
-        via: document.getElementById('disease-med-via').value.trim() || 'VO',
-        qty: document.getElementById('disease-med-qty').value.trim(),
-        poso: document.getElementById('disease-med-poso').value.trim()
-      });
-      document.getElementById('disease-med-select').value = '';
-      document.getElementById('disease-med-custom').value = '';
-      document.getElementById('disease-med-qty').value = '';
-      document.getElementById('disease-med-poso').value = '';
-      renderDiseaseFormMeds();
-    }
-
-    function renderDiseaseFormMeds() {
-      const list = document.getElementById('disease-form-meds-list');
-      if (!state.diseaseFormMeds.length) {
-        list.innerHTML = '<p class="text-[11px] text-slate-400 italic">Nenhuma medicação vinculada.</p>';
-        return;
-      }
-      list.innerHTML = state.diseaseFormMeds.map((m, idx) => `
-        <div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-white border border-slate-200 text-xs">
-          <div class="truncate"><strong>${escapeHtml(m.name)}</strong> <span class="text-slate-500">${escapeHtml(m.poso || '')}</span></div>
-          <button type="button" onclick="state.diseaseFormMeds.splice(${idx},1); renderDiseaseFormMeds();" class="text-slate-400 hover:text-red-600"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
-        </div>
-      `).join('');
-      refreshIcons();
-    }
-
-    function saveDisease() {
-      const id = document.getElementById('disease-form-id').value;
-      const name = document.getElementById('disease-form-name').value.trim();
-      if (!name) {
-        showToast('Informe o nome da doença.', 'error');
-        return;
-      }
-      const payload = {
-        id: id || generateId('d'),
-        name,
-        cid: document.getElementById('disease-form-cid').value.trim(),
-        hda: document.getElementById('disease-form-hda').value.trim(),
-        ef: document.getElementById('disease-form-ef').value.trim(),
-        conduta: document.getElementById('disease-form-conduta').value.trim(),
-        meds: state.diseaseFormMeds.map((m) => ({ ...m }))
-      };
-      if (id) {
-        const idx = state.data.diseases.findIndex((d) => d.id === id);
-        if (idx >= 0) state.data.diseases[idx] = payload;
-      } else {
-        state.data.diseases.push(payload);
-      }
-      saveData();
-      closeModal('disease-modal');
-      renderAll();
-      showToast('Protocolo salvo!');
-    }
-
-    function deleteDisease(id) {
-      showConfirm('Excluir protocolo', 'Deseja remover este protocolo?', () => {
-        state.data.diseases = (state.data.diseases || []).filter((d) => d.id !== id);
-        saveData();
-        renderAll();
-        showToast('Protocolo removido.', 'info');
+    function saveCurrentRxAsTemplate() {
+      state.templateFormItems = state.rxItems.map((m) => ({ ...m }));
+      openTemplateModal(null, {
+        name: '',
+        type: document.getElementById('rx-type').value,
+        obs: document.getElementById('rx-obs').value.trim(),
+        items: state.templateFormItems
       });
     }
 
-    // ---- RECEITUÁRIOS PADRÕES ----
+    // Templates
     function setTemplateFilter(filter) {
       state.templateFilter = filter;
       document.querySelectorAll('.tpl-filter-btn').forEach((btn) => {
-        btn.className = 'tpl-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-50';
+        const active = btn.dataset.tplFilter === filter;
+        btn.className = active
+          ? 'tpl-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900 text-white'
+          : 'tpl-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
       });
-      const active = document.getElementById(`tpl-filter-${filter}`);
-      if (active) active.className = 'tpl-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white';
       renderTemplatesGrid();
     }
 
     function renderTemplatesGrid() {
       const grid = document.getElementById('templates-grid');
-      const q = (document.getElementById('tpl-search')?.value || '').trim().toLowerCase();
-      const list = (state.data.templates || []).filter((t) => {
-        const matchType = state.templateFilter === 'all' || t.type === state.templateFilter;
-        const matchQ = !q || (t.name || '').toLowerCase().includes(q);
-        return matchType && matchQ;
-      });
-
+      const list = (state.data.templates || []).filter((t) => state.templateFilter === 'all' || t.type === state.templateFilter);
       if (!list.length) {
-        grid.innerHTML = '<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-xs text-slate-400 italic">Nenhum modelo encontrado.</div>';
+        grid.innerHTML = '<div class="col-span-full text-center text-xs text-slate-400 py-8">Nenhum modelo encontrado.</div>';
         return;
       }
-
-      const badgeMap = {
-        comum: 'bg-slate-100 text-slate-700',
-        especial: 'bg-amber-50 text-amber-800 border border-amber-200',
-        internamento: 'bg-emerald-50 text-emerald-800 border border-emerald-200'
-      };
-      const labelMap = {
-        comum: 'Receituário Comum',
-        especial: 'Controle Especial',
-        internamento: 'Internamento'
-      };
-
       grid.innerHTML = list.map((t) => `
         <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between gap-4">
           <div class="space-y-2">
             <div class="flex items-start justify-between gap-2">
-              <span class="text-[11px] font-bold px-2 py-0.5 rounded-md ${badgeMap[t.type] || badgeMap.comum}">${labelMap[t.type] || 'Modelo'}</span>
-              <div class="flex items-center gap-1">
+              <div>
+                <h3 class="text-sm font-bold text-slate-900">${escapeHtml(t.name)}</h3>
+                <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded uppercase">${escapeHtml(t.type || 'comum')}</span>
+              </div>
+              <div class="flex gap-1">
                 <button onclick="openTemplateModal('${t.id}')" class="p-1.5 text-slate-400 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
                 <button onclick="deleteTemplate('${t.id}')" class="p-1.5 text-slate-400 hover:text-red-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
               </div>
             </div>
-            <h3 class="text-sm font-bold text-slate-900">${escapeHtml(t.name)}</h3>
-            <p class="text-[11px] text-slate-500">${(t.items || []).length} item(ns)</p>
+            <p class="text-xs text-slate-500">${(t.items || []).length} item(ns)</p>
           </div>
-          <button onclick="applyTemplateById('${t.id}')" class="w-full py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold transition">
+          <button onclick="applyTemplateById('${t.id}')" class="w-full py-2 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold">
             Usar Modelo
           </button>
         </div>
@@ -1878,91 +1175,73 @@
       document.getElementById('rx-obs').value = tpl.obs || '';
       state.rxItems = (tpl.items || []).map((it) => ({ ...it }));
       renderRxItems();
-      showToast(`Modelo "${tpl.name}" carregado!`);
-    }
-
-    function saveCurrentRxAsTemplate() {
-      openTemplateModal(null, {
-        name: '',
-        type: document.getElementById('rx-type').value,
-        obs: document.getElementById('rx-obs').value.trim(),
-        items: state.rxItems.map((it) => ({ ...it }))
-      });
+      showToast(`Modelo "${tpl.name}" aplicado!`);
     }
 
     function openTemplateModal(id = null, preset = null) {
-      const medSel = document.getElementById('tpl-med-select');
-      if (medSel) {
-        medSel.innerHTML = '<option value="">-- Escolher da biblioteca --</option>' +
-          (state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
-      }
       const tpl = id ? (state.data.templates || []).find((t) => t.id === id) : preset;
-      document.getElementById('template-modal-title').textContent = id ? 'Editar Modelo Padrão' : 'Novo Modelo Padrão';
-      document.getElementById('tpl-form-id').value = id || '';
-      document.getElementById('tpl-form-name').value = tpl ? (tpl.name || '') : '';
-      document.getElementById('tpl-form-type').value = tpl ? (tpl.type || 'comum') : 'comum';
-      document.getElementById('tpl-form-obs').value = tpl ? (tpl.obs || '') : '';
-      state.tplFormItems = tpl && Array.isArray(tpl.items) ? tpl.items.map((it) => ({ ...it })) : [];
+      document.getElementById('template-modal-title').textContent = id ? 'Editar Receituário Padrão' : 'Novo Receituário Padrão';
+      document.getElementById('template-form-id').value = id || '';
+      document.getElementById('template-form-name').value = tpl ? (tpl.name || '') : '';
+      document.getElementById('template-form-type').value = tpl ? (tpl.type || 'comum') : 'comum';
+      document.getElementById('template-form-obs').value = tpl ? (tpl.obs || '') : '';
+      state.templateFormItems = tpl && Array.isArray(tpl.items) ? tpl.items.map((it) => ({ ...it })) : [];
+
+      document.getElementById('template-med-select').innerHTML =
+        '<option value="">-- Escolher da biblioteca --</option>' +
+        (state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
+
       renderTemplateFormItems();
       openModal('template-modal');
     }
 
-    function onSelectMedForTemplate(medId) {
-      const med = (state.data.medications || []).find((m) => m.id === medId);
-      if (!med) return;
-      document.getElementById('tpl-med-custom').value = med.name || '';
-      document.getElementById('tpl-med-via').value = med.via || 'VO';
-      document.getElementById('tpl-med-qty').value = med.qty || '';
-      document.getElementById('tpl-med-poso').value = med.poso || '';
+    function onSelectMedForTemplate() {
+      const id = document.getElementById('template-med-select').value;
+      const m = (state.data.medications || []).find((x) => x.id === id);
+      if (!m) return;
+      document.getElementById('template-item-name').value = m.name || '';
+      document.getElementById('template-item-via').value = m.via || '';
+      document.getElementById('template-item-qty').value = m.qty || '';
+      document.getElementById('template-item-poso').value = m.poso || '';
     }
 
     function addItemToTemplateForm() {
-      const name = document.getElementById('tpl-med-custom').value.trim();
-      if (!name) {
-        showToast('Informe o nome do item.', 'error');
-        return;
-      }
-      state.tplFormItems.push({
+      const name = document.getElementById('template-item-name').value.trim();
+      if (!name) return;
+      state.templateFormItems.push({
         name,
-        via: document.getElementById('tpl-med-via').value.trim() || 'VO',
-        qty: document.getElementById('tpl-med-qty').value.trim(),
-        poso: document.getElementById('tpl-med-poso').value.trim()
+        via: document.getElementById('template-item-via').value.trim() || 'VO',
+        qty: document.getElementById('template-item-qty').value.trim() || '1 caixa',
+        poso: document.getElementById('template-item-poso').value.trim() || ''
       });
-      document.getElementById('tpl-med-select').value = '';
-      document.getElementById('tpl-med-custom').value = '';
-      document.getElementById('tpl-med-qty').value = '';
-      document.getElementById('tpl-med-poso').value = '';
+      ['template-item-name', 'template-item-via', 'template-item-qty', 'template-item-poso']
+        .forEach((id) => { document.getElementById(id).value = ''; });
       renderTemplateFormItems();
     }
 
     function renderTemplateFormItems() {
-      const list = document.getElementById('tpl-form-items-list');
-      if (!state.tplFormItems.length) {
-        list.innerHTML = '<p class="text-[11px] text-slate-400 italic">Nenhum item adicionado.</p>';
-        return;
-      }
-      list.innerHTML = state.tplFormItems.map((it, idx) => `
-        <div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-white border border-slate-200 text-xs">
-          <div class="truncate"><strong>${escapeHtml(it.name)}</strong> <span class="text-slate-500">${escapeHtml(it.poso || '')}</span></div>
-          <button type="button" onclick="state.tplFormItems.splice(${idx},1); renderTemplateFormItems();" class="text-slate-400 hover:text-red-600"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
+      const box = document.getElementById('template-form-items');
+      box.innerHTML = state.templateFormItems.map((it, i) => `
+        <div class="flex items-center justify-between bg-white px-3 py-2 rounded-lg border border-slate-200 text-xs">
+          <span><strong>${escapeHtml(it.name)}</strong> (${escapeHtml(it.via)}) — ${escapeHtml(it.poso)}</span>
+          <button type="button" onclick="state.templateFormItems.splice(${i},1);renderTemplateFormItems();" class="text-red-600 font-bold">✕</button>
         </div>
       `).join('');
-      refreshIcons();
     }
 
     function saveTemplate() {
-      const id = document.getElementById('tpl-form-id').value;
-      const name = document.getElementById('tpl-form-name').value.trim();
+      const name = document.getElementById('template-form-name').value.trim();
       if (!name) {
         showToast('Informe o nome do modelo.', 'error');
         return;
       }
+      const id = document.getElementById('template-form-id').value;
       const payload = {
         id: id || generateId('t'),
         name,
-        type: document.getElementById('tpl-form-type').value,
-        obs: document.getElementById('tpl-form-obs').value.trim(),
-        items: state.tplFormItems.map((it) => ({ ...it }))
+        type: document.getElementById('template-form-type').value,
+        obs: document.getElementById('template-form-obs').value.trim(),
+        items: state.templateFormItems.map((it) => ({ ...it }))
       };
       if (id) {
         const idx = state.data.templates.findIndex((t) => t.id === id);
@@ -1971,34 +1250,323 @@
         state.data.templates.push(payload);
       }
       saveData();
+      populateDatalists();
+      renderTemplatesGrid();
       closeModal('template-modal');
-      renderAll();
       showToast('Modelo salvo!');
     }
 
     function deleteTemplate(id) {
-      showConfirm('Excluir modelo', 'Deseja remover este modelo padrão?', () => {
-        state.data.templates = (state.data.templates || []).filter((t) => t.id !== id);
-        saveData();
-        renderAll();
-        showToast('Modelo removido.', 'info');
-      });
+      state.data.templates = (state.data.templates || []).filter((t) => t.id !== id);
+      saveData();
+      populateDatalists();
+      renderTemplatesGrid();
+      showToast('Modelo removido.');
     }
 
-    async function init() {
-      const hadLocal = loadData();
-      const dateInput = document.getElementById('rx-date');
-      if (dateInput && !dateInput.value) {
-        dateInput.value = new Date().toISOString().split('T')[0];
+    // Medicações
+    function renderMedLibrary() {
+      const q = (document.getElementById('med-search').value || '').trim().toLowerCase();
+      const grid = document.getElementById('meds-grid');
+      const list = (state.data.medications || []).filter((m) =>
+        (m.name || '').toLowerCase().includes(q) || (m.cls || '').toLowerCase().includes(q)
+      );
+      if (!list.length) {
+        grid.innerHTML = '<div class="col-span-full text-center text-xs text-slate-400 py-8">Nenhuma medicação encontrada.</div>';
+        return;
       }
-      renderAll();
+      grid.innerHTML = list.map((m) => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="text-sm font-bold text-slate-900">${escapeHtml(m.name)}</h3>
+              <div class="flex gap-1">
+                <button onclick="openMedModal('${m.id}')" class="p-1.5 text-slate-400 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
+                <button onclick="deleteMed('${m.id}')" class="p-1.5 text-slate-400 hover:text-red-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+              </div>
+            </div>
+            <p class="text-[11px] text-teal-700 font-semibold mt-0.5">${escapeHtml(m.cls || 'Geral')} • ${escapeHtml(m.via || 'VO')} • ${escapeHtml(m.qty || '')}</p>
+            <p class="text-xs text-slate-600 mt-2">${escapeHtml(m.poso || '')}</p>
+          </div>
+        </div>
+      `).join('');
+      refreshIcons();
+    }
 
-      if (!hadLocal) {
-        const loadedExternal = await loadExternalDataJson();
-        if (loadedExternal) {
-          renderAll();
-        }
+    function openMedModal(id = null) {
+      const m = id ? (state.data.medications || []).find((x) => x.id === id) : null;
+      document.getElementById('med-modal-title').textContent = id ? 'Editar Medicação' : 'Nova Medicação';
+      document.getElementById('med-form-id').value = id || '';
+      document.getElementById('med-form-name').value = m ? m.name : '';
+      document.getElementById('med-form-via').value = m ? m.via : '';
+      document.getElementById('med-form-qty').value = m ? m.qty : '';
+      document.getElementById('med-form-cls').value = m ? m.cls : '';
+      document.getElementById('med-form-poso').value = m ? m.poso : '';
+      openModal('med-modal');
+    }
+
+    function saveMed() {
+      const name = document.getElementById('med-form-name').value.trim();
+      if (!name) {
+        showToast('Informe o nome da medicação.', 'error');
+        return;
       }
+      const id = document.getElementById('med-form-id').value;
+      const payload = {
+        id: id || generateId('m'),
+        name,
+        via: document.getElementById('med-form-via').value.trim() || 'VO',
+        qty: document.getElementById('med-form-qty').value.trim() || '1 caixa',
+        cls: document.getElementById('med-form-cls').value.trim() || 'Geral',
+        poso: document.getElementById('med-form-poso').value.trim()
+      };
+      if (id) {
+        const idx = state.data.medications.findIndex((m) => m.id === id);
+        if (idx >= 0) state.data.medications[idx] = payload;
+      } else {
+        state.data.medications.push(payload);
+      }
+      saveData();
+      populateDatalists();
+      renderMedLibrary();
+      closeModal('med-modal');
+      showToast('Medicação salva!');
+    }
+
+    function deleteMed(id) {
+      state.data.medications = (state.data.medications || []).filter((m) => m.id !== id);
+      saveData();
+      populateDatalists();
+      renderMedLibrary();
+      showToast('Medicação removida.');
+    }
+
+    // Doenças & Protocolos
+    function renderDiseasesGrid() {
+      const q = (document.getElementById('disease-search').value || '').trim().toLowerCase();
+      const grid = document.getElementById('diseases-grid');
+      const list = (state.data.diseases || []).filter((d) =>
+        (d.name || '').toLowerCase().includes(q) || (d.cid || '').toLowerCase().includes(q)
+      );
+      if (!list.length) {
+        grid.innerHTML = '<div class="col-span-full text-center text-xs text-slate-400 py-8">Nenhum protocolo encontrado.</div>';
+        return;
+      }
+      grid.innerHTML = list.map((d) => {
+        const linkedTpl = d.templateId ? (state.data.templates || []).find((t) => t.id === d.templateId) : null;
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between gap-4">
+            <div class="space-y-2">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="text-sm font-bold text-slate-900">${escapeHtml(d.name)}</h3>
+                  <div class="flex flex-wrap gap-1.5 mt-1">
+                    ${d.cid ? `<span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded border border-teal-100">CID: ${escapeHtml(d.cid)}</span>` : ''}
+                    ${linkedTpl ? `<span class="text-[11px] font-semibold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Receita: ${escapeHtml(linkedTpl.name)}</span>` : ''}
+                  </div>
+                </div>
+                <div class="flex gap-1">
+                  <button onclick="openDiseaseModal('${d.id}')" class="p-1.5 text-slate-400 hover:text-teal-700"><i data-lucide="pencil" class="w-4 h-4"></i></button>
+                  <button onclick="deleteDisease('${d.id}')" class="p-1.5 text-slate-400 hover:text-red-600"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                </div>
+              </div>
+              ${d.conduta ? `<p class="text-xs text-slate-600 line-clamp-2"><strong>Conduta:</strong> ${escapeHtml(d.conduta)}</p>` : ''}
+            </div>
+            <button onclick="useDiseaseProtocol('${d.id}')" class="w-full py-2 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold">
+              Usar no Atendimento
+            </button>
+          </div>
+        `;
+      }).join('');
+      refreshIcons();
+    }
+
+    function useDiseaseProtocol(id) {
+      const d = (state.data.diseases || []).find((item) => item.id === id);
+      if (!d) return;
+      switchTab('atendimento');
+      document.getElementById('atend-disease-select').value = d.name;
+      document.getElementById('atend-hda').value = d.hda || '';
+      document.getElementById('atend-ef').value = d.ef || '';
+      document.getElementById('atend-conduta').value = d.conduta || '';
+      const linkedTpl = d.templateId ? (state.data.templates || []).find((t) => t.id === d.templateId) : null;
+      if (linkedTpl) {
+        document.getElementById('rx-template-select').value = linkedTpl.name;
+        document.getElementById('rx-type').value = linkedTpl.type || 'comum';
+        document.getElementById('rx-obs').value = linkedTpl.obs || '';
+        state.rxItems = (linkedTpl.items || []).map((it) => ({ ...it }));
+      } else {
+        state.rxItems = (d.meds || []).map((m) => ({ ...m }));
+      }
+      renderRxItems();
+      showToast(`Protocolo "${d.name}" carregado!`);
+    }
+
+    function openDiseaseModal(id = null, preset = null) {
+      const d = id ? (state.data.diseases || []).find((item) => item.id === id) : preset;
+      document.getElementById('disease-modal-title').textContent = id ? 'Editar Protocolo' : 'Nova Doença / Protocolo';
+      document.getElementById('disease-form-id').value = id || '';
+      document.getElementById('disease-form-name').value = d ? (d.name || '') : '';
+      document.getElementById('disease-form-cid').value = d ? (d.cid || '') : '';
+      document.getElementById('disease-form-hda').value = d ? (d.hda || '') : '';
+      document.getElementById('disease-form-ef').value = d ? (d.ef || '') : '';
+      document.getElementById('disease-form-conduta').value = d ? (d.conduta || '') : '';
+
+      const linkedSel = document.getElementById('disease-linked-template');
+      linkedSel.innerHTML = '<option value="">-- Nenhum receituário vinculado --</option>' +
+        (state.data.templates || []).map((t) => `<option value="${t.id}">${escapeHtml(t.name)}</option>`).join('');
+      linkedSel.value = d ? (d.templateId || '') : '';
+
+      document.getElementById('disease-med-select').innerHTML =
+        '<option value="">-- Da biblioteca --</option>' +
+        (state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
+
+      state.diseaseFormMeds = d && Array.isArray(d.meds) ? d.meds.map((m) => ({ ...m })) : [];
+      renderDiseaseFormMeds();
+      openModal('disease-modal');
+    }
+
+    function syncDiseaseTemplateLink(tplId) {
+      const tpl = (state.data.templates || []).find((t) => t.id === tplId);
+      if (!tpl) return;
+      state.diseaseFormMeds = (tpl.items || []).map((it) => ({ ...it }));
+      renderDiseaseFormMeds();
+    }
+
+    function onSelectMedForDisease() {
+      const id = document.getElementById('disease-med-select').value;
+      const m = (state.data.medications || []).find((x) => x.id === id);
+      if (!m) return;
+      document.getElementById('disease-med-name').value = m.name || '';
+      document.getElementById('disease-med-via').value = m.via || '';
+      document.getElementById('disease-med-qty').value = m.qty || '';
+      document.getElementById('disease-med-poso').value = m.poso || '';
+    }
+
+    function addMedToDiseaseForm() {
+      const name = document.getElementById('disease-med-name').value.trim();
+      if (!name) return;
+      state.diseaseFormMeds.push({
+        name,
+        via: document.getElementById('disease-med-via').value.trim() || 'VO',
+        qty: document.getElementById('disease-med-qty').value.trim() || '1 caixa',
+        poso: document.getElementById('disease-med-poso').value.trim() || ''
+      });
+      ['disease-med-name', 'disease-med-via', 'disease-med-qty', 'disease-med-poso']
+        .forEach((id) => { document.getElementById(id).value = ''; });
+      renderDiseaseFormMeds();
+    }
+
+    function renderDiseaseFormMeds() {
+      const box = document.getElementById('disease-form-meds');
+      box.innerHTML = state.diseaseFormMeds.map((m, i) => `
+        <div class="flex items-center justify-between bg-white px-3 py-2 rounded-lg border border-slate-200 text-xs">
+          <span><strong>${escapeHtml(m.name)}</strong> (${escapeHtml(m.via)}) — ${escapeHtml(m.poso)}</span>
+          <button type="button" onclick="state.diseaseFormMeds.splice(${i},1);renderDiseaseFormMeds();" class="text-red-600 font-bold">✕</button>
+        </div>
+      `).join('');
+    }
+
+    function saveDisease() {
+      const name = document.getElementById('disease-form-name').value.trim();
+      if (!name) {
+        showToast('Informe o nome da doença.', 'error');
+        return;
+      }
+      const id = document.getElementById('disease-form-id').value;
+      const payload = {
+        id: id || generateId('d'),
+        name,
+        cid: document.getElementById('disease-form-cid').value.trim(),
+        templateId: document.getElementById('disease-linked-template').value || '',
+        hda: document.getElementById('disease-form-hda').value.trim(),
+        ef: document.getElementById('disease-form-ef').value.trim(),
+        conduta: document.getElementById('disease-form-conduta').value.trim(),
+        meds: state.diseaseFormMeds.map((m) => ({ ...m }))
+      };
+      if (id) {
+        const idx = state.data.diseases.findIndex((d) => d.id === id);
+        if (idx >= 0) state.data.diseases[idx] = payload;
+      } else {
+        state.data.diseases.push(payload);
+      }
+      saveData();
+      populateDatalists();
+      renderDiseasesGrid();
+      closeModal('disease-modal');
+      showToast('Protocolo salvo!');
+    }
+
+    function deleteDisease(id) {
+      state.data.diseases = (state.data.diseases || []).filter((d) => d.id !== id);
+      saveData();
+      populateDatalists();
+      renderDiseasesGrid();
+      showToast('Protocolo removido.');
+    }
+
+    // Exportar / Importar
+    function openExportModal() {
+      document.getElementById('export-count-meds').textContent = (state.data.medications || []).length;
+      document.getElementById('export-count-tpl').textContent = (state.data.templates || []).length;
+      document.getElementById('export-count-diseases').textContent = (state.data.diseases || []).length;
+      openModal('export-modal');
+    }
+
+    function downloadJsonFile(filename, data) {
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function confirmExportData() {
+      const targets = [];
+      if (document.getElementById('export-check-meds').checked) targets.push({ file: 'remedios.json', data: state.data.medications || [] });
+      if (document.getElementById('export-check-tpl').checked) targets.push({ file: 'receitas.json', data: state.data.templates || [] });
+      if (document.getElementById('export-check-diseases').checked) targets.push({ file: 'pathos.json', data: state.data.diseases || [] });
+      if (!targets.length) {
+        showToast('Selecione pelo menos um arquivo.', 'error');
+        return;
+      }
+      targets.forEach((t, i) => setTimeout(() => downloadJsonFile(t.file, t.data), i * 140));
+      closeModal('export-modal');
+      showToast('Arquivos JSON exportados!');
+    }
+
+    function importDataFile(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          const lower = file.name.toLowerCase();
+          if (Array.isArray(parsed)) {
+            if (lower.includes('remedio') || lower.includes('medicac')) {
+              state.data.medications = parsed;
+            } else if (lower.includes('receita') || lower.includes('template')) {
+              state.data.templates = parsed;
+            } else if (lower.includes('patho') || lower.includes('doenc')) {
+              state.data.diseases = parsed;
+            } else {
+              state.data.medications = parsed;
+            }
+          } else {
+            state.data = normalizeData(parsed);
+          }
+          saveData();
+          renderAll();
+          showToast('Dados importados com sucesso!');
+        } catch (err) {
+          showToast('Arquivo JSON inválido.', 'error');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
     }
 
     window.addEventListener('DOMContentLoaded', init);
