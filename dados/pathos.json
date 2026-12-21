@@ -166,7 +166,7 @@
     },
     "hda": "Déficit neurológico súbito: __. Última vez visto normal: __h__. Anticoagulante/antiagregante: __. AVC, sangramento, cirurgia ou trauma prévios: __. Comorbidades/alergias: __.",
     "ef": "PA: __. HGT: __. SpO2: __%. Glasgow: __. NIHSS: __.\nFace: __ Força: __ Fala: __ Campo visual: __",
-    "conduta": "Acionar protocolo AVC. TC sem contraste e HGT; angio-TC se disponível. Trombólise conforme critérios. Após, aplicar o receituário \"AVCi - pós-trombólise (24h)\". Discutir trombectomia e transferência.",
+    "conduta": "Acionar protocolo AVC. TC de crânio sem contraste e HGT. Não atrasar a trombólise para angio-TC ou perfusão (angio-TC logo após a TC se houver trombectomia ou transferência rápida).\nINDICAÇÃO (AHA/ASA 2026): déficit incapacitante com início < 4,5 h, qualquer NIHSS. Déficit não incapacitante: não trombolisar; dupla antiagregação. De 4,5 a 9 h ou ao despertar: só com penumbra em perfusão automatizada (ou DWI-FLAIR).\nNÃO TROMBOLISAR: hemorragia na TC; hipodensidade extensa e clara correspondente ao déficit; neurocirurgia craniana ou espinhal ou TCE moderado a grave < 14 dias; lesão medular aguda < 3 meses; tumor intra-axial; endocardite; dissecção de aorta; plaquetas < 100 mil, INR > 1,7, TTPa > 40 s ou TP > 15 s; PA que não se mantém ≤ 185/110.\nINDIVIDUALIZAR (relativas): DOAC < 48 h; AVCi < 3 meses; sangramento GI/GU < 21 dias; cirurgia não neurológica de grande porte < 10 dias; punção dural ou arterial não compressível < 7 dias; IAM com supra < 3 meses; gestação e puerpério; dissecção intracraniana; HIC prévia; > 10 microssangramentos; incapacidade prévia. Antiagregante prévio não contraindica. Glicemia < 50 mg/dL: corrigir e reavaliar.\nTROMBECTOMIA (discutir sempre; não atrasar nem substituir a trombólise elegível): ICA/M1 até 6 h com NIHSS ≥ 6, mRS 0–1 e ASPECTS 3–10; 6–24 h com seleção por imagem (novidade: ASPECTS 3–5 em < 80 anos sem efeito de massa); basilar até 24 h com NIHSS ≥ 10 e PC-ASPECTS ≥ 6. Após trombólise, aplicar o receituário \"AVCi - pós-trombólise (24h)\".",
     "meds": []
   },
   {
@@ -181,7 +181,7 @@
     },
     "hda": "Déficit neurológico súbito: __. Última vez visto normal: __h__. Anticoagulante/antiagregante: __. AVC, sangramento, cirurgia ou trauma prévios: __. Comorbidades/alergias: __.",
     "ef": "PA: __. HGT: __. SpO2: __%. Glasgow: __. NIHSS: __.\nFace: __ Força: __ Fala: __ Campo visual: __",
-    "conduta": "TC sem contraste e HGT; avaliar trombectomia. Antiagregação, estatina, profilaxia de TEV e internação em unidade de AVC.",
+    "conduta": "TC sem contraste e HGT; angio-TC para avaliar oclusão e trombectomia (critérios na conduta do protocolo com trombólise). Déficit não incapacitante: dupla antiagregação em vez de trombólise. Internar em unidade de AVC. FA: anticoagulação oral precoce é razoável em AVC mais leve; decidir com a neurologia. Glicemia 140–180 mg/dL.",
     "meds": []
   }
 ]
