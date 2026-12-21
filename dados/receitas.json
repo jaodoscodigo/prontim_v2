@@ -424,5 +424,155 @@
         "poso": "2 inalações de manhã e 2 à noite, e 1 inalação se sintomas. Máximo de 12 inalações em 24h (MART, etapa 4, GINA 2026)."
       }
     ]
+  },
+  {
+    "id": "tpl_avci_trombolise",
+    "name": "AVCi - trombólise EV",
+    "type": "internamento",
+    "obs": "Escolher UM trombolítico. Janela até 4,5h, déficit incapacitante, TC sem hemorragia e HGT. PA ≤ 185/110 antes e ≤ 180/105 durante e após. Excluir: hemorragia, AVCi ou TCE grave ou neurocirurgia em 3 meses, plaquetas < 100 mil, INR > 1,7, anticoagulante direto < 48h, dissecção de aorta, endocardite. Conferir lista completa de contraindicações (AHA/ASA 2026). Não atrasar trombectomia.",
+    "items": [
+      {
+        "name": "Alteplase 1 mg/mL (opção 1)",
+        "via": "EV",
+        "qty": "0,9 mg/kg (máx. 90 mg)",
+        "poso": "10% em bolus em 1 min e 90% em BIC em 1h. Volumes bolus + BIC (mL): 50 kg: 4,5 + 40,5; 60 kg: 5,4 + 48,6; 70 kg: 6,3 + 56,7; 80 kg: 7,2 + 64,8; 90 kg: 8,1 + 72,9; ≥ 100 kg: 9,0 + 81,0."
+      },
+      {
+        "name": "Tenecteplase 5 mg/mL (opção 2)",
+        "via": "EV",
+        "qty": "0,25 mg/kg (máx. 25 mg)",
+        "poso": "Bolus único. < 60 kg: 3 mL; 60 a < 70: 3,5 mL; 70 a < 80: 4 mL; 80 a < 90: 4,5 mL; ≥ 90 kg: 5 mL."
+      },
+      {
+        "name": "Nitroprussiato de sódio",
+        "via": "EV (BIC)",
+        "qty": "Titular",
+        "poso": "Se PA acima da meta."
+      },
+      {
+        "name": "Monitorização neurológica e PA",
+        "via": "-",
+        "qty": "-",
+        "poso": "PA e NIHSS 15/15 min por 2h, 30/30 min por 6h, depois 1/1h até 24h."
+      },
+      {
+        "name": "Se piora neurológica, cefaleia intensa, vômitos ou convulsão",
+        "via": "-",
+        "qty": "-",
+        "poso": "Suspender infusão e repetir TC. Se sangramento: crioprecipitado 10 U; ácido tranexâmico 1 g EV é alternativa."
+      },
+      {
+        "name": "Se angioedema orolingual",
+        "via": "-",
+        "qty": "-",
+        "poso": "Suspender alteplase e proteger via aérea. Metilprednisolona 125 mg e difenidramina 50 mg EV; adrenalina se progressão."
+      }
+    ]
+  },
+  {
+    "id": "tpl_avci_pos",
+    "name": "AVCi - pós-trombólise (24h)",
+    "type": "internamento",
+    "obs": "UTI ou unidade de AVC. PA < 180/105. Sem antiagregante ou anticoagulante por 24h e até imagem de controle sem sangramento. Evitar sondas e acessos desnecessários.",
+    "items": [
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Até avaliação de deglutição."
+      },
+      {
+        "name": "SF 0,9%",
+        "via": "EV",
+        "qty": "500–1000 mL",
+        "poso": "De 12/12h, ajustar à volemia."
+      },
+      {
+        "name": "Glicemia capilar",
+        "via": "-",
+        "qty": "-",
+        "poso": "Alvo 140–180 mg/dL. Tratar hipoglicemia (< 60 mg/dL) com glicose 50% EV."
+      },
+      {
+        "name": "Insulina regular",
+        "via": "SC",
+        "qty": "Conforme HGT",
+        "poso": "181–200: 2 UI; 201–250: 4 UI; 251–300: 6 UI; 301–350: 8 UI; 351–400: 10 UI; > 400: 12 UI."
+      },
+      {
+        "name": "Controle térmico",
+        "via": "-",
+        "qty": "-",
+        "poso": "Evitar hipo e hipertermia; tratar febre."
+      },
+      {
+        "name": "Compressão pneumática",
+        "via": "-",
+        "qty": "-",
+        "poso": "Profilaxia mecânica de TEV."
+      }
+    ]
+  },
+  {
+    "id": "tpl_avci_sem",
+    "name": "AVCi - sem trombólise",
+    "type": "internamento",
+    "obs": "Avaliar trombectomia (angio-TC; até 24h em casos selecionados). Tolerar PA até 220/120 se não houver outra indicação de redução. Cabeceira a 0° se NIHSS alto ou suspeita de grande vaso, sem risco de aspiração.",
+    "items": [
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Até avaliação de deglutição."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO/SNE",
+        "qty": "-",
+        "poso": "Ataque 300 mg, depois 100 mg/dia."
+      },
+      {
+        "name": "Clopidogrel 75 mg (só se AVC menor não cardioembólico)",
+        "via": "VO/SNE",
+        "qty": "-",
+        "poso": "NIHSS ≤ 3 até 24h (ou ≤ 5 até 72h se aterosclerótico): 300 mg de ataque, depois 75 mg/dia com AAS por 21 dias."
+      },
+      {
+        "name": "Atorvastatina 80 mg",
+        "via": "VO/SNE",
+        "qty": "1 comprimido",
+        "poso": "1x/dia."
+      },
+      {
+        "name": "Enoxaparina 40 mg",
+        "via": "SC",
+        "qty": "1 seringa",
+        "poso": "1x/dia (ClCr < 30: 20 mg). Alternativa: HNF 5.000 UI 8/8h."
+      },
+      {
+        "name": "SF 0,9%",
+        "via": "EV",
+        "qty": "500–1000 mL",
+        "poso": "De 12/12h, ajustar à volemia."
+      },
+      {
+        "name": "Glicemia capilar",
+        "via": "-",
+        "qty": "-",
+        "poso": "Alvo 140–180 mg/dL. Tratar hipoglicemia (< 60 mg/dL) com glicose 50% EV."
+      },
+      {
+        "name": "Insulina regular",
+        "via": "SC",
+        "qty": "Conforme HGT",
+        "poso": "181–200: 2 UI; 201–250: 4 UI; 251–300: 6 UI; 301–350: 8 UI; 351–400: 10 UI; > 400: 12 UI."
+      },
+      {
+        "name": "Controle térmico",
+        "via": "-",
+        "qty": "-",
+        "poso": "Evitar hipo e hipertermia; tratar febre."
+      }
+    ]
   }
 ]

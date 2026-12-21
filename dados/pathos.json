@@ -153,5 +153,35 @@
     "ef": "Critérios (qualquer um): não consegue falar ou deitar, SpO2 < 92%, FR > 30, musculatura acessória, tórax silencioso, PFE < 50%.\nSpO2 em ar ambiente: __%. FR: __ irpm. FC: __ bpm. PFE/VEF1: __.\nAR: __",
     "conduta": "Monitorização, O2, SABA + ipratrópio, corticoide sistêmico; magnésio se refratário; considerar UTI/IOT.",
     "meds": []
+  },
+  {
+    "id": "d_avci_tromb",
+    "name": "AVC isquêmico - com trombólise",
+    "cid": "I63",
+    "templateId": "tpl_avci_trombolise",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_avci_trombolise"
+    },
+    "hda": "Déficit neurológico súbito: __. Última vez visto normal: __h__. Anticoagulante/antiagregante: __. AVC, sangramento, cirurgia ou trauma prévios: __. Comorbidades/alergias: __.",
+    "ef": "PA: __. HGT: __. SpO2: __%. Glasgow: __. NIHSS: __.\nFace: __ Força: __ Fala: __ Campo visual: __",
+    "conduta": "Acionar protocolo AVC. TC sem contraste e HGT; angio-TC se disponível. Trombólise conforme critérios. Após, aplicar o receituário \"AVCi - pós-trombólise (24h)\". Discutir trombectomia e transferência.",
+    "meds": []
+  },
+  {
+    "id": "d_avci_sem",
+    "name": "AVC isquêmico - sem trombólise",
+    "cid": "I63",
+    "templateId": "tpl_avci_sem",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_avci_sem"
+    },
+    "hda": "Déficit neurológico súbito: __. Última vez visto normal: __h__. Anticoagulante/antiagregante: __. AVC, sangramento, cirurgia ou trauma prévios: __. Comorbidades/alergias: __.",
+    "ef": "PA: __. HGT: __. SpO2: __%. Glasgow: __. NIHSS: __.\nFace: __ Força: __ Fala: __ Campo visual: __",
+    "conduta": "TC sem contraste e HGT; avaliar trombectomia. Antiagregação, estatina, profilaxia de TEV e internação em unidade de AVC.",
+    "meds": []
   }
 ]
