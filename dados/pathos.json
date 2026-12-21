@@ -1,1 +1,112 @@
-[]
+[
+  {
+    "id": "d_scasst_cate",
+    "name": "Síndrome coronariana aguda com supra de ST (Angioplastia Primária / CATE)",
+    "cid": "I21",
+    "templateId": "tpl_scasst_cate_internamento",
+    "templateIds": {
+      "comum": "tpl_scasst_cate_alta",
+      "especial": "",
+      "internamento": "tpl_scasst_cate_internamento"
+    },
+    "hda": "Dor torácica precordial/opressiva iniciada há __ horas, com irradiação para __ (MSE, mandíbula, dorso), acompanhada ou não de sudorese fria, náuseas, vômitos ou dispneia. Atenção a equivalentes anginosos (até 1/3 dos casos, sobretudo idosos e mulheres): dor epigástrica, dispepsia, dispneia, sudorese, hipotensão ou síncope. Investigar uso recente de Sildenafil (< 24h) / Tadalafila (< 48h), cocaína, alergias, sangramento ativo e comorbidades cardiovasculares.",
+    "ef": "Geral: REG/GEG, vigil, corado/descorado, sudoreico ou não, hidratado.\nCV: RCR em 2T, bulhas normo/hipofonéticas, sem/com sopros novos, pesquisa de B3 e turgência jugular; pulsos periféricos simétricos (afastar dissecção de aorta).\nAR: MV+ bilateralmente, sem/com estertores crepitantes.\nAbdome: plano, flácido, indolor à palpação, RHA+.\nExtremidades: perfusão periférica preservada (TEC < 3 s), sem/com edema assimétrico (afastar TEP/TVP).",
+    "conduta": "1) Sala de emergência: monitorização contínua (SSVV), 2 acessos venosos calibrosos e O2 suplementar apenas se SatO2 < 90%.\n2) ECG de 12 derivações em até 2 min (analisar em até 10 min) — NÃO aguardar troponina para indicar reperfusão! Supra de ST (ponto J, ≥ 2 derivações contíguas): ≥ 2,5 mm (H < 40a, V2–V3), ≥ 2 mm (H ≥ 40a, V2–V3), ≥ 1,5 mm (M, V2–V3), ≥ 1 mm (demais), ≥ 0,5 mm (V7–V9, V3R–V4R). Solicitar derivações dorsais/direitas se indicado.\n3) ANGIOPLASTIA PRIMÁRIA (CATE disponível em até 2h — pág. 51):\n   • Acionar hemodinâmica com urgência.\n   • AAS 300 mg VO mastigado imediato.\n   • Clopidogrel 600 mg VO imediato (independente da idade) — alternativa preferencial se disponível: Ticagrelor 180 mg VO.\n   • NÃO fazer heparina na emergência (será realizada HNF na hemodinâmica).\n4) Coletar exames sem atrasar encaminhamento (hemograma, Na/K, Ur/Cr, glicose, TAP/PTT, GSV + lactato, troponina US, Rx tórax) e excluir diagnósticos fatais (dissecção de aorta, TEP, pneumotórax, tamponamento, ruptura esofágica; considerar POCUS).\n5) Internação em UTI/UCO após ICP.",
+    "meds": [
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "300 mg (ataque)",
+        "poso": "3 comprimidos mastigados imediatamente; manutenção 100 mg VO 1x/dia."
+      },
+      {
+        "name": "Clopidogrel 75 mg",
+        "via": "VO",
+        "qty": "600 mg (ataque)",
+        "poso": "8 comprimidos VO imediatamente (independente da idade). Manutenção 75 mg VO 1x/dia."
+      },
+      {
+        "name": "Ticagrelor 90 mg",
+        "via": "VO",
+        "qty": "180 mg (ataque)",
+        "poso": "Alternativa preferencial ao Clopidogrel se disponível. Manutenção 90 mg VO 12/12h."
+      },
+      {
+        "name": "Dinitrato de Isossorbida 5 mg",
+        "via": "SL",
+        "qty": "1 cp SL (até 3x)",
+        "poso": "5 mg SL de 5/5 min se angina (CI: hipotensão, IAM de VD, Sildenafil < 24h / Tadalafila < 48h)."
+      },
+      {
+        "name": "Rosuvastatina 40 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Iniciar na admissão e manter 1x/dia (preferencial)."
+      },
+      {
+        "name": "Atorvastatina 80 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Alternativa à Rosuvastatina: iniciar na admissão e manter 1x/dia."
+      }
+    ]
+  },
+  {
+    "id": "d_scasst_trombolise",
+    "name": "Síndrome coronariana aguda com supra de ST (Trombólise)",
+    "cid": "I21",
+    "templateId": "tpl_scasst_trombolise_internamento",
+    "templateIds": {
+      "comum": "tpl_scasst_trombolise_alta",
+      "especial": "",
+      "internamento": "tpl_scasst_trombolise_internamento"
+    },
+    "hda": "Dor torácica precordial/opressiva iniciada há __ horas (< 12h), com irradiação para __ (MSE, mandíbula, dorso), acompanhada ou não de sudorese fria, náuseas, vômitos ou dispneia. Atenção a equivalentes anginosos (até 1/3 dos casos, sobretudo idosos e mulheres). Checar obrigatoriamente contraindicações à trombólise (sangramento intracraniano prévio, AVCi < 3 meses, neoplasia/lesão vascular SNC, TCE/trauma facial < 3 meses, sangramento ativo, dissecção de aorta) e uso recente de Sildenafil (< 24h) / Tadalafila (< 48h).",
+    "ef": "Geral: REG/GEG, vigil, corado/descorado, sudoreico ou não, hidratado.\nCV: RCR em 2T, bulhas normo/hipofonéticas, sem/com sopros novos, pesquisa de B3 e turgência jugular; pulsos periféricos simétricos (afastar dissecção de aorta).\nAR: MV+ bilateralmente, sem/com estertores crepitantes.\nAbdome: plano, flácido, indolor à palpação, RHA+.\nExtremidades: perfusão periférica preservada (TEC < 3 s), sem/com edema assimétrico (afastar TEP/TVP).",
+    "conduta": "1) Sala de emergência: monitorização contínua (SSVV), 2 acessos venosos calibrosos (periférico calibroso para trombolítico) e O2 suplementar apenas se SatO2 < 90%.\n2) ECG de 12 derivações em até 2 min (analisar em até 10 min) — NÃO aguardar troponina! Supra de ST (ponto J, ≥ 2 derivações contíguas): ≥ 2,5 mm (H < 40a, V2–V3), ≥ 2 mm (H ≥ 40a, V2–V3), ≥ 1,5 mm (M, V2–V3), ≥ 1 mm (demais), ≥ 0,5 mm (V7–V9, V3R–V4R).\n3) TROMBÓLISE (CATE indisponível em até 2h e dor < 12h — págs. 51–52):\n   • Checar contraindicações absolutas e relativas. Se houver contraindicação: referenciar à angioplastia o mais rápido possível.\n   • DAPT: AAS 300 mg VO mastigado + Clopidogrel 300 mg VO (se > 75 anos: 75 mg VO).\n   • Anticoagulação plena: Enoxaparina 30 mg EV bólus imediato + após 15 min 1 mg/kg SC 12/12h (se > 75a: sem bólus e 0,75 mg/kg SC 12/12h; se ClCr < 30: 1 mg/kg SC 24/24h).\n   • Trombolítico: Alteplase (Actilyse) ou Tenecteplase conforme peso.\n4) Novo ECG em 60–90 min pós-trombólise:\n   • Com critérios de reperfusão (melhora evolutiva da dor + redução supra ST ≥ 50% na maior derivação em até 4h) -> CATE entre 2 e 24h (estratégia fármaco-invasiva).\n   • Sem critérios de reperfusão -> angioplastia de resgate < 1h.\n5) Coletar exames sem atrasar trombólise (hemograma, Na/K, Ur/Cr, glicose, TAP/PTT, GSV + lactato, troponina US, Rx tórax) e excluir diagnósticos fatais (dissecção de aorta, TEP, pneumotórax, tamponamento, ruptura esofágica; considerar POCUS).\n6) Internação em UTI/UCO.",
+    "meds": [
+      {
+        "name": "Alteplase (Actilyse) 50 mg",
+        "via": "EV",
+        "qty": "Conforme peso (máx. 100 mg)",
+        "poso": "> 65 kg: 15 mg bólus + 50 mg em 30 min + 35 mg em 60 min. < 65 kg: 15 mg bólus + 0,75 mg/kg em 30 min + 0,50 mg/kg em 60 min."
+      },
+      {
+        "name": "Tenecteplase (Metalyse) 50 mg",
+        "via": "EV (bólus 5 s)",
+        "qty": "Dose única conforme peso",
+        "poso": "Alternativa: < 60 kg: 30 mg | 60–<70: 35 mg | 70–<80: 40 mg | 80–<90: 45 mg | ≥ 90: 50 mg."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "300 mg (ataque)",
+        "poso": "3 comprimidos mastigados imediatamente; manutenção 100 mg VO 1x/dia."
+      },
+      {
+        "name": "Clopidogrel 75 mg",
+        "via": "VO",
+        "qty": "300 mg (ataque)",
+        "poso": "4 comprimidos VO (se > 75 anos: 75 mg). Manutenção 75 mg VO 1x/dia."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "EV / SC",
+        "qty": "30 mg EV + 1 mg/kg SC",
+        "poso": "30 mg EV bólus + após 15 min 1 mg/kg SC 12/12h (> 75a: sem bólus, 0,75 mg/kg SC 12/12h; ClCr < 30: 1 mg/kg SC 24/24h)."
+      },
+      {
+        "name": "Rosuvastatina 40 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Iniciar na admissão e manter 1x/dia (preferencial)."
+      },
+      {
+        "name": "Atorvastatina 80 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Alternativa à Rosuvastatina: iniciar na admissão e manter 1x/dia."
+      }
+    ]
+  }
+]
