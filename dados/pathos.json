@@ -1,0 +1,68 @@
+[
+{
+"id": "d1",
+"name": "IVAS / Gripe",
+"cid": "J06.9",
+"hda": "Paciente refere coriza hialina, obstrução nasal, odinofagia leve e mialgia há 2 dias. Nega dispneia ou dor torácica.",
+"ef": "BEG, LOTE, corado, hidratado, acianótico, anictérico, afebril ao toque. Oroscopia: hiperemia leve sem placas. AR: MV+ bilateral sem ruídos adventícios.",
+"conduta": "Sintomáticos domiciliares, hidratação oral vigorosa, lavagem nasal com SF 0,9%. Orientados sinais de alarme para retorno (dispneia, febre > 72h, prostração).",
+"meds": [
+{
+"name": "Dipirona Sódica 500mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "Tomar 1 comprimido de 6/6h se dor ou febre."
+},
+{
+"name": "Lavagem Nasal com SF 0,9%",
+"via": "Nasal",
+"qty": "1 frasco",
+"poso": "Realizar lavagem nasal abundante 4 a 6x ao dia."
+}
+]
+},
+{
+"id": "d2",
+"name": "GECA / Gastroenterite Aguda",
+"cid": "A09",
+"hda": "Paciente refere episódios de diarreia líquida sem sangue ou muco e náuseas desde ontem. Nega febre alta ou oligúria.",
+"ef": "BEG, LOTE, hidratado (ou desidratação leve), mucosas úmidas. Abdome flácido, ruídos hidroaéreos aumentados, indolor à palpação profunda, sem sinais de peritonite.",
+"conduta": "Hidratação oral com SRO, antiemético se náuseas, dieta leve e evitar laticínios/gordurosos. Orientados sinais de alarme.",
+"meds": [
+{
+"name": "Sais de Reidratação Oral (SRO)",
+"via": "VO",
+"qty": "5 envelopes",
+"poso": "Diluir 1 envelope em 1L de água filtrada. Beber após cada evacuação líquida."
+},
+{
+"name": "Ondansetrona 4mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "Tomar 1 comprimido de 8/8h se náuseas ou vômitos."
+}
+]
+},
+{
+"id": "d3",
+"name": "ITU Não Complicada (Cistite)",
+"cid": "N30.0",
+"hda": "Paciente refere disúria, polaciúria e urgência miccional há 2 dias. Nega febre, calafrios ou dor lombar.",
+"ef": "BEG, LOTE, afebril, hidratada. Abdome flácido, leve dor em hipogástrio. Giordano negativo bilateralmente.",
+"conduta": "Antibioticoterapia empírica para cistite não complicada, hidratação oral vigorosa, analgesia. Retornar se febre ou dor lombar.",
+"meds": [
+{
+"name": "Nitrofurantoína 100mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "Tomar 1 comprimido de 6/6h por 5 dias."
+},
+{
+"name": "Dipirona Sódica 500mg",
+"via": "VO",
+"qty": "1 caixa",
+"poso": "Tomar 1 comprimido de 6/6h se dor ou febre."
+}
+]
+}
+]
