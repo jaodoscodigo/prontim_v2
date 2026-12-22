@@ -527,7 +527,7 @@
     "id": "tpl_bradi_infra_internamento",
     "name": "Bradiarritmias infrahissianas (adulto)",
     "type": "internamento",
-    "obs": "INFRAHISSIANAS / BLOQUEIOS AVANÇADOS (BAV 2º grau Mobitz II, BAV 2:1, BAV 2º grau avançado e BAVT): exigem INTERNAÇÃO HOSPITALAR em ambiente com monitorização cardíaca e avaliação da cardiologia MESMO QUE ESTÁVEIS (pág. 71)! Apresentam BAIXA taxa de resposta à Atropina — NÃO atrasar o marca-passo transcutâneo (MCPTC) nem a transição para marca-passo transvenoso.\n• 2ª LINHA ALTERNATIVA À ADRENALINA (não associar desnecessariamente): Dopamina 50 mg/10 mL (5 mg/mL) — 5 amp (50 mL) + 200 mL SG 5% ou SF 0,9% (1.000 mcg/mL), dose 5–10 mcg/kg/min (50 kg: 15–30 mL/h | 60 kg: 18–36 | 70 kg: 21–42 | 80 kg: 24–48 | 90 kg: 27–54 | 100 kg: 30–60 mL/h).\n• ANTÍDOTOS ESPECÍFICOS SE INTOXICAÇÃO (págs. 69, 73):\n  - Betabloqueadores: Glucagon 3–10 mg EV bólus; repetir se sem resposta; após, BIC 4 mg/h (3–5 mg/h).\n  - Bloqueadores de canal de cálcio: Gluconato de cálcio 10% 3–6 g (30–60 mL) EV a cada 10–20 min (fluxograma: 30 mL a cada 20 min).\n  - Digoxina: Anticorpo anti-digoxina FAB (40 mg/ampola; cada ampola neutraliza 0,5 mg de digoxina — nota: o manual imprime '40 g' por erro tipográfico). Referência: Manual do Plantão Laranja/Vermelha (págs. 69–73).",
+    "obs": "INFRAHISSIANAS / BLOQUEIOS AVANÇADOS (BAV 2º grau Mobitz II, BAV 2:1, BAV 2º grau avançado e BAVT): exigem INTERNAÇÃO HOSPITALAR em ambiente com monitorização cardíaca e avaliação da cardiologia MESMO QUE ESTÁVEIS (pág. 71)! Apresentam BAIXA taxa de resposta à Atropina — NÃO atrasar o marca-passo transcutâneo (MCPTC) nem a transição para marca-passo transvenoso.\n• 2ª LINHA ALTERNATIVA À ADRENALINA (não associar desnecessariamente): Dopamina 50 mg/10 mL (5 mg/mL) — 5 amp (50 mL) + 200 mL SG 5% ou SF 0,9% (1.000 mcg/mL), dose 5–20 mcg/kg/min (50 kg: 15–60 mL/h | 60 kg: 18–72 | 70 kg: 21–84 | 80 kg: 24–96 | 90 kg: 27–108 | 100 kg: 30–120 mL/h).\n• MARCA-PASSO DEFINITIVO (ACC/AHA/HRS 2018): indicado em Mobitz II, BAV avançado ou BAVT adquiridos sem causa reversível ou fisiológica, mesmo assintomáticos.\n• TRANSPLANTADO CARDÍACO sem reinervação autonômica: não usar atropina.\n• INTOXICAÇÕES (AHA 2025):\n  - BB ou BCC com hipotensão: insulina regular em alta dose, 1 U/kg bólus + 1–10 U/kg/h, com glicose; monitorizar glicemia, K+ e volemia; vasopressor conforme necessidade.\n  - BCC: gluconato de cálcio 10% 6 g (60 mL), depois 60–120 mg/kg/h; monitorizar cálcio iônico.\n  - BB: glucagon 2–10 mg EV, depois 1–15 mg/h.\n  - Digoxina: anti-digoxina FAB, 1 frasco (40 mg) para cada 0,5 mg ingerido; dose ingerida desconhecida em paciente crítico: 10–20 frascos; crônica: nível sérico (ng/mL) x peso (kg) / 100.\nReferências: AHA 2025 (bradicardia e intoxicações); ACC/AHA/HRS 2018; Manual do Plantão Laranja/Vermelha, págs. 69–73.",
     "items": [
       {
         "name": "Monitorização contínua + 2 acessos venosos calibrosos",
@@ -545,7 +545,7 @@
         "name": "SF 0,9%",
         "via": "EV",
         "qty": "20 a 30 mL/kg ACM",
-        "poso": "Administrar nos casos de hipovolemia ou hipotensão."
+        "poso": "Administrar nos casos de hipovolemia ou hipotensão. Evitar ou fracionar se houver congestão."
       },
       {
         "name": "Marca-passo transcutâneo (MCPTC)",
@@ -563,13 +563,19 @@
         "name": "Adrenalina 1 mg/mL",
         "via": "EV em BIC",
         "qty": "10 mL + 90 mL SF 0,9% ou SG 5%",
-        "poso": "Cronotrópico de escolha se instável/aguardando MP (100 mcg/mL): iniciar a 2 mL/h e aumentar 2 em 2 mL/h a cada 5 min (máx. 24 mL/h / 40 mcg/min). Meta FC 50–60 bpm. Atenção: pode causar hipertensão e dor torácica."
+        "poso": "Cronotrópico se atropina ineficaz, junto ou como alternativa ao MCPTC (100 mcg/mL): 2–10 mcg/min = 1,2–6 mL/h; iniciar 1,2 mL/h e titular pela resposta."
       },
       {
         "name": "Atropina 0,5 mg/mL",
         "via": "EV",
         "qty": "2 mL (1 mg)",
-        "poso": "Ponte imediata opcional enquanto prepara MCPTC/adrenalina: 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). ATENÇÃO: baixa eficácia em Mobitz II e BAVT."
+        "poso": "Ponte imediata opcional enquanto prepara MCPTC/adrenalina: 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). ATENÇÃO: baixa eficácia em Mobitz II e BAVT. Não usar em transplantado cardíaco sem reinervação."
+      },
+      {
+        "name": "Insulina regular (alta dose)",
+        "via": "EV bólus + BIC",
+        "qty": "1 U/kg + 1–10 U/kg/h",
+        "poso": "Intoxicação por BB ou BCC com hipotensão: 1 U/kg em bólus, depois 1–10 U/kg/h titulando. Associar glicose; monitorizar glicemia, potássio e volemia."
       }
     ]
   },
