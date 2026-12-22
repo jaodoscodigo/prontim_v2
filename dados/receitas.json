@@ -1368,9 +1368,9 @@
         "poso": "Reposição em alíquotas, até 20 a 30 mL/kg, reavaliando a cada etapa. Evitar excesso de volume, que dilui os fatores de coagulação."
       },
       {
-        "name": "Noradrenalina 1 mg/mL (se choque refratário)",
+        "name": "Noradrenalina hemitartarato 2 mg/mL = 1 mg/mL de base, ampola 4 mL (se choque refratário)",
         "via": "EV (BIC)",
-        "qty": "16 mL + 234 mL SG 5%",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5%",
         "poso": "Iniciar a 5 mL/h e titular pela resposta (manual)."
       },
       {
@@ -1524,9 +1524,9 @@
         "poso": "Reposição em alíquotas, até 20 a 30 mL/kg, reavaliando a cada etapa. Evitar excesso de volume, que dilui os fatores de coagulação."
       },
       {
-        "name": "Noradrenalina 1 mg/mL (se choque refratário)",
+        "name": "Noradrenalina hemitartarato 2 mg/mL = 1 mg/mL de base, ampola 4 mL (se choque refratário)",
         "via": "EV (BIC)",
-        "qty": "16 mL + 234 mL SG 5%",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5%",
         "poso": "Iniciar a 5 mL/h e titular pela resposta (manual)."
       },
       {
@@ -1594,9 +1594,9 @@
         "poso": "Em alíquotas de 500 a 1.000 mL, reavaliando a cada etapa (PA, perfusão, lactato, ultrassom). Mais volume pode ser necessário depois. Cautela em insuficiência cardíaca. SF 0,9% só se TCE associado (manual). Albumina não é de rotina."
       },
       {
-        "name": "Noradrenalina 1 mg/mL",
+        "name": "Noradrenalina hemitartarato 2 mg/mL = 1 mg/mL de base, ampola 4 mL",
         "via": "EV (BIC)",
-        "qty": "16 mL + 234 mL SG 5%",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5%",
         "poso": "Solução de 64 mcg/mL. Iniciar a 5 mL/h (cerca de 0,08 mcg/kg/min em 70 kg) e titular. mL/h = mcg/kg/min × peso (kg) × 0,94. Meta de PAM ≥ 65 mmHg (idoso: 60–65, segundo o manual). Pode começar em veia periférica calibrosa (18–20G), com vigilância, sem esperar acesso central."
       },
       {
