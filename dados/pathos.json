@@ -273,5 +273,35 @@
     "ef": "PA: __. FC: __. Shock index: __. SpO2: __%. Hb: __. Ureia: __.\nPerfusão: __ Mucosas: __ Estigmas de hepatopatia: __ Abdome: __ Toque retal: __",
     "conduta": "Estabilização (ABCDE), monitorização, 2 acessos, exames e toque retal. Shock index (FC/PAS ≥ 1 indica instabilidade; não vale com betabloqueador).\nInstável: ressuscitar, transfundir se Hb < 7 (< 8 em cardiopata), corrigir coagulopatia, considerar UTI. Pensar em HDA e fazer EDA; relação ureia/creatinina > 60 sugere origem alta. Sem foco e ainda instável: angio-TC (de preferência até 4h do início), embolização ou colonoscopia, e cirurgia.\nEstável: Oakland. Escore ≤ 8 (baixo risco): alta com colonoscopia ambulatorial. Escore ≥ 9 (alto risco): internar, dieta zero até os exames e colonoscopia com preparo não urgente (urgência < 24h não melhorou desfechos). O fluxograma do manual traz limites sobrepostos (alto ≥ 8, baixo < 9); a diretriz ACG 2023 usa ≤ 8 como baixo risco.\nOakland: idade < 40 = 0, 40–69 = 1, ≥ 70 = 2; masculino = 1; internação prévia por HDB = 1; sangue ao toque = 1; FC < 70 = 0, 70–89 = 1, 90–109 = 2, ≥ 110 = 3; PAS 50–89 = 5, 90–119 = 4, 120–129 = 3, 130–159 = 2, ≥ 160 = 0; Hb (g/dL) 3,6–6,9 = 22, 7–8,9 = 17, 9–10,9 = 13, 11–12,9 = 8, 13–15,9 = 4, ≥ 16 = 0.",
     "meds": []
+  },
+  {
+    "id": "d_sepse",
+    "name": "Sepse (adulto)",
+    "cid": "A41.9",
+    "templateId": "tpl_sepse_inicial",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_sepse_inicial"
+    },
+    "hda": "Início dos sintomas há __. Foco suspeito (tosse/dispneia, disúria, dor abdominal, pele, cateter, cirurgia recente): __. Febre ou hipotermia: __. Confusão: __. Diurese: __. Imunossupressão, quimioterapia, diabetes, dispositivos: __. Internação e antibiótico recentes: __. Alergias: __.",
+    "ef": "PA: __ (PAM __). FC: __. FR: __. SpO2: __%. Tax: __. HGT: __. Glasgow: __.\nPerfusão (enchimento capilar, livedo): __. Foco ao exame: __. Lactato: __. SOFA: __. NEWS: __.",
+    "conduta": "Sepse = infecção (presumida ou comprovada) + disfunção orgânica (aumento de 2 ou mais pontos no SOFA em relação ao basal). Choque séptico = vasopressor para PAM ≥ 65 e lactato ≥ 2 mmol/L após volume adequado. O qSOFA não deve ser usado como triagem; o manual sugere o NEWS (valores ≥ 4 mais acurados).\nExames: hemograma, ureia, creatinina, eletrólitos, glicemia, PCR, transaminases, bilirrubinas, coagulograma, gasometria arterial, lactato, urina I, 2 pares de hemocultura (aeróbio e anaeróbio) e culturas do foco; imagem conforme o foco.\nAntibiótico: choque ou sepse provável/definida, imediato, idealmente em até 1h. Sepse possível sem choque: investigar outras causas por até 3h e tratar se a suspeita persistir. Sepse improvável e sem choque: sem antibiótico, com observação. Escolher o esquema pelo foco nos receituários \"Sepse - antibiótico ...\".\nVolume: pelo menos 30 mL/kg de cristaloide (preferir balanceado, como Ringer lactato) em até 3h, individualizando. Noradrenalina de 1ª escolha (pode ser periférica); vasopressina se a dose subir; hidrocortisona 200 mg/dia no choque com noradrenalina > 0,25 mcg/kg/min.\nSuporte: VM protetora, hemácias se Hb < 7, insulina se glicemia ≥ 180, profilaxia de TEV com enoxaparina, IBP só com fator de risco. Controle do foco em até 6h. Internar em UTI se choque.\nIdosos e imunossuprimidos podem ter hipotermia em vez de febre.",
+    "meds": []
+  },
+  {
+    "id": "d_choque_septico",
+    "name": "Choque séptico (adulto)",
+    "cid": "R65.1",
+    "templateId": "tpl_sepse_inicial",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_sepse_inicial"
+    },
+    "hda": "Início dos sintomas há __. Foco suspeito (tosse/dispneia, disúria, dor abdominal, pele, cateter, cirurgia recente): __. Febre ou hipotermia: __. Confusão: __. Diurese: __. Imunossupressão, quimioterapia, diabetes, dispositivos: __. Internação e antibiótico recentes: __. Alergias: __.",
+    "ef": "PA: __ (PAM __). FC: __. FR: __. SpO2: __%. Tax: __. HGT: __. Glasgow: __.\nPerfusão (enchimento capilar, livedo): __. Foco ao exame: __. Lactato: __. SOFA: __. NEWS: __.",
+    "conduta": "Sepse = infecção (presumida ou comprovada) + disfunção orgânica (aumento de 2 ou mais pontos no SOFA em relação ao basal). Choque séptico = vasopressor para PAM ≥ 65 e lactato ≥ 2 mmol/L após volume adequado. O qSOFA não deve ser usado como triagem; o manual sugere o NEWS (valores ≥ 4 mais acurados).\nExames: hemograma, ureia, creatinina, eletrólitos, glicemia, PCR, transaminases, bilirrubinas, coagulograma, gasometria arterial, lactato, urina I, 2 pares de hemocultura (aeróbio e anaeróbio) e culturas do foco; imagem conforme o foco.\nAntibiótico: choque ou sepse provável/definida, imediato, idealmente em até 1h. Sepse possível sem choque: investigar outras causas por até 3h e tratar se a suspeita persistir. Sepse improvável e sem choque: sem antibiótico, com observação. Escolher o esquema pelo foco nos receituários \"Sepse - antibiótico ...\".\nVolume: pelo menos 30 mL/kg de cristaloide (preferir balanceado, como Ringer lactato) em até 3h, individualizando. Noradrenalina de 1ª escolha (pode ser periférica); vasopressina se a dose subir; hidrocortisona 200 mg/dia no choque com noradrenalina > 0,25 mcg/kg/min.\nSuporte: VM protetora, hemácias se Hb < 7, insulina se glicemia ≥ 180, profilaxia de TEV com enoxaparina, IBP só com fator de risco. Controle do foco em até 6h. Internar em UTI se choque.\nIdosos e imunossuprimidos podem ter hipotermia em vez de febre.\nChoque: noradrenalina precoce junto com o volume, meta de PAM ≥ 65 mmHg, lactato seriado e UTI.",
+    "meds": []
   }
 ]

@@ -1068,5 +1068,217 @@
         "poso": "Evitar anti-inflamatórios. AAS: suspender se prevenção primária; manter se prevenção secundária."
       }
     ]
+  },
+  {
+    "id": "tpl_sepse_inicial",
+    "name": "Sepse e choque séptico - 1ª hora e suporte",
+    "type": "internamento",
+    "obs": "Pacote da 1ª hora: lactato, hemoculturas (2 pares, antes do antibiótico se não atrasar), antibiótico, volume e vasopressor. Prescrever o antibiótico conforme o foco nos receituários \"Sepse - antibiótico ...\". Choque séptico ou sepse provável/definida: antibiótico imediato, idealmente em até 1h. Sepse possível sem choque: investigar por até 3h e dar antibiótico se a suspeita persistir. Controle do foco infeccioso, quando necessário, idealmente em até 6h.",
+    "items": [
+      {
+        "name": "Monitorização contínua, 2 acessos periféricos calibrosos e acesso central",
+        "via": "-",
+        "qty": "-",
+        "poso": "Sonda vesical de demora e balanço hídrico. Cabeceira elevada a 30–45°."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Até a estabilização."
+      },
+      {
+        "name": "Ringer lactato (1ª escolha)",
+        "via": "EV",
+        "qty": "≥ 30 mL/kg em até 3h",
+        "poso": "Em alíquotas de 500 a 1.000 mL, reavaliando a cada etapa (PA, perfusão, lactato, ultrassom). Mais volume pode ser necessário depois. Cautela em insuficiência cardíaca. SF 0,9% só se TCE associado (manual). Albumina não é de rotina."
+      },
+      {
+        "name": "Noradrenalina 1 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "16 mL + 234 mL SG 5%",
+        "poso": "Solução de 64 mcg/mL. Iniciar a 5 mL/h (cerca de 0,08 mcg/kg/min em 70 kg) e titular. mL/h = mcg/kg/min × peso (kg) × 0,94. Meta de PAM ≥ 65 mmHg (idoso: 60–65, segundo o manual). Pode começar em veia periférica calibrosa (18–20G), com vigilância, sem esperar acesso central."
+      },
+      {
+        "name": "Vasopressina 20 U/mL",
+        "via": "EV (BIC)",
+        "qty": "1 mL + 99 mL SG 5%",
+        "poso": "Solução de 0,2 U/mL. Associar se a noradrenalina estiver subindo, em geral acima de 0,25 a 0,50 mcg/kg/min. Dose fixa de 0,01 a 0,03 U/min (3 a 9 mL/h). Terlipressina não é recomendada. Sem vasopressina: adrenalina."
+      },
+      {
+        "name": "Hidrocortisona 100 mg/2 mL",
+        "via": "EV",
+        "qty": "1 mL (50 mg) + 99 mL SG 5%",
+        "poso": "50 mg EV de 6/6h (200 mg/dia). Só no choque séptico, com noradrenalina acima de 0,25 mcg/kg/min."
+      },
+      {
+        "name": "Glicemia capilar e insulina regular",
+        "via": "SC",
+        "qty": "Conforme HGT",
+        "poso": "Iniciar insulina com glicemia ≥ 180 mg/dL; alvo 140 a 180. Escala do manual: 181–200: 2 UI; 201–250: 4 UI; 251–300: 6 UI; 301–350: 8 UI; 351–400: 10 UI; > 400: 12 UI. Se HGT < 70: glicose 50% 20 mL EV e repetir o HGT em 15 min."
+      },
+      {
+        "name": "Enoxaparina 40 mg",
+        "via": "SC",
+        "qty": "1 seringa",
+        "poso": "1x/dia (ClCr < 30 mL/min: 20 mg). Preferir à heparina; alternativa: HNF 5.000 UI SC 8/8h. Só com contraindicação, suspender. Não associar compressão pneumática de rotina."
+      },
+      {
+        "name": "Pantoprazol 40 mg (se risco de sangramento GI)",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "1x/dia, somente se houver fator de risco para sangramento digestivo (por exemplo, ventilação mecânica, coagulopatia, anticoagulante, insuficiência renal). Não é para todos."
+      },
+      {
+        "name": "Concentrado de hemácias",
+        "via": "EV",
+        "qty": "Conforme Hb",
+        "poso": "Estratégia restritiva: transfundir se Hb < 7 g/dL."
+      },
+      {
+        "name": "Ventilação mecânica protetora (se IOT)",
+        "via": "-",
+        "qty": "-",
+        "poso": "Volume corrente 6 a 8 mL/kg de peso predito e pressão de platô < 30 cmH2O."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sepse_atb_pulm",
+    "name": "Sepse - antibiótico (foco pulmonar)",
+    "type": "internamento",
+    "obs": "Antibiótico em até 1h no choque e na sepse provável ou definida. Hemoculturas antes, sem atrasar. Piperacilina-tazobactam, meropenem e cefepime: 1ª dose em 30 min e manutenção em infusão prolongada (pelo menos metade do intervalo entre as doses), conferir o esquema com a farmácia. Ceftriaxona: infusão de 30 min. Ajustar à flora local e à função renal, consultar a CCIH e desescalonar com a cultura. Remover ou trocar dispositivos infectados.",
+    "items": [
+      {
+        "name": "Ceftriaxona 2 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "2 g + 100 mL de SF 0,9% em 30 min, de 24/24h."
+      },
+      {
+        "name": "Azitromicina 500 mg (opção A)",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "500 mg + 250 mL de SF 0,9% de 24/24h, associada à ceftriaxona."
+      },
+      {
+        "name": "Levofloxacino 500 mg (opção B)",
+        "via": "EV",
+        "qty": "1 bolsa",
+        "poso": "500 mg em 60 min de 24/24h, no lugar da azitromicina."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sepse_atb_abd",
+    "name": "Sepse - antibiótico (foco abdominal)",
+    "type": "internamento",
+    "obs": "Antibiótico em até 1h no choque e na sepse provável ou definida. Hemoculturas antes, sem atrasar. Piperacilina-tazobactam, meropenem e cefepime: 1ª dose em 30 min e manutenção em infusão prolongada (pelo menos metade do intervalo entre as doses), conferir o esquema com a farmácia. Ceftriaxona: infusão de 30 min. Ajustar à flora local e à função renal, consultar a CCIH e desescalonar com a cultura. Remover ou trocar dispositivos infectados.",
+    "items": [
+      {
+        "name": "Ceftriaxona 2 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "2 g + 100 mL de SF 0,9% em 30 min, de 24/24h."
+      },
+      {
+        "name": "Metronidazol 500 mg",
+        "via": "EV",
+        "qty": "1 bolsa",
+        "poso": "500 mg em 20 min, de 8/8h."
+      },
+      {
+        "name": "OU Piperacilina-tazobactam 4,5 g (no lugar dos dois acima)",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "4,5 g de 6/6h (1ª dose em 30 min; manutenção prolongada)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sepse_atb_uri",
+    "name": "Sepse - antibiótico (foco urinário)",
+    "type": "internamento",
+    "obs": "Antibiótico em até 1h no choque e na sepse provável ou definida. Hemoculturas antes, sem atrasar. Piperacilina-tazobactam, meropenem e cefepime: 1ª dose em 30 min e manutenção em infusão prolongada (pelo menos metade do intervalo entre as doses), conferir o esquema com a farmácia. Ceftriaxona: infusão de 30 min. Ajustar à flora local e à função renal, consultar a CCIH e desescalonar com a cultura. Remover ou trocar dispositivos infectados.",
+    "items": [
+      {
+        "name": "Ceftriaxona 2 g (opção A)",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "2 g + 100 mL de SF 0,9% em 30 min, de 24/24h."
+      },
+      {
+        "name": "Ciprofloxacino 400 mg (opção B)",
+        "via": "EV",
+        "qty": "1 bolsa",
+        "poso": "400 mg em 60 min de 12/12h."
+      },
+      {
+        "name": "Piperacilina-tazobactam 4,5 g (opção C)",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "4,5 g de 6/6h (1ª dose em 30 min; manutenção prolongada)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sepse_atb_pele",
+    "name": "Sepse - antibiótico (pele e partes moles)",
+    "type": "internamento",
+    "obs": "Antibiótico em até 1h no choque e na sepse provável ou definida. Hemoculturas antes, sem atrasar. Piperacilina-tazobactam, meropenem e cefepime: 1ª dose em 30 min e manutenção em infusão prolongada (pelo menos metade do intervalo entre as doses), conferir o esquema com a farmácia. Ceftriaxona: infusão de 30 min. Ajustar à flora local e à função renal, consultar a CCIH e desescalonar com a cultura. Remover ou trocar dispositivos infectados. Fascite ou necrose: cirurgia urgente (controle do foco).",
+    "items": [
+      {
+        "name": "Oxacilina 2 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "2 g + 100 mL de SF 0,9% de 4/4h (1ª dose em 30 min; manutenção prolongada)."
+      },
+      {
+        "name": "Clindamicina 600 mg (se necrose)",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "600 mg + 100 mL de SF 0,9% em 60 min, de 6/6h."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sepse_atb_cvc",
+    "name": "Sepse - antibiótico (corrente sanguínea / cateter)",
+    "type": "internamento",
+    "obs": "Antibiótico em até 1h no choque e na sepse provável ou definida. Hemoculturas antes, sem atrasar. Piperacilina-tazobactam, meropenem e cefepime: 1ª dose em 30 min e manutenção em infusão prolongada (pelo menos metade do intervalo entre as doses), conferir o esquema com a farmácia. Ceftriaxona: infusão de 30 min. Ajustar à flora local e à função renal, consultar a CCIH e desescalonar com a cultura. Remover ou trocar dispositivos infectados.",
+    "items": [
+      {
+        "name": "Meropenem 1 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "1 g + 100 mL de SF 0,9% de 8/8h (1ª dose em 30 min; manutenção prolongada)."
+      },
+      {
+        "name": "Vancomicina",
+        "via": "EV",
+        "qty": "Por peso",
+        "poso": "15 a 20 mg/kg de 8/8 a 12/12h; ajustar pela vancocinemia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sepse_atb_semfoco",
+    "name": "Sepse - antibiótico (sem foco definido)",
+    "type": "internamento",
+    "obs": "Antibiótico em até 1h no choque e na sepse provável ou definida. Hemoculturas antes, sem atrasar. Piperacilina-tazobactam, meropenem e cefepime: 1ª dose em 30 min e manutenção em infusão prolongada (pelo menos metade do intervalo entre as doses), conferir o esquema com a farmácia. Ceftriaxona: infusão de 30 min. Ajustar à flora local e à função renal, consultar a CCIH e desescalonar com a cultura. Remover ou trocar dispositivos infectados.",
+    "items": [
+      {
+        "name": "Cefepime 2 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "2 g + 100 mL de SF 0,9% de 8/8h (1ª dose em 30 min; manutenção prolongada)."
+      },
+      {
+        "name": "Metronidazol 500 mg",
+        "via": "EV",
+        "qty": "1 bolsa",
+        "poso": "500 mg em 20 min, de 8/8h."
+      }
+    ]
   }
 ]
