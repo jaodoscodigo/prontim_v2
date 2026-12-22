@@ -213,5 +213,20 @@
     "ef": "PA: __. FC: __. SpO2: __%. HGT: __. Tax: __.\nGlasgow: __. Orientação: __. Déficit focal/afasia: __. Rigidez de nuca: __. Sinais de trauma: __.",
     "conduta": "Crise > 5 min ou 2 crises sem recuperação. Estabilizar (ABCDE), HGT, benzodiazepínico em dose plena, 2ª linha se persistir, IOT e anestésico se refratário (receituário \"Crise refratária - IOT e CTI\"). Investigar a causa (metabólica, infecciosa, estrutural, abstinência) e internar em CTI.",
     "meds": []
+  },
+  {
+    "id": "d_cad",
+    "name": "Cetoacidose diabética (adulto)",
+    "cid": "E10.1",
+    "templateId": "tpl_cad_ps",
+    "templateIds": {
+      "comum": "tpl_cad_alta",
+      "especial": "",
+      "internamento": "tpl_cad_ps"
+    },
+    "hda": "Poliúria e polidipsia há __ dias. Náuseas, vômitos ou dor abdominal: __. Respiração rápida: __. Sonolência ou confusão: __. Diabetes tipo __, insulina em uso e omissão de doses: __. Uso de iSGLT2: __. Fator precipitante (infecção, IAM, AVC, pancreatite, gestação, corticoide, álcool): __.",
+    "ef": "PA: __. FC: __. FR: __ irpm (Kussmaul: __). SpO2: __%. Tax: __. HGT: __.\nGlasgow: __. Hidratação: __. Hálito cetônico: __. Abdome: __. Foco infeccioso: __.",
+    "conduta": "Estabilização (ABCDE), monitorização, 2 acessos, HGT.\nExames: gasometria, cetonemia (ou cetonúria), glicemia, Na, K, Cl, HCO3, ureia, creatinina, fosfato, Mg, hemograma, PCR, urina I e urocultura, ECG, beta-HCG; troponina, Rx de tórax e outros conforme suspeita do fator precipitante.\nÂnion-gap = Na − (Cl + HCO3). Na corrigido = Na + 1,6 × [(glicemia − 100)/100].\nGravidade: leve pH 7,25–7,30 ou HCO3 15–18; moderada pH 7,0–7,25 ou HCO3 10–15; grave pH < 7,0 ou HCO3 < 10 ou estupor/coma.\nTratar: hidratação, potássio e insulina conforme receituário \"Cetoacidose diabética - tratamento\". Não iniciar insulina se K < 3,5. Bicarbonato só se pH < 7,0.\nInternar (CTI se grave ou instável). Resolução: cetonemia < 0,6 mmol/L e pH ≥ 7,3 ou HCO3 ≥ 18; depois, receituário de transição e alta.",
+    "meds": []
   }
 ]

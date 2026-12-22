@@ -728,5 +728,119 @@
         "poso": "1 comprimido à noite, de forma contínua."
       }
     ]
+  },
+  {
+    "id": "tpl_cad_ps",
+    "name": "Cetoacidose diabética - tratamento",
+    "type": "internamento",
+    "obs": "Diagnóstico (consenso ADA/EASD 2024): glicemia ≥ 200 mg/dL ou diabetes prévio + cetonemia (β-hidroxibutirato ≥ 3,0 mmol/L ou cetonúria ≥ 2+) + pH < 7,3 e/ou HCO3 < 18. Procurar e tratar o fator precipitante; suspender iSGLT2. CAD grave (pH < 7,0, HCO3 < 10, estupor ou coma): CTI. Fosfato < 1,0 mmol/L (cerca de 3 mg/dL) com fraqueza ou disfunção cardíaca/respiratória: repor. Resolução: cetonemia < 0,6 mmol/L e pH venoso ≥ 7,3 ou HCO3 ≥ 18.",
+    "items": [
+      {
+        "name": "Monitorização contínua, 2 acessos venosos, controle de diurese",
+        "via": "-",
+        "qty": "-",
+        "poso": "HGT de 1/1h. K, Na, HCO3 e gasometria a cada 2–4h (K a cada 1–2h se K > 5,0 ou em reposição)."
+      },
+      {
+        "name": "SF 0,9% (1ª hora)",
+        "via": "EV",
+        "qty": "1.000 a 1.500 mL",
+        "poso": "15 a 20 mL/kg em 1 hora. Reavaliar volemia e função cardíaca."
+      },
+      {
+        "name": "SF 0,9% ou SF 0,45% (manutenção)",
+        "via": "EV",
+        "qty": "250 a 500 mL/h",
+        "poso": "Na corrigido < 135 mEq/L: SF 0,9%. Na corrigido ≥ 135: SF 0,45% (250 mL de SF 0,9% + 250 mL de água destilada). Na corrigido = Na + 1,6 × [(glicemia − 100)/100]. Esquema de sódio do manual."
+      },
+      {
+        "name": "Cloreto de potássio 19,1% (2,56 mEq/mL)",
+        "via": "EV",
+        "qty": "Conforme potássio",
+        "poso": "K < 3,5: 10 mEq/h (cerca de 4 mL/h) e NÃO iniciar insulina até K ≥ 3,5. K 3,5 a 5,0: 20 a 30 mEq/L de soro (8 a 12 mL de KCl por 1.000 mL). K > 5,0: não repor e rechecar a cada 1 a 2h."
+      },
+      {
+        "name": "Insulina regular 100 UI/mL",
+        "via": "EV (BIC)",
+        "qty": "50 UI + 500 mL SF 0,9%",
+        "poso": "Só com K ≥ 3,5. Bomba a 0,1 UI/kg/h (solução 0,1 UI/mL: mL/h = peso em kg). Bolus de 0,1 UI/kg é opcional (indicado se houver atraso de acesso venoso). Glicemia deve cair 50 a 70 mg/dL na 1ª hora; se cair < 50, dobrar a dose; se cair > 70, reduzir pela metade (manual)."
+      },
+      {
+        "name": "Quando glicemia < 250 mg/dL",
+        "via": "EV",
+        "qty": "SG 5% + SF 0,45%",
+        "poso": "Trocar a hidratação por SF 0,45% com SG 5% a 200 a 500 mL/h e reduzir a insulina para 0,05 UI/kg/h (metade). Manter glicemia em torno de 200 mg/dL até resolver a cetoacidose."
+      },
+      {
+        "name": "Bicarbonato de sódio 8,4%",
+        "via": "EV",
+        "qty": "100 mL (100 mEq)",
+        "poso": "SÓ se pH < 7,0: 100 mL + 400 mL de SF 0,9% em 2h (dose do manual). Gasometria a cada 2h até pH ≥ 7,0."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Até melhora do sensório e dos vômitos."
+      }
+    ]
+  },
+  {
+    "id": "tpl_cad_transicao",
+    "name": "Cetoacidose diabética - resolução e transição",
+    "type": "internamento",
+    "obs": "Critérios de resolução: cetonemia < 0,6 mmol/L e pH venoso ≥ 7,3 ou HCO3 ≥ 18 mmol/L (ideal com glicemia < 200). Prescrever dieta e iniciar insulina SC antes de suspender a bomba. Manter reposição de K conforme exames. Investigar causa da descompensação.",
+    "items": [
+      {
+        "name": "Dieta para diabético",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Liberar quando acordado e sem vômitos."
+      },
+      {
+        "name": "Insulina regular ou análoga SC",
+        "via": "SC",
+        "qty": "Conforme esquema",
+        "poso": "Iniciar insulina basal + prandial por peso e ingestão. Só desligar a bomba EV 1 a 2h depois da 1ª dose SC."
+      },
+      {
+        "name": "HGT",
+        "via": "-",
+        "qty": "-",
+        "poso": "Antes das refeições, ao deitar e às 3h. Corrigir conforme escala."
+      },
+      {
+        "name": "Potássio e gasometria",
+        "via": "-",
+        "qty": "-",
+        "poso": "Rechecar K e HCO3 antes de suspender a bomba."
+      }
+    ]
+  },
+  {
+    "id": "tpl_cad_alta",
+    "name": "Cetoacidose diabética - alta",
+    "type": "comum",
+    "obs": "Alta só com cetoacidose resolvida, dieta tolerada e insulina SC ajustada. Orientar: nunca omitir a insulina basal, mesmo sem comer; medir glicemia 4x/dia e procurar atendimento se glicemia > 250 mg/dL persistente com cetonúria, vômitos, dor abdominal, respiração rápida ou sonolência. Suspender iSGLT2 se foi a causa. Seguimento precoce com endocrinologia e educação em diabetes.",
+    "items": [
+      {
+        "name": "Insulina basal (NPH ou glargina)",
+        "via": "SC",
+        "qty": "1 frasco ou caneta",
+        "poso": "__ UI às __h. Dose definida na internação (peso e ingestão)."
+      },
+      {
+        "name": "Insulina prandial (regular ou análogo rápido)",
+        "via": "SC",
+        "qty": "1 frasco ou caneta",
+        "poso": "__ UI antes do café, __ UI antes do almoço e __ UI antes do jantar, mais correção conforme glicemia."
+      },
+      {
+        "name": "Agulhas, lancetas e fitas de glicemia",
+        "via": "-",
+        "qty": "Conforme uso",
+        "poso": "Medir a glicemia 4x/dia (antes das refeições e ao deitar)."
+      }
+    ]
   }
 ]
