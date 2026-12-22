@@ -1289,7 +1289,7 @@
         sortByName(state.data.diseases || []).map((d) => `<option value="${escapeHtml(d.name)}"></option>`).join('');
       populateTemplateDatalist();
       document.getElementById('datalist-meds').innerHTML =
-        (state.data.medications || []).map((m) => `<option value="${escapeHtml(m.name)}"></option>`).join('');
+        sortByName(state.data.medications || []).map((m) => `<option value="${escapeHtml(m.name)}"></option>`).join('');
     }
 
     function fillNormalPhysicalExam() {
@@ -1761,7 +1761,7 @@
 
       document.getElementById('template-med-select').innerHTML =
         '<option value="">-- Escolher da biblioteca --</option>' +
-        (state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
+        sortByName(state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
 
       renderTemplateFormItems();
       openModal('template-modal');
@@ -1841,9 +1841,9 @@
     function renderMedLibrary() {
       const q = (document.getElementById('med-search').value || '').trim().toLowerCase();
       const grid = document.getElementById('meds-grid');
-      const list = (state.data.medications || []).filter((m) =>
+      const list = sortByName((state.data.medications || []).filter((m) =>
         (m.name || '').toLowerCase().includes(q) || (m.cls || '').toLowerCase().includes(q)
-      );
+      ));
       if (!list.length) {
         grid.innerHTML = '<div class="col-span-full text-center text-xs text-slate-400 py-8">Nenhuma medicação encontrada.</div>';
         return;
@@ -1992,7 +1992,7 @@
 
       document.getElementById('disease-med-select').innerHTML =
         '<option value="">-- Da biblioteca --</option>' +
-        (state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
+        sortByName(state.data.medications || []).map((m) => `<option value="${m.id}">${escapeHtml(m.name)}</option>`).join('');
 
       state.diseaseFormMeds = d && Array.isArray(d.meds) ? d.meds.map((m) => ({ ...m })) : [];
       renderDiseaseFormMeds();
