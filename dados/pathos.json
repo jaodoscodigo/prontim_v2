@@ -228,5 +228,50 @@
     "ef": "PA: __. FC: __. FR: __ irpm (Kussmaul: __). SpO2: __%. Tax: __. HGT: __.\nGlasgow: __. Hidratação: __. Hálito cetônico: __. Abdome: __. Foco infeccioso: __.",
     "conduta": "Estabilização (ABCDE), monitorização, 2 acessos, HGT.\nExames: gasometria, cetonemia (ou cetonúria), glicemia, Na, K, Cl, HCO3, ureia, creatinina, fosfato, Mg, hemograma, PCR, urina I e urocultura, ECG, beta-HCG; troponina, Rx de tórax e outros conforme suspeita do fator precipitante.\nÂnion-gap = Na − (Cl + HCO3). Na corrigido = Na + 1,6 × [(glicemia − 100)/100].\nGravidade: leve pH 7,25–7,30 ou HCO3 15–18; moderada pH 7,0–7,25 ou HCO3 10–15; grave pH < 7,0 ou HCO3 < 10 ou estupor/coma.\nTratar: hidratação, potássio e insulina conforme receituário \"Cetoacidose diabética - tratamento\". Não iniciar insulina se K < 3,5. Bicarbonato só se pH < 7,0.\nInternar (CTI se grave ou instável). Resolução: cetonemia < 0,6 mmol/L e pH ≥ 7,3 ou HCO3 ≥ 18; depois, receituário de transição e alta.",
     "meds": []
+  },
+  {
+    "id": "d_hda_nv",
+    "name": "Hemorragia digestiva alta não varicosa (adulto)",
+    "cid": "K92.2",
+    "templateId": "tpl_hda_alta",
+    "templateIds": {
+      "comum": "tpl_hda_alta",
+      "especial": "",
+      "internamento": "tpl_hda_nv"
+    },
+    "hda": "Sangramento iniciado há __. Hematêmese: __. Melena ou enterorragia: __. Síncope, tontura: __. Dor epigástrica: __. AINEs, AAS, anticoagulante, corticoide: __. Álcool, hepatopatia, cirrose: __. Úlcera ou sangramento prévio: __.",
+    "ef": "PA: __. FC: __. Shock index: __. SpO2: __%. Hb: __. Ureia: __.\nPerfusão: __ Mucosas: __ Estigmas de hepatopatia: __ Abdome: __ Toque retal: __",
+    "conduta": "ABCDE, monitorização, 2 acessos calibrosos, exames (hemograma, tipagem e prova cruzada, coagulograma, ureia, creatinina, eletrólitos, função hepática, gasometria com lactato). Toque retal em todos.\nInstável: dieta zero, cristaloide, hemácias se Hb < 7, aminas se refratário, corrigir coagulopatia (INR > 1,5 ou plaquetopenia), UTI; estabilizar antes da EDA.\nEstável: calcular o Glasgow-Blatchford. GBS 0–1: alta com EDA ambulatorial em cerca de 1 semana (ACG 2021; o manual considera só GBS 0). GBS ≥ 2: internar e fazer EDA em até 24h.\nEritromicina 250 mg EV antes da EDA. IBP EV. Ácido tranexâmico e lavagem gástrica não são recomendados.\nGlasgow-Blatchford (GBS) padrão, pesos não verificados nesta consulta, confira em calculadora: PAS 100–109 = 1, 90–99 = 2, < 90 = 3; FC ≥ 100 = 1; melena = 1; síncope = 2; hepatopatia = 2; insuficiência cardíaca = 2; Hb homem 12–12,9 = 1, 10–11,9 = 3, < 10 = 6; Hb mulher 10–11,9 = 1, < 10 = 6; ureia (mg/dL) 39–47 = 2, 48–59 = 3, 60–149 = 4, ≥ 150 = 6. O escore \"simplificado\" do manual tem pesos diferentes.",
+    "meds": []
+  },
+  {
+    "id": "d_hda_var",
+    "name": "Hemorragia digestiva alta varicosa (adulto)",
+    "cid": "I85.0",
+    "templateId": "tpl_hda_var",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_hda_var"
+    },
+    "hda": "Sangramento iniciado há __. Hematêmese: __. Melena ou enterorragia: __. Síncope, tontura: __. Dor epigástrica: __. AINEs, AAS, anticoagulante, corticoide: __. Álcool, hepatopatia, cirrose: __. Úlcera ou sangramento prévio: __.",
+    "ef": "PA: __. FC: __. Shock index: __. SpO2: __%. Hb: __. Ureia: __.\nPerfusão: __ Mucosas: __ Estigmas de hepatopatia: __ Abdome: __ Toque retal: __",
+    "conduta": "Mesma estabilização da HDA, com restrição de volume e transfusão com alvo de Hb 7–8 g/dL. Iniciar terlipressina (ou octreotide), ceftriaxona e lactulose antes da endoscopia; suspender diuréticos e betabloqueadores. EDA com ligadura em até 12h. Balão e TIPS nos casos refratários ou de alto risco. UTI. Aplicar o receituário \"HDA varicosa - internamento\".",
+    "meds": []
+  },
+  {
+    "id": "d_hdb",
+    "name": "Hemorragia digestiva baixa (adulto)",
+    "cid": "K92.2",
+    "templateId": "tpl_hdb_alta",
+    "templateIds": {
+      "comum": "tpl_hdb_alta",
+      "especial": "",
+      "internamento": "tpl_hdb_int"
+    },
+    "hda": "Sangramento retal iniciado há __. Cor e volume: __. Melena: __. Dor abdominal, mudança do hábito intestinal: __. Hemorroidas, doença diverticular, colonoscopia prévia: __. AINEs, AAS, antiagregante, anticoagulante: __. Neoplasia ou radioterapia: __.",
+    "ef": "PA: __. FC: __. Shock index: __. SpO2: __%. Hb: __. Ureia: __.\nPerfusão: __ Mucosas: __ Estigmas de hepatopatia: __ Abdome: __ Toque retal: __",
+    "conduta": "Estabilização (ABCDE), monitorização, 2 acessos, exames e toque retal. Shock index (FC/PAS ≥ 1 indica instabilidade; não vale com betabloqueador).\nInstável: ressuscitar, transfundir se Hb < 7 (< 8 em cardiopata), corrigir coagulopatia, considerar UTI. Pensar em HDA e fazer EDA; relação ureia/creatinina > 60 sugere origem alta. Sem foco e ainda instável: angio-TC (de preferência até 4h do início), embolização ou colonoscopia, e cirurgia.\nEstável: Oakland. Escore ≤ 8 (baixo risco): alta com colonoscopia ambulatorial. Escore ≥ 9 (alto risco): internar, dieta zero até os exames e colonoscopia com preparo não urgente (urgência < 24h não melhorou desfechos). O fluxograma do manual traz limites sobrepostos (alto ≥ 8, baixo < 9); a diretriz ACG 2023 usa ≤ 8 como baixo risco.\nOakland: idade < 40 = 0, 40–69 = 1, ≥ 70 = 2; masculino = 1; internação prévia por HDB = 1; sangue ao toque = 1; FC < 70 = 0, 70–89 = 1, 90–109 = 2, ≥ 110 = 3; PAS 50–89 = 5, 90–119 = 4, 120–129 = 3, 130–159 = 2, ≥ 160 = 0; Hb (g/dL) 3,6–6,9 = 22, 7–8,9 = 17, 9–10,9 = 13, 11–12,9 = 8, 13–15,9 = 4, ≥ 16 = 0.",
+    "meds": []
   }
 ]

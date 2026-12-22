@@ -842,5 +842,231 @@
         "poso": "Medir a glicemia 4x/dia (antes das refeições e ao deitar)."
       }
     ]
+  },
+  {
+    "id": "tpl_hda_nv",
+    "name": "HDA não varicosa - internamento",
+    "type": "internamento",
+    "obs": "Evitar ácido tranexâmico e lavagem gástrica com sonda (não recomendados). EDA em até 24h após estabilização, ou até 12h se instável. Intubar só se rebaixamento de consciência ou vômitos com sangue volumoso (técnica SALAD). Instável ou sangramento ativo: UTI.",
+    "items": [
+      {
+        "name": "Monitorização contínua, 2 acessos calibrosos, O2 se SpO2 < 94%",
+        "via": "-",
+        "qty": "-",
+        "poso": "Decúbito lateral esquerdo. Sonda vesical e débito urinário se instável. Alvo: PAS 90–100 mmHg e FC < 100 bpm."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Até a endoscopia e liberação."
+      },
+      {
+        "name": "SF 0,9% ou Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme resposta",
+        "poso": "Reposição em alíquotas, até 20 a 30 mL/kg, reavaliando a cada etapa. Evitar excesso de volume, que dilui os fatores de coagulação."
+      },
+      {
+        "name": "Noradrenalina 1 mg/mL (se choque refratário)",
+        "via": "EV (BIC)",
+        "qty": "16 mL + 234 mL SG 5%",
+        "poso": "Iniciar a 5 mL/h e titular pela resposta (manual)."
+      },
+      {
+        "name": "Concentrado de hemácias",
+        "via": "EV",
+        "qty": "Conforme Hb",
+        "poso": "Transfundir se Hb < 7 g/dL. Se Hb entre 7 e 9, decidir caso a caso (cardiopata ou IAM: manter ≥ 8). Prova cruzada reservada."
+      },
+      {
+        "name": "Reversão da anticoagulação (se em uso)",
+        "via": "EV",
+        "qty": "Conforme INR",
+        "poso": "Varfarina com sangramento importante: vitamina K 10 mg + 50 mL SF 0,9% em 30 min e concentrado de complexo protrombínico (INR 1,3–1,9: 10–20 UI/kg; INR ≥ 2: 25–50 UI/kg, doses do manual). DOAC nas últimas 24h e sangramento grave: idarucizumabe (dabigatrana) ou andexanete alfa (apixabana, rivaroxabana), se disponíveis."
+      },
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "EV",
+        "qty": "2 frascos (80 mg) + 40 mg 12/12h",
+        "poso": "80 mg EV em bolus e depois 40 mg EV de 12/12h por pelo menos 3 dias. Omeprazol ou esomeprazol nas mesmas doses. Após hemostasia endoscópica de úlcera de alto risco: dose alta por 3 dias e depois 2x/dia até o 14º dia."
+      },
+      {
+        "name": "Eritromicina 250 mg",
+        "via": "EV",
+        "qty": "1 dose",
+        "poso": "30 minutos antes da endoscopia (a diretriz aceita de 20 a 90 min)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hda_var",
+    "name": "HDA varicosa - internamento",
+    "type": "internamento",
+    "obs": "Suspeita de cirrose: iniciar vasoativo e antibiótico ANTES da endoscopia. Transfusão restritiva, alvo de Hb 7–8 g/dL (excesso aumenta a pressão portal). EDA com ligadura elástica em até 12h após a ressuscitação. Intubar antes da EDA se rebaixamento ou vômitos com sangue ativo. Hemorragia incontrolável: balão de Sengstaken-Blakemore ou Minnesota (só com IOT) e discutir TIPS; TIPS precoce (até 72h) em pacientes de alto risco. Monitorar o sódio durante a terlipressina. UTI.",
+    "items": [
+      {
+        "name": "Monitorização contínua, 2 acessos calibrosos, O2 se SpO2 < 94%",
+        "via": "-",
+        "qty": "-",
+        "poso": "Decúbito lateral esquerdo. Sonda vesical e débito urinário se instável. Alvo: PAS 90–100 mmHg e FC < 100 bpm."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Até a endoscopia e liberação."
+      },
+      {
+        "name": "SF 0,9% ou Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme resposta",
+        "poso": "Reposição em alíquotas, até 20 a 30 mL/kg, reavaliando a cada etapa. Evitar excesso de volume, que dilui os fatores de coagulação."
+      },
+      {
+        "name": "Terlipressina 0,1 mg/mL (opção 1)",
+        "via": "EV",
+        "qty": "2 mg + 2 mg 4/4h",
+        "poso": "2 mg em bolus e depois 2 mg de 4/4h por 48h; em seguida 1 mg de 4/4h. Total de 2 a 5 dias. Evitar em doença coronariana ou vascular periférica."
+      },
+      {
+        "name": "Octreotide 0,05 mg/mL (opção 2)",
+        "via": "EV (BIC)",
+        "qty": "50 mcg + 250 mcg/250 mL",
+        "poso": "50 mcg em bolus e depois 50 mcg/h por 2 a 5 dias. Na prática: 5 mL de octreotide 0,05 mg/mL + 245 mL SF 0,9% (1 mcg/mL), a 50 mL/h."
+      },
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "1 g EV de 24/24h por até 7 dias (manual: 5 dias). Preferida à quinolona; norfloxacino 400 mg VO 12/12h é alternativa."
+      },
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "EV",
+        "qty": "2 frascos (80 mg) + 40 mg 12/12h",
+        "poso": "80 mg EV em bolus e depois 40 mg EV de 12/12h por pelo menos 3 dias. Omeprazol ou esomeprazol nas mesmas doses. Após hemostasia endoscópica de úlcera de alto risco: dose alta por 3 dias e depois 2x/dia até o 14º dia."
+      },
+      {
+        "name": "Eritromicina 250 mg",
+        "via": "EV",
+        "qty": "1 dose",
+        "poso": "30 minutos antes da endoscopia (a diretriz aceita de 20 a 90 min)."
+      },
+      {
+        "name": "Lactulose 667 mg/mL",
+        "via": "VO/SNE",
+        "qty": "Conforme resposta",
+        "poso": "20 a 40 mL de 12/12h, ajustando para 2 a 3 evacuações por dia (previne encefalopatia hepática)."
+      },
+      {
+        "name": "Suspender diuréticos e betabloqueadores",
+        "via": "-",
+        "qty": "-",
+        "poso": "Retomar só depois do controle do sangramento e da estabilização."
+      },
+      {
+        "name": "Concentrado de hemácias",
+        "via": "EV",
+        "qty": "Conforme Hb",
+        "poso": "Transfundir se Hb < 7 g/dL. Se Hb entre 7 e 9, decidir caso a caso (cardiopata ou IAM: manter ≥ 8). Prova cruzada reservada."
+      },
+      {
+        "name": "Reversão da anticoagulação (se em uso)",
+        "via": "EV",
+        "qty": "Conforme INR",
+        "poso": "Varfarina com sangramento importante: vitamina K 10 mg + 50 mL SF 0,9% em 30 min e concentrado de complexo protrombínico (INR 1,3–1,9: 10–20 UI/kg; INR ≥ 2: 25–50 UI/kg, doses do manual). DOAC nas últimas 24h e sangramento grave: idarucizumabe (dabigatrana) ou andexanete alfa (apixabana, rivaroxabana), se disponíveis."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hda_alta",
+    "name": "HDA - alta (baixo risco)",
+    "type": "comum",
+    "obs": "Só para Glasgow-Blatchford 0–1, estável, sem sangramento ativo e com retorno garantido. Endoscopia ambulatorial em cerca de 1 semana. Evitar AINEs, álcool e tabaco. Retornar se fezes pretas, vômito com sangue, tontura, desmaio, palpitação ou falta de ar.",
+    "items": [
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido em jejum, 1x/dia, até a endoscopia (dose usual; o manual indica apenas iniciar IBP)."
+      },
+      {
+        "name": "Suspender AINEs",
+        "via": "-",
+        "qty": "-",
+        "poso": "Evitar anti-inflamatórios. AAS: manter só se prevenção secundária."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hdb_int",
+    "name": "HDB - internamento",
+    "type": "internamento",
+    "obs": "Hematoquezia com instabilidade: considerar origem alta (até 15% dos casos) e fazer EDA. Instável com sangramento ativo: angio-TC (sobretudo até 4h do início) e, se positiva, embolização ou colonoscopia; contatar a cirurgia. Colonoscopia com preparo, sem urgência, durante a internação. Ácido tranexâmico não é recomendado. Não há tratamento farmacológico específico: tratar a causa.",
+    "items": [
+      {
+        "name": "Monitorização contínua, 2 acessos calibrosos, O2 se SpO2 < 94%",
+        "via": "-",
+        "qty": "-",
+        "poso": "Decúbito lateral esquerdo. Sonda vesical e débito urinário se instável. Alvo: PAS 90–100 mmHg e FC < 100 bpm."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Até a endoscopia e liberação."
+      },
+      {
+        "name": "SF 0,9% ou Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme resposta",
+        "poso": "Reposição em alíquotas, até 20 a 30 mL/kg, reavaliando a cada etapa. Evitar excesso de volume, que dilui os fatores de coagulação."
+      },
+      {
+        "name": "Noradrenalina 1 mg/mL (se choque refratário)",
+        "via": "EV (BIC)",
+        "qty": "16 mL + 234 mL SG 5%",
+        "poso": "Iniciar a 5 mL/h e titular pela resposta (manual)."
+      },
+      {
+        "name": "Concentrado de hemácias",
+        "via": "EV",
+        "qty": "Conforme Hb",
+        "poso": "Transfundir se Hb < 7 g/dL (< 8 g/dL em cardiopata). Corrigir plaquetas e INR se sangramento ativo."
+      },
+      {
+        "name": "Reversão da anticoagulação (se em uso)",
+        "via": "EV",
+        "qty": "Conforme INR",
+        "poso": "Varfarina com sangramento importante: vitamina K 10 mg + 50 mL SF 0,9% em 30 min e concentrado de complexo protrombínico (INR 1,3–1,9: 10–20 UI/kg; INR ≥ 2: 25–50 UI/kg, doses do manual). DOAC nas últimas 24h e sangramento grave: idarucizumabe (dabigatrana) ou andexanete alfa (apixabana, rivaroxabana), se disponíveis."
+      },
+      {
+        "name": "Antiagregantes",
+        "via": "-",
+        "qty": "-",
+        "poso": "AAS de prevenção primária: suspender. AAS de prevenção secundária: manter. Retomar anticoagulante assim que o sangramento cessar. P2Y12: interromper nos primeiros 5 dias e DOAC nos primeiros 7 dias, conforme o manual (não conferido na diretriz)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hdb_alta",
+    "name": "HDB - alta (baixo risco)",
+    "type": "comum",
+    "obs": "Só para Oakland ≤ 8, estável, hemoglobina estável e sangramento autolimitado. A alta pode atrasar diagnósticos como câncer colorretal e doença inflamatória, por isso a colonoscopia ambulatorial é obrigatória. Retornar se sangramento volumoso ou persistente, tontura, desmaio, dor abdominal intensa ou febre.",
+    "items": [
+      {
+        "name": "Colonoscopia ambulatorial com preparo",
+        "via": "-",
+        "qty": "1 exame",
+        "poso": "Solicitar e agendar antes da alta."
+      },
+      {
+        "name": "Suspender AINEs",
+        "via": "-",
+        "qty": "-",
+        "poso": "Evitar anti-inflamatórios. AAS: suspender se prevenção primária; manter se prevenção secundária."
+      }
+    ]
   }
 ]
