@@ -239,6 +239,27 @@
       }
     }
 
+
+    /* Espectro de ação dos antibióticos */
+    .atb-scroll { overflow-x: auto; border-radius: 0.75rem; border: 1px solid #e2e8f0; }
+    .atb-table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 560px; font-size: 12px; }
+    .atb-table th, .atb-table td { padding: 7px 8px; text-align: center; border-bottom: 1px solid #e2e8f0; }
+    .atb-table th:first-child, .atb-table td:first-child { position: sticky; left: 0; z-index: 1; text-align: left; min-width: 150px; background: #ffffff; color: #0f172a; font-weight: 600; }
+    .atb-table thead th { background: #0f172a; color: #ffffff; font-weight: 700; font-size: 11px; }
+    .atb-table thead th:first-child { background: #0f172a; color: #ffffff; }
+    .atb-table td small { display: block; font-weight: 400; font-size: 10px; color: #64748b; margin-top: 1px; }
+    .atb-on { background: #d1fae5; color: #047857; font-weight: 800; }
+    .atb-part { background: #fef3c7; color: #92400e; font-weight: 800; }
+    .atb-off { color: #cbd5e1; }
+    .atb-legend { display: inline-block; min-width: 22px; text-align: center; border-radius: 6px; padding: 1px 4px; }
+    html.dark .atb-scroll { border-color: #1e293b; }
+    html.dark .atb-table th, html.dark .atb-table td { border-bottom-color: #1e293b; }
+    html.dark .atb-table th:first-child, html.dark .atb-table td:first-child { background: #0f172a; color: #e2e8f0; }
+    html.dark .atb-table thead th, html.dark .atb-table thead th:first-child { background: #1e293b; color: #f1f5f9; }
+    html.dark .atb-table td small { color: #94a3b8; }
+    html.dark .atb-on { background: rgba(16, 185, 129, 0.22); color: #6ee7b7; }
+    html.dark .atb-part { background: rgba(245, 158, 11, 0.22); color: #fcd34d; }
+    html.dark .atb-off { color: #475569; }
   </style>
   <script>
     try {
@@ -294,6 +315,9 @@
         </button>
         <button id="tab-diseases" onclick="switchTab('diseases')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
           Doenças & Protocolos
+        </button>
+        <button id="tab-atb" onclick="switchTab('atb')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+          Espectro ATB
         </button>
       </div>
       <button type="button" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Alternar modo noturno" title="Alternar modo noturno" class="shrink-0 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold flex items-center gap-1.5 whitespace-nowrap transition">
@@ -539,6 +563,31 @@
         </button>
       </div>
       <div id="diseases-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ABA 5: ESPECTRO DE AÇÃO DOS ANTIBIÓTICOS -->
+    <section id="view-atb" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-3">
+        <div>
+          <h2 class="text-sm font-extrabold text-slate-900">Espectro de ação dos antibióticos</h2>
+          <p class="text-xs text-slate-500 mt-0.5">Cobertura habitual por grupo de microrganismos e contra bactérias resistentes.</p>
+        </div>
+        <input id="atb-search" type="text" oninput="renderAtbSpectrum()" placeholder="Buscar antibiótico..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 outline-none" />
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-600">
+          <span class="inline-flex items-center gap-1.5"><span class="atb-on atb-legend">●</span> Cobre</span>
+          <span class="inline-flex items-center gap-1.5"><span class="atb-part atb-legend">◐</span> Cobertura parcial ou limitada</span>
+          <span class="inline-flex items-center gap-1.5"><span class="atb-off atb-legend">—</span> Não cobre</span>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+        <h3 class="text-xs font-extrabold text-slate-900 uppercase tracking-wide">Espectro habitual</h3>
+        <div class="atb-scroll"><table class="atb-table" id="atb-table-base"></table></div>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+        <h3 class="text-xs font-extrabold text-slate-900 uppercase tracking-wide">Bactérias resistentes</h3>
+        <div class="atb-scroll"><table class="atb-table" id="atb-table-res"></table></div>
+      </div>
+      <p class="text-[11px] text-slate-500 px-1 leading-relaxed">Resumo didático, adaptado de um quadro de estudo da Medway (Curso de Antibióticos) com ajustes. O espectro real depende da flora local e do antibiograma: confirme com a CCIH. Esquemas e doses por foco de infecção estão nos receituários de sepse.</p>
     </section>
 
   </main>
@@ -1219,7 +1268,7 @@
     }
 
     function switchTab(tab) {
-      const views = ['atendimento', 'templates', 'meds', 'diseases'];
+      const views = ['atendimento', 'templates', 'meds', 'diseases', 'atb'];
       views.forEach((v) => {
         const viewEl = document.getElementById(`view-${v}`);
         if (viewEl) viewEl.classList.toggle('hidden', v !== tab);
@@ -1231,6 +1280,73 @@
           btn.className = `tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition`;
         }
       });
+      if (tab === 'atb') renderAtbSpectrum();
+    }
+
+    // Espectro de ação: 1 = cobre, 2 = cobertura parcial ou limitada, 0 = não cobre.
+    const ATB_COLS_BASE = ['Gram +', 'Gram −', 'Pseudomonas', 'Anaeróbios', 'Atípicos'];
+    const ATB_COLS_RES = ['ESBL', 'AmpC', 'KPC', 'MRSA', 'VRE'];
+    const ATB_BASE = [
+      ['Penicilina', [1, 0, 0, 0, 0], ''],
+      ['Amoxicilina', [1, 0, 0, 0, 0], ''],
+      ['Amoxicilina + clavulanato', [1, 1, 0, 1, 0], ''],
+      ['Oxacilina', [1, 0, 0, 0, 0], 'Só MSSA'],
+      ['Piperacilina + tazobactam', [1, 1, 1, 1, 0], ''],
+      ['Cefalexina', [1, 0, 0, 0, 0], ''],
+      ['Ceftriaxona', [1, 1, 0, 0, 0], ''],
+      ['Ceftazidima', [2, 1, 1, 0, 0], 'Pouca atividade contra Gram +'],
+      ['Cefepima', [1, 1, 1, 0, 0], ''],
+      ['Ceftarolina', [1, 1, 0, 0, 0], 'Cobre MRSA'],
+      ['Carbapenêmicos', [1, 1, 1, 1, 0], 'Ertapenem não cobre Pseudomonas'],
+      ['Fluoroquinolonas', [1, 1, 1, 0, 1], 'Pseudomonas: ciprofloxacino e levofloxacino'],
+      ['Moxifloxacino', [1, 1, 0, 1, 1], 'Fluoroquinolona com ação em anaeróbios'],
+      ['Metronidazol', [0, 0, 0, 1, 0], ''],
+      ['Macrolídeos', [1, 2, 0, 0, 1], 'Gram −: cobertura limitada'],
+      ['Gentamicina', [0, 1, 1, 0, 0], ''],
+      ['Amicacina', [0, 1, 1, 0, 0], ''],
+      ['Doxiciclina', [1, 1, 0, 0, 1], ''],
+      ['Tigeciclina', [1, 1, 0, 1, 1], 'Não cobre Pseudomonas'],
+      ['Vancomicina', [1, 0, 0, 0, 0], ''],
+      ['Teicoplanina', [1, 0, 0, 0, 0], ''],
+      ['Clindamicina', [1, 0, 0, 1, 0], ''],
+      ['Sulfametoxazol + trimetoprima', [1, 1, 0, 0, 0], ''],
+      ['Linezolida', [1, 0, 0, 0, 0], ''],
+      ['Daptomicina', [1, 0, 0, 0, 0], 'Não usar em pneumonia'],
+      ['Polimixina B', [0, 1, 1, 0, 0], 'Reserva; nefro e neurotoxicidade']
+    ];
+    const ATB_RES = [
+      ['Clindamicina', [0, 0, 0, 1, 0], 'Atenção à resistência induzível (D-test)'],
+      ['Ceftazidima + avibactam', [1, 1, 1, 0, 0], ''],
+      ['Cefepima', [0, 1, 0, 0, 0], ''],
+      ['Amicacina', [1, 0, 1, 0, 0], 'Conforme o antibiograma'],
+      ['Doxiciclina', [0, 0, 0, 1, 0], ''],
+      ['Tigeciclina', [1, 0, 1, 1, 1], ''],
+      ['Ceftarolina', [0, 0, 0, 1, 0], ''],
+      ['Carbapenêmicos', [1, 1, 0, 0, 0], 'KPC: só se CIM baixa; preferir ceftazidima + avibactam'],
+      ['Sulfametoxazol + trimetoprima', [0, 0, 0, 1, 0], ''],
+      ['Vancomicina', [0, 0, 0, 1, 0], ''],
+      ['Teicoplanina', [0, 0, 0, 1, 0], ''],
+      ['Linezolida', [0, 0, 0, 1, 1], ''],
+      ['Daptomicina', [0, 0, 0, 1, 1], 'Não usar em pneumonia'],
+      ['Polimixina B', [0, 0, 1, 0, 0], 'Reserva; nefro e neurotoxicidade']
+    ];
+
+    function renderAtbSpectrum() {
+      const q = (document.getElementById('atb-search')?.value || '').trim().toLowerCase();
+      const cell = (v) => v === 1
+        ? '<td class="atb-on" title="Cobre">●</td>'
+        : v === 2 ? '<td class="atb-part" title="Cobertura parcial ou limitada">◐</td>'
+        : '<td class="atb-off" title="Não cobre">—</td>';
+      const draw = (id, cols, rows) => {
+        const list = rows.filter((r) => r[0].toLowerCase().includes(q));
+        const head = '<thead><tr><th>Antibiótico</th>' + cols.map((c) => `<th>${escapeHtml(c)}</th>`).join('') + '</tr></thead>';
+        const body = list.length
+          ? list.map((r) => `<tr><td>${escapeHtml(r[0])}${r[2] ? `<small>${escapeHtml(r[2])}</small>` : ''}</td>${r[1].map(cell).join('')}</tr>`).join('')
+          : `<tr><td colspan="${cols.length + 1}" style="text-align:center;color:#94a3b8">Nenhum antibiótico encontrado.</td></tr>`;
+        document.getElementById(id).innerHTML = head + '<tbody>' + body + '</tbody>';
+      };
+      draw('atb-table-base', ATB_COLS_BASE, ATB_BASE);
+      draw('atb-table-res', ATB_COLS_RES, ATB_RES);
     }
 
     function openModal(id) {
