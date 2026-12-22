@@ -1,7 +1,7 @@
 // Service worker do Prontim: permite instalar como app e abrir sem internet depois do 1º acesso.
-const VERSION = 'prontim-v1';
+const VERSION = 'prontim-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
-// Só estes hosts externos são guardados (scripts, fontes e Firebase). APIs do Google (Drive) nunca.
+// Só estes hosts externos (scripts e fontes do app) são guardados no cache.
 const CACHEABLE_HOSTS = ['cdn.tailwindcss.com', 'unpkg.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 
 self.addEventListener('install', (event) => {
@@ -17,8 +17,7 @@ self.addEventListener('activate', (event) => {
 });
 
 function isCacheableExternal(url) {
-  return CACHEABLE_HOSTS.includes(url.hostname) ||
-    (url.hostname === 'www.gstatic.com' && url.pathname.startsWith('/firebasejs/'));
+  return CACHEABLE_HOSTS.includes(url.hostname);
 }
 
 self.addEventListener('fetch', (event) => {

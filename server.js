@@ -1,5 +1,4 @@
 import express from 'express';
-import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -17,27 +16,7 @@ app.use('/dados', express.static(path.join(__dirname, 'dados'), {
   fallthrough: true,
 }));
 
-app.get('/api/firebase-config', (_req, res) => {
-  try {
-    const raw = fs.readFileSync(path.join(__dirname, 'firebase-applet-config.json'), 'utf8');
-    const cfg = JSON.parse(raw);
-    res.json({
-      projectId: cfg.projectId,
-      appId: cfg.appId,
-      apiKey: cfg.apiKey,
-      authDomain: cfg.authDomain,
-      storageBucket: cfg.storageBucket,
-      messagingSenderId: cfg.messagingSenderId,
-      measurementId: cfg.measurementId || '',
-      oAuthClientId: cfg.oAuthClientId || '',
-      recaptchaSiteKey: cfg.recaptchaSiteKey || ''
-    });
-  } catch {
-    res.status(500).json({ error: 'Firebase configuration unavailable' });
-  }
-});
-
-// Arquivos do app instalável (PWA); a lista é explícita para não expor server.js nem a configuração do Firebase.
+// Arquivos do app instalável (PWA); a lista é explícita para não expor o server.js nem outros arquivos do projeto.
 app.use('/icons', express.static(path.join(__dirname, 'icons'), { dotfiles: 'ignore', fallthrough: false }));
 app.get('/manifest.webmanifest', (_req, res) => {
   res.type('application/manifest+json').sendFile(path.join(__dirname, 'manifest.webmanifest'));
