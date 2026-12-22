@@ -37,6 +37,15 @@ Aplicação web estática para plantão médico, reunindo **Atendimento Clínico
 4. Escolha a branch `main` e a pasta `/ (root)`, depois clique em **Save**.
 5. Para atualizar a base oficial do repositório, use **Exportar Dados** no site e substitua os arquivos correspondentes em `dados/`.
 
+## Instalar como app no celular (PWA)
+
+Abra o site pelo endereço `https://` (GitHub Pages ou o servidor) e use o menu do navegador:
+
+- **Android (Chrome ou Edge):** menu ⋮ → **Instalar app** (ou **Adicionar à tela inicial**).
+- **iPhone (Safari):** botão Compartilhar → **Adicionar à Tela de Início**.
+
+Depois do primeiro acesso o app abre também sem internet. Os arquivos do app instalável são `manifest.webmanifest`, `sw.js` e a pasta `icons/`. Ao mudar o `index.html`, aumente o valor de `VERSION` em `sw.js` para forçar a atualização nos celulares.
+
 ## Aviso
 
 Ferramenta de apoio organizacional para plantão. Revise sempre doses, vias, posologias, alergias e exigências regulatórias locais antes de emitir ou imprimir qualquer documento.

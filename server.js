@@ -37,6 +37,15 @@ app.get('/api/firebase-config', (_req, res) => {
   }
 });
 
+// Arquivos do app instalável (PWA); a lista é explícita para não expor server.js nem a configuração do Firebase.
+app.use('/icons', express.static(path.join(__dirname, 'icons'), { dotfiles: 'ignore', fallthrough: false }));
+app.get('/manifest.webmanifest', (_req, res) => {
+  res.type('application/manifest+json').sendFile(path.join(__dirname, 'manifest.webmanifest'));
+});
+app.get('/sw.js', (_req, res) => {
+  res.set('Cache-Control', 'no-cache').type('application/javascript').sendFile(path.join(__dirname, 'sw.js'));
+});
+
 app.get(['/', '/index.html'], (_req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
