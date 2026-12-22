@@ -1940,5 +1940,105 @@
         "poso": "1x/dia, se dupla antiagregação com risco de sangramento digestivo."
       }
     ]
+  },
+  {
+    "id": "tpl_tsv_instavel_internamento",
+    "name": "TSV instável (adulto)",
+    "type": "internamento",
+    "obs": "TSV (taquicardia de QRS estreito, regular, FC > 150) COM INSTABILIDADE (5 D's: dor torácica, dispneia/ICC/EAP, dessaturação, ↓ consciência, hipotensão PAM < 65/choque): CARDIOVERSÃO ELÉTRICA SINCRONIZADA IMEDIATA.\n• O.S.A.S.C.O.: Orientar e monitorizar (2 acessos); Sedoanalgesia se consciente; Ambuzar/O2 100% (kit IOT pronto); Sincronizar (botão SYNC, espículas sobre cada QRS); Cardioverter; Observar.\n• CARGA INICIAL: 100 J (AHA 2025: taquicardia de QRS estreito 100 J; seguir a carga recomendada pelo fabricante do aparelho; se desconhecida, usar a máxima). O manual cita 50–100 J. Sem reversão: aumentar a carga e ressincronizar a cada choque.\n• Se regular de QRS estreito e acesso já disponível, pode-se tentar adenosina enquanto prepara a CVES, sem atrasar o choque.\n• Se QRS largo/irregular, não é TSV: usar protocolo de FA instável ou TV (TV polimórfica instável = desfibrilação 200 J não sincronizada).\n• Alternativas de sedação ao Etomidato: Propofol 10 mg/mL 0,5 mg/kg; Midazolam 1 mg/mL 0,02 mg/kg (NÃO usar 5 mg/mL); Cetamina 50 mg/mL 1–2 mg/kg.\nReferências: AHA 2025 (algoritmo de taquiarritmia com pulso), ACC/AHA/HRS 2015 (TSV), Manual do Plantão Laranja/Vermelha págs. 59, 63, 66–68.",
+    "items": [
+      {
+        "name": "Monitorização contínua + 2 acessos venosos calibrosos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Orientar paciente e equipe (O do OSASCO). ECG contínuo no desfibrilador e material de IOT/emergência preparado à beira do leito."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero para sedação e estabilização."
+      },
+      {
+        "name": "Oxigênio 100% (pré-oxigenação / bolsa-válvula-máscara)",
+        "via": "Inalatório",
+        "qty": "Conforme necessidade",
+        "poso": "Pré-oxigenar antes da sedação (A do OSASCO). Ventilar com bolsa-válvula-máscara apenas se perda do drive respiratório."
+      },
+      {
+        "name": "Fentanil 50 mcg/mL",
+        "via": "EV",
+        "qty": "1 mcg/kg",
+        "poso": "Analgesia para CVES (se consciente): 50 kg: 1,0 mL | 60 kg: 1,2 mL | 70 kg: 1,4 mL | 80 kg: 1,6 mL (+0,2 mL a cada 10 kg)."
+      },
+      {
+        "name": "Etomidato 2 mg/mL",
+        "via": "EV",
+        "qty": "0,1 mg/kg",
+        "poso": "Sedação para CVES (bom perfil hemodinâmico): 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL (+0,5 mL a cada 10 kg)."
+      },
+      {
+        "name": "Cardioversão elétrica sincronizada (CVES)",
+        "via": "Procedimento",
+        "qty": "100 J inicial (AHA 2025)",
+        "poso": "Ativar SYNC e confirmar espículas sobre cada QRS. Gel nas pás (anterolateral ou anteroposterior) com pressão manual. Sem reversão, aumentar a carga e repetir. Considerar adenosina se regular e ainda sem reversão."
+      },
+      {
+        "name": "Adenosina 3 mg/mL",
+        "via": "EV rápido",
+        "qty": "2 mL (6 mg), depois 4 mL (12 mg)",
+        "poso": "6 mg em bólus rápido (1–2 s) em veia calibrosa proximal + flush imediato de 20 mL de SF 0,9% com elevação do membro. Sem reversão em 1–2 min: 12 mg do mesmo modo (pode repetir 12 mg uma vez, ACC/AHA 2015). Usar 3 mg se acesso central, transplantado cardíaco ou uso de dipiridamol/carbamazepina. Contraindicada em asma/broncoespasmo ativo. Só se regular e monomórfica."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tsv_estavel_internamento",
+    "name": "TSV estável (adulto)",
+    "type": "internamento",
+    "obs": "TSV ESTÁVEL (QRS estreito < 120 ms, regular, FC > 100–150, sem instabilidade). Excluir taquicardia sinusal (tratar causa: dor, febre, sepse, hipovolemia) e FA/flutter.\n1) MANOBRAS VAGAIS: Valsalva modificada (sentado, soprar 15 s contra resistência ~40 mmHg e logo deitar com elevação passiva das pernas por 15 s). Compressão carotídea só sem sopro carotídeo e sem AVC/AIT prévio.\n2) ADENOSINA 6 mg EV rápido + flush de 20 mL SF; sem reversão em 1–2 min, 12 mg. Avisar o paciente da sensação de \"morte iminente\". Contraindicada em asma/broncoespasmo ativo.\n3) Sem reversão: CONTROLE DE FC/REVERSÃO com Diltiazem 0,25 mg/kg (AHA 2025) ou Verapamil ou Metoprolol (um deles; não associar CCB + betabloqueador). Não usar se ICFEr, hipotensão, BAV > 1º grau ou pré-excitação (WPW) com FA.\n4) Qualquer instabilidade ou falha: CVES 100 J (ver Receituário TSV instável).\n5) Após a reversão: ECG de 12 derivações em ritmo sinusal (pré-excitação?), eletrólitos, TSH, troponina se dor; encaminhar à cardiologia/eletrofisiologia (ablação).\nReferências: AHA 2025 (algoritmo de taquiarritmia com pulso), ACC/AHA/HRS 2015 (TSV), Manual do Plantão Laranja/Vermelha págs. 59, 63, 66–68.",
+    "items": [
+      {
+        "name": "Monitorização contínua + acesso venoso calibroso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG de 12 derivações antes e depois da reversão. Material de ressuscitação e desfibrilador à beira do leito. Deixar dieta oral se estável."
+      },
+      {
+        "name": "Oxigênio (cateter nasal)",
+        "via": "Inalatória",
+        "qty": "Conforme necessidade",
+        "poso": "Somente se SpO2 < 90%."
+      },
+      {
+        "name": "Manobra de Valsalva modificada",
+        "via": "Procedimento",
+        "qty": "1ª linha",
+        "poso": "Sentado, soprar 15 s contra resistência (~40 mmHg), depois deitar com pernas elevadas 15 s. Repetir se necessário."
+      },
+      {
+        "name": "Adenosina 3 mg/mL",
+        "via": "EV rápido",
+        "qty": "2 mL (6 mg), depois 4 mL (12 mg)",
+        "poso": "6 mg em bólus rápido (1–2 s) em veia calibrosa proximal + flush imediato de 20 mL de SF 0,9% com elevação do membro. Sem reversão em 1–2 min: 12 mg do mesmo modo (pode repetir 12 mg uma vez, ACC/AHA 2015). Usar 3 mg se acesso central, transplantado cardíaco ou uso de dipiridamol/carbamazepina. Contraindicada em asma/broncoespasmo ativo. Só se regular e monomórfica."
+      },
+      {
+        "name": "Diltiazem 25 mg",
+        "via": "EV",
+        "qty": "0,25 mg/kg",
+        "poso": "0,25 mg/kg EV em 2 min (AHA 2025, COR 2a), se adenosina falhar. Manutenção: 5–10 mg/h, até 15 mg/h (diluição do manual: 100 mg + SG 5% 100 mL = 1 mg/mL → 5–15 mL/h). Evitar em ICFEr, hipotensão, BAV > 1º grau, WPW com FA."
+      },
+      {
+        "name": "Verapamil 5 mg/2 mL",
+        "via": "EV",
+        "qty": "1 a 2 ampolas (5–10 mg)",
+        "poso": "Opção após adenosina: 5–10 mg EV em 2 min; se sem resposta, 10 mg após 30 min (ACC/AHA 2015; o manual cita 10 mg, repetir, máx. 20 mg). Hipotensão: infundir devagar (1 mg/min). Evitar em ICFEr, hipotensão, BAV > 1º grau, WPW com FA e junto com betabloqueador."
+      },
+      {
+        "name": "Metoprolol 5 mg/5 mL",
+        "via": "EV",
+        "qty": "1 ampola (5 mg)",
+        "poso": "Opção: 2,5–5 mg EV em 2 min; repetir em 10 min até 3 doses (ACC/AHA 2015; manual: 5 mg, máx. 15 mg). Evitar em ICFEr descompensada, hipotensão, asma, BAV > 1º grau."
+      }
+    ]
   }
 ]

@@ -397,7 +397,7 @@
     "via": "EV",
     "qty": "1 ampola (5 mg)",
     "cls": "Betabloqueador EV",
-    "poso": "Controle de FC na FA estável: 5 mg EV em bólus lento; pode repetir a cada 15 min (máx. 15 mg / 3 ampolas)."
+    "poso": "Controle de FC na FA estável: 5 mg EV em bólus lento; pode repetir a cada 15 min (máx. 15 mg / 3 ampolas). TSV estável: 2,5–5 mg EV em 2 min, repetir em 10 min até 3 doses (ACC/AHA 2015)."
   },
   {
     "id": "m_verapamil_ev_5",
@@ -405,7 +405,7 @@
     "via": "EV",
     "qty": "2 ampolas (10 mg)",
     "cls": "Bloqueador de canal de cálcio EV",
-    "poso": "Controle de FC na FA estável: 10 mg EV em bólus; pode repetir a cada 15 min (máx. 20 mg / 4 ampolas). Evitar em ICFEr."
+    "poso": "Controle de FC na FA estável: 10 mg EV em bólus; pode repetir a cada 15 min (máx. 20 mg / 4 ampolas). Evitar em ICFEr. TSV estável (após adenosina): 5–10 mg EV em 2 min; se sem resposta, 10 mg após 30 min (ACC/AHA 2015)."
   },
   {
     "id": "m_deslanosideo_04",
@@ -534,5 +534,21 @@
     "qty": "3 a 10 mg (ataque)",
     "cls": "Antídoto (intoxicação por BB)",
     "poso": "Intoxicação por betabloqueador: 3–10 mg EV em bólus; repetir se sem resposta; após, BIC 4 mg/h (3–5 mg/h) e titular."
+  },
+  {
+    "id": "m_adenosina_6",
+    "name": "Adenosina 3 mg/mL",
+    "via": "EV rápido",
+    "qty": "2 mL (6 mg), depois 4 mL (12 mg)",
+    "cls": "Antiarrítmico (taquicardia de QRS estreito)",
+    "poso": "6 mg em bólus rápido (1–2 s) em veia calibrosa proximal + flush imediato de 20 mL de SF 0,9% com elevação do membro. Sem reversão em 1–2 min: 12 mg do mesmo modo (pode repetir 12 mg uma vez, ACC/AHA 2015). Usar 3 mg se acesso central, transplantado cardíaco ou uso de dipiridamol/carbamazepina. Contraindicada em asma/broncoespasmo ativo. Só se regular e monomórfica."
+  },
+  {
+    "id": "m_diltiazem_25",
+    "name": "Diltiazem 25 mg",
+    "via": "EV",
+    "qty": "0,25 mg/kg (ex.: 70 kg ≈ 17,5 mg)",
+    "cls": "Bloqueador de canal de cálcio EV",
+    "poso": "0,25 mg/kg EV em 2 min (AHA 2025, COR 2a), se adenosina falhar. Manutenção: 5–10 mg/h, até 15 mg/h (diluição do manual: 100 mg + SG 5% 100 mL = 1 mg/mL → 5–15 mL/h). Evitar em ICFEr, hipotensão, BAV > 1º grau, WPW com FA."
   }
 ]
