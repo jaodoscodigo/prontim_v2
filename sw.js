@@ -1,5 +1,5 @@
 // Service worker do Prontim: permite instalar como app e abrir sem internet depois do 1º acesso.
-const VERSION = 'prontim-v2';
+const VERSION = 'prontim-v3';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 // Só estes hosts externos (scripts e fontes do app) são guardados no cache.
 const CACHEABLE_HOSTS = ['cdn.tailwindcss.com', 'unpkg.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];

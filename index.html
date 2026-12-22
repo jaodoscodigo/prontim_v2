@@ -1274,13 +1274,19 @@
       const el = document.getElementById('datalist-templates');
       if (!el) return;
       const activeType = state.rxType || 'comum';
-      const filtered = (state.data.templates || []).filter((t) => (t.type || 'comum') === activeType);
+      const filtered = sortByName((state.data.templates || []).filter((t) => (t.type || 'comum') === activeType));
       el.innerHTML = filtered.map((t) => `<option value="${escapeHtml(t.name)}"></option>`).join('');
+    }
+
+    // Ordem alfabética (pt-BR) para receitas e doenças; não altera a ordem salva nem a exportação.
+    const nameCollator = new Intl.Collator('pt-BR', { sensitivity: 'base', numeric: true });
+    function sortByName(list) {
+      return [...list].sort((a, b) => nameCollator.compare(a.name || '', b.name || ''));
     }
 
     function populateDatalists() {
       document.getElementById('datalist-diseases').innerHTML =
-        (state.data.diseases || []).map((d) => `<option value="${escapeHtml(d.name)}"></option>`).join('');
+        sortByName(state.data.diseases || []).map((d) => `<option value="${escapeHtml(d.name)}"></option>`).join('');
       populateTemplateDatalist();
       document.getElementById('datalist-meds').innerHTML =
         (state.data.medications || []).map((m) => `<option value="${escapeHtml(m.name)}"></option>`).join('');
@@ -1702,7 +1708,7 @@
 
     function renderTemplatesGrid() {
       const grid = document.getElementById('templates-grid');
-      const list = (state.data.templates || []).filter((t) => state.templateFilter === 'all' || t.type === state.templateFilter);
+      const list = sortByName((state.data.templates || []).filter((t) => state.templateFilter === 'all' || t.type === state.templateFilter));
       if (!list.length) {
         grid.innerHTML = '<div class="col-span-full text-center text-xs text-slate-400 py-8">Nenhum modelo encontrado.</div>';
         return;
@@ -1913,9 +1919,9 @@
     function renderDiseasesGrid() {
       const q = (document.getElementById('disease-search').value || '').trim().toLowerCase();
       const grid = document.getElementById('diseases-grid');
-      const list = (state.data.diseases || []).filter((d) =>
+      const list = sortByName((state.data.diseases || []).filter((d) =>
         (d.name || '').toLowerCase().includes(q) || (d.cid || '').toLowerCase().includes(q)
-      );
+      ));
       if (!list.length) {
         grid.innerHTML = '<div class="col-span-full text-center text-xs text-slate-400 py-8">Nenhum protocolo encontrado.</div>';
         return;
@@ -1978,7 +1984,7 @@
       RX_CATEGORIES.forEach((cat) => {
         const sel = document.getElementById(`disease-linked-${cat}`);
         if (!sel) return;
-        const catTpls = (state.data.templates || []).filter((t) => (t.type || 'comum') === cat);
+        const catTpls = sortByName((state.data.templates || []).filter((t) => (t.type || 'comum') === cat));
         sel.innerHTML = '<option value="">-- Nenhum --</option>' +
           catTpls.map((t) => `<option value="${t.id}">${escapeHtml(t.name)}</option>`).join('');
         sel.value = tids[cat] || '';
