@@ -110,6 +110,360 @@
     ]
   },
   {
+    "id": "d_crise_htn",
+    "name": "Crise hipertensiva (adulto)",
+    "cid": "I16.9",
+    "templateId": "tpl_crise_htn_internamento",
+    "templateIds": {
+      "comum": "tpl_crise_htn_alta",
+      "especial": "",
+      "internamento": "tpl_crise_htn_internamento"
+    },
+    "hda": "Elevação aguda da PA (__ x __ mmHg) percebida há __. Sintomas associados / rastreio de lesão de órgão-alvo (LOA): dor torácica, dispneia, ortopneia, cefaleia súbita/intensa, déficit neurológico focal, alteração visual, confusão/sonolência, náuseas/vômitos, oligúria/hematúria. Investigar fatores de pseudocrise (dor aguda, ansiedade, estresse emocional), má adesão aos anti-hipertensivos habituais, uso de drogas ilícitas (cocaína, crack, LSD), simpaticomiméticos, AINEs, corticoide e possibilidade de gestação (idade fértil). CID específico: I16.1 (emergência) ou I16.0 (urgência / sem LOA).",
+    "ef": "Geral: vigil/confuso/agitado, corado, hidratado, álgico/ansioso.\nNeurológico: nível de consciência, pupilas, déficits focais/afasia, rigidez de nuca e fundo de olho (se disponível): __.\nCV: RCR 2T, sopros novos (insuficiência aórtica?), B3, estase jugular, simetria de pulsos periféricos.\nAR: MV+ bilateralmente, estertores crepitantes (EAP?): __.\nExtremidades: perfusão periférica (TEC), edema de MMII: __.",
+    "conduta": "Aferir PA nos dois braços (pesquisar assimetria — dissecção de aorta).\n1) DEFINIÇÃO E CLASSIFICAÇÃO (Diretriz Brasileira de HA 2025 — págs. 55–56): elevação aguda e importante da PA (PAS ≥ 180 e/ou PAD ≥ 110 mmHg, ou menores com LOA):\n   • EMERGÊNCIA HIPERTENSIVA (EH): presença de LOA aguda/progressiva e risco iminente de morte (cerebrovascular: encefalopatia, AVCi/AVCh, HSA; cardiovascular: dissecção de aorta, EAP, IAM, angina instável; sistêmica: HA acelerada/maligna, HA MDO; crise adrenérgica: feocromocitoma, drogas; gestação: pré-eclâmpsia, eclâmpsia, HELLP) -> INTERNAMENTO EM CTI + MEDICAÇÃO EV.\n   • ELEVAÇÃO IMPORTANTE DA PA SEM LOA (antiga Urgência Hipertensiva): sem LOA progressiva nem risco iminente -> repouso/observação por 30 min em local calmo; se mantida sem LOA, hipotensor oral (Captopril 25–50 mg ou Clonidina 0,1–0,2 mg) e manejo ambulatorial com ajuste das medicações contínuas.\n   • PSEUDOCRISE: elevação da PA secundária a dor, ansiedade ou estresse emocional -> tratar a causa base (analgesia/ansiolítico).\n   • Se PA < 180x110 e assintomático: HA crônica mal controlada (checar adesão e encaminhar).\n2) EXAMES INICIAIS NA EH (Fluxograma 2): hemograma, Ur/Cr, Na/K, Rx de tórax, ECG, HGT, EAS, fundo de olho (se disponível), beta-HCG (mulher em idade fértil); TC de crânio se AVC; Angio-TC / POCUS se dissecção de aorta ou EAP.\n3) METAS DE REDUÇÃO DA PA POR LOA (Tabela 2, pág. 57):\n   • SCA: PAS < 140 e PAD 70–80 mmHg por 24–72h (evitar PAS < 120; Tridil 1ª escolha).\n   • Encefalopatia hipertensiva: reduzir 20–25% em 1h.\n   • Dissecção de aorta: PAS 90–120 mmHg e FC < 60 bpm em até 20 min (betabloqueador antes do vasodilatador).\n   • Crise catecolaminérgica: PAS < 140 mmHg em 1h.\n   • AVCi (com trombólise): < 185/110 antes e < 180/105 após.\n   • AVCi (sem trombólise): < 220/120 (exceto se IAM, EAP, dissecção ou encefalopatia).\n   • AVCh (PAS > 220): meta PAS < 180 mmHg.\n   • HSA (PAS > 180): redução gradual e lenta em 24–72h.\n   • Demais casos: reduzir PAS 20–25% em 1h -> 160/100 em 2–6h -> normal em 24–48h.\n4) ATENÇÃO: redução rápida e excessiva da PA pode causar isquemia tecidual. NÃO usar hipotensor EV sem LOA.",
+    "meds": [
+      {
+        "name": "Nitroprussiato de sódio (Nipride) 50 mg/2 mL",
+        "via": "EV em BIC",
+        "qty": "2 mL + 248 mL SG 5%",
+        "poso": "EH (maioria dos casos): iniciar a 5 mL/h e titular conforme meta da LOA (proteger da luz)."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL (Tridil)",
+        "via": "EV em BIC",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "EH — 1ª escolha na SCA: iniciar a 2 mL/h e titular pela resposta."
+      },
+      {
+        "name": "Esmolol 2500 mg/10 mL",
+        "via": "EV em BIC",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Dissecção de aorta / crise adrenérgica: ataque 500 mcg/kg em 1 min; manutenção 25–50 mcg/kg/min (máx. 300)."
+      },
+      {
+        "name": "Captopril 25 mg",
+        "via": "VO",
+        "qty": "1 a 2 comprimidos",
+        "poso": "Elevação da PA sem LOA (após 30 min em observação): 25–50 mg VO até 8/8h."
+      },
+      {
+        "name": "Clonidina 0,1 mg",
+        "via": "VO",
+        "qty": "1 a 2 comprimidos",
+        "poso": "Alternativa oral sem LOA: 0,1–0,2 mg VO até 8/8h."
+      },
+      {
+        "name": "Hidralazina 50 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Alternativa oral sem LOA: 50 mg VO de 8/8h a 6/6h."
+      },
+      {
+        "name": "Clonazepam 0,5 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Pseudocrise por ansiedade: 0,25–0,5 mg VO e reavaliar."
+      }
+    ]
+  },
+  {
+    "id": "d_fa_instavel",
+    "name": "Fibrilação atrial instável (adulto)",
+    "cid": "I48.9",
+    "templateId": "tpl_fa_instavel_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_fa_instavel_internamento"
+    },
+    "hda": "Palpitações / mal-estar súbito iniciado há __ horas, associado a critério(s) de instabilidade (Os 5 D's): ( ) dor torácica anginosa; ( ) dispneia (ICC/EAP); ( ) dessaturação; ( ) diminuição do nível de consciência; ( ) hipotensão/choque. Investigar se a arritmia é primária ou secundária (sepse, sangramento, desidratação, anemia, abuso de álcool), tempo exato de início (< ou ≥ 24h), cardiopatia/valvopatia prévia, uso de anticoagulantes/antiarrítmicos e risco de sangramento.",
+    "ef": "Geral: REG/GEG, vigil/sonolento/confuso, sudoreico ou não, corado/descorado, hidratado.\nCV: ritmo cardíaco irregular (em geral taquicárdico), bulhas normo/hipofonéticas, sopros novos ou prévios, pesquisa de B3 e turgência jugular; pulsos periféricos irregulares e simétricos.\nAR: MV+ bilateralmente, sem/com estertores crepitantes (EAP?).\nAbdome: plano, flácido, indolor à palpação, RHA+.\nExtremidades: perfusão periférica (TEC), livedo/extremidades frias, edema de MMII.",
+    "conduta": "1) CONFIRMAR CAUSA PRIMÁRIA vs SECUNDÁRIA (págs. 60–61): se FA secundária (sepse, sangramento, desidratação, anemia), tratar imediatamente a causa base. Apenas desconforto por palpitações não indica CVE. Em geral FC ≥ 150 bpm quando a taquiarritmia causa instabilidade.\n2) CRITÉRIOS DE INSTABILIDADE — Os 5 D's (pág. 68): Dor torácica anginosa, Dispneia (ICC/EAP), Dessaturação, Diminuição do nível de consciência, Diminuição da PA (PAM < 65 mmHg) / choque.\n3) CARDIOVERSÃO ELÉTRICA SINCRONIZADA (CVES) — Protocolo O.S.A.S.C.O. + AHA 2025 (págs. 60, 66–68):\n   • O — Orientar paciente e equipe; monitorização contínua + 2 acessos venosos.\n   • S — Sedoanalgesia (se consciente): Fentanil 1 mcg/kg + Etomidato 0,1 mg/kg (alternativas: Propofol 0,5 mg/kg, Midazolam 1 mg/mL 0,02 mg/kg [NÃO usar 5 mg/mL!] ou Cetamina 1–2 mg/kg).\n   • A — Ambuzar / pré-oxigenar com O2 100% antes da sedação (kit IOT pronto; só ventilar se perder drive).\n   • S — Sincronizar (botão SYNC + confirmar espículas sobre cada QRS!) e selecionar carga inicial: 200 J para FA (AHA 2025).\n   • C — Cardioverter (gel nas pás, posicionamento anterolateral ou anteroposterior, pressão manual).\n   • O — Observar reversão -> cuidados / manteve -> novo choque / PCR -> protocolo PCR.\n4) ANTICOAGULAÇÃO: iniciar anticoagulação plena (Enoxaparina ou HNF) se sem contraindicação e manter por 4 semanas para todos pós-CVES; depois reavaliar pelo CHA2DS2-VA (≥ 2 indica anticoagulação contínua; = 1 considerar; = 0 sem indicação). Avaliar HAS-BLED (≥ 3 não contraindica, focar em fatores modificáveis).\n5) Investigar causa base (hemograma, eletrólitos, Ur/Cr, troponina, TSH, lactato/GSV se choque, Rx tórax e POCUS) e manter em sala vermelha / UTI.",
+    "meds": [
+      {
+        "name": "Fentanil 50 mcg/mL",
+        "via": "EV",
+        "qty": "1 mcg/kg",
+        "poso": "Analgesia CVES: 50 kg: 1,0 mL | 60 kg: 1,2 mL | 70 kg: 1,4 mL | 80 kg: 1,6 mL (+0,2 mL / 10 kg)."
+      },
+      {
+        "name": "Etomidato 2 mg/mL",
+        "via": "EV",
+        "qty": "0,1 mg/kg",
+        "poso": "Sedação CVES: 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL (+0,5 mL / 10 kg)."
+      },
+      {
+        "name": "Propofol 10 mg/mL",
+        "via": "EV",
+        "qty": "0,5 mg/kg",
+        "poso": "Alternativa sedação CVES: 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL."
+      },
+      {
+        "name": "Midazolam 1 mg/mL",
+        "via": "EV",
+        "qty": "0,02 mg/kg",
+        "poso": "ATENÇÃO: apresentação 1 mg/mL (NÃO 5 mg/mL!). 50 kg: 1,0 mL | 70 kg: 1,4 mL."
+      },
+      {
+        "name": "Cetamina (Ketamina) 50 mg/mL",
+        "via": "EV",
+        "qty": "1 a 2 mg/kg",
+        "poso": "Alternativa sedação CVES: 50 kg: 1–2 mL | 70 kg: 1,4–2,8 mL | 90 kg: 1,8–3,6 mL."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 mg/kg (máx. 100 mg)",
+        "poso": "Anticoagulação plena: 1 mg/kg SC 12/12h (> 75a: 0,75 mg/kg; ClCr < 30: 1 mg/kg SC 24/24h)."
+      },
+      {
+        "name": "Amiodarona 150 mg/3 mL",
+        "via": "EV",
+        "qty": "Ataque + manutenção",
+        "poso": "Se refratária/recorrente: 5–7 mg/kg + 100 mL SG 5% (30–60 min); depois 18 mL + 482 mL SG 5% BIC (33 mL/h 6h -> 16 mL/h 18h)."
+      }
+    ]
+  },
+  {
+    "id": "d_fa_estavel",
+    "name": "Fibrilação atrial estável (adulto)",
+    "cid": "I48.9",
+    "templateId": "tpl_fa_estavel_internamento",
+    "templateIds": {
+      "comum": "tpl_fa_estavel_alta",
+      "especial": "",
+      "internamento": "tpl_fa_estavel_internamento"
+    },
+    "hda": "Palpitações / desconforto torácico leve iniciado há __ horas (determinar com exatidão se < 24h ou ≥ 24h / indeterminado), sem critérios de instabilidade (sem angina, EAP, dessaturação, alteração do sensório ou hipotensão). Investigar causas secundárias (infecção/sepse, sangramento, desidratação, anemia, abuso de álcool, hipertireoidismo), histórico de FA valvar ou não valvar, AVC/AIT/embolia prévia, insuficiência cardíaca, HAS, DM, doença vascular, função renal e uso/adesão prévia a anticoagulantes ou antiarrítmicos.",
+    "ef": "Geral: REG/BEG, vigil, orientado, corado/descorado, hidratado.\nCV: ritmo cardíaco irregular, bulhas normo/hipofonéticas, sopros (atenção a valvopatia mitral), sem B3 ou turgência jugular; pulsos periféricos irregulares e simétricos.\nAR: MV+ bilateralmente, sem estertores crepitantes.\nAbdome: plano, flácido, indolor à palpação, RHA+.\nExtremidades: perfusão periférica preservada (TEC < 3 s), sem edema assimétrico.",
+    "conduta": "1) ECG de 12 derivações (ausência de ondas P, ondas f, QRS estreito com RR irregularmente irregular) + descartar FA secundária (desidratação, infecção, sangramento, anemia, álcool -> tratar causa base!).\n2) ESTRATIFICAÇÃO DE RISCO E TEMPO (págs. 60–61):\n   • CHA2DS2-VA: IC/disfunção VE (+1), HAS (+1), Idade ≥ 75a (+2), DM (+1), AVC/AIT/embolia (+2), Doença vascular (+1), Idade 65–74a (+1). Escore ≥ 2: indicar anticoagulação; = 1: considerar; = 0: sem indicação.\n   • HAS-BLED (≥ 3 = alto risco de sangramento; NÃO contraindica anticoagulação — controlar fatores modificáveis).\n   • Se < 24h e BAIXO RISCO: iniciar anticoagulação e considerar cardioversão (discutir com cardiologista).\n   • Se < 24h e ALTO RISCO (FA valvar, CHA2DS2-VA elevado ou embolia prévia) OU ≥ 24h / tempo indeterminado: NÃO cardioverter sem ECO-TE sem trombo ou 3 semanas de anticoagulação prévia!\n   • Pós-cardioversão (todos): anticoagulação por 4 semanas e reavaliação pelo CHA2DS2-VA.\n3) CONTROLE DE FREQUÊNCIA CARDÍACA (Tabela 3, pág. 62):\n   • Metoprolol 5 mg EV lento (repetir 15/15 min, máx. 15 mg) — ou Esmolol em BIC (500 mcg/kg em 1 min + 100 mcg/kg/min).\n   • Verapamil 10 mg EV (repetir 15/15 min, máx. 20 mg) — evitar em ICFEr.\n   • Deslanosídeo 0,8 mg (2 mL) EV bólus — se ICFEr < 40%.\n4) CARDIOVERSÃO QUÍMICA (se elegível): Amiodarona 5–7 mg/kg + 100 mL SG 5% EV (30–60 min) + manutenção 18 mL + 482 mL SG 5% BIC (33 mL/h 6h; 16 mL/h 18h).\n5) ANTICOAGULAÇÃO: Enoxaparina (ou HNF) na internação; DOACs (Rivaroxabana, Dabigatrana ou Apixabana) na FA não valvar ou Varfarina (INR 2–3) na FA valvar.\n6) Exames: hemograma, eletrólitos (K+/Mg2+), Ur/Cr, função hepática, TSH/T4L, Rx tórax, troponina se dor/suspeita isquêmica.",
+    "meds": [
+      {
+        "name": "Metoprolol 5 mg/5 mL",
+        "via": "EV",
+        "qty": "1 ampola (5 mg)",
+        "poso": "5 mg EV bólus lento; repetir 15/15 min (máx. 15 mg / 3 amp)."
+      },
+      {
+        "name": "Esmolol 2500 mg/10 mL",
+        "via": "EV em BIC",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Ataque 500 mcg/kg em 1 min; manutenção 100 mcg/kg/min e titular."
+      },
+      {
+        "name": "Verapamil 5 mg/2 mL",
+        "via": "EV",
+        "qty": "2 ampolas (10 mg)",
+        "poso": "10 mg EV bólus; repetir 15/15 min (máx. 20 mg). Evitar em ICFEr."
+      },
+      {
+        "name": "Deslanosídeo 0,4 mg/2 mL",
+        "via": "EV",
+        "qty": "2 mL (0,8 mg)",
+        "poso": "Preferência se ICFEr < 40%: 0,8 mg EV bólus."
+      },
+      {
+        "name": "Amiodarona 150 mg/3 mL",
+        "via": "EV",
+        "qty": "Ataque + manutenção",
+        "poso": "Cardioversão química (se elegível): 5–7 mg/kg em 100 mL SG 5% (30–60 min) + 18 mL/482 mL SG 5% (33 mL/h 6h; 16 mL/h 18h)."
+      },
+      {
+        "name": "Rivaroxabana 20 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "20 mg VO 1x/dia (15 mg se ClCr 15–50; não usar se < 15 ou diálise)."
+      },
+      {
+        "name": "Apixabana 5 mg",
+        "via": "VO",
+        "qty": "60 comprimidos",
+        "poso": "Dose usual FA: 5 mg VO 12/12h (2,5 mg se ≥ 2: ≥ 80a, ≤ 60 kg ou Cr ≥ 1,5)."
+      },
+      {
+        "name": "Dabigatrana 150 mg",
+        "via": "VO",
+        "qty": "60 cápsulas",
+        "poso": "150 mg VO 12/12h (110 mg 12/12h se > 80 anos)."
+      },
+      {
+        "name": "Varfarina 5 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "FA valvar: 2,5–10 mg VO/dia; INR 3/3d alvo 2–3."
+      }
+    ]
+  },
+  {
+    "id": "d_bradi_supra",
+    "name": "Bradiarritmias suprahissianas (adulto)",
+    "cid": "R00.1",
+    "templateId": "tpl_bradi_supra_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_bradi_supra_internamento"
+    },
+    "hda": "Sintomas iniciados há __, investigando baixo débito / Os 5 D's: ( ) sintomas pré-sincopais (turvação visual, fraqueza, sudorese, náuseas); ( ) síncope; ( ) sonolência/diminuição da consciência; ( ) dor torácica anginosa; ( ) dispneia (ICC/EAP); ( ) hipotensão/choque. Investigar condicionamento físico (coração do atleta), cardiopatia/isquemia prévia, hipotireoidismo, hipotermia e uso/intoxicação por medicações cronotrópicas negativas (betabloqueadores, bloqueadores de canal de cálcio, digoxina, amiodarona, propafenona, clonidina, dexmedetomidina, doxazosina/prazosina, tricíclicos, lítio).",
+    "ef": "Geral: REG/GEG, vigil/sonolento, corado/descorado, sudoreico ou não, hidratado.\nCV: ritmo cardíaco regular ou irregularmente irregular (bradicárdico), bulhas normo/hipofonéticas, sopros, pesquisa de B3 e estase jugular; pulsos periféricos cheios ou finos e simétricos.\nAR: MV+ bilateralmente, sem/com estertores crepitantes (congestão pulmonar?).\nAbdome: plano, flácido, indolor à palpação, RHA+.\nExtremidades: perfusão periférica (TEC), extremidades frias/quentes, edema de MMII.",
+    "conduta": "1) DEFINIÇÃO E TIPOS SUPRAHISSIANOS (págs. 69–71): FC < 60 bpm (raramente sintomática se > 40–50 bpm). Incluem: Bradicardia sinusal, FA de baixa resposta ventricular, BAV de 1º grau (PR > 0,2 s) e BAV de 2º grau Mobitz I (aumento progressivo do PR até P bloqueada). Apresentam ALTA taxa de resposta à Atropina.\n2) SE ASSINTOMÁTICA / ESTÁVEL (sem 5 D's): não há necessidade de conduta imediata; manter monitorização/observação, excluir coração do atleta e investigar causas reversíveis.\n3) SE INSTÁVEL / SINTOMÁTICA (5 D's: dor torácica, dispneia/ICC/EAP, dessaturação, diminuição da consciência, hipotensão PAM < 65 mmHg/choque):\n   • ABCDE, monitorização contínua, 2 acessos venosos calibrosos, dieta zero, SF 0,9% 20–30 mL/kg se hipovolemia/hipotensão.\n   • 1ª linha: Atropina 1 mg EV em bólus a cada 3–5 min (máx. 3 mg).\n   • Preparar 2ª linha simultaneamente se refratária: Marca-passo transcutâneo (analgesia com Morfina 2–4 mg EV, modo fixo, FC 70 bpm, limiar + 10 mA, checar pulso femoral -> transição para MP transvenoso se não reversível) OU cronotrópicos EV: Adrenalina (10 mL + 90 mL SF/SG = 100 mcg/mL; 2–24 mL/h, meta FC 50–60 bpm) OU Dopamina (5–10 mcg/kg/min).\n4) INVESTIGAÇÃO E CAUSAS REVERSÍVEIS: ECGs seriados + troponina (SCA!), eletrólitos (K+/Mg2+/Ca2+), hemograma, função renal, gasometria, TSH/T4L, glicemia, temperatura e dosagem de antiarrítmicos.\n5) ANTÍDOTOS EM INTOXICAÇÃO: BB -> Glucagon 3–10 mg EV bólus + BIC 4 mg/h (3–5 mg/h); BCC -> Gluconato de cálcio 10% 3–6 g (30–60 mL) EV a cada 10–20 min; Digoxina -> Anticorpo anti-digoxina FAB (40 mg/ampola; neutraliza 0,5 mg/ampola).\n6) ATENÇÃO: se evoluir para BAV 2º grau Mobitz II ou BAVT (infrahissiano), internação monitorizada e cardiologia mesmo se estável.",
+    "meds": [
+      {
+        "name": "Atropina 0,5 mg/mL",
+        "via": "EV",
+        "qty": "2 mL (1 mg)",
+        "poso": "1 mg EV bólus a cada 3–5 min (máx. 3 mg)."
+      },
+      {
+        "name": "Adrenalina 1 mg/mL",
+        "via": "EV em BIC",
+        "qty": "10 mL + 90 mL SF 0,9% ou SG 5%",
+        "poso": "2ª linha (100 mcg/mL): iniciar 2 mL/h, subir 2 mL/h a cada 5 min (máx. 24 mL/h). Meta FC 50–60 bpm."
+      },
+      {
+        "name": "Dopamina 50 mg/10 mL (5 mg/mL)",
+        "via": "EV em BIC",
+        "qty": "5 amp + 200 mL SG 5% ou SF 0,9%",
+        "poso": "2ª linha alternativa (1.000 mcg/mL): 5–10 mcg/kg/min (70 kg: 21–42 mL/h)."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "2 a 4 mg",
+        "poso": "Analgesia para marca-passo transcutâneo (diluir 1 mL + 9 mL SF 0,9%)."
+      },
+      {
+        "name": "Glucagon 1 mg",
+        "via": "EV",
+        "qty": "3 a 10 mg",
+        "poso": "Intoxicação por BB: 3–10 mg EV bólus + BIC 4 mg/h."
+      },
+      {
+        "name": "Gluconato de cálcio 10% (1 g/10 mL)",
+        "via": "EV",
+        "qty": "30 a 60 mL (3–6 g)",
+        "poso": "Intoxicação por BCC: repetir a cada 10–20 min."
+      }
+    ]
+  },
+  {
+    "id": "d_bradi_infra",
+    "name": "Bradiarritmias infrahissianas (adulto)",
+    "cid": "I44.2",
+    "templateId": "tpl_bradi_infra_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_bradi_infra_internamento"
+    },
+    "hda": "Sintomas iniciados há __, investigando baixo débito / Os 5 D's: ( ) sintomas pré-sincopais (turvação visual, fraqueza, sudorese, náuseas); ( ) síncope súbita; ( ) sonolência/diminuição da consciência; ( ) dor torácica anginosa; ( ) dispneia (ICC/EAP); ( ) hipotensão/choque. Investigar cardiopatia/isquemia prévia, cirurgia valvar/ablação prévia e uso/intoxicação por medicações cronotrópicas negativas (betabloqueadores, bloqueadores de canal de cálcio, digoxina, amiodarona, propafenona, clonidina, dexmedetomidina, tricíclicos, lítio).",
+    "ef": "Geral: REG/GEG, vigil/sonolento, corado/descorado, sudoreico ou não, hidratado.\nCV: ritmo cardíaco regular ou irregular (bradicárdico), bulhas normo/hipofonéticas (atenção a variação de intensidade de B1 na dissociação AV), sopros, pesquisa de B3 e estase jugular (ondas 'a' em canhão?); pulsos periféricos cheios ou finos e simétricos.\nAR: MV+ bilateralmente, sem/com estertores crepitantes (congestão pulmonar?).\nAbdome: plano, flácido, indolor à palpação, RHA+.\nExtremidades: perfusão periférica (TEC), extremidades frias/quentes, edema de MMII.",
+    "conduta": "1) TIPOS INFRAHISSIANOS / BLOQUEIOS AVANÇADOS (págs. 70–71): BAV de 2º grau Mobitz II (PR constante com onda P bloqueada subitamente), BAV de 2º grau 2:1 (duas ondas P por QRS — tratar com cautela como potencialmente infrahissiano), BAV de 2º grau avançado (≥ 3 ondas P por QRS) e BAV de 3º grau / BAVT (dissociação AV, FC atrial > ventricular). Alto risco de progressão para assistolia.\n2) REGRA OBRIGATÓRIA (pág. 71): BAV de 2º grau Mobitz II e BAVT necessitam de INTERNAÇÃO HOSPITALAR em ambiente com monitorização cardíaca e avaliação da cardiologia, MESMO QUE ESTÁVEIS (deixar pás do MCPTC posicionadas/de sobreaviso).\n3) SE INSTÁVEL / SINTOMÁTICA (5 D's: dor torácica, dispneia/ICC/EAP, dessaturação, diminuição da consciência, hipotensão PAM < 65 mmHg/choque):\n   • ABCDE, monitorização contínua, 2 acessos venosos calibrosos, dieta zero, SF 0,9% 20–30 mL/kg se hipovolemia/hipotensão.\n   • NÃO atrasar o marca-passo transcutâneo (MCPTC) aguardando Atropina (baixa taxa de resposta nos bloqueios avançados!).\n   • Atropina 1 mg EV bólus (3–5 min, máx. 3 mg) apenas como ponte opcional enquanto prepara MCPTC/drogas.\n   • Marca-passo transcutâneo (MCPTC): analgesia com Morfina 2–4 mg EV, modo FIXO, FC 70 bpm, limiar + 10 mA acima, checar captura mecânica no pulso femoral.\n   • Cronotrópico EV: Adrenalina (10 mL + 90 mL SF/SG = 100 mcg/mL; iniciar 2 mL/h, máx. 24 mL/h; meta FC 50–60 bpm) OU Dopamina (5–10 mcg/kg/min).\n   • Providenciar transição para marca-passo transvenoso e avaliação de marca-passo definitivo se causa não reversível.\n4) INVESTIGAÇÃO E CAUSAS REVERSÍVEIS: ECGs seriados + troponina (SCA!), eletrólitos (K+/Mg2+/Ca2+), hemograma, função renal, gasometria, TSH/T4L, glicemia, temperatura e dosagem de antiarrítmicos.\n5) ANTÍDOTOS EM INTOXICAÇÃO: BB -> Glucagon 3–10 mg EV bólus + BIC 4 mg/h (3–5 mg/h); BCC -> Gluconato de cálcio 10% 3–6 g (30–60 mL) EV a cada 10–20 min; Digoxina -> Anticorpo anti-digoxina FAB (40 mg/ampola; neutraliza 0,5 mg/ampola).",
+    "meds": [
+      {
+        "name": "Adrenalina 1 mg/mL",
+        "via": "EV em BIC",
+        "qty": "10 mL + 90 mL SF 0,9% ou SG 5%",
+        "poso": "Cronotrópico de escolha (100 mcg/mL): iniciar 2 mL/h, subir 2 mL/h a cada 5 min (máx. 24 mL/h). Meta FC 50–60 bpm."
+      },
+      {
+        "name": "Dopamina 50 mg/10 mL (5 mg/mL)",
+        "via": "EV em BIC",
+        "qty": "5 amp + 200 mL SG 5% ou SF 0,9%",
+        "poso": "Alternativa (1.000 mcg/mL): 5–10 mcg/kg/min (70 kg: 21–42 mL/h)."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "2 a 4 mg",
+        "poso": "Analgesia para marca-passo transcutâneo (diluir 1 mL + 9 mL SF 0,9%)."
+      },
+      {
+        "name": "Atropina 0,5 mg/mL",
+        "via": "EV",
+        "qty": "2 mL (1 mg)",
+        "poso": "Ponte opcional (baixa eficácia em infrahissianas): 1 mg EV bólus a cada 3–5 min (máx. 3 mg)."
+      },
+      {
+        "name": "Glucagon 1 mg",
+        "via": "EV",
+        "qty": "3 a 10 mg",
+        "poso": "Intoxicação por BB: 3–10 mg EV bólus + BIC 4 mg/h."
+      },
+      {
+        "name": "Gluconato de cálcio 10% (1 g/10 mL)",
+        "via": "EV",
+        "qty": "30 a 60 mL (3–6 g)",
+        "poso": "Intoxicação por BCC: repetir a cada 10–20 min."
+      }
+    ]
+  },
+  {
+    "id": "d_eclampsia",
+    "name": "Eclâmpsia",
+    "cid": "O15",
+    "templateId": "tpl_eclampsia_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_eclampsia_internamento"
+    },
+    "hda": "Gestante/puérpera com idade gestacional de __ semanas (ou __ dias pós-parto), apresentando episódio(s) convulsivo(s) tônico-clônico(s) generalizado(s) iniciado(s) há __, duração __, associado(s) ou não a cefaleia, escotomas/turvação visual, epigastralgia ou dor em hipocôndrio direito, náuseas/vômitos e elevação pressórica. Investigar pré-eclâmpsia prévia, pré-natal, uso de AAS/anti-hipertensivos, sangramento vaginal, dinâmica uterina, movimentação fetal, perda de líquido e epilepsia prévia.",
+    "ef": "Geral: vigil/sonolenta/pós-ictal, corada/descorada, hidratada, edemaciada (__).\nNeurológico: nível de consciência, pupilas, reflexos patelares (pesquisar sinais de intoxicação por MgSO4), déficit focal: __.\nAR: MV+ bilateralmente, estertores (EAP?): __.\nCV: RCR 2T, BNF.\nObstétrico: altura uterina, tônus e dinâmica uterina, exame especular/toque conforme indicação.",
+    "conduta": "1) Estabilização imediata: decúbito lateral esquerdo, proteção de via aérea, dieta oral zero, acesso venoso salinizado, monitorização contínua e passagem de sonda vesical de demora.\n2) Prevenção/controle de convulsões — Sulfato de magnésio 50% (5 g/10 mL) — escolher UM esquema (padrão carregado no Internar: Zuspan):\n   • Esquema A (Zuspan): ataque 8 mL + 12 mL de AD EV lentamente (15–20 min) + manutenção 40 mL + 460 mL SG 5% (40 mg/mL) a 1–2 g/h (25–50 mL/h), manter por 24h pós-parto.\n   • Esquema B (Pritchard): ataque 8 mL + 12 mL AD (200 mg/mL) EV em 20 min + 10 mL (5 g) IM em cada glúteo (agulha 10 cm, cal. 20) + manutenção 10 mL IM de 4/4h alternando os glúteos.\n   • Persistência de convulsões: Fenitoína (250 mg/5 mL) 25 mL + 100 mL SF 0,9% (10 mg/mL) — ataque 15–20 mg/kg EV (máx. 50 mg/min); manutenção 2 mL (100 mg, ampola 50 mg/mL) EV 8/8h.\n   • Intoxicação por MgSO4: Gluconato de cálcio 10% (1 g/10 mL) — 10 mL EV lentamente.\n3) Controle pressórico (meta PA < 160 × 110 mmHg):\n   • HAS aguda: Hidralazina (20 mg/1 mL) 1 mL + 19 mL SF 0,9% (1 mg/mL) — 5 mL EV lento; repetir 5–10 mL (máx. 20 mg) a cada 20–30 min.\n   • HAS refratária: Nifedipino 10 mg VO a cada 20–30 min (até 30 mg), depois 10–20 mg a cada 2–6h (máx. 180 mg/dia); OU Nitroprussiato (50 mg/2 mL) 2 mL + 248 mL SG 5% (200 mcg/mL) 0,5–10 mcg/kg/min EV (máx. ≤ 10 min; última opção pelo risco fetal de cianeto).\n4) Corticoide (se indicado): Betametasona 12 mg IM 1x/dia por 2 dias OU Dexametasona 6 mg (1,5 mL) IM 12/12h por 2 dias.\n5) Vigilância rigorosa: avisar se diurese < 25 mL/h, FR < 16 irpm ou PA ≥ 160 × 110 mmHg; HGT 4/4h (glicose 50%, 4 ampolas EV se HGT < 60 mg/dL); investigar HELLP e avaliar resolução obstétrica após estabilização materna.\n6) Profilaxia de alto risco (a partir de 12 semanas): AAS 100 mg VO 1x/dia.",
+    "meds": [
+      {
+        "name": "Sulfato de magnésio 50% (5 g/10 mL)",
+        "via": "EV / IM",
+        "qty": "Zuspan ou Pritchard",
+        "poso": "Zuspan: ataque 8 mL + 12 mL AD EV (15–20 min) + manutenção 40 mL + 460 mL SG 5% (25–50 mL/h por 24h pós-parto)."
+      },
+      {
+        "name": "Hidralazina 20 mg/1 mL",
+        "via": "EV",
+        "qty": "1 mL + 19 mL SF 0,9%",
+        "poso": "5 mL (5 mg) EV lento; repetir 5–10 mL (máx. 20 mg) a cada 20–30 min (alvo PA < 160 × 110 mmHg)."
+      },
+      {
+        "name": "Nifedipino 10 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "HAS refratária: 10 mg VO 20–30 min até 30 mg; depois 10–20 mg 2–6h (máx. 180 mg/dia)."
+      },
+      {
+        "name": "Nitroprussiato de sódio (Nipride) 50 mg/2 mL",
+        "via": "EV em BIC",
+        "qty": "2 mL + 248 mL SG 5%",
+        "poso": "Última alternativa em HAS refratária: 0,5–10 mcg/kg/min (máx. ≤ 10 min; risco de cianeto fetal)."
+      },
+      {
+        "name": "Betametasona (5 mg + 2 mg/mL)",
+        "via": "IM",
+        "qty": "12 mg",
+        "poso": "12 mg IM 1x/dia por 2 dias."
+      },
+      {
+        "name": "Dexametasona 4 mg/mL",
+        "via": "IM",
+        "qty": "1,5 mL (6 mg)",
+        "poso": "6 mg IM de 12/12h por 2 dias."
+      },
+      {
+        "name": "Fenitoína 250 mg/5 mL",
+        "via": "EV",
+        "qty": "25 mL + 100 mL SF 0,9%",
+        "poso": "Se convulsão persistente: ataque 15–20 mg/kg EV (máx. 50 mg/min); manutenção 2 mL (100 mg, ampola 50 mg/mL) EV 8/8h."
+      },
+      {
+        "name": "Gluconato de cálcio 10% (1 g/10 mL)",
+        "via": "EV",
+        "qty": "10 mL",
+        "poso": "Intoxicação por MgSO4: 10 mL EV lentamente."
+      }
+    ]
+  },
+  {
     "id": "d_asma_leve",
     "name": "Crise de asma leve (adulto)",
     "cid": "J45",
@@ -120,8 +474,8 @@
       "internamento": "tpl_asma_leve_ps"
     },
     "hda": "Crise de asma iniciada há __. Desencadeante provável: __. Uso de medicação de resgate: __. Medicação de manutenção/adesão: __. Internações, UTI ou IOT prévias: __. Alergias/anafilaxia: __.",
-    "ef": "Critérios (todos): fala frases completas, deita sem dificuldade, FR normal ou pouco aumentada, poucos ou nenhum sibilo, pouca ou nenhuma musculatura acessória, SpO2 ≥ 94%, PFE > 70%.\nSpO2 em ar ambiente: __%. FR: __ irpm. FC: __ bpm. PFE/VEF1: __.\nAR: __",
-    "conduta": "Broncodilatador de resgate. Reavaliar em 1h ou antes (SpO2, FR, musculatura acessória, PFE). Alta se melhora sustentada por 1–2h, SpO2 ≥ 92%, PFE > 70% e suporte adequado em casa.",
+    "ef": "Geral: bom estado geral, postura (consegue deitar sem dificuldade), fala frases completas.\nAR: MV+ bilateralmente, poucos ou nenhum sibilo, pouca ou nenhuma musculatura acessória: __.\nCV: RCR 2T, BNF.\nExtremidades: perfusão periférica preservada, sem cianose.",
+    "conduta": "Critérios (todos): fala frases completas, deita sem dificuldade, FR normal ou pouco aumentada, poucos ou nenhum sibilo, pouca ou nenhuma musculatura acessória, SpO2 ≥ 94%, PFE > 70%.\nBroncodilatador de resgate. Reavaliar em 1h ou antes (SpO2, FR, musculatura acessória, PFE). Alta se melhora sustentada por 1–2h, SpO2 ≥ 92%, PFE > 70% e suporte adequado em casa.",
     "meds": []
   },
   {
@@ -135,8 +489,8 @@
       "internamento": "tpl_asma_mod_ps"
     },
     "hda": "Crise de asma iniciada há __. Desencadeante provável: __. Uso de medicação de resgate: __. Medicação de manutenção/adesão: __. Internações, UTI ou IOT prévias: __. Alergias/anafilaxia: __.",
-    "ef": "Critérios: fala frases curtas, prefere ficar sentado, FR aumentada, usa musculatura acessória, sibilos expiratórios, SpO2 ≥ 92%, PFE 50–70%.\nSpO2 em ar ambiente: __%. FR: __ irpm. FC: __ bpm. PFE/VEF1: __.\nAR: __",
-    "conduta": "SABA + ipratrópio + corticoide sistêmico; O2 se SpO2 < 92%. Reavaliar em 1h ou antes (SpO2, FR, musculatura acessória, PFE). Alta se melhora sustentada por 1–2h, SpO2 ≥ 92%, PFE > 70% e suporte adequado em casa.",
+    "ef": "Geral: estado geral regular, prefere ficar sentado, fala frases curtas.\nAR: MV+ bilateralmente, sibilos expiratórios, uso de musculatura acessória: __.\nCV: RCR 2T, BNF.\nExtremidades: perfusão periférica, pesquisa de cianose.",
+    "conduta": "Critérios: fala frases curtas, prefere ficar sentado, FR aumentada, usa musculatura acessória, sibilos expiratórios, SpO2 ≥ 92%, PFE 50–70%.\nSABA + ipratrópio + corticoide sistêmico; O2 se SpO2 < 92%. Reavaliar em 1h ou antes (SpO2, FR, musculatura acessória, PFE). Alta se melhora sustentada por 1–2h, SpO2 ≥ 92%, PFE > 70% e suporte adequado em casa.",
     "meds": []
   },
   {
@@ -150,9 +504,67 @@
       "internamento": "tpl_asma_grave_ps"
     },
     "hda": "Crise de asma iniciada há __. Desencadeante provável: __. Uso de medicação de resgate: __. Medicação de manutenção/adesão: __. Internações, UTI ou IOT prévias: __. Alergias/anafilaxia: __.",
-    "ef": "Critérios (qualquer um): não consegue falar ou deitar, SpO2 < 92%, FR > 30, musculatura acessória, tórax silencioso, PFE < 50%.\nSpO2 em ar ambiente: __%. FR: __ irpm. FC: __ bpm. PFE/VEF1: __.\nAR: __",
-    "conduta": "Monitorização, O2, SABA + ipratrópio, corticoide sistêmico; magnésio se refratário; considerar UTI/IOT.",
+    "ef": "Geral: agitado/sonolento, não consegue falar ou deitar.\nAR: uso importante de musculatura acessória, sibilos intensos ou tórax silencioso: __.\nCV: RCR 2T, BNF.\nExtremidades: perfusão periférica, pesquisa de cianose.",
+    "conduta": "Critérios (qualquer um): não consegue falar ou deitar, SpO2 < 92%, FR > 30, musculatura acessória, tórax silencioso, PFE < 50%.\nMonitorização, O2, SABA + ipratrópio, corticoide sistêmico; magnésio se refratário; considerar UTI/IOT.",
     "meds": []
+  },
+  {
+    "id": "d_dpoc_exac",
+    "name": "DPOC exacerbado (adulto)",
+    "cid": "J44.1",
+    "templateId": "tpl_dpoc_internamento",
+    "templateIds": {
+      "comum": "tpl_dpoc_alta",
+      "especial": "",
+      "internamento": "tpl_dpoc_internamento"
+    },
+    "hda": "Piora aguda dos sintomas respiratórios habituais há __ dias/horas. Sinais cardinais: ( ) aumento da dispneia; ( ) maior volume de secreção; ( ) mudança na coloração da secreção (purulência). Desencadeante provável: pneumonia / outra infecção / exposição a tabaco ou ocupacional / irritantes ambientais. História prévia: número de exacerbações no último ano (__), uso de corticoide sistêmico, hospitalizações prévias, necessidade prévia de VNI/VM e O2 domiciliar. Comorbidades, medicações de manutenção/adesão e alergias: __.",
+    "ef": "Geral: REG/GEG, vigil/sonolento, cianose (__), padrão de fala (__).\nAR: MV __, sibilos/roncos/estertores: __, uso de musculatura acessória: __, respiração paradoxal: __.\nCV: RCR 2T, BNF, sem/com sopros ou estase jugular.\nExtremidades: perfusão periférica (TEC), edema de MMII: __.",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO e EXAMES (pág. 15): Rx de tórax obrigatório em todos (hiperinsuflação, retificação diafragmática, aumento do espaço retroesternal/AP, coração verticalizado; afastar pneumonia/pneumotórax) + rastreio infeccioso (hemograma — atenção à policitemia Ht > 55% —, PCR, eletrólitos — atenção à hipocalemia por SABA repetido —, função renal e gasometria arterial se moderada/grave). NÃO realizar espirometria na exacerbação.\n2) CLASSIFICAÇÃO DE GRAVIDADE (GOLD 2023):\n   • Leve: FR < 24 irpm, FC < 95 bpm, SatO2 > 92% (ou Δ < 4%), PCR baixa.\n   • Moderada (≥ 5 variáveis): FR > 24, FC > 95, SatO2 < 92%, queda > 3% da basal, PaO2 < 61 e PaCO2 > 45 mmHg, pH > 7,35.\n   • Grave: mesmos critérios da moderada + PaCO2 > 45 mmHg e pH < 7,35.\n3) ESTABILIZAÇÃO E SUPORTE VENTILATÓRIO (págs. 16–17):\n   • Oxigenioterapia de baixo fluxo (1–3 L/min; Venturi preferencial) se SatO2 < 90% — ALVO SatO2 88–92%.\n   • VNI (BiPAP) se sem contraindicações e houver: cianose/SpO2 < 88% apesar de O2 otimizado, musculatura acessória, respiração paradoxal, piora do nível de consciência, pH < 7,35 ou PaCO2 ≥ 45 mmHg.\n   • Falha na VNI ou insuficiência respiratória franca: IOT imediata (VM inicial: FiO2 para SatO2 90–94% / PaO2 60–72, VC 5–6 mL/kg, FR 8–12 irpm, PEEP 3–5 cmH2O, I:E 1:3, Pplatô < 30, Ppico < 45 cmH2O).\n4) TRATAMENTO MEDICAMENTOSO:\n   • SABA (Salbutamol) + SAMA (Ipratrópio) a cada 20 min na 1ª hora.\n   • Corticoide sistêmico em TODOS os pacientes (Prednisona 40–80 mg VO/dia; se VO indisponível, Metilprednisolona 40 mg EV 6/6h por 72h).\n   • Sulfato de magnésio 2 g EV em 20 min se refratário aos broncodilatadores otimizados.\n   • Antibiótico se ≥ 2 sintomas cardinais ou necessidade de suporte ventilatório (sem risco de P. aeruginosa: Amoxicilina+Clavulanato, Ceftriaxona ou Moxifloxacino; com risco: Cefepime ou Piperacilina+Tazobactam).\n5) INTERNAR se sintomas graves, insuficiência respiratória, ausência de suporte em casa, comorbidades graves ou falha na resposta.\n6) CRITÉRIOS DE ALTA: inalações espaçadas ≥ 4h; deambular, alimentar-se e dormir sem dispneia importante; estabilidade clínica (sintomas e oximetria) por 12–24h; comorbidades controladas; adesão à prescrição; suporte domiciliar e social adequados.",
+    "meds": [
+      {
+        "name": "Salbutamol spray 100 mcg/dose",
+        "via": "Inalatória",
+        "qty": "4 a 10 puffs",
+        "poso": "A cada 20 min na 1ª hora com espaçador (alternativa: nebulização 5 mg/mL, 10–20 gotas + 4 mL SF 0,9%)."
+      },
+      {
+        "name": "Brometo de Ipratrópio 0,25 mg/mL",
+        "via": "Inalatória",
+        "qty": "20 a 40 gotas + 4 mL SF 0,9%",
+        "poso": "Nebulização a cada 20 min na 1ª hora; depois espaçar para 4/4h ou 6/6h."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "2 a 4 comprimidos (40–80 mg)",
+        "poso": "VO 1x/dia se via oral disponível (na alta: 40 mg/dia por 5 dias)."
+      },
+      {
+        "name": "Metilprednisolona 40 mg",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "40 mg EV de 6/6h por 72h se via oral indisponível (escolha do manual)."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "4 mL (2 g) + 96 mL SF 0,9%",
+        "poso": "Correr EV em 20 min se refratário aos broncodilatadores otimizados."
+      },
+      {
+        "name": "Amoxicilina + Clavulanato 1 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "1 g EV 12/12h se ≥ 2 sintomas cardinais ou suporte ventilatório (sem risco de P. aeruginosa)."
+      },
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "4,5 g EV 8/8h se risco de infecção por P. aeruginosa."
+      }
+    ]
   },
   {
     "id": "d_avci_tromb",
@@ -165,7 +577,7 @@
       "internamento": "tpl_avci_trombolise"
     },
     "hda": "Déficit neurológico súbito: __. Última vez visto normal: __h__. Anticoagulante/antiagregante: __. AVC, sangramento, cirurgia ou trauma prévios: __. Comorbidades/alergias: __.",
-    "ef": "PA: __. HGT: __. SpO2: __%. Glasgow: __. NIHSS: __.\nFace: __ Força: __ Fala: __ Campo visual: __",
+    "ef": "Geral: estado geral, nível de consciência, hidratação.\nNeurológico: face (simetria/paresia), força motora (membros e simetria), fala/linguagem (afasia/disartria), campo visual, sensibilidade e coordenação: __.\nCV: RCR 2T, BNF, sopros (cardíacos/carotídeos), pulsos periféricos.\nAR: MV+ bilateralmente.",
     "conduta": "Acionar protocolo AVC. TC de crânio sem contraste e HGT. Não atrasar a trombólise para angio-TC ou perfusão (angio-TC logo após a TC se houver trombectomia ou transferência rápida).\nINDICAÇÃO (AHA/ASA 2026): déficit incapacitante com início < 4,5 h, qualquer NIHSS. Déficit não incapacitante: não trombolisar; dupla antiagregação. De 4,5 a 9 h ou ao despertar: só com penumbra em perfusão automatizada (ou DWI-FLAIR).\nNÃO TROMBOLISAR: hemorragia na TC; hipodensidade extensa e clara correspondente ao déficit; neurocirurgia craniana ou espinhal ou TCE moderado a grave < 14 dias; lesão medular aguda < 3 meses; tumor intra-axial; endocardite; dissecção de aorta; plaquetas < 100 mil, INR > 1,7, TTPa > 40 s ou TP > 15 s; PA que não se mantém ≤ 185/110.\nINDIVIDUALIZAR (relativas): DOAC < 48 h; AVCi < 3 meses; sangramento GI/GU < 21 dias; cirurgia não neurológica de grande porte < 10 dias; punção dural ou arterial não compressível < 7 dias; IAM com supra < 3 meses; gestação e puerpério; dissecção intracraniana; HIC prévia; > 10 microssangramentos; incapacidade prévia. Antiagregante prévio não contraindica. Glicemia < 50 mg/dL: corrigir e reavaliar.\nTROMBECTOMIA (discutir sempre; não atrasar nem substituir a trombólise elegível): ICA/M1 até 6 h com NIHSS ≥ 6, mRS 0–1 e ASPECTS 3–10; 6–24 h com seleção por imagem (novidade: ASPECTS 3–5 em < 80 anos sem efeito de massa); basilar até 24 h com NIHSS ≥ 10 e PC-ASPECTS ≥ 6. Após trombólise, aplicar o receituário \"AVCi - pós-trombólise (24h)\".\nALTA: receituário \"AVCi - alta (prevenção secundária)\". Se fibrilação atrial, usar \"AVCi com fibrilação atrial - alta\" (anticoagulante oral; momento definido com a neurologia).",
     "meds": []
   },
@@ -180,7 +592,7 @@
       "internamento": "tpl_avci_sem"
     },
     "hda": "Déficit neurológico súbito: __. Última vez visto normal: __h__. Anticoagulante/antiagregante: __. AVC, sangramento, cirurgia ou trauma prévios: __. Comorbidades/alergias: __.",
-    "ef": "PA: __. HGT: __. SpO2: __%. Glasgow: __. NIHSS: __.\nFace: __ Força: __ Fala: __ Campo visual: __",
+    "ef": "Geral: estado geral, nível de consciência, hidratação.\nNeurológico: face (simetria/paresia), força motora (membros e simetria), fala/linguagem (afasia/disartria), campo visual, sensibilidade e coordenação: __.\nCV: RCR 2T, BNF, sopros (cardíacos/carotídeos), pulsos periféricos.\nAR: MV+ bilateralmente.",
     "conduta": "TC sem contraste e HGT; angio-TC para avaliar oclusão e trombectomia (critérios na conduta do protocolo com trombólise). Déficit não incapacitante: dupla antiagregação em vez de trombólise. Internar em unidade de AVC. FA: anticoagulação oral precoce é razoável em AVC mais leve; decidir com a neurologia. Glicemia 140–180 mg/dL.\nALTA: receituário \"AVCi - alta (prevenção secundária)\". Se fibrilação atrial, usar \"AVCi com fibrilação atrial - alta\" (anticoagulante oral; momento definido com a neurologia).",
     "meds": []
   },
@@ -195,7 +607,7 @@
       "internamento": "tpl_eme_ps"
     },
     "hda": "Crise iniciada há __ min, duração __ min. Primeiro sinal/aura: __. Sequência (focal/generalizada, versão ocular, mordedura de língua, incontinência): __. Pós-ictal: __ min. Primeira crise na vida: __. Epilepsia/anticonvulsivante e adesão: __. Febre, cefaleia, TCE, álcool/drogas, AVC prévio, gestação: __.",
-    "ef": "PA: __. FC: __. SpO2: __%. HGT: __. Tax: __.\nGlasgow: __. Orientação: __. Déficit focal/afasia: __. Rigidez de nuca: __. Sinais de trauma: __.",
+    "ef": "Geral: estado geral, nível de consciência/orientação, sinais de trauma ou mordedura de língua: __.\nNeurológico: pupilas, déficit motor focal/afasia, rigidez de nuca e sinais meníngeos: __.\nCV: RCR 2T, BNF.\nAR: MV+ bilateralmente.\nExtremidades: perfusão periférica.",
     "conduta": "Decúbito lateral, monitorização, O2 se SpO2 < 94%, 2 acessos, HGT imediato (glicose 50% se < 70).\nPrimeira crise: glicemia, Na, K, Mg, Ca, P, ureia, creatinina, hemograma, PCR, TGO/TGP, gasometria, CPK, beta-HCG; toxicológico e sorologias se indicado; TC de crânio.\nCrise em curso > 5 min = estado de mal: seguir o receituário \"Crise convulsiva / estado de mal epiléptico - PS\".\nInternar se: pós-ictal > 30–60 min, recuperação incompleta, trauma grave, estado de mal, ou suspeita de causa estrutural, infecciosa ou sistêmica. Crise não provocada com recuperação completa e seguimento garantido: alta (modelo \"Crise convulsiva - alta\").",
     "meds": []
   },
@@ -210,7 +622,7 @@
       "internamento": "tpl_eme_ps"
     },
     "hda": "Crise iniciada há __ min, duração __ min. Primeiro sinal/aura: __. Sequência (focal/generalizada, versão ocular, mordedura de língua, incontinência): __. Pós-ictal: __ min. Primeira crise na vida: __. Epilepsia/anticonvulsivante e adesão: __. Febre, cefaleia, TCE, álcool/drogas, AVC prévio, gestação: __.",
-    "ef": "PA: __. FC: __. SpO2: __%. HGT: __. Tax: __.\nGlasgow: __. Orientação: __. Déficit focal/afasia: __. Rigidez de nuca: __. Sinais de trauma: __.",
+    "ef": "Geral: estado geral, nível de consciência/orientação, sinais de trauma ou mordedura de língua: __.\nNeurológico: pupilas, déficit motor focal/afasia, rigidez de nuca e sinais meníngeos: __.\nCV: RCR 2T, BNF.\nAR: MV+ bilateralmente.\nExtremidades: perfusão periférica.",
     "conduta": "Crise > 5 min ou 2 crises sem recuperação. Estabilizar (ABCDE), HGT, benzodiazepínico em dose plena, 2ª linha se persistir, IOT e anestésico se refratário (receituário \"Crise refratária - IOT e CTI\"). Investigar a causa (metabólica, infecciosa, estrutural, abstinência) e internar em CTI.",
     "meds": []
   },
@@ -225,7 +637,7 @@
       "internamento": "tpl_cad_ps"
     },
     "hda": "Poliúria e polidipsia há __ dias. Náuseas, vômitos ou dor abdominal: __. Respiração rápida: __. Sonolência ou confusão: __. Diabetes tipo __, insulina em uso e omissão de doses: __. Uso de iSGLT2: __. Fator precipitante (infecção, IAM, AVC, pancreatite, gestação, corticoide, álcool): __.",
-    "ef": "PA: __. FC: __. FR: __ irpm (Kussmaul: __). SpO2: __%. Tax: __. HGT: __.\nGlasgow: __. Hidratação: __. Hálito cetônico: __. Abdome: __. Foco infeccioso: __.",
+    "ef": "Geral: estado geral, nível de consciência, hidratação/mucosas, hálito cetônico, padrão respiratório (Kussmaul: __).\nAR: MV+ bilateralmente, pesquisa de foco infeccioso: __.\nCV: RCR 2T, BNF.\nAbdome: plano/distendido, palpação/dor, sinais de irritação peritoneal, RHA+.\nExtremidades: perfusão periférica (TEC), pesquisa de foco infeccioso.",
     "conduta": "Estabilização (ABCDE), monitorização, 2 acessos, HGT.\nExames: gasometria, cetonemia (ou cetonúria), glicemia, Na, K, Cl, HCO3, ureia, creatinina, fosfato, Mg, hemograma, PCR, urina I e urocultura, ECG, beta-HCG; troponina, Rx de tórax e outros conforme suspeita do fator precipitante.\nÂnion-gap = Na − (Cl + HCO3). Na corrigido = Na + 1,6 × [(glicemia − 100)/100].\nGravidade: leve pH 7,25–7,30 ou HCO3 15–18; moderada pH 7,0–7,25 ou HCO3 10–15; grave pH < 7,0 ou HCO3 < 10 ou estupor/coma.\nTratar: hidratação, potássio e insulina conforme receituário \"Cetoacidose diabética - tratamento\". Não iniciar insulina se K < 3,5. Bicarbonato só se pH < 7,0.\nInternar (CTI se grave ou instável). Resolução: cetonemia < 0,6 mmol/L e pH ≥ 7,3 ou HCO3 ≥ 18; depois, receituário de transição e alta.",
     "meds": []
   },
@@ -240,7 +652,7 @@
       "internamento": "tpl_hda_nv"
     },
     "hda": "Sangramento iniciado há __. Hematêmese: __. Melena ou enterorragia: __. Síncope, tontura: __. Dor epigástrica: __. AINEs, AAS, anticoagulante, corticoide: __. Álcool, hepatopatia, cirrose: __. Úlcera ou sangramento prévio: __.",
-    "ef": "PA: __. FC: __. Shock index: __. SpO2: __%. Hb: __. Ureia: __.\nPerfusão: __ Mucosas: __ Estigmas de hepatopatia: __ Abdome: __ Toque retal: __",
+    "ef": "Geral: estado geral, nível de consciência, mucosas (coradas/hipocoradas), estigmas de hepatopatia: __.\nCV: RCR 2T, BNF.\nAR: MV+ bilateralmente.\nAbdome: plano/globoso/ascite, palpação/dor, visceromegalias, RHA+.\nToque retal: melena, hematoquezia, massas: __.\nExtremidades: perfusão periférica (TEC), edema.",
     "conduta": "ABCDE, monitorização, 2 acessos calibrosos, exames (hemograma, tipagem e prova cruzada, coagulograma, ureia, creatinina, eletrólitos, função hepática, gasometria com lactato). Toque retal em todos.\nInstável: dieta zero, cristaloide, hemácias se Hb < 7, aminas se refratário, corrigir coagulopatia (INR > 1,5 ou plaquetopenia), UTI; estabilizar antes da EDA.\nEstável: calcular o Glasgow-Blatchford. GBS 0–1: alta com EDA ambulatorial em cerca de 1 semana (ACG 2021; o manual considera só GBS 0). GBS ≥ 2: internar e fazer EDA em até 24h.\nEritromicina 250 mg EV antes da EDA. IBP EV. Ácido tranexâmico e lavagem gástrica não são recomendados.\nGlasgow-Blatchford (GBS) padrão, pesos não verificados nesta consulta, confira em calculadora: PAS 100–109 = 1, 90–99 = 2, < 90 = 3; FC ≥ 100 = 1; melena = 1; síncope = 2; hepatopatia = 2; insuficiência cardíaca = 2; Hb homem 12–12,9 = 1, 10–11,9 = 3, < 10 = 6; Hb mulher 10–11,9 = 1, < 10 = 6; ureia (mg/dL) 39–47 = 2, 48–59 = 3, 60–149 = 4, ≥ 150 = 6. O escore \"simplificado\" do manual tem pesos diferentes.",
     "meds": []
   },
@@ -255,7 +667,7 @@
       "internamento": "tpl_hda_var"
     },
     "hda": "Sangramento iniciado há __. Hematêmese: __. Melena ou enterorragia: __. Síncope, tontura: __. Dor epigástrica: __. AINEs, AAS, anticoagulante, corticoide: __. Álcool, hepatopatia, cirrose: __. Úlcera ou sangramento prévio: __.",
-    "ef": "PA: __. FC: __. Shock index: __. SpO2: __%. Hb: __. Ureia: __.\nPerfusão: __ Mucosas: __ Estigmas de hepatopatia: __ Abdome: __ Toque retal: __",
+    "ef": "Geral: estado geral, nível de consciência, mucosas (coradas/hipocoradas), estigmas de hepatopatia: __.\nCV: RCR 2T, BNF.\nAR: MV+ bilateralmente.\nAbdome: plano/globoso/ascite, palpação/dor, visceromegalias, RHA+.\nToque retal: melena, hematoquezia, massas: __.\nExtremidades: perfusão periférica (TEC), edema.",
     "conduta": "Mesma estabilização da HDA, com restrição de volume e transfusão com alvo de Hb 7–8 g/dL. Iniciar terlipressina (ou octreotide), ceftriaxona e lactulose antes da endoscopia; suspender diuréticos e betabloqueadores. EDA com ligadura em até 12h. Balão e TIPS nos casos refratários ou de alto risco. UTI. Aplicar o receituário \"HDA varicosa - internamento\".",
     "meds": []
   },
@@ -270,7 +682,7 @@
       "internamento": "tpl_hdb_int"
     },
     "hda": "Sangramento retal iniciado há __. Cor e volume: __. Melena: __. Dor abdominal, mudança do hábito intestinal: __. Hemorroidas, doença diverticular, colonoscopia prévia: __. AINEs, AAS, antiagregante, anticoagulante: __. Neoplasia ou radioterapia: __.",
-    "ef": "PA: __. FC: __. Shock index: __. SpO2: __%. Hb: __. Ureia: __.\nPerfusão: __ Mucosas: __ Estigmas de hepatopatia: __ Abdome: __ Toque retal: __",
+    "ef": "Geral: estado geral, nível de consciência, mucosas (coradas/hipocoradas), estigmas de hepatopatia: __.\nCV: RCR 2T, BNF.\nAR: MV+ bilateralmente.\nAbdome: plano/globoso/ascite, palpação/dor, visceromegalias, RHA+.\nToque retal: melena, hematoquezia, massas: __.\nExtremidades: perfusão periférica (TEC), edema.",
     "conduta": "Estabilização (ABCDE), monitorização, 2 acessos, exames e toque retal. Shock index (FC/PAS ≥ 1 indica instabilidade; não vale com betabloqueador).\nInstável: ressuscitar, transfundir se Hb < 7 (< 8 em cardiopata), corrigir coagulopatia, considerar UTI. Pensar em HDA e fazer EDA; relação ureia/creatinina > 60 sugere origem alta. Sem foco e ainda instável: angio-TC (de preferência até 4h do início), embolização ou colonoscopia, e cirurgia.\nEstável: Oakland. Escore ≤ 8 (baixo risco): alta com colonoscopia ambulatorial. Escore ≥ 9 (alto risco): internar, dieta zero até os exames e colonoscopia com preparo não urgente (urgência < 24h não melhorou desfechos). O fluxograma do manual traz limites sobrepostos (alto ≥ 8, baixo < 9); a diretriz ACG 2023 usa ≤ 8 como baixo risco.\nOakland: idade < 40 = 0, 40–69 = 1, ≥ 70 = 2; masculino = 1; internação prévia por HDB = 1; sangue ao toque = 1; FC < 70 = 0, 70–89 = 1, 90–109 = 2, ≥ 110 = 3; PAS 50–89 = 5, 90–119 = 4, 120–129 = 3, 130–159 = 2, ≥ 160 = 0; Hb (g/dL) 3,6–6,9 = 22, 7–8,9 = 17, 9–10,9 = 13, 11–12,9 = 8, 13–15,9 = 4, ≥ 16 = 0.",
     "meds": []
   },
@@ -285,7 +697,7 @@
       "internamento": "tpl_sepse_inicial"
     },
     "hda": "Início dos sintomas há __. Foco suspeito (tosse/dispneia, disúria, dor abdominal, pele, cateter, cirurgia recente): __. Febre ou hipotermia: __. Confusão: __. Diurese: __. Imunossupressão, quimioterapia, diabetes, dispositivos: __. Internação e antibiótico recentes: __. Alergias: __.",
-    "ef": "PA: __ (PAM __). FC: __. FR: __. SpO2: __%. Tax: __. HGT: __. Glasgow: __.\nPerfusão (enchimento capilar, livedo): __. Foco ao exame: __. Lactato: __. SOFA: __. NEWS: __.",
+    "ef": "Geral: estado geral, nível de consciência/orientação, hidratação, mucosas.\nPerfusão: tempo de enchimento capilar, livedo, extremidades frias/moteadas: __.\nAR: MV+ bilateralmente, ruídos adventícios (foco pulmonar?): __.\nCV: RCR 2T, BNF.\nAbdome: palpação/dor, sinais de irritação peritoneal, RHA+ (foco abdominal?): __.\nPele/partes moles e dispositivos: hiperemia, calor, edema, secreção, foco infeccioso: __.",
     "conduta": "Sepse = infecção (presumida ou comprovada) + disfunção orgânica (aumento de 2 ou mais pontos no SOFA em relação ao basal). Choque séptico = vasopressor para PAM ≥ 65 e lactato ≥ 2 mmol/L após volume adequado. O qSOFA não deve ser usado como triagem; o manual sugere o NEWS (valores ≥ 4 mais acurados).\nExames: hemograma, ureia, creatinina, eletrólitos, glicemia, PCR, transaminases, bilirrubinas, coagulograma, gasometria arterial, lactato, urina I, 2 pares de hemocultura (aeróbio e anaeróbio) e culturas do foco; imagem conforme o foco.\nAntibiótico: choque ou sepse provável/definida, imediato, idealmente em até 1h. Sepse possível sem choque: investigar outras causas por até 3h e tratar se a suspeita persistir. Sepse improvável e sem choque: sem antibiótico, com observação. Escolher o esquema pelo foco nos receituários \"Sepse - antibiótico ...\".\nVolume: pelo menos 30 mL/kg de cristaloide (preferir balanceado, como Ringer lactato) em até 3h, individualizando. Noradrenalina de 1ª escolha (pode ser periférica); vasopressina se a dose subir; hidrocortisona 200 mg/dia no choque com noradrenalina > 0,25 mcg/kg/min.\nSuporte: VM protetora, hemácias se Hb < 7, insulina se glicemia ≥ 180, profilaxia de TEV com enoxaparina, IBP só com fator de risco. Controle do foco em até 6h. Internar em UTI se choque.\nIdosos e imunossuprimidos podem ter hipotermia em vez de febre.",
     "meds": []
   },
@@ -300,7 +712,7 @@
       "internamento": "tpl_sepse_inicial"
     },
     "hda": "Início dos sintomas há __. Foco suspeito (tosse/dispneia, disúria, dor abdominal, pele, cateter, cirurgia recente): __. Febre ou hipotermia: __. Confusão: __. Diurese: __. Imunossupressão, quimioterapia, diabetes, dispositivos: __. Internação e antibiótico recentes: __. Alergias: __.",
-    "ef": "PA: __ (PAM __). FC: __. FR: __. SpO2: __%. Tax: __. HGT: __. Glasgow: __.\nPerfusão (enchimento capilar, livedo): __. Foco ao exame: __. Lactato: __. SOFA: __. NEWS: __.",
+    "ef": "Geral: estado geral, nível de consciência/orientação, hidratação, mucosas.\nPerfusão: tempo de enchimento capilar, livedo, extremidades frias/moteadas: __.\nAR: MV+ bilateralmente, ruídos adventícios (foco pulmonar?): __.\nCV: RCR 2T, BNF.\nAbdome: palpação/dor, sinais de irritação peritoneal, RHA+ (foco abdominal?): __.\nPele/partes moles e dispositivos: hiperemia, calor, edema, secreção, foco infeccioso: __.",
     "conduta": "Sepse = infecção (presumida ou comprovada) + disfunção orgânica (aumento de 2 ou mais pontos no SOFA em relação ao basal). Choque séptico = vasopressor para PAM ≥ 65 e lactato ≥ 2 mmol/L após volume adequado. O qSOFA não deve ser usado como triagem; o manual sugere o NEWS (valores ≥ 4 mais acurados).\nExames: hemograma, ureia, creatinina, eletrólitos, glicemia, PCR, transaminases, bilirrubinas, coagulograma, gasometria arterial, lactato, urina I, 2 pares de hemocultura (aeróbio e anaeróbio) e culturas do foco; imagem conforme o foco.\nAntibiótico: choque ou sepse provável/definida, imediato, idealmente em até 1h. Sepse possível sem choque: investigar outras causas por até 3h e tratar se a suspeita persistir. Sepse improvável e sem choque: sem antibiótico, com observação. Escolher o esquema pelo foco nos receituários \"Sepse - antibiótico ...\".\nVolume: pelo menos 30 mL/kg de cristaloide (preferir balanceado, como Ringer lactato) em até 3h, individualizando. Noradrenalina de 1ª escolha (pode ser periférica); vasopressina se a dose subir; hidrocortisona 200 mg/dia no choque com noradrenalina > 0,25 mcg/kg/min.\nSuporte: VM protetora, hemácias se Hb < 7, insulina se glicemia ≥ 180, profilaxia de TEV com enoxaparina, IBP só com fator de risco. Controle do foco em até 6h. Internar em UTI se choque.\nIdosos e imunossuprimidos podem ter hipotermia em vez de febre.\nChoque: noradrenalina precoce junto com o volume, meta de PAM ≥ 65 mmHg, lactato seriado e UTI.",
     "meds": []
   },
@@ -315,7 +727,7 @@
       "internamento": "tpl_scasst_inicial"
     },
     "hda": "Dor torácica há __ (tipo __, irradiação __, sintomas associados __). Equivalentes (dispneia, epigastralgia, sudorese, síncope): __. Fatores de risco: HAS, DM, dislipidemia, tabagismo, história familiar, obesidade: __. Doença coronariana, stent, cirurgia: __. Cocaína, sildenafila: __. Anticoagulante: __.",
-    "ef": "PA: __ nos dois braços. FC: __. FR: __. SpO2: __%. HGT: __. ECG: __ (hora __).\nTroponina 0h: __ / 1–2h: __. Killip: __. Sopros, B3, estase jugular: __. Pulsos: __.",
+    "ef": "Geral: REG/GEG, vigil, corado/descorado, sudoreico ou não, hidratado.\nCV: RCR em 2T, bulhas normo/hipofonéticas, sem/com sopros novos, pesquisa de B3 e turgência jugular; pulsos periféricos simétricos (afastar dissecção de aorta).\nAR: MV+ bilateralmente, sem/com estertores crepitantes.\nAbdome: plano, flácido, indolor à palpação, RHA+.\nExtremidades: perfusão periférica preservada (TEC < 3 s), sem/com edema assimétrico (afastar TEP/TVP).",
     "conduta": "ECG de 12 derivações em até 10 min da chegada. Um ECG normal não afasta SCA: repetir a cada 10–20 min ou se a dor mudar. Descartar dissecção de aorta, TEP, pneumotórax, tamponamento e ruptura esofágica (POCUS ajuda).\nSupra de ST: seguir o fluxo de IAMCSST. Sem supra, procurar padrão de oclusão coronariana aguda (equivale ao IAMCSST): onda T hiperaguda, De Winter, Aslanger, distorção terminal do QRS, Wellens, isquemia circunferencial, bandeira da África do Sul, Sgarbossa positivo.\nTroponina de alta sensibilidade em protocolo de 0-1h ou 0-2h (preferido ao de 0-3h); os pontos de corte dependem do kit. Sem troponina ultrassensível, troponina convencional ou CK-MB massa a cada 3h. Troponina isolada não é diagnóstico: outras causas elevam (TEP, sepse, IRC, miocardite, AVC).\nHEART (manual): baixo risco 1–3 (troponina negativa, ECG normal, sem dor precordial): investigar outras causas e, sem recorrência, alta; 4–6 intermediário; 7–10 alto.\nTratar: AAS, anticoagulação plena, nitrato, estatina, betabloqueador precoce. P2Y12 (ticagrelor) só se o cateterismo for depois de 24h. Estratificar com GRACE e definir o cateterismo: muito alto risco em menos de 2h, alto em até 24h, intermediário em até 72h. Receituário: \"SCA sem supra de ST - tratamento inicial\".",
     "meds": []
   }

@@ -134,5 +134,405 @@
     "qty": "Dose única conforme peso",
     "cls": "Trombolítico",
     "poso": "< 60 kg: 30 mg | 60–<70 kg: 35 mg | 70–<80 kg: 40 mg | 80–<90 kg: 45 mg | ≥ 90 kg: 50 mg."
+  },
+  {
+    "id": "m_salbutamol_spray",
+    "name": "Salbutamol spray 100 mcg/dose",
+    "via": "Inalatória",
+    "qty": "1 frasco (200 doses)",
+    "cls": "Broncodilatador (SABA)",
+    "poso": "Exacerbação: 4 a 10 puffs com espaçador a cada 20 min na 1ª hora; depois espaçar conforme resposta."
+  },
+  {
+    "id": "m_salbutamol_neb",
+    "name": "Salbutamol 5 mg/mL (nebulização)",
+    "via": "Inalatória",
+    "qty": "10 a 20 gotas + 4 mL SF 0,9%",
+    "cls": "Broncodilatador (SABA)",
+    "poso": "Nebulização a cada 20 min na 1ª hora; reavaliar e espaçar conforme melhora clínica."
+  },
+  {
+    "id": "m_fenoterol_neb",
+    "name": "Fenoterol 5 mg/mL (nebulização)",
+    "via": "Inalatória",
+    "qty": "10 a 20 gotas + 4 mL SF 0,9%",
+    "cls": "Broncodilatador (SABA)",
+    "poso": "Alternativa ao salbutamol: nebulização a cada 20 min na 1ª hora."
+  },
+  {
+    "id": "m_ipratropio_neb",
+    "name": "Brometo de Ipratrópio 0,25 mg/mL",
+    "via": "Inalatória",
+    "qty": "20 a 40 gotas + 4 mL SF 0,9%",
+    "cls": "Anticolinérgico (SAMA)",
+    "poso": "Nebulização a cada 20 min na 1ª hora; depois de 4/4h ou 6/6h conforme resposta."
+  },
+  {
+    "id": "m_prednisona_20",
+    "name": "Prednisona 20 mg",
+    "via": "VO",
+    "qty": "2 a 4 comprimidos/dia",
+    "cls": "Corticosteroide sistêmico",
+    "poso": "DPOC exacerbado: 40 a 80 mg VO 1x/dia (em geral 40 mg pela manhã por 5 dias na alta)."
+  },
+  {
+    "id": "m_metilprednisolona_40",
+    "name": "Metilprednisolona 40 mg",
+    "via": "EV",
+    "qty": "1 frasco",
+    "cls": "Corticosteroide sistêmico",
+    "poso": "Se VO indisponível (escolha do manual): 40 mg EV de 6/6h por 72 horas."
+  },
+  {
+    "id": "m_hidrocortisona_100",
+    "name": "Hidrocortisona 100 mg",
+    "via": "EV",
+    "qty": "2 frascos (ataque) / 1 frasco (manutenção)",
+    "cls": "Corticosteroide sistêmico",
+    "poso": "Alternativa EV: 200 mg EV ataque, seguidos de 100 mg EV de 8/8h por 5 a 7 dias."
+  },
+  {
+    "id": "m_sulfato_magnesio_50",
+    "name": "Sulfato de magnésio 50% (5 g/10 mL)",
+    "via": "EV",
+    "qty": "4 mL (2 g) + 96 mL SF 0,9%",
+    "cls": "Broncodilatador adjuvante",
+    "poso": "Casos refratários aos broncodilatadores otimizados: correr EV em 20 minutos."
+  },
+  {
+    "id": "m_amoxiclav_ev_1g",
+    "name": "Amoxicilina + Clavulanato 1 g",
+    "via": "EV",
+    "qty": "1 frasco",
+    "cls": "Antibiótico (beta-lactâmico)",
+    "poso": "DPOC exacerbado sem risco de P. aeruginosa: 1 g EV de 12/12h."
+  },
+  {
+    "id": "m_amoxiclav_vo_875",
+    "name": "Amoxicilina + Clavulanato 875/125 mg",
+    "via": "VO",
+    "qty": "10 a 14 comprimidos",
+    "cls": "Antibiótico (beta-lactâmico)",
+    "poso": "1 comprimido VO de 12/12h por 5 a 7 dias (se indicação de ATB)."
+  },
+  {
+    "id": "m_ceftriaxona_1g",
+    "name": "Ceftriaxona 1 g",
+    "via": "EV",
+    "qty": "1 frasco",
+    "cls": "Antibiótico (cefalosporina 3ª G)",
+    "poso": "DPOC exacerbado sem risco de P. aeruginosa (manual): 1 g EV de 12/12h."
+  },
+  {
+    "id": "m_pipetazo_4_5g",
+    "name": "Piperacilina + Tazobactam 4,5 g",
+    "via": "EV",
+    "qty": "1 frasco",
+    "cls": "Antibiótico (antipseudomonas)",
+    "poso": "DPOC exacerbado com risco de P. aeruginosa (manual): 4,5 g EV de 8/8h."
+  },
+  {
+    "id": "m_cefepime_1g",
+    "name": "Cefepime 1 g",
+    "via": "EV",
+    "qty": "1 frasco",
+    "cls": "Antibiótico (cefalosporina 4ª G)",
+    "poso": "DPOC exacerbado com risco de P. aeruginosa (manual): 1 g EV de 12/12h."
+  },
+  {
+    "id": "m_captopril_25",
+    "name": "Captopril 25 mg",
+    "via": "VO",
+    "qty": "1 a 2 comprimidos",
+    "cls": "Anti-hipertensivo oral (iECA)",
+    "poso": "Elevação importante da PA sem LOA (se necessário após observação): 25 a 50 mg VO até de 8/8h."
+  },
+  {
+    "id": "m_clonidina_01",
+    "name": "Clonidina 0,1 mg",
+    "via": "VO",
+    "qty": "1 a 2 comprimidos",
+    "cls": "Anti-hipertensivo oral (agonista alfa-2)",
+    "poso": "Alternativa oral se elevação importante da PA sem LOA: 0,1 a 0,2 mg VO até de 8/8h."
+  },
+  {
+    "id": "m_hidralazina_50",
+    "name": "Hidralazina 50 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Anti-hipertensivo oral (vasodilatador)",
+    "poso": "Alternativa oral: 50 mg VO de 8/8h a 6/6h."
+  },
+  {
+    "id": "m_nitroprussiato_50",
+    "name": "Nitroprussiato de sódio (Nipride) 50 mg/2 mL",
+    "via": "EV em BIC",
+    "qty": "2 mL (1 amp) + 248 mL SG 5%",
+    "cls": "Hipotensor EV (vasodilatador)",
+    "poso": "Emergência hipertensiva: iniciar a 5 mL/h EV em BIC e titular conforme meta de PA da LOA (proteger da luz)."
+  },
+  {
+    "id": "m_esmolol_2500",
+    "name": "Esmolol 2500 mg/10 mL",
+    "via": "EV em BIC",
+    "qty": "10 mL + 240 mL SG 5%",
+    "cls": "Betabloqueador EV",
+    "poso": "Ataque: 500 mcg/kg EV em 1 min. Manutenção: 25 a 50 mcg/kg/min (máx. 300 mcg/kg/min). Útil em dissecção de aorta."
+  },
+  {
+    "id": "m_clonazepam_05",
+    "name": "Clonazepam 0,5 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Ansiolítico (benzodiazepínico)",
+    "poso": "Pseudocrise hipertensiva / ansiedade: 0,25 a 0,5 mg VO e reavaliar (ou solução oral 2 mg/mL: 5 a 10 gotas)."
+  },
+  {
+    "id": "m_diazepam_5",
+    "name": "Diazepam 5 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Ansiolítico (benzodiazepínico)",
+    "poso": "Pseudocrise hipertensiva / ansiedade: 5 mg VO e reavaliar."
+  },
+  {
+    "id": "m_alprazolam_05",
+    "name": "Alprazolam 0,5 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Ansiolítico (benzodiazepínico)",
+    "poso": "Pseudocrise hipertensiva / ansiedade: 0,25 a 0,5 mg VO e reavaliar."
+  },
+  {
+    "id": "m_hidralazina_ev_20",
+    "name": "Hidralazina 20 mg/1 mL",
+    "via": "EV",
+    "qty": "1 mL + 19 mL SF 0,9% (1 mg/mL)",
+    "cls": "Anti-hipertensivo EV (vasodilatador)",
+    "poso": "Eclâmpsia / HAS aguda: infundir 5 mL (5 mg) EV lentamente; repetir 5–10 mL (máx. 20 mg) a cada 20–30 min (alvo PA < 160 × 110 mmHg)."
+  },
+  {
+    "id": "m_nifedipino_10",
+    "name": "Nifedipino 10 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Anti-hipertensivo oral (BCC)",
+    "poso": "HAS refratária na eclâmpsia: 10 mg VO a cada 20–30 min até 30 mg; manutenção 10–20 mg a cada 2–6h (máx. 180 mg/dia)."
+  },
+  {
+    "id": "m_betametasona_im",
+    "name": "Betametasona (5 mg + 2 mg/mL)",
+    "via": "IM",
+    "qty": "12 mg",
+    "cls": "Corticosteroide (maturação pulmonar)",
+    "poso": "12 mg IM 1x/dia por 2 dias."
+  },
+  {
+    "id": "m_dexametasona_4",
+    "name": "Dexametasona 4 mg/mL",
+    "via": "IM",
+    "qty": "1,5 mL (6 mg)",
+    "cls": "Corticosteroide (maturação pulmonar)",
+    "poso": "1,5 mL (6 mg) IM de 12/12 horas por 2 dias."
+  },
+  {
+    "id": "m_fenitoina_250",
+    "name": "Fenitoína 250 mg/5 mL",
+    "via": "EV",
+    "qty": "25 mL + 100 mL SF 0,9% (10 mg/mL)",
+    "cls": "Anticonvulsivante",
+    "poso": "Persistência de convulsões na eclâmpsia: ataque 15–20 mg/kg EV (máx. 50 mg/min); manutenção 2 mL (100 mg, ampola 50 mg/mL) EV de 8/8h."
+  },
+  {
+    "id": "m_gluconato_calcio_10",
+    "name": "Gluconato de cálcio 10% (1 g/10 mL)",
+    "via": "EV",
+    "qty": "10 mL (1 ampola)",
+    "cls": "Antídoto (intoxicação por MgSO4)",
+    "poso": "Intoxicação por sulfato de magnésio: 10 mL (1 g) EV lentamente."
+  },
+  {
+    "id": "m_metoclopramida_ev_10",
+    "name": "Metoclopramida 10 mg/2 mL",
+    "via": "EV",
+    "qty": "1 ampola (10 mg)",
+    "cls": "Antiemético",
+    "poso": "Se náuseas/vômitos: 10 mg EV diluídos em água destilada até de 8/8 horas."
+  },
+  {
+    "id": "m_bromoprida_ev_10",
+    "name": "Bromoprida 10 mg/2 mL",
+    "via": "EV",
+    "qty": "1 ampola (10 mg)",
+    "cls": "Antiemético",
+    "poso": "Alternativa para náuseas/vômitos: 10 mg EV de 8/8 horas."
+  },
+  {
+    "id": "m_paracetamol_500",
+    "name": "Paracetamol 500 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Analgésico / Antitérmico",
+    "poso": "Alternativa em dor ou febre ≥ 37,8°C: 500 a 750 mg VO até de 6/6 horas."
+  },
+  {
+    "id": "m_omeprazol_40",
+    "name": "Omeprazol 40 mg/10 mL",
+    "via": "VO / EV",
+    "qty": "1 frasco / cápsula",
+    "cls": "Protetor Gástrico (IBP)",
+    "poso": "Proteção gástrica: 20 a 40 mg VO ou EV de 24/24 horas pela manhã."
+  },
+  {
+    "id": "m_glicose_50",
+    "name": "Glicose hipertônica 50%",
+    "via": "EV",
+    "qty": "4 ampolas",
+    "cls": "Solução hipertônica",
+    "poso": "Se HGT < 60 mg/dL: administrar 4 ampolas EV e rechecar glicemia capilar."
+  },
+  {
+    "id": "m_metoprolol_ev_5",
+    "name": "Metoprolol 5 mg/5 mL",
+    "via": "EV",
+    "qty": "1 ampola (5 mg)",
+    "cls": "Betabloqueador EV",
+    "poso": "Controle de FC na FA estável: 5 mg EV em bólus lento; pode repetir a cada 15 min (máx. 15 mg / 3 ampolas)."
+  },
+  {
+    "id": "m_verapamil_ev_5",
+    "name": "Verapamil 5 mg/2 mL",
+    "via": "EV",
+    "qty": "2 ampolas (10 mg)",
+    "cls": "Bloqueador de canal de cálcio EV",
+    "poso": "Controle de FC na FA estável: 10 mg EV em bólus; pode repetir a cada 15 min (máx. 20 mg / 4 ampolas). Evitar em ICFEr."
+  },
+  {
+    "id": "m_deslanosideo_04",
+    "name": "Deslanosídeo 0,4 mg/2 mL",
+    "via": "EV",
+    "qty": "2 mL (0,8 mg)",
+    "cls": "Digitálico EV",
+    "poso": "Controle de FC na FA com ICFEr < 40%: 0,8 mg (2 mL) EV em bólus."
+  },
+  {
+    "id": "m_amiodarona_150",
+    "name": "Amiodarona 150 mg/3 mL",
+    "via": "EV",
+    "qty": "Ataque + manutenção em BIC",
+    "cls": "Antiarrítmico (classe III)",
+    "poso": "Ataque: 5–7 mg/kg + 100 mL SG 5% EV em 30–60 min. Manutenção: 18 mL + 482 mL SG 5% EV em BIC (33 mL/h por 6h; depois 16 mL/h por 18h)."
+  },
+  {
+    "id": "m_rivaroxabana_20",
+    "name": "Rivaroxabana 20 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Anticoagulante oral (DOAC)",
+    "poso": "FA não valvar: 20 mg VO 1x/dia (15 mg se ClCr 15–50 mL/min; não usar se ClCr < 15 ou diálise)."
+  },
+  {
+    "id": "m_apixabana_5",
+    "name": "Apixabana 5 mg",
+    "via": "VO",
+    "qty": "60 comprimidos",
+    "cls": "Anticoagulante oral (DOAC)",
+    "poso": "FA não valvar: dose usual 5 mg VO 12/12h (2,5 mg se ≥ 2: ≥ 80a, ≤ 60 kg ou Cr ≥ 1,5 mg/dL). Nota: o manual cita 10 mg 12/12h por 7d antes — conferir protocolo local."
+  },
+  {
+    "id": "m_dabigatrana_150",
+    "name": "Dabigatrana 150 mg",
+    "via": "VO",
+    "qty": "60 cápsulas",
+    "cls": "Anticoagulante oral (DOAC)",
+    "poso": "FA não valvar: 150 mg VO de 12/12h (usar 110 mg de 12/12h se idade > 80 anos)."
+  },
+  {
+    "id": "m_varfarina_5",
+    "name": "Varfarina 5 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Anticoagulante oral (AVK)",
+    "poso": "FA valvar (independente do CHA2DS2-VA) ou não valvar: 2,5 a 10 mg VO/dia; ajustar pelo INR a cada 3 dias (alvo 2–3)."
+  },
+  {
+    "id": "m_hnf_25000",
+    "name": "Heparina não fracionada (5.000 UI/mL)",
+    "via": "EV em BIC",
+    "qty": "5 mL (25.000 UI) + 245 mL SF 0,9%",
+    "cls": "Anticoagulante EV",
+    "poso": "Ajustar pelo PTTa a cada 6h para manter relação entre 2 e 3."
+  },
+  {
+    "id": "m_fentanil_50",
+    "name": "Fentanil 50 mcg/mL",
+    "via": "EV",
+    "qty": "1 mcg/kg",
+    "cls": "Analgésico opioide (CVES)",
+    "poso": "Sedoanalgesia CVES: 50 kg: 1,0 mL | 60 kg: 1,2 mL | 70 kg: 1,4 mL | 80 kg: 1,6 mL (+0,2 mL a cada 10 kg)."
+  },
+  {
+    "id": "m_etomidato_2",
+    "name": "Etomidato 2 mg/mL",
+    "via": "EV",
+    "qty": "0,1 mg/kg",
+    "cls": "Hipnótico / Sedativo (CVES)",
+    "poso": "Sedoanalgesia CVES: 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL (+0,5 mL a cada 10 kg)."
+  },
+  {
+    "id": "m_propofol_10",
+    "name": "Propofol 10 mg/mL",
+    "via": "EV",
+    "qty": "0,5 mg/kg",
+    "cls": "Hipnótico / Sedativo (CVES)",
+    "poso": "Sedoanalgesia CVES: 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL (+0,5 mL a cada 10 kg)."
+  },
+  {
+    "id": "m_midazolam_1",
+    "name": "Midazolam 1 mg/mL",
+    "via": "EV",
+    "qty": "0,02 mg/kg",
+    "cls": "Sedativo benzodiazepínico (CVES)",
+    "poso": "ATENÇÃO à apresentação 1 mg/mL (NÃO usar 5 mg/mL!): 50 kg: 1,0 mL | 60 kg: 1,2 mL | 70 kg: 1,4 mL | 80 kg: 1,6 mL (+0,5 mL a cada 10 kg no manual)."
+  },
+  {
+    "id": "m_cetamina_50",
+    "name": "Cetamina (Ketamina) 50 mg/mL",
+    "via": "EV",
+    "qty": "1 a 2 mg/kg",
+    "cls": "Anestésico dissociativo (CVES)",
+    "poso": "Sedoanalgesia CVES: 50 kg: 1,0–2,0 mL | 60 kg: 1,2–2,4 mL | 70 kg: 1,4–2,8 mL | 80 kg: 1,6–3,2 mL | 90 kg: 1,8–3,6 mL."
+  },
+  {
+    "id": "m_atropina_05",
+    "name": "Atropina 0,5 mg/mL",
+    "via": "EV",
+    "qty": "2 mL (1 mg)",
+    "cls": "Anticolinérgico (cronotrópico)",
+    "poso": "Bradiarritmia instável (1ª linha): 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). Maior eficácia nas suprahissianas."
+  },
+  {
+    "id": "m_adrenalina_1",
+    "name": "Adrenalina 1 mg/mL",
+    "via": "EV em BIC",
+    "qty": "10 mL + 90 mL SF 0,9% ou SG 5%",
+    "cls": "Vasopressor / Cronotrópico",
+    "poso": "Concentração 100 mcg/mL (2ª linha): iniciar 2 mL/h e aumentar 2 em 2 mL/h a cada 5 min (máx. 24 mL/h / 40 mcg/min). Meta FC 50–60 bpm."
+  },
+  {
+    "id": "m_dopamina_50",
+    "name": "Dopamina 50 mg/10 mL (5 mg/mL)",
+    "via": "EV em BIC",
+    "qty": "5 amp (50 mL) + 200 mL SG 5% ou SF 0,9%",
+    "cls": "Vasopressor / Cronotrópico",
+    "poso": "Concentração 1.000 mcg/mL (5–10 mcg/kg/min): 50 kg: 15–30 mL/h | 60 kg: 18–36 | 70 kg: 21–42 | 80 kg: 24–48 | 90 kg: 27–54 | 100 kg: 30–60 mL/h."
+  },
+  {
+    "id": "m_glucagon_1",
+    "name": "Glucagon 1 mg",
+    "via": "EV",
+    "qty": "3 a 10 mg (ataque)",
+    "cls": "Antídoto (intoxicação por BB)",
+    "poso": "Intoxicação por betabloqueador: 3–10 mg EV em bólus; repetir se sem resposta; após, BIC 4 mg/h (3–5 mg/h) e titular."
   }
 ]

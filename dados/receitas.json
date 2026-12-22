@@ -290,6 +290,388 @@
     ]
   },
   {
+    "id": "tpl_crise_htn_internamento",
+    "name": "Crise hipertensiva (adulto)",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA HIPERTENSIVA (com LOA aguda/progressiva): internação em CTI/UTI e tratamento EV — usar apenas o hipotensor indicado para a LOA (não associar desnecessariamente). Metas de PA (Tabela 2, pág. 57 — Diretriz SBC 2025): SCA: PAS < 140 e PAD 70–80 mmHg por 24–72h (evitar PAS < 120; Tridil é 1ª escolha); Encefalopatia hipertensiva: reduzir 20–25% em 1h; Dissecção de aorta: PAS 90–120 e FC < 60 bpm em até 20 min (betabloqueador antes do vasodilatador); Crise catecolaminérgica: PAS < 140 em 1h; AVCi c/ trombólise: < 185/110 antes e < 180/105 após; AVCi s/ trombólise: < 220/120 (exceto se IAM/EAP/dissecção/encefalopatia); AVCh c/ PAS > 220: meta PAS < 180; HSA c/ PAS > 180: redução gradual em 24–72h; Demais casos: reduzir PAS 20–25% em 1h -> 160/100 em 2–6h -> normal em 24–48h. Exames iniciais: hemograma, Ur/Cr, Na/K, Rx tórax, ECG, HGT, EAS, fundo de olho, beta-HCG (idade fértil) + TC crânio (AVC) / Angio-TC ou POCUS (dissecção/EAP). Se pseudocrise por dor/ansiedade, tratar causa base (analgesia: Dipirona 1 g, Paracetamol 500 mg, Cetoprofeno, Tramadol ou Morfina; ansiolíticos: Clonazepam 0,25–0,5 mg, Diazepam 5 mg ou Alprazolam 0,25–0,5 mg). Referência: Manual do Plantão Laranja/Vermelha (págs. 55–58).",
+    "items": [
+      {
+        "name": "Monitorização contínua + Cabeceira 30°",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "SSVV contínuos, 2 acessos venosos calibrosos e aferição seriada da PA (considerar PAI se droga vasoativa em BIC)."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero até estabilização e exclusão de AVC / dissecção / necessidade de procedimento."
+      },
+      {
+        "name": "Nitroprussiato de sódio (Nipride) 50 mg/2 mL",
+        "via": "EV em BIC",
+        "qty": "2 mL (1 amp) + 248 mL SG 5%",
+        "poso": "Iniciar a 5 mL/h e titular conforme meta de PA da LOA (proteger equipo e frasco da luz). Uso preferencial na maioria das EHs (exceto SCA/gestação)."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL (Tridil)",
+        "via": "EV em BIC",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "1ª escolha na SCA (e útil no EAP): iniciar a 2 mL/h e titular pela resposta (CI: IAM de VD, hipotensão, Sildenafil < 24h / Tadalafila < 48h)."
+      },
+      {
+        "name": "Esmolol 2500 mg/10 mL",
+        "via": "EV em BIC",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Indicada em dissecção de aorta (antes do vasodilatador, alvo FC < 60 bpm) / estados hiperadrenérgicos: ataque 500 mcg/kg em 1 min; manutenção 25–50 mcg/kg/min (máx. 300 mcg/kg/min)."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "Em caso de dor (também útil na suspeita de pseudocrise álgica)."
+      },
+      {
+        "name": "Oxigenioterapia (cateter nasal)",
+        "via": "Inalatório",
+        "qty": "2 a 3 L/min ACM",
+        "poso": "Iniciar se SatO2 < 90% (ou conforme necessidade em EAP / dispneia)."
+      },
+      {
+        "name": "HGT capilar",
+        "via": "Capilar",
+        "qty": "4/4h",
+        "poso": "Atenção à hipo e hiperglicemia (essencial na suspeita de evento neurológico)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_crise_htn_alta",
+    "name": "Crise hipertensiva (adulto)",
+    "type": "comum",
+    "obs": "ELEVAÇÃO IMPORTANTE DA PA SEM LOA (antiga Urgência Hipertensiva) / PSEUDOCRISE: o manual orienta inicialmente observar por 30 min em ambiente calmo e orientar sobre não urgência antes de medicar. Se mantiver PA elevada/sintomas sem LOA, usar hipotensor oral de curta duração na emergência e encaminhar para manejo ambulatorial com ajuste da medicação de uso contínuo (não manter captopril de curta duração como esquema fixo de alta). Alternativas orais ao Captopril (pág. 58): Clonidina 0,1 a 0,2 mg VO até de 8/8h ou Hidralazina 50 mg VO de 8/8h a 6/6h. Se pseudocrise por ansiedade: Clonazepam 0,25–0,5 mg VO (ou 5–10 gotas da solução 2 mg/mL), Diazepam 5 mg VO ou Alprazolam 0,25–0,5 mg VO. Checar adesão medicamentosa, reduzir sal e retornar imediatamente se dor torácica, falta de ar, déficit neurológico, turvação visual, confusão, cefaleia súbita intensa ou vômitos.",
+    "items": [
+      {
+        "name": "Captopril 25 mg",
+        "via": "VO",
+        "qty": "1 comprimido (dose em observação)",
+        "poso": "25 a 50 mg VO se persistência de PA elevada sem LOA após 30 min de repouso (uso pontual; reavaliar e ajustar esquema ambulatorial de manutenção)."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "Conforme dor",
+        "poso": "Tomar 1 g VO até de 6/6h se dor ou cefaleia leve (afastar sinais de alarme / pseudocrise álgica)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_fa_instavel_internamento",
+    "name": "Fibrilação atrial instável (adulto)",
+    "type": "internamento",
+    "obs": "PROTOCOLO O.S.A.S.C.O. + AHA 2025 (págs. 60, 66–68): 1) Orientar paciente e equipe (monitorização + 2 acessos venosos); 2) Sedoanalgesia (consciente); 3) Ambuzar com O2 100% antes da sedação (kit IOT pronto; só ventilar se perder drive); 4) Sincronizar botão SYNC (confirmar espículas sobre cada QRS!) e selecionar 200 J; 5) Cardioverter (gel nas pás, anterolateral ou anteroposterior, pressão manual); 6) Observar reversão/novo choque/PCR.\n• Alternativas de sedação ao Etomidato (pág. 67): Propofol 10 mg/mL (0,5 mg/kg — 50 kg: 2,5 mL; 70 kg: 3,5 mL); Midazolam 1 mg/mL (0,02 mg/kg — ATENÇÃO: NÃO usar 5 mg/mL!); Cetamina 50 mg/mL (1–2 mg/kg — 50 kg: 1–2 mL; 70 kg: 1,4–2,8 mL).\n• Se refratária/recorrente: considerar Amiodarona 150 mg/3 mL — ataque 5–7 mg/kg + 100 mL SG 5% EV em 30–60 min; manutenção 18 mL + 482 mL SG 5% EV em BIC (33 mL/h nas primeiras 6h e 16 mL/h nas próximas 18h).\n• Anticoagulação alternativa à Enoxaparina: HNF 25.000 UI (5 mL) + 245 mL SF 0,9% EV em BIC (PTTa 6/6h, alvo 2–3x). Manter anticoagulação por 4 semanas para todos pós-CVES e depois reavaliar pelo CHA2DS2-VA.",
+    "items": [
+      {
+        "name": "Monitorização contínua + 2 acessos venosos calibrosos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Orientar paciente e equipe (O do OSASCO). ECG contínuo no desfibrilador e material de IOT/emergência preparado à beira do leito."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero para sedação e estabilização."
+      },
+      {
+        "name": "Oxigênio 100% (pré-oxigenação / bolsa-válvula-máscara)",
+        "via": "Inalatório",
+        "qty": "Conforme necessidade",
+        "poso": "Pré-oxigenar antes da sedação (A do OSASCO). Ventilar com bolsa-válvula-máscara apenas se perda do drive respiratório."
+      },
+      {
+        "name": "Fentanil 50 mcg/mL",
+        "via": "EV",
+        "qty": "1 mcg/kg",
+        "poso": "Analgesia para CVES (se consciente): 50 kg: 1,0 mL | 60 kg: 1,2 mL | 70 kg: 1,4 mL | 80 kg: 1,6 mL (+0,2 mL a cada 10 kg)."
+      },
+      {
+        "name": "Etomidato 2 mg/mL",
+        "via": "EV",
+        "qty": "0,1 mg/kg",
+        "poso": "Sedação para CVES (bom perfil hemodinâmico): 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL (+0,5 mL a cada 10 kg)."
+      },
+      {
+        "name": "Cardioversão elétrica sincronizada (CVES)",
+        "via": "Procedimento",
+        "qty": "200 J inicial (AHA 2025)",
+        "poso": "Ativar botão SYNC e confirmar espículas sobre cada QRS antes do choque. Gel nas pás (anterolateral ou anteroposterior) com pressão manual. Observar ritmo pós-choque e repetir com cargas progressivas se mantiver FA."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 mg/kg (máx. 100 mg)",
+        "poso": "Anticoagulação plena imediata / pós-CVES (se sem contraindicação): 1 mg/kg SC de 12/12h (> 75a: 0,75 mg/kg; ClCr < 30 mL/min: 1 mg/kg SC 24/24h)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_fa_estavel_internamento",
+    "name": "Fibrilação atrial estável (adulto)",
+    "type": "internamento",
+    "obs": "ATENÇÃO: NÃO realizar cardioversão química ou elétrica se FA ≥ 24h, tempo indeterminado ou < 24h de alto risco (FA valvar, CHA2DS2-VA elevado, evento embólico prévio) antes de excluir trombo atrial (ECO-TE) ou completar 3 semanas de anticoagulação! Descartar e tratar sempre causa secundária (sepse, anemia, sangramento, desidratação, álcool).\n• Alternativas para controle de FC (pág. 62):\n  - Esmolol (2500 mg/10 mL): 10 mL + 240 mL SG 5% — ataque 500 mcg/kg EV em 1 min; manutenção 100 mcg/kg/min e titular.\n  - Verapamil (5 mg/2 mL): 10 mg EV bólus; repetir 15/15 min (máx. 20 mg / 4 amp) — evitar em ICFEr.\n  - Deslanosídeo (0,4 mg/2 mL): 0,8 mg (2 mL) EV bólus — preferência em ICFEr < 40%.\n• Cardioversão química (somente se < 24h baixo risco ou trombo excluído): Amiodarona (150 mg/3 mL) — ataque 5–7 mg/kg + 100 mL SG 5% EV em 30–60 min; manutenção 18 mL + 482 mL SG 5% EV em BIC (33 mL/h por 6h e 16 mL/h por 18h).\n• Anticoagulação alternativa à Enoxaparina: HNF 25.000 UI (5 mL) + 245 mL SF 0,9% EV em BIC (PTTa 6/6h, alvo 2–3x). Referência: Manual do Plantão Laranja/Vermelha (págs. 60–62).",
+    "items": [
+      {
+        "name": "Monitorização contínua + Acesso venoso periférico",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "SSVV contínuos, ECG de 12 derivações e investigação de causas secundárias (hemograma, eletrólitos, função renal/tireoidiana, PCR, Rx tórax)."
+      },
+      {
+        "name": "Oxigenioterapia (cateter nasal)",
+        "via": "Inalatório",
+        "qty": "2 a 3 L/min ACM",
+        "poso": "Iniciar apenas se SatO2 < 90%."
+      },
+      {
+        "name": "Metoprolol 5 mg/5 mL",
+        "via": "EV",
+        "qty": "1 ampola (5 mg)",
+        "poso": "Controle de FC: 5 mg EV em bólus lento; pode repetir a cada 15 minutos até máximo de 15 mg (3 ampolas). Evitar em IC descompensada/broncoespasmo/hipotensão."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 mg/kg (máx. 100 mg)",
+        "poso": "Anticoagulação plena (se sem contraindicação): 1 mg/kg SC de 12/12h (> 75a: 0,75 mg/kg; ClCr < 30 mL/min: 1 mg/kg SC 24/24h)."
+      },
+      {
+        "name": "Dieta oral branda",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Liberar se estável e sem previsão imediata de cardioversão."
+      }
+    ]
+  },
+  {
+    "id": "tpl_fa_estavel_alta",
+    "name": "Fibrilação atrial estável (adulto)",
+    "type": "comum",
+    "obs": "ANTICOAGULAÇÃO NA ALTA (pág. 61–62): após cardioversão, manter por 4 semanas para todos e reavaliar pelo CHA2DS2-VA (≥ 2 indica anticoagulação contínua; = 1 considerar; = 0 suspender se sem indicação). Se FA ≥ 24h ou indeterminada sem ECO-TE: anticoagular por 3 semanas antes da cardioversão eletiva. HAS-BLED ≥ 3 NÃO contraindica anticoagulação (atuar nos fatores modificáveis e seguimento próximo).\n• Alternativas à Rivaroxabana (não usar Rivaroxabana se ClCr < 15 mL/min ou diálise):\n  - Dabigatrana 150 mg VO de 12/12h (110 mg 12/12h se > 80 anos).\n  - Apixabana 5 mg VO de 12/12h (2,5 mg 12/12h se ≥ 2: ≥ 80a, ≤ 60 kg ou Cr ≥ 1,5 mg/dL; nota: a tabela do manual cita 10 mg 12/12h por 7d, que é dose de ataque de TEV — conferir protocolo local).\n  - Varfarina 5 mg: 2,5 a 10 mg VO/dia, INR 3/3d alvo 2–3 (escolha em FA valvar independente do CHA2DS2-VA).\nRetornar imediatamente se palpitações intensas, dor torácica, falta de ar, tontura/desmaio, déficit neurológico ou sangramento.",
+    "items": [
+      {
+        "name": "Rivaroxabana 20 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia, com a refeição (se ClCr 15–50 mL/min: usar 15 mg 1x/dia; não usar se ClCr < 15 ou diálise)."
+      },
+      {
+        "name": "Succinato de Metoprolol 25 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Tomar 1 comprimido por via oral 1x ao dia para controle de frequência cardíaca (ajustar ambulatorialmente conforme resposta e contraindicações)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_bradi_supra_internamento",
+    "name": "Bradiarritmias suprahissianas (adulto)",
+    "type": "internamento",
+    "obs": "SUPRAHISSIANAS (bradicardia sinusal, FA de baixa resposta, BAV 1º grau e BAV 2º grau Mobitz I): apresentam ALTA taxa de resposta à Atropina (pág. 70). Se estável/assintomática: apenas monitorizar, observar e investigar causas reversíveis.\n• 2ª LINHA ALTERNATIVA À ADRENALINA (não associar desnecessariamente): Dopamina 50 mg/10 mL (5 mg/mL) — 5 amp (50 mL) + 200 mL SG 5% ou SF 0,9% (1.000 mcg/mL), dose 5–10 mcg/kg/min (50 kg: 15–30 mL/h | 60 kg: 18–36 | 70 kg: 21–42 | 80 kg: 24–48 | 90 kg: 27–54 | 100 kg: 30–60 mL/h).\n• ANTÍDOTOS ESPECÍFICOS SE INTOXICAÇÃO (págs. 69, 73):\n  - Betabloqueadores: Glucagon 3–10 mg EV bólus; repetir se sem resposta; após, BIC 4 mg/h (3–5 mg/h).\n  - Bloqueadores de canal de cálcio: Gluconato de cálcio 10% 3–6 g (30–60 mL) EV a cada 10–20 min (fluxograma: 30 mL a cada 20 min).\n  - Digoxina: Anticorpo anti-digoxina FAB (40 mg/ampola; cada ampola neutraliza 0,5 mg de digoxina — nota: o manual imprime '40 g' por erro tipográfico).\n• Caso evolua para BAV 2º grau Mobitz II ou BAVT (infrahissiano): internação monitorizada e avaliação da cardiologia mesmo se estável. Referência: Manual do Plantão Laranja/Vermelha (págs. 69–73).",
+    "items": [
+      {
+        "name": "Monitorização contínua + 2 acessos venosos calibrosos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG contínuo e ECG de 12 derivações seriado. Coletar exames (eletrólitos K/Mg/Ca, hemograma, função renal, gasometria, troponina, TSH/T4L e dosagem de antiarrítmicos se suspeita)."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero se instável. Se estável, liberar conforme aceitação e risco de broncoaspiração."
+      },
+      {
+        "name": "SF 0,9%",
+        "via": "EV",
+        "qty": "20 a 30 mL/kg ACM",
+        "poso": "Administrar nos casos de hipovolemia ou hipotensão."
+      },
+      {
+        "name": "Atropina 0,5 mg/mL",
+        "via": "EV",
+        "qty": "2 mL (1 mg)",
+        "poso": "1ª linha na instabilidade: 1 mg EV em bólus a cada 3–5 minutos (tabela pág. 72: 2–5 min). Dose máxima total: 3 mg."
+      },
+      {
+        "name": "Adrenalina 1 mg/mL",
+        "via": "EV em BIC",
+        "qty": "10 mL + 90 mL SF 0,9% ou SG 5%",
+        "poso": "2ª linha se refratária à atropina (100 mcg/mL): iniciar a 2 mL/h e aumentar 2 em 2 mL/h a cada 5 min (máx. 24 mL/h / 40 mcg/min). Meta FC 50–60 bpm. Atenção: pode causar hipertensão e dor torácica."
+      },
+      {
+        "name": "Marca-passo transcutâneo (MCPTC)",
+        "via": "Procedimento",
+        "qty": "Se refratária à atropina",
+        "poso": "Preparar simultaneamente na instabilidade. Modo: FIXO | FC: 70 bpm | Limiar de captura + 10 mA acima | Checar captura mecânica (pulso femoral). Providenciar transição para MP transvenoso se causa não reversível."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "2 a 4 mg ACM",
+        "poso": "Analgesia antes/durante o uso do marca-passo transcutâneo (diluir 1 mL + 9 mL SF 0,9% -> 1 mg/mL)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_bradi_infra_internamento",
+    "name": "Bradiarritmias infrahissianas (adulto)",
+    "type": "internamento",
+    "obs": "INFRAHISSIANAS / BLOQUEIOS AVANÇADOS (BAV 2º grau Mobitz II, BAV 2:1, BAV 2º grau avançado e BAVT): exigem INTERNAÇÃO HOSPITALAR em ambiente com monitorização cardíaca e avaliação da cardiologia MESMO QUE ESTÁVEIS (pág. 71)! Apresentam BAIXA taxa de resposta à Atropina — NÃO atrasar o marca-passo transcutâneo (MCPTC) nem a transição para marca-passo transvenoso.\n• 2ª LINHA ALTERNATIVA À ADRENALINA (não associar desnecessariamente): Dopamina 50 mg/10 mL (5 mg/mL) — 5 amp (50 mL) + 200 mL SG 5% ou SF 0,9% (1.000 mcg/mL), dose 5–10 mcg/kg/min (50 kg: 15–30 mL/h | 60 kg: 18–36 | 70 kg: 21–42 | 80 kg: 24–48 | 90 kg: 27–54 | 100 kg: 30–60 mL/h).\n• ANTÍDOTOS ESPECÍFICOS SE INTOXICAÇÃO (págs. 69, 73):\n  - Betabloqueadores: Glucagon 3–10 mg EV bólus; repetir se sem resposta; após, BIC 4 mg/h (3–5 mg/h).\n  - Bloqueadores de canal de cálcio: Gluconato de cálcio 10% 3–6 g (30–60 mL) EV a cada 10–20 min (fluxograma: 30 mL a cada 20 min).\n  - Digoxina: Anticorpo anti-digoxina FAB (40 mg/ampola; cada ampola neutraliza 0,5 mg de digoxina — nota: o manual imprime '40 g' por erro tipográfico). Referência: Manual do Plantão Laranja/Vermelha (págs. 69–73).",
+    "items": [
+      {
+        "name": "Monitorização contínua + 2 acessos venosos calibrosos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Internação obrigatória em leito monitorizado (mesmo se estável) e acionamento da cardiologia. ECG de 12 derivações seriado, troponina, eletrólitos (K/Mg/Ca), hemograma, função renal, gasometria, TSH/T4L e dosagem de antiarrítmicos se suspeita."
+      },
+      {
+        "name": "Dieta zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero se instável ou previsão de implante de marca-passo transvenoso/definitivo."
+      },
+      {
+        "name": "SF 0,9%",
+        "via": "EV",
+        "qty": "20 a 30 mL/kg ACM",
+        "poso": "Administrar nos casos de hipovolemia ou hipotensão."
+      },
+      {
+        "name": "Marca-passo transcutâneo (MCPTC)",
+        "via": "Procedimento",
+        "qty": "Ponte imediata se instável",
+        "poso": "Não atrasar aguardando atropina. Pás adesivas posicionadas. Modo: FIXO | FC: 70 bpm | Limiar de captura + 10 mA acima | Checar captura mecânica (pulso femoral). Providenciar transição para marca-passo transvenoso."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "2 a 4 mg ACM",
+        "poso": "Analgesia antes/durante estimulação por marca-passo transcutâneo (diluir 1 mL + 9 mL SF 0,9% -> 1 mg/mL)."
+      },
+      {
+        "name": "Adrenalina 1 mg/mL",
+        "via": "EV em BIC",
+        "qty": "10 mL + 90 mL SF 0,9% ou SG 5%",
+        "poso": "Cronotrópico de escolha se instável/aguardando MP (100 mcg/mL): iniciar a 2 mL/h e aumentar 2 em 2 mL/h a cada 5 min (máx. 24 mL/h / 40 mcg/min). Meta FC 50–60 bpm. Atenção: pode causar hipertensão e dor torácica."
+      },
+      {
+        "name": "Atropina 0,5 mg/mL",
+        "via": "EV",
+        "qty": "2 mL (1 mg)",
+        "poso": "Ponte imediata opcional enquanto prepara MCPTC/adrenalina: 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). ATENÇÃO: baixa eficácia em Mobitz II e BAVT."
+      }
+    ]
+  },
+  {
+    "id": "tpl_eclampsia_internamento",
+    "name": "Eclâmpsia",
+    "type": "internamento",
+    "obs": "ESQUEMA PADRÃO CARREGADO: ZUSPAN (não associar ao Pritchard!).\n• ESQUEMA B — PRITCHARD (alternativa ao Zuspan):\n  I. Ataque: Sulfato de magnésio 50% (5 g/10 mL) 8 mL + 12 mL de AD (200 mg/mL) EV em 20 min ASSOCIADO a 10 mL (5 g) IM em cada glúteo (agulha 10 cm, calibre 20).\n  II. Manutenção: Sulfato de magnésio 50% (5 g/10 mL) 10 mL IM de 4/4h, alternando os glúteos.\n• ADJUVANTES CONFORME APRESENTAÇÃO CLÍNICA:\n  - Hipertensão arterial refratária (associar UMA opção): Nifedipino 10 mg VO a cada 20–30 min até 30 mg, seguidos de 10–20 mg a cada 2–6h (máx. 180 mg/dia); OU Nitroprussiato de sódio (50 mg/2 mL) 2 mL + 248 mL SG 5% (200 mcg/mL) 0,5–10 mcg/kg/min EV contínua (dose máx. por no máximo 10 min; última alternativa pelo risco de envenenamento fetal por cianeto).\n  - Corticoide (se indicado): Betametasona (5 mg + 2 mg/mL) 12 mg IM 1x/dia por 2 dias; OU Dexametasona (4 mg/mL) 1,5 mL (6 mg) IM de 12/12h por 2 dias.\n  - Persistência de convulsões: Fenitoína (250 mg/5 mL) 25 mL + 100 mL SF 0,9% (10 mg/mL). Ataque: 15–20 mg/kg EV (velocidade máx. 50 mg/min). Manutenção: 2 mL (100 mg, ampola 50 mg/mL) EV de 8/8h.\n  - Profilaxia em alto risco (≥ 12 semanas): AAS 100 mg VO 1x/dia.\n• ALTERNATIVAS DE SINTOMÁTICOS:\n  - Analgésico/antitérmico: Dipirona gotas (500 mg/mL) 20–40 gotas VO ou 500–1.000 mg VO até 4/4h; Paracetamol gotas (200 mg/mL) 35–55 gotas VO ou 500–750 mg VO até 6/6h.\n  - Antiemético: Metoclopramida (4 mg/mL) 50 gotas VO ou 10 mg VO 8/8h; Bromoprida (10 mg/2 mL) 10 mg EV ou (4 mg/mL) 1–3 gotas/kg VO 8/8h.\n  - Proteção gástrica: Omeprazol (40 mg/10 mL) 20–40 mg VO/EV de 24/24h pela manhã.",
+    "items": [
+      {
+        "name": "Dieta oral zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta oral zero."
+      },
+      {
+        "name": "Acesso venoso salinizado",
+        "via": "EV",
+        "qty": "-",
+        "poso": "Manter acesso venoso calibroso pérvio/salinizado."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (Zuspan — ataque)",
+        "via": "EV",
+        "qty": "8 mL + 12 mL de AD",
+        "poso": "Apresentação 5 g/10 mL: infundir EV lentamente (15–20 minutos) como dose de ataque (4 g)."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (Zuspan — manutenção)",
+        "via": "EV em BIC",
+        "qty": "40 mL + 460 mL de SG 5%",
+        "poso": "Concentração: 40 mg/mL. Administrar 1–2 g/hora (25–50 mL/hora) e manter por 24 horas após o parto."
+      },
+      {
+        "name": "Hidralazina 20 mg/1 mL",
+        "via": "EV",
+        "qty": "1 mL + 19 mL SF 0,9% (1 mg/mL)",
+        "poso": "Se hipertensão arterial aguda: infundir 5 mL EV lentamente; se necessário repetir 5–10 mL (máx. 20 mg) a cada 20–30 min, alvo PA < 160 × 110 mmHg. Tempo de ação: 10–20 min (efeito em até 2–4h)."
+      },
+      {
+        "name": "Gluconato de cálcio 10% (1 g/10 mL)",
+        "via": "EV",
+        "qty": "10 mL (1 ampola)",
+        "poso": "Se intoxicação por sulfato de magnésio: administrar 10 mL de solução a 10% EV lentamente."
+      },
+      {
+        "name": "Dipirona sódica 500 mg/mL",
+        "via": "EV",
+        "qty": "1 a 2 g ACM",
+        "poso": "Se dor ou febre ≥ 37,8°C: até de 4/4 horas (dose máxima: 5 g em 24 horas)."
+      },
+      {
+        "name": "Metoclopramida 10 mg/2 mL",
+        "via": "EV",
+        "qty": "10 mg ACM",
+        "poso": "Se náuseas e/ou vômitos: 10 mg EV diluídos em água destilada até de 8/8 horas."
+      },
+      {
+        "name": "Pantoprazol 40 mg/10 mL",
+        "via": "EV",
+        "qty": "40 mg",
+        "poso": "Proteção gástrica: 40 mg EV de 24/24 horas."
+      },
+      {
+        "name": "Glicose hipertônica 50%",
+        "via": "EV",
+        "qty": "4 ampolas ACM",
+        "poso": "Se HGT < 60 mg/dL: administrar 4 ampolas EV."
+      },
+      {
+        "name": "Sonda vesical de demora + diurese horária",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Passar sonda vesical. Anotar diurese horária e avisar se < 25 mL/hora."
+      },
+      {
+        "name": "Curva de FR",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Avaliar periodicamente e avisar se FR < 16 irpm."
+      },
+      {
+        "name": "Curva de PA horária",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Aferir PA de 1/1h e avisar se PA ≥ 160 × 110 mmHg."
+      },
+      {
+        "name": "Repouso em decúbito lateral esquerdo",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Manter paciente em decúbito lateral esquerdo."
+      },
+      {
+        "name": "Glicemia capilar (HGT)",
+        "via": "Capilar",
+        "qty": "4/4 horas",
+        "poso": "Se HGT < 60 mg/dL, administrar Glicose hipertônica 50% (4 ampolas EV)."
+      }
+    ]
+  },
+  {
     "id": "tpl_asma_leve_ps",
     "name": "Asma leve - atendimento PS",
     "type": "internamento",
@@ -422,6 +804,118 @@
         "via": "Inalatória",
         "qty": "2 inaladores",
         "poso": "2 inalações de manhã e 2 à noite, e 1 inalação se sintomas. Máximo de 12 inalações em 24h (MART, etapa 4, GINA 2026)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_dpoc_internamento",
+    "name": "DPOC exacerbado (adulto)",
+    "type": "internamento",
+    "obs": "Alvo de SatO2: 88 a 92% (evitar hiperóxia). Usar apenas UM corticoide sistêmico (Metilprednisolona EV se VO indisponível; caso VO disponível, preferir Prednisona). Alternativa ao salbutamol: Fenoterol (spray 100 mcg/dose, 4–10 puffs, ou 5 mg/mL: 10–20 gotas + 4 mL SF 0,9%). Alternativa à nebulização de ipratrópio: spray (o manual cita 200 mcg/dose, mas a apresentação comercial usual no Brasil é 20 mcg/dose). Alternativa à metilprednisolona: Hidrocortisona 200 mg EV ataque + 100 mg EV 8/8h por 5–7 dias. Antibiótico indicado se ≥ 2 sintomas cardinais ou necessidade de suporte ventilatório — alternativas sem risco de P. aeruginosa (manual): Ceftriaxona 1 g EV 12/12h ou Moxifloxacino 400 mg (o manual cita 12/12h; dose usual de bula é 1x/dia — conferir). Com risco de P. aeruginosa: Piperacilina + Tazobactam 4,5 g EV 8/8h ou Cefepime 1 g EV 12/12h. Se falha na VNI ou insuficiência respiratória franca: IOT + VM (VC 5–6 mL/kg, FR 8–12 irpm, PEEP 3–5 cmH2O, I:E 1:3, Pplatô < 30, Ppico < 45, SatO2 90–94%). Referência: Manual do Plantão Laranja/Vermelha (págs. 15–17).",
+    "items": [
+      {
+        "name": "Monitorização contínua + Cabeceira 30° a 45°",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "SSVV contínuos, acesso venoso periférico e reavaliação seriada do padrão respiratório e gasometria se moderada/grave."
+      },
+      {
+        "name": "Oxigenioterapia (Máscara de Venturi ou cateter nasal)",
+        "via": "Inalatório",
+        "qty": "Baixo fluxo (1 a 3 L/min)",
+        "poso": "Iniciar se SatO2 < 90%. Ofertar o mínimo necessário para manter SatO2 entre 88% e 92% (Venturi preferencial por FiO2 mais precisa)."
+      },
+      {
+        "name": "VNI em BiPAP",
+        "via": "Ventilatório",
+        "qty": "Conforme indicação",
+        "poso": "Iniciar se sem contraindicações na presença de: cianose ou SpO2 < 88% apesar de O2, uso de musculatura acessória, respiração paradoxal, piora do nível de consciência, pH < 7,35 ou PaCO2 ≥ 45 mmHg."
+      },
+      {
+        "name": "Salbutamol spray 100 mcg/dose",
+        "via": "Inalatória",
+        "qty": "1 frasco (com espaçador)",
+        "poso": "4 a 10 puffs a cada 20 min na 1ª hora; depois espaçar conforme resposta. (Se nebulização: 5 mg/mL, 10–20 gotas + 4 mL SF 0,9%)."
+      },
+      {
+        "name": "Brometo de Ipratrópio 0,25 mg/mL",
+        "via": "Inalatória",
+        "qty": "20 a 40 gotas + 4 mL SF 0,9%",
+        "poso": "Nebulização a cada 20 min na 1ª hora; depois de 4/4h ou 6/6h conforme evolução clínica."
+      },
+      {
+        "name": "Metilprednisolona 40 mg",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "40 mg EV de 6/6h por 72 horas (escolha do manual se VO indisponível; melhor penetração pulmonar)."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "2 a 4 comprimidos (40 a 80 mg)",
+        "poso": "1x/dia se via oral disponível (em substituição à metilprednisolona — NÃO associar os dois)."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "4 mL (2 g) + 96 mL SF 0,9%",
+        "poso": "Apenas se refratário aos broncodilatadores otimizados: correr EV em 20 minutos. (Alternativa 10%: 20 mL + 80 mL SF 0,9%)."
+      },
+      {
+        "name": "Amoxicilina + Clavulanato 1 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "De 12/12h se ≥ 2 sintomas cardinais ou necessidade de suporte ventilatório (sem risco de P. aeruginosa)."
+      },
+      {
+        "name": "Enoxaparina 40 mg",
+        "via": "SC",
+        "qty": "1 seringa",
+        "poso": "1x/dia (profilaxia de TEV em internado; se ClCr < 30 mL/min: 20 mg)."
+      },
+      {
+        "name": "Dieta oral branda",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero se instabilidade, rebaixamento ou em uso contínuo de VNI."
+      },
+      {
+        "name": "Controle de potássio e HGT capilar",
+        "via": "Laboratório / Capilar",
+        "qty": "Conforme protocolo",
+        "poso": "Atenção à hipocalemia pelo uso repetido de broncodilatadores e à hiperglicemia pelo corticoide."
+      }
+    ]
+  },
+  {
+    "id": "tpl_dpoc_alta",
+    "name": "DPOC exacerbado (adulto)",
+    "type": "comum",
+    "obs": "O manual não traz modelo isolado de prescrição de alta — receita elaborada a partir das doses e critérios das págs. 16–17. Critérios para alta: inalações espaçadas ≥ 4h; deambular, alimentar-se e dormir sem dispneia importante; estabilidade clínica (sintomas e oximetria) por 12–24h; comorbidades controladas; entendimento e adesão à prescrição; suporte domiciliar e social adequados. Manter/otimizar terapia inalatória de manutenção (LABA/LAMA ± CI), cessar tabagismo, atualizar vacinação e revisar técnica inalatória. Prescrever antibiótico na alta somente se houve indicação (≥ 2 sintomas cardinais ou suporte ventilatório). Retornar se piora da falta de ar, febre, escarro purulento aumentado, confusão, sonolência ou cianose.",
+    "items": [
+      {
+        "name": "Salbutamol spray 100 mcg/dose",
+        "via": "Inalatória",
+        "qty": "1 frasco (200 doses)",
+        "poso": "Fazer 4 jatos com espaçador de 4/4h ou 6/6h se falta de ar ou chiado (resgate). Revisar técnica inalatória."
+      },
+      {
+        "name": "Brometo de Ipratrópio 0,25 mg/mL",
+        "via": "Inalatória",
+        "qty": "1 frasco (20 mL)",
+        "poso": "Fazer nebulização com 20 a 40 gotas em 4 mL de SF 0,9% de 6/6h se necessário (manter apenas se sem anticolinérgico de longa duração)."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "Tomar 2 comprimidos (40 mg) por via oral 1x ao dia, pela manhã, por 5 dias (faixa do manual: 40–80 mg/dia)."
+      },
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "10 a 14 comprimidos",
+        "poso": "Tomar 1 comprimido por via oral de 12/12 horas por 5 a 7 dias (prescrever somente se houve indicação de antibiótico na exacerbação)."
       }
     ]
   },
