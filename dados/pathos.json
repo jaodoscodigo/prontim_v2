@@ -303,5 +303,20 @@
     "ef": "PA: __ (PAM __). FC: __. FR: __. SpO2: __%. Tax: __. HGT: __. Glasgow: __.\nPerfusão (enchimento capilar, livedo): __. Foco ao exame: __. Lactato: __. SOFA: __. NEWS: __.",
     "conduta": "Sepse = infecção (presumida ou comprovada) + disfunção orgânica (aumento de 2 ou mais pontos no SOFA em relação ao basal). Choque séptico = vasopressor para PAM ≥ 65 e lactato ≥ 2 mmol/L após volume adequado. O qSOFA não deve ser usado como triagem; o manual sugere o NEWS (valores ≥ 4 mais acurados).\nExames: hemograma, ureia, creatinina, eletrólitos, glicemia, PCR, transaminases, bilirrubinas, coagulograma, gasometria arterial, lactato, urina I, 2 pares de hemocultura (aeróbio e anaeróbio) e culturas do foco; imagem conforme o foco.\nAntibiótico: choque ou sepse provável/definida, imediato, idealmente em até 1h. Sepse possível sem choque: investigar outras causas por até 3h e tratar se a suspeita persistir. Sepse improvável e sem choque: sem antibiótico, com observação. Escolher o esquema pelo foco nos receituários \"Sepse - antibiótico ...\".\nVolume: pelo menos 30 mL/kg de cristaloide (preferir balanceado, como Ringer lactato) em até 3h, individualizando. Noradrenalina de 1ª escolha (pode ser periférica); vasopressina se a dose subir; hidrocortisona 200 mg/dia no choque com noradrenalina > 0,25 mcg/kg/min.\nSuporte: VM protetora, hemácias se Hb < 7, insulina se glicemia ≥ 180, profilaxia de TEV com enoxaparina, IBP só com fator de risco. Controle do foco em até 6h. Internar em UTI se choque.\nIdosos e imunossuprimidos podem ter hipotermia em vez de febre.\nChoque: noradrenalina precoce junto com o volume, meta de PAM ≥ 65 mmHg, lactato seriado e UTI.",
     "meds": []
+  },
+  {
+    "id": "d_scasst",
+    "name": "Síndrome coronariana aguda sem supra de ST (adulto)",
+    "cid": "I21.4",
+    "templateId": "tpl_scasst_inicial",
+    "templateIds": {
+      "comum": "tpl_scasst_alta",
+      "especial": "",
+      "internamento": "tpl_scasst_inicial"
+    },
+    "hda": "Dor torácica há __ (tipo __, irradiação __, sintomas associados __). Equivalentes (dispneia, epigastralgia, sudorese, síncope): __. Fatores de risco: HAS, DM, dislipidemia, tabagismo, história familiar, obesidade: __. Doença coronariana, stent, cirurgia: __. Cocaína, sildenafila: __. Anticoagulante: __.",
+    "ef": "PA: __ nos dois braços. FC: __. FR: __. SpO2: __%. HGT: __. ECG: __ (hora __).\nTroponina 0h: __ / 1–2h: __. Killip: __. Sopros, B3, estase jugular: __. Pulsos: __.",
+    "conduta": "ECG de 12 derivações em até 10 min da chegada. Um ECG normal não afasta SCA: repetir a cada 10–20 min ou se a dor mudar. Descartar dissecção de aorta, TEP, pneumotórax, tamponamento e ruptura esofágica (POCUS ajuda).\nSupra de ST: seguir o fluxo de IAMCSST. Sem supra, procurar padrão de oclusão coronariana aguda (equivale ao IAMCSST): onda T hiperaguda, De Winter, Aslanger, distorção terminal do QRS, Wellens, isquemia circunferencial, bandeira da África do Sul, Sgarbossa positivo.\nTroponina de alta sensibilidade em protocolo de 0-1h ou 0-2h (preferido ao de 0-3h); os pontos de corte dependem do kit. Sem troponina ultrassensível, troponina convencional ou CK-MB massa a cada 3h. Troponina isolada não é diagnóstico: outras causas elevam (TEP, sepse, IRC, miocardite, AVC).\nHEART (manual): baixo risco 1–3 (troponina negativa, ECG normal, sem dor precordial): investigar outras causas e, sem recorrência, alta; 4–6 intermediário; 7–10 alto.\nTratar: AAS, anticoagulação plena, nitrato, estatina, betabloqueador precoce. P2Y12 (ticagrelor) só se o cateterismo for depois de 24h. Estratificar com GRACE e definir o cateterismo: muito alto risco em menos de 2h, alto em até 24h, intermediário em até 72h. Receituário: \"SCA sem supra de ST - tratamento inicial\".",
+    "meds": []
   }
 ]

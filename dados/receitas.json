@@ -1280,5 +1280,165 @@
         "poso": "500 mg em 20 min, de 8/8h."
       }
     ]
+  },
+  {
+    "id": "tpl_scasst_inicial",
+    "name": "SCA sem supra de ST - tratamento inicial",
+    "type": "internamento",
+    "obs": "Estratificar com GRACE (calculadora): muito alto risco (padrão de oclusão no ECG, instabilidade elétrica ou hemodinâmica, dor refratária) cateterismo em menos de 2h; alto risco (GRACE > 140, troponina positiva, infra de ST ou onda T dinâmica) em até 24h; intermediário (GRACE 109–140, IAM prévio, FE < 40%) em até 72h; baixo risco (GRACE < 109, troponina seriada negativa, sem dor) alta com reavaliação. Antiagregante P2Y12 só se o cateterismo for depois de 24h. Consultar o protocolo da instituição.",
+    "items": [
+      {
+        "name": "Monitorização contínua, acesso venoso, cabeceira a 30–45°",
+        "via": "-",
+        "qty": "-",
+        "poso": "ECG de 12 derivações em até 10 min e repetido a cada 10–20 min ou se mudar o quadro. Incluir V7–V9 e V3R–V4R se suspeita de parede posterior ou VD. HGT de 4/4h."
+      },
+      {
+        "name": "Dieta oral branda",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Dieta zero se o cateterismo for em menos de 12h."
+      },
+      {
+        "name": "Oxigênio (cateter nasal)",
+        "via": "Inalatória",
+        "qty": "2 a 3 L/min",
+        "poso": "Somente se SpO2 < 90%."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "3 comprimidos + 1/dia",
+        "poso": "Ataque: 300 mg mastigados agora. Manutenção: 100 mg 1x/dia. Contraindicação: alergia ou sangramento ativo."
+      },
+      {
+        "name": "Ticagrelor 90 mg (opção 1)",
+        "via": "VO",
+        "qty": "2 comprimidos (180 mg)",
+        "poso": "Ataque de 180 mg e depois 90 mg de 12/12h. SÓ se o cateterismo NÃO for feito em até 24h; se for em menos de 24h, deixar a decisão para a hemodinâmica. Manter AAS ≤ 100 mg/dia."
+      },
+      {
+        "name": "Clopidogrel 75 mg (opção 2)",
+        "via": "VO",
+        "qty": "4 comprimidos (300 mg)",
+        "poso": "Ataque de 300 mg (75 mg se > 75 anos, pelo manual) e depois 75 mg 1x/dia. Mesma regra de tempo; reservado para quem não pode usar ticagrelor ou prasugrel."
+      },
+      {
+        "name": "Prasugrel 10 mg (opção 3, na hemodinâmica)",
+        "via": "VO",
+        "qty": "6 comprimidos (60 mg)",
+        "poso": "Ataque de 60 mg, em geral na angioplastia, depois de conhecer a anatomia, e 10 mg/dia. Contraindicado se < 60 kg, > 75 anos ou AVC/AIT prévio."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 mg/kg (máx. 100 mg)",
+        "poso": "1 mg/kg de 12/12h. ClCr < 30 mL/min: 1 mg/kg de 24/24h. O manual reduz para 0,75 mg/kg acima de 75 anos; essa redução não foi conferida na diretriz. Alternativa à HNF."
+      },
+      {
+        "name": "Heparina não fracionada (alternativa à enoxaparina)",
+        "via": "EV (BIC)",
+        "qty": "25.000 UI + 245 mL SG 5%",
+        "poso": "100 UI/mL. Bolus de 60 UI/kg (máx. 5.000 UI) e infusão de 12 UI/kg/h (máx. usual 1.000 UI/h). TTPa de 6/6h, alvo 1,5 a 2,5x."
+      },
+      {
+        "name": "Dinitrato de isossorbida 5 mg",
+        "via": "SL",
+        "qty": "1 comprimido",
+        "poso": "5 mg sublingual para dor; repetir até 3x a cada 5 min. Contraindicado: PAS baixa, IAM de VD, sildenafila nas últimas 24h ou tadalafila nas últimas 48h."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL (Tridil)",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Solução de 200 mcg/mL. Iniciar a 3 mL/h e reavaliar, se a dor persistir após o dinitrato. Mesmas contraindicações."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9%",
+        "poso": "Só se dor refratária a nitrato e betabloqueador; 2 a 4 mL em bolus. Não usar de rotina (piores desfechos)."
+      },
+      {
+        "name": "Rosuvastatina 40 mg (ou atorvastatina 80 mg)",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Estatina de alta intensidade para todos, desde a admissão. 1x/dia."
+      },
+      {
+        "name": "Metoprolol 25 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "25 mg 1x/dia, iniciado nas primeiras 24h, com aumento lento (faixa 25–100 mg). Não usar se insuficiência cardíaca aguda ou baixo débito, PR > 240 ms, bloqueio AV avançado, bradicardia importante, broncoespasmo, risco de choque ou cocaína."
+      },
+      {
+        "name": "Enalapril 10 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "10 mg de 12/12h (5–40 mg 2x/dia), para diabetes, hipertensão ou FE reduzida. BRA se intolerância (tosse)."
+      },
+      {
+        "name": "Espironolactona 25 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "1x/dia, se FE < 40% com insuficiência cardíaca ou diabetes, sem hipercalemia ou disfunção renal importante."
+      },
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "VO/EV",
+        "qty": "1 comprimido",
+        "poso": "1x/dia, se dupla antiagregação com risco de sangramento digestivo."
+      }
+    ]
+  },
+  {
+    "id": "tpl_scasst_alta",
+    "name": "SCA sem supra de ST - alta",
+    "type": "comum",
+    "obs": "Alta após estratificação invasiva ou funcional e estabilidade. Dupla antiagregação por 12 meses se o risco de sangramento permitir; depois, AAS isolado. Parar de fumar, reabilitação cardíaca e seguimento com cardiologia. Se dor no peito, sentar, usar o nitrato e chamar o SAMU (192) se não passar em 5 minutos; não dirigir.",
+    "items": [
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido ao dia, de forma contínua."
+      },
+      {
+        "name": "Ticagrelor 90 mg (ou clopidogrel 75 mg ou prasugrel 10 mg, conforme o tratamento feito)",
+        "via": "VO",
+        "qty": "60 comprimidos",
+        "poso": "1 comprimido de 12/12h (clopidogrel e prasugrel: 1x/dia), por 12 meses, sem interromper sem falar com o cardiologista."
+      },
+      {
+        "name": "Rosuvastatina 20–40 mg (ou atorvastatina 40–80 mg)",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido à noite, de forma contínua."
+      },
+      {
+        "name": "Metoprolol 25–100 mg (ou bisoprolol, carvedilol)",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1x/dia, ajustando por FC e PA; frequência-alvo de cerca de 60 bpm (manual)."
+      },
+      {
+        "name": "Enalapril 5–10 mg (ou BRA)",
+        "via": "VO",
+        "qty": "60 comprimidos",
+        "poso": "De 12/12h, se diabetes, hipertensão ou FE reduzida."
+      },
+      {
+        "name": "Dinitrato de isossorbida 5 mg",
+        "via": "SL",
+        "qty": "10 comprimidos",
+        "poso": "1 comprimido sublingual se dor no peito; pode repetir 2x a cada 5 min. Não usar com sildenafila ou tadalafila."
+      },
+      {
+        "name": "Pantoprazol 40 mg",
+        "via": "VO/EV",
+        "qty": "1 comprimido",
+        "poso": "1x/dia, se dupla antiagregação com risco de sangramento digestivo."
+      }
+    ]
   }
 ]
