@@ -531,9 +531,9 @@
     "id": "m_glucagon_1",
     "name": "Glucagon 1 mg",
     "via": "EV",
-    "qty": "3 a 10 mg (ataque)",
+    "qty": "2 a 10 mg (ataque)",
     "cls": "Antídoto (intoxicação por BB)",
-    "poso": "Intoxicação por betabloqueador: 3–10 mg EV em bólus; repetir se sem resposta; após, BIC 4 mg/h (3–5 mg/h) e titular."
+    "poso": "Intoxicação por betabloqueador: 2–10 mg EV em bólus, depois 1–15 mg/h. Antecipar vômitos."
   },
   {
     "id": "m_adenosina_6",
