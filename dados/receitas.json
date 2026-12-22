@@ -676,5 +676,57 @@
         "poso": "Somente se já em uso. Checar adesão e interações. Não há prescrição de novo anticonvulsivante prevista neste modelo."
       }
     ]
+  },
+  {
+    "id": "tpl_avci_alta",
+    "name": "AVCi - alta (prevenção secundária)",
+    "type": "comum",
+    "obs": "Dupla antiagregação (AAS + clopidogrel) só se AVC menor não cardioembólico (NIHSS ≤ 5 na diretriz aguda AHA/ASA 2026; a de prevenção de 2021 cita ≤ 3), de preferência iniciada nas primeiras 24h; por 21 a 90 dias e depois antiagregante único, nunca a longo prazo. Meta de PA < 130/80 após a fase aguda, alcançada gradualmente; iniciar ou ajustar anti-hipertensivo conforme o paciente. LDL < 70 mg/dL; se não atingir, associar ezetimibe. Retornar ou chamar o SAMU (192) se houver face torta, fraqueza em braço ou perna, dificuldade para falar, perda de visão, tontura intensa ou cefaleia súbita e intensa. Parar de fumar, reduzir sal e álcool, controlar glicemia e atividade física regular. Seguimento com neurologia e clínico; ECG e monitorização do ritmo para investigar fibrilação atrial se a causa não estiver definida.",
+    "items": [
+      {
+        "name": "Ácido acetilsalicílico (AAS) 100 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido ao dia, após o almoço, de forma contínua (faixa de 81 a 325 mg/dia)."
+      },
+      {
+        "name": "Clopidogrel 75 mg (somente se dupla antiagregação)",
+        "via": "VO",
+        "qty": "21 comprimidos",
+        "poso": "1 comprimido ao dia por 21 dias, junto com o AAS; depois suspender e manter só o AAS."
+      },
+      {
+        "name": "Atorvastatina 80 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido à noite, de forma contínua (estatina de alta intensidade)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_avci_alta_fa",
+    "name": "AVCi com fibrilação atrial - alta",
+    "type": "comum",
+    "obs": "Anticoagulante oral no lugar do antiagregante, nunca os dois juntos. Em AVC com baixo risco de transformação hemorrágica, iniciar a anticoagulação entre 2 e 14 dias após o evento; definir o momento com a neurologia conforme o tamanho do infarto. Doses de bula, não conferidas em diretriz nesta consulta: ajustar por idade, peso e função renal. Meta de PA < 130/80 gradualmente. Retornar ou chamar o SAMU (192) se houver face torta, fraqueza em braço ou perna, dificuldade para falar, perda de visão, tontura intensa ou cefaleia súbita e intensa. Parar de fumar, reduzir sal e álcool, controlar glicemia e atividade física regular. Seguimento com neurologia e clínico; ECG e monitorização do ritmo para investigar fibrilação atrial se a causa não estiver definida.",
+    "items": [
+      {
+        "name": "Apixabana 5 mg (opção 1)",
+        "via": "VO",
+        "qty": "60 comprimidos",
+        "poso": "1 comprimido de 12/12h. Reduzir para 2,5 mg de 12/12h se tiver 2 destes: idade ≥ 80 anos, peso ≤ 60 kg, creatinina ≥ 1,5 mg/dL."
+      },
+      {
+        "name": "Rivaroxabana 20 mg (opção 2)",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido ao dia, junto com a maior refeição. Usar 15 mg se ClCr 15–50 mL/min."
+      },
+      {
+        "name": "Atorvastatina 80 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido à noite, de forma contínua."
+      }
+    ]
   }
 ]

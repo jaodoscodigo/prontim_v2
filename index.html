@@ -1209,11 +1209,54 @@
       return false;
     }
 
+    // Traz para o navegador os itens novos ou alterados de dados/*.json.
+    // Itens que você editou no app não são sobrescritos e itens que você excluiu não voltam.
+    async function syncRepoData() {
+      const result = { added: 0, updated: 0 };
+      if (window.location.protocol === 'file:') return result;
+      const SEEN_KEY = 'prontim_repo_seen_v1';
+      let seen = {};
+      try { seen = JSON.parse(localStorage.getItem(SEEN_KEY) || '{}') || {}; } catch (_) {}
+      const sources = [['medications', 'remedios'], ['templates', 'receitas'], ['diseases', 'pathos']];
+      for (const [key, file] of sources) {
+        let repo;
+        try {
+          const res = await fetch('./dados/' + file + '.json', { cache: 'no-store' });
+          if (!res.ok) continue;
+          repo = await res.json();
+        } catch (_) { continue; }
+        if (!Array.isArray(repo)) continue;
+        const local = state.data[key];
+        repo
+          .filter((x) => x && typeof x.name === 'string' && typeof x.id === 'string' && /^[\w-]+$/.test(x.id))
+          .forEach((item) => {
+            const sig = JSON.stringify(item);
+            const mark = key + ':' + item.id;
+            const idx = local.findIndex((x) => x.id === item.id);
+            if (idx === -1) {
+              if (seen[mark] === undefined) { local.push(item); result.added++; }
+            } else if (seen[mark] !== undefined && seen[mark] !== sig && JSON.stringify(local[idx]) === seen[mark]) {
+              local[idx] = item; result.updated++;
+            }
+            seen[mark] = sig;
+          });
+      }
+      try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (_) {}
+      if (result.added || result.updated) saveData();
+      return result;
+    }
+
     async function init() {
       try {
         const cached = localStorage.getItem(STORAGE_KEY);
         if (cached) {
           state.data = normalizeData(JSON.parse(cached));
+          try {
+            const r = await syncRepoData();
+            if (r.added || r.updated) {
+              setTimeout(() => showToast('Base atualizada: ' + r.added + ' novos e ' + r.updated + ' atualizados.'), 600);
+            }
+          } catch (_) {}
         } else {
           const loaded = await loadExternalDataJson();
           if (!loaded) {
@@ -1254,6 +1297,7 @@
             }
           } catch (_) {}
           saveData();
+          try { await syncRepoData(); } catch (_) {}
         }
       } catch (e) {
         state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
@@ -2746,11 +2790,11 @@
         const lower = (fileName || '').toLowerCase();
         if (Array.isArray(parsed)) {
           if (lower.includes('remedio') || lower.includes('medicac')) {
-            state.data.medications = parsed;
+            state.data.medications = cleanList(parsed, 'm');
           } else if (lower.includes('receita') || lower.includes('template')) {
-            state.data.templates = parsed;
+            state.data.templates = cleanList(parsed, 't');
           } else if (lower.includes('patho') || lower.includes('doenc')) {
-            state.data.diseases = parsed;
+            state.data.diseases = cleanList(parsed, 'd');
           } else {
             throw new Error('Formato de arquivo JSON não reconhecido como backup do Prontim.');
           }
