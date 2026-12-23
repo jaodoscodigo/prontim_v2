@@ -309,7 +309,7 @@
     "via": "EV",
     "qty": "1 mL + 19 mL SF 0,9% (1 mg/mL)",
     "cls": "Anti-hipertensivo EV (vasodilatador)",
-    "poso": "Eclâmpsia / HAS aguda: infundir 5 mL (5 mg) EV lentamente; repetir 5–10 mL (máx. 20 mg) a cada 20–30 min (alvo PA < 160 × 110 mmHg)."
+    "poso": "Eclâmpsia / HAS aguda: 5 mL (5 mg) EV lento; repetir 5–10 mL a cada 20 min (máx. 20 mg). Tratar se PA ≥ 160 e/ou ≥ 110; alvo PA 140–150 × 90–100 mmHg. Sem resposta após 20 mg de hidralazina: trocar/associar labetalol EV ou nifedipino VO e chamar especialista/UTI."
   },
   {
     "id": "m_nifedipino_10",
@@ -341,7 +341,7 @@
     "via": "EV",
     "qty": "25 mL + 100 mL SF 0,9% (10 mg/mL)",
     "cls": "Anticonvulsivante",
-    "poso": "Persistência de convulsões na eclâmpsia: ataque 15–20 mg/kg EV (máx. 50 mg/min); manutenção 2 mL (100 mg, ampola 50 mg/mL) EV de 8/8h."
+    "poso": "Convulsão persistente apesar do 2º bólus (cerca de 20 min, ACOG): avaliar UTI e outras causas (AVC, neuroimagem); benzodiazepínico (midazolam 1–2 mg EV ou diazepam 5–10 mg EV lento) ou fenitoína: ataque 15–20 mg/kg EV (máx. 50 mg/min); manutenção 100 mg EV 8/8h."
   },
   {
     "id": "m_gluconato_calcio_10",
@@ -509,7 +509,7 @@
     "via": "EV",
     "qty": "2 mL (1 mg)",
     "cls": "Anticolinérgico (cronotrópico)",
-    "poso": "Bradiarritmia instável (1ª linha): 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). Maior eficácia nas suprahissianas."
+    "poso": "Bradiarritmia instável (1ª linha): 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). Maior eficácia nas suprahissianas. Conferir a ampola: se 0,25 mg/mL, 1 mg = 4 mL."
   },
   {
     "id": "m_adrenalina_1",
@@ -550,5 +550,21 @@
     "qty": "0,25 mg/kg (ex.: 70 kg ≈ 17,5 mg)",
     "cls": "Bloqueador de canal de cálcio EV",
     "poso": "0,25 mg/kg EV em 2 min (AHA 2025, COR 2a), se adenosina falhar. Manutenção: 5–10 mg/h, até 15 mg/h (diluição do manual: 100 mg + SG 5% 100 mL = 1 mg/mL → 5–15 mL/h). Evitar em ICFEr, hipotensão, BAV > 1º grau, WPW com FA."
+  },
+  {
+    "id": "m_mgso4_eclampsia_recorrencia",
+    "name": "Sulfato de magnésio 50% (recorrência)",
+    "via": "EV",
+    "qty": "4 mL (2 g) + 10 mL AD",
+    "cls": "Anticonvulsivante (eclâmpsia)",
+    "poso": "Recorrência da crise: mais 2 g EV (4 mL a 50% + 10 mL de AD ou SF 0,9%) em 5 min; manutenção 2 g/h (ACOG admite 2–4 g). Contraindicado na miastenia gravis. Creatinina ≥ 1,2 mg/dL: ataque normal e metade da manutenção. Manter por 24h após o parto ou após a última crise (o que ocorrer por último). Magnesemia terapêutica 4–7 mEq/L. Intoxicação: reflexo patelar abolido, FR < 16 irpm, diurese < 25 mL/h (suspender/reduzir)."
+  },
+  {
+    "id": "m_labetalol_ev",
+    "name": "Labetalol 5 mg/mL (se disponível)",
+    "via": "EV",
+    "qty": "4 mL (20 mg)",
+    "cls": "Anti-hipertensivo EV (alfa/betabloqueador)",
+    "poso": "20 mg EV em 2 min; se PA ≥ 160 e/ou ≥ 110 após 10 min, 40 mg e depois 80 mg a cada 10 min (máx. 300 mg). Evitar em asma, bradicardia, BAV ou insuficiência cardíaca."
   }
 ]

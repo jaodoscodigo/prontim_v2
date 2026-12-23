@@ -495,13 +495,13 @@
         "name": "SF 0,9%",
         "via": "EV",
         "qty": "20 a 30 mL/kg ACM",
-        "poso": "Administrar nos casos de hipovolemia ou hipotensão."
+        "poso": "Administrar nos casos de hipovolemia ou hipotensão. Evitar ou fracionar se houver congestão."
       },
       {
         "name": "Atropina 0,5 mg/mL",
         "via": "EV",
         "qty": "2 mL (1 mg)",
-        "poso": "1ª linha na instabilidade: 1 mg EV em bólus a cada 3–5 minutos (tabela pág. 72: 2–5 min). Dose máxima total: 3 mg."
+        "poso": "1ª linha na instabilidade: 1 mg EV em bólus a cada 3–5 minutos (tabela pág. 72: 2–5 min). Dose máxima total: 3 mg. Não usar em transplantado cardíaco sem reinervação. Conferir a ampola: se 0,25 mg/mL, 1 mg = 4 mL."
       },
       {
         "name": "Adrenalina 1 mg/mL",
@@ -575,7 +575,7 @@
         "name": "Atropina 0,5 mg/mL",
         "via": "EV",
         "qty": "2 mL (1 mg)",
-        "poso": "Ponte imediata opcional enquanto prepara MCPTC/adrenalina: 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). ATENÇÃO: baixa eficácia em Mobitz II e BAVT. Não usar em transplantado cardíaco sem reinervação."
+        "poso": "Ponte imediata opcional enquanto prepara MCPTC/adrenalina: 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). ATENÇÃO: baixa eficácia em Mobitz II e BAVT. Não usar em transplantado cardíaco sem reinervação. Conferir a ampola: se 0,25 mg/mL, 1 mg = 4 mL."
       },
       {
         "name": "Insulina regular (alta dose)",
@@ -589,7 +589,7 @@
     "id": "tpl_eclampsia_internamento",
     "name": "Eclâmpsia",
     "type": "internamento",
-    "obs": "ESQUEMA PADRÃO CARREGADO: ZUSPAN (não associar ao Pritchard!).\n• ESQUEMA B — PRITCHARD (alternativa ao Zuspan):\n  I. Ataque: Sulfato de magnésio 50% (5 g/10 mL) 8 mL + 12 mL de AD (200 mg/mL) EV em 20 min ASSOCIADO a 10 mL (5 g) IM em cada glúteo (agulha 10 cm, calibre 20).\n  II. Manutenção: Sulfato de magnésio 50% (5 g/10 mL) 10 mL IM de 4/4h, alternando os glúteos.\n• ADJUVANTES CONFORME APRESENTAÇÃO CLÍNICA:\n  - Hipertensão arterial refratária (associar UMA opção): Nifedipino 10 mg VO a cada 20–30 min até 30 mg, seguidos de 10–20 mg a cada 2–6h (máx. 180 mg/dia); OU Nitroprussiato de sódio (50 mg/2 mL) 2 mL + 248 mL SG 5% (200 mcg/mL) 0,5–10 mcg/kg/min EV contínua (dose máx. por no máximo 10 min; última alternativa pelo risco de envenenamento fetal por cianeto).\n  - Corticoide (se indicado): Betametasona (5 mg + 2 mg/mL) 12 mg IM 1x/dia por 2 dias; OU Dexametasona (4 mg/mL) 1,5 mL (6 mg) IM de 12/12h por 2 dias.\n  - Persistência de convulsões: Fenitoína (250 mg/5 mL) 25 mL + 100 mL SF 0,9% (10 mg/mL). Ataque: 15–20 mg/kg EV (velocidade máx. 50 mg/min). Manutenção: 2 mL (100 mg, ampola 50 mg/mL) EV de 8/8h.\n  - Profilaxia em alto risco (≥ 12 semanas): AAS 100 mg VO 1x/dia.\n• ALTERNATIVAS DE SINTOMÁTICOS:\n  - Analgésico/antitérmico: Dipirona gotas (500 mg/mL) 20–40 gotas VO ou 500–1.000 mg VO até 4/4h; Paracetamol gotas (200 mg/mL) 35–55 gotas VO ou 500–750 mg VO até 6/6h.\n  - Antiemético: Metoclopramida (4 mg/mL) 50 gotas VO ou 10 mg VO 8/8h; Bromoprida (10 mg/2 mL) 10 mg EV ou (4 mg/mL) 1–3 gotas/kg VO 8/8h.\n  - Proteção gástrica: Omeprazol (40 mg/10 mL) 20–40 mg VO/EV de 24/24h pela manhã.",
+    "obs": "ESQUEMA PADRÃO CARREGADO: ZUSPAN (não associar ao Pritchard!).\n• ESQUEMA B — PRITCHARD (alternativa ao Zuspan):\n  I. Ataque: Sulfato de magnésio 50% (5 g/10 mL) 8 mL + 12 mL de AD (200 mg/mL) EV em 20 min ASSOCIADO a 10 mL (5 g) IM em cada glúteo (agulha 10 cm, calibre 20).\n  II. Manutenção: Sulfato de magnésio 50% (5 g/10 mL) 10 mL IM de 4/4h, alternando os glúteos.\n• Recorrência da crise: mais 2 g EV (4 mL a 50% + 10 mL de AD ou SF 0,9%) em 5 min; manutenção 2 g/h (ACOG admite 2–4 g).\n• SEGURANÇA DO MgSO4: Contraindicado na miastenia gravis. Creatinina ≥ 1,2 mg/dL: ataque normal e metade da manutenção. Manter por 24h após o parto ou após a última crise (o que ocorrer por último). Magnesemia terapêutica 4–7 mEq/L. Intoxicação: reflexo patelar abolido, FR < 16 irpm, diurese < 25 mL/h (suspender/reduzir).\n• PA: alvo PA 140–150 × 90–100 mmHg; anti-hipertensivo junto com o MgSO4. Sem resposta após 20 mg de hidralazina: trocar/associar labetalol EV ou nifedipino VO e chamar especialista/UTI.\n• RESOLUÇÃO: após estabilização materna, independentemente da idade gestacional.\n• HELLP: hemograma com plaquetas, DHL, TGO/TGP, bilirrubinas e creatinina.\n• ADJUVANTES CONFORME APRESENTAÇÃO CLÍNICA:\n  - Hipertensão arterial refratária (associar UMA opção): Nifedipino 10 mg VO a cada 20–30 min até 30 mg, seguidos de 10–20 mg a cada 2–6h (máx. 180 mg/dia); OU Nitroprussiato de sódio (50 mg/2 mL) 2 mL + 248 mL SG 5% (200 mcg/mL) 0,5–10 mcg/kg/min EV contínua (dose máx. por no máximo 10 min; última alternativa pelo risco de envenenamento fetal por cianeto).\n  - Corticoide fetal (24–34 semanas, sem adiar a resolução): Betametasona (5 mg + 2 mg/mL) 12 mg IM 1x/dia por 2 dias; OU Dexametasona (4 mg/mL) 1,5 mL (6 mg) IM de 12/12h por 2 dias.\n  - Convulsão persistente apesar do 2º bólus (cerca de 20 min, ACOG): avaliar UTI e outras causas (AVC, neuroimagem); benzodiazepínico (midazolam 1–2 mg EV ou diazepam 5–10 mg EV lento) ou fenitoína: Fenitoína (250 mg/5 mL) 25 mL + 100 mL SF 0,9% (10 mg/mL). Ataque: 15–20 mg/kg EV (velocidade máx. 50 mg/min). Manutenção: 2 mL (100 mg, ampola 50 mg/mL) EV de 8/8h.\n  - Profilaxia em alto risco (≥ 12 semanas): AAS 100 mg VO 1x/dia.\n• ALTERNATIVAS DE SINTOMÁTICOS:\n  - Analgésico/antitérmico: Dipirona gotas (500 mg/mL) 20–40 gotas VO ou 500–1.000 mg VO até 4/4h; Paracetamol gotas (200 mg/mL) 35–55 gotas VO ou 500–750 mg VO até 6/6h.\n  - Antiemético: Metoclopramida (4 mg/mL) 50 gotas VO ou 10 mg VO 8/8h; Bromoprida (10 mg/2 mL) 10 mg EV ou (4 mg/mL) 1–3 gotas/kg VO 8/8h.\n  - Proteção gástrica: Omeprazol (40 mg/10 mL) 20–40 mg VO/EV de 24/24h pela manhã.",
     "items": [
       {
         "name": "Dieta oral zero",
@@ -613,13 +613,25 @@
         "name": "Sulfato de magnésio 50% (Zuspan — manutenção)",
         "via": "EV em BIC",
         "qty": "40 mL + 460 mL de SG 5%",
-        "poso": "Concentração: 40 mg/mL. Administrar 1–2 g/hora (25–50 mL/hora) e manter por 24 horas após o parto."
+        "poso": "Concentração: 40 mg/mL. Administrar 1–2 g/hora (25–50 mL/hora) e manter por 24 horas após o parto ou a última crise (metade da dose se creatinina ≥ 1,2)."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (recorrência)",
+        "via": "EV",
+        "qty": "4 mL (2 g) + 10 mL AD",
+        "poso": "Recorrência da crise: mais 2 g EV (4 mL a 50% + 10 mL de AD ou SF 0,9%) em 5 min; manutenção 2 g/h (ACOG admite 2–4 g)."
       },
       {
         "name": "Hidralazina 20 mg/1 mL",
         "via": "EV",
         "qty": "1 mL + 19 mL SF 0,9% (1 mg/mL)",
-        "poso": "Se hipertensão arterial aguda: infundir 5 mL EV lentamente; se necessário repetir 5–10 mL (máx. 20 mg) a cada 20–30 min, alvo PA < 160 × 110 mmHg. Tempo de ação: 10–20 min (efeito em até 2–4h)."
+        "poso": "5 mL (5 mg) EV lento; repetir 5–10 mL a cada 20 min (máx. 20 mg). Tratar se PA ≥ 160 e/ou ≥ 110; alvo PA 140–150 × 90–100 mmHg. Sem resposta após 20 mg de hidralazina: trocar/associar labetalol EV ou nifedipino VO e chamar especialista/UTI."
+      },
+      {
+        "name": "Labetalol 5 mg/mL (se disponível)",
+        "via": "EV",
+        "qty": "4 mL (20 mg)",
+        "poso": "Alternativa à hidralazina: 20 mg EV em 2 min; se PA ≥ 160 e/ou ≥ 110 após 10 min, 40 mg e depois 80 mg a cada 10 min (máx. 300 mg). Evitar em asma, bradicardia, BAV ou insuficiência cardíaca."
       },
       {
         "name": "Gluconato de cálcio 10% (1 g/10 mL)",
@@ -667,7 +679,7 @@
         "name": "Curva de PA horária",
         "via": "Cuidados",
         "qty": "-",
-        "poso": "Aferir PA de 1/1h e avisar se PA ≥ 160 × 110 mmHg."
+        "poso": "Aferir PA de 1/1h e avisar se PA ≥ 160 e/ou ≥ 110 mmHg."
       },
       {
         "name": "Repouso em decúbito lateral esquerdo",
