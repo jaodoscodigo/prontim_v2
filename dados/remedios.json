@@ -29,7 +29,7 @@
     "via": "EV / SC",
     "qty": "30 mg EV bólus + 1 mg/kg SC",
     "cls": "Anticoagulante (HBPM)",
-    "poso": "Apenas se trombólise (não fazer se CATE primário). Ataque: 30 mg EV bólus. Após 15 min: 1 mg/kg SC 12/12h (se > 75 anos: sem bólus, 0,75 mg/kg SC 12/12h; se ClCr < 30: 1 mg/kg SC 24/24h)."
+    "poso": "Apenas se trombólise (não fazer se CATE primário). Ataque: 30 mg EV bólus. Após 15 min: 1 mg/kg SC 12/12h (se > 75 anos: sem bólus, 0,75 mg/kg SC 12/12h; se ClCr < 30: 1 mg/kg SC 24/24h). TEP/TVP (AHA/ACC 2026): 1 mg/kg SC 12/12h, sem bólus EV; ClCr < 30: 1 mg/kg 24/24h. O manual limita a 100 mg; a diretriz não define teto e considera razoável reduzir a dose se IMC > 40."
   },
   {
     "id": "m_isossorbida_5",
@@ -125,7 +125,7 @@
     "via": "EV",
     "qty": "Solução 1 mg/mL (máx. 100 mg)",
     "cls": "Trombolítico",
-    "poso": "> 65 kg: 15 mg bólus (2 min) + 50 mg em 30 min + 35 mg em 60 min. < 65 kg: 15 mg bólus + 0,75 mg/kg em 30 min (máx. 50 mg) + 0,50 mg/kg em 60 min (máx. 35 mg)."
+    "poso": "> 65 kg: 15 mg bólus (2 min) + 50 mg em 30 min + 35 mg em 60 min. < 65 kg: 15 mg bólus + 0,75 mg/kg em 30 min (máx. 50 mg) + 0,50 mg/kg em 60 min (máx. 35 mg). TEP (categorias E1–E2; D1–D2 se considerada): 100 mg em 2 horas (200 mL em BIC a 100 mL/h); em iminência de PCR/PCR, 50 mg em bólus + 50 mg em 2 horas."
   },
   {
     "id": "m_tenecteplase_50",
@@ -133,7 +133,7 @@
     "via": "EV (bólus 5 s)",
     "qty": "Dose única conforme peso",
     "cls": "Trombolítico",
-    "poso": "< 60 kg: 30 mg | 60–<70 kg: 35 mg | 70–<80 kg: 40 mg | 80–<90 kg: 45 mg | ≥ 90 kg: 50 mg."
+    "poso": "< 60 kg: 30 mg | 60–<70 kg: 35 mg | 70–<80 kg: 40 mg | 80–<90 kg: 45 mg | ≥ 90 kg: 50 mg. Mesma tabela de peso usada no TEP (categorias E1–E2; D1–D2 se considerada)."
   },
   {
     "id": "m_salbutamol_spray",
@@ -429,7 +429,7 @@
     "via": "VO",
     "qty": "30 comprimidos",
     "cls": "Anticoagulante oral (DOAC)",
-    "poso": "FA não valvar: 20 mg VO 1x/dia (15 mg se ClCr 15–50 mL/min; não usar se ClCr < 15 ou diálise)."
+    "poso": "FA não valvar: 20 mg VO 1x/dia (15 mg se ClCr 15–50 mL/min; não usar se ClCr < 15 ou diálise). TEP/TVP: 15 mg de 12/12h por 21 dias, depois 20 mg 1x/dia com refeição (TFG > 30 mL/min)."
   },
   {
     "id": "m_apixabana_5",
@@ -437,7 +437,7 @@
     "via": "VO",
     "qty": "60 comprimidos",
     "cls": "Anticoagulante oral (DOAC)",
-    "poso": "FA não valvar: dose usual 5 mg VO 12/12h (2,5 mg se ≥ 2: ≥ 80a, ≤ 60 kg ou Cr ≥ 1,5 mg/dL). Nota: o manual cita 10 mg 12/12h por 7d antes — conferir protocolo local."
+    "poso": "FA não valvar: dose usual 5 mg VO 12/12h (2,5 mg se ≥ 2: ≥ 80a, ≤ 60 kg ou Cr ≥ 1,5 mg/dL). TEP/TVP: 10 mg 12/12h por 7 dias, depois 5 mg 12/12h (sem redução por idade, peso ou creatinina; evitar se TFG < 25 mL/min)."
   },
   {
     "id": "m_dabigatrana_150",
@@ -461,7 +461,7 @@
     "via": "EV em BIC",
     "qty": "5 mL (25.000 UI) + 245 mL SF 0,9%",
     "cls": "Anticoagulante EV",
-    "poso": "Ajustar pelo PTTa a cada 6h para manter relação entre 2 e 3."
+    "poso": "Ajustar pelo PTTa a cada 6h para manter relação entre 2 e 3. TEP: bólus de 80 UI/kg (máx. 5.000 UI, conforme manual) e depois 18 UI/kg/h; HBPM é preferida à HNF na AHA/ACC 2026, que reserva a HNF para ClCr < 30 ou reversão rápida."
   },
   {
     "id": "m_fentanil_50",

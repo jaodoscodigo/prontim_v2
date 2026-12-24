@@ -2058,5 +2058,131 @@
         "poso": "Opção: 2,5–5 mg EV em 2 min; repetir em 10 min até 3 doses (ACC/AHA 2015; manual: 5 mg, máx. 15 mg). Evitar em ICFEr descompensada, hipotensão, asma, BAV > 1º grau."
       }
     ]
+  },
+  {
+    "id": "tpl_tep_alta",
+    "name": "TEP - alta (categorias A e B)",
+    "type": "comum",
+    "obs": "Só para categorias A e B (sPESI = 0, estável, SpO2 normal, sem contraindicação à anticoagulação oral e com acesso ao serviço de saúde). Anticoagulante oral por no mínimo 3 meses (3–6 meses); reavaliar a duração no retorno.\n• Alternativas (DOAC é preferido à varfarina na AHA/ACC 2026):\n  - Rivaroxabana: 15 mg de 12/12h por 21 dias (42 comprimidos de 15 mg), depois 20 mg 1x/dia com refeição (TFG > 30 mL/min).\n  - Dabigatrana 150 mg de 12/12h e Edoxabana 60 mg 1x/dia (30 mg se peso ≤ 60 kg ou ClCr 15–50 mL/min): só depois de pelo menos 5 dias de heparina.\n  - Varfarina 5 mg (½ a 1 comprimido/dia, alvo INR 2–3): associar HBPM ou HNF até INR 2–3; suspender a heparina após 2 dias de INR 2–3.\n• Retornar se piora da dispneia, dor torácica, síncope, hemoptise ou qualquer sangramento.\nReferências: AHA/ACC 2026 (TEP agudo, categorias A–E); Manual do Plantão Laranja/Vermelha, págs. 18–24 e 276–277.",
+    "items": [
+      {
+        "name": "Apixabana 5 mg",
+        "via": "VO",
+        "qty": "74 comprimidos (1º mês)",
+        "poso": "Tomar 2 comprimidos (10 mg) de 12/12h por 7 dias; depois 1 comprimido (5 mg) de 12/12h. Manter por no mínimo 3 meses. Não usar a redução de dose da FA (idade, peso ou creatinina)."
+      },
+      {
+        "name": "Evitar AINEs e antiagregantes sem indicação",
+        "via": "-",
+        "qty": "-",
+        "poso": "Evitar anti-inflamatórios enquanto anticoagulado (risco de sangramento). AAS só se houver indicação própria."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tep_internamento",
+    "name": "TEP - internamento (categoria C)",
+    "type": "internamento",
+    "obs": "Categoria C: internação com anticoagulação parenteral plena. HBPM é preferida à HNF (AHA/ACC 2026). NÃO fazer trombólise sistêmica em A–C. Se piorar (hipotensão, síncope, hipoxemia refratária): tratar como D/E.\n• Alternativa à enoxaparina (ClCr < 30 mL/min ou necessidade de reversão rápida): HNF 5 mL (25.000 UI) + 245 mL SG 5% EV em BIC (100 UI/mL). Bólus de 80 UI/kg (máx. 5.000 UI, conforme manual) e depois 18 UI/kg/h (0,18 mL/kg/h; 70 kg = 12,6 mL/h). PTTa de 6/6h, alvo 2–3x o basal.\n• Transição para anticoagulante oral antes da alta (ver prescrição de alta): apixabana 10 mg de 12/12h por 7 dias, depois 5 mg de 12/12h; ou rivaroxabana 15 mg de 12/12h por 21 dias, depois 20 mg/dia.\nReferências: AHA/ACC 2026 (TEP agudo, categorias A–E); Manual do Plantão Laranja/Vermelha, págs. 18–24 e 276–277.",
+    "items": [
+      {
+        "name": "Dieta livre",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta livre."
+      },
+      {
+        "name": "Acesso venoso salinizado",
+        "via": "EV",
+        "qty": "-",
+        "poso": "Manter acesso venoso pérvio/salinizado."
+      },
+      {
+        "name": "Enoxaparina (dose plena)",
+        "via": "SC",
+        "qty": "1 mg/kg por dose (70 kg = 70 mg)",
+        "poso": "1 mg/kg SC de 12/12h, sem bólus EV. Se ClCr < 30 mL/min: 1 mg/kg SC 24/24h. Registrar o peso do paciente. Preferida à HNF na AHA/ACC 2026 (categorias C a E1)."
+      },
+      {
+        "name": "Oxigenoterapia se SpO2 < 90%",
+        "via": "Inalatória",
+        "qty": "-",
+        "poso": "Cateter nasal até 6 L/min ou máscara até 15 L/min. Meta de SpO2 > 90%. Evitar hiperóxia."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "Se dor pleurítica ou febre: até de 6/6h. Evitar AINEs."
+      },
+      {
+        "name": "Monitorização contínua + SSVV",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Monitorização contínua. Avisar se SpO2 < 90%, PAS < 100 mmHg, FC ≥ 110 bpm, síncope ou sangramento."
+      },
+      {
+        "name": "Registrar peso do paciente",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Pesar o paciente para calcular a dose da enoxaparina."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tep_instavel_internamento",
+    "name": "TEP instável - internamento em UTI (categorias D e E)",
+    "type": "internamento",
+    "obs": "Categorias D e E: UTI, equipe de resposta ao TEP e reperfusão conforme risco de sangramento. Anticoagulação imediata. HBPM (preferida até E1) ou HNF (E2/PCR, ClCr < 30 mL/min, reversão rápida).\n• Reperfusão: alteplase 100 mg em 2 h é o item prescrito; alternativas: tenecteplase em bólus por peso (< 60 kg: 30 mg | 60–<70 kg: 35 mg | 70–<80 kg: 40 mg | 80–<90 kg: 45 mg | ≥ 90 kg: 50 mg) ou estreptoquinase 1,5 milhão UI + 150 mL SF 0,9% em 2 h (75 mL/h). Iminência de PCR ou PCR: alteplase 50 mg em bólus + 50 mg em 2 h.\n• Alternativa à enoxaparina: HNF 5 mL (25.000 UI) + 245 mL SG 5% EV em BIC (100 UI/mL), bólus de 80 UI/kg (máx. 5.000 UI, conforme manual) e depois 18 UI/kg/h (70 kg = 12,6 mL/h); PTTa de 6/6h, alvo 2–3x.\n• Se baixo débito: dobutamina (250 mg/20 mL) 4 ampolas + 170 mL SF 0,9% ou SG 5% (4.000 mcg/mL), 2,5–20 mcg/kg/min (70 kg: iniciar 2,6 mL/h).\n• Trombectomia mecânica ou embolectomia cirúrgica se contraindicação à trombólise ou se esta falhar.\nReferências: AHA/ACC 2026 (TEP agudo, categorias A–E); Manual do Plantão Laranja/Vermelha, págs. 18–24 e 276–277.",
+    "items": [
+      {
+        "name": "Dieta oral zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta oral zero."
+      },
+      {
+        "name": "Monitorização contínua + 2 acessos calibrosos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Monitorização contínua, PAM invasiva se disponível e 2 acessos venosos calibrosos."
+      },
+      {
+        "name": "Oxigenoterapia",
+        "via": "Inalatória",
+        "qty": "-",
+        "poso": "Cateter nasal até 6 L/min ou máscara até 15 L/min. Se IOT: evitar sedativos hipotensores e manter pressão de platô < 30 cmH2O."
+      },
+      {
+        "name": "SF 0,9% (bólus cauteloso)",
+        "via": "EV",
+        "qty": "Até 500 mL",
+        "poso": "Só se hipotensão: bólus de até 500 mL no total. Evitar sobrecarga de volume (pode piorar o VD)."
+      },
+      {
+        "name": "Noradrenalina hemitartarato 2 mg/mL = 1 mg/mL de base, ampola 4 mL",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5%",
+        "poso": "Se hipotensão persistente após no máximo 500 mL de cristaloide. Solução de 64 mcg/mL. Iniciar a 5 mL/h (cerca de 0,08 mcg/kg/min em 70 kg) e titular. mL/h = mcg/kg/min × peso (kg) × 0,94. Meta de PAM ≥ 65 mmHg. Pode começar em veia periférica calibrosa com vigilância."
+      },
+      {
+        "name": "Enoxaparina (dose plena)",
+        "via": "SC",
+        "qty": "1 mg/kg por dose (70 kg = 70 mg)",
+        "poso": "1 mg/kg SC de 12/12h, sem bólus EV. Se ClCr < 30 mL/min: 1 mg/kg SC 24/24h. Registrar o peso do paciente. Preferida à HNF na AHA/ACC 2026 (categorias C a E1)."
+      },
+      {
+        "name": "Alteplase (Actilyse) 50 mg (1 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "100 mg (2 ampolas) + 100 mL SF 0,9%",
+        "poso": "Total de 200 mL em BIC a 100 mL/h por 2 horas. Em iminência de PCR ou PCR: 50 mg em bólus + 50 mg em 2 horas. Só se sangramento aceitável e sem contraindicação absoluta."
+      },
+      {
+        "name": "Gasometria arterial e lactato",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Coletar na admissão e reavaliar conforme evolução."
+      }
+    ]
   }
 ]

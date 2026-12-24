@@ -828,5 +828,85 @@
         "poso": "Opção: 2,5–5 mg EV em 2 min; repetir em 10 min até 3 doses (ACC/AHA 2015; manual: 5 mg, máx. 15 mg). Evitar em ICFEr descompensada, hipotensão, asma, BAV > 1º grau."
       }
     ]
+  },
+  {
+    "id": "d_tep_estavel",
+    "name": "Tromboembolismo pulmonar (TEP) estável - categorias A a C (adulto)",
+    "cid": "I26.9",
+    "templateId": "tpl_tep_internamento",
+    "templateIds": {
+      "comum": "tpl_tep_alta",
+      "especial": "",
+      "internamento": "tpl_tep_internamento"
+    },
+    "hda": "Dispneia súbita ou progressiva, dor torácica pleurítica, tosse e/ou hemoptise, palpitações, iniciadas há __, SEM critérios de instabilidade (sem hipotensão, síncope ou choque). Investigar fatores de risco: cirurgia ou imobilização recente (> 72 h), neoplasia, TEP/TVP prévio, trombofilia, anticoncepcional/estrogênio/andrógeno, gestação ou puerpério, obesidade, idade avançada. Perguntar sobre edema ou dor unilateral em membro inferior, uso de anticoagulante, sangramento recente e risco hemorrágico.",
+    "ef": "Geral: REG/BEG, vigil, orientado, taquipneico ou não, corado, hidratado.\nSinais vitais: FC __, PA __, SpO2 __% em ar ambiente.\nAR: MV+ bilateralmente, sem/com estertores ou atrito pleural.\nCV: ritmo regular/irregular, taquicárdico ou não, B2 hiperfonética?, estase jugular?\nMMII: edema assimétrico, empastamento de panturrilha, dor à palpação, cordão venoso (sinais de TVP): __.",
+    "conduta": "1) ABORDAGEM INICIAL: ABCDE, monitorização, acesso venoso, O2 apenas se SpO2 < 90% (cateter até 6 L/min ou máscara até 15 L/min). ECG (excluir SCA), Rx de tórax (excluir pneumonia/pneumotórax) e POCUS (dilatação de VD, desvio septal, VCI dilatada, pesquisa de TVP). Hipoxemia com Rx normal reforça a suspeita.\n2) SE INSTÁVEL (hipotensão, síncope, choque, PCR): seguir o protocolo \"TEP instável - categorias D e E\"; não levar para angio-TC.\n3) PROBABILIDADE PRÉ-TESTE (Wells): antecedente de TEP/TVP 1,5; FC > 100 bpm 1,5; imobilização > 72 h ou cirurgia nas últimas 4 semanas 1,5; hemoptise 1; neoplasia ativa 1; sinais de TVP 3; TEP é a principal hipótese 3. Total 0–1 = baixa; 2–6 = média; > 6 = alta.\n   • BAIXA: aplicar PERC (idade ≥ 50 a, FC > 100, SpO2 < 95%, hemoptise, edema unilateral de MMII, cirurgia/trauma < 4 semanas, TEP/TVP prévio, estrogênio). Todos negativos = TEP excluído (probabilidade < 2%). Algum positivo = seguir como probabilidade média.\n   • MÉDIA (ou PERC positivo): D-dímero + critérios YEARS (sinais de TVP, hemoptise, TEP é o diagnóstico mais provável). Nenhum critério: D-dímero < 1.000 ng/mL exclui TEP. ≥ 1 critério: D-dímero < 500 ng/mL exclui (ou corte ajustado à idade: idade × 10 ng/mL se > 50 anos). Se não excluir: angio-TC de tórax.\n   • ALTA: angio-TC de tórax direto (cintilografia V/Q se contraindicada ou indisponível).\n4) Probabilidade alta ou intermediária: iniciar anticoagulação ANTES do exame, se não houver contraindicação.\n5) CLASSIFICAR (AHA/ACC 2026), após confirmar:\n   • A: assintomático (achado incidental).\n   • B: sintomático, estável, sPESI = 0, biomarcadores e VD normais (B1 subsegmentar; B2 não subsegmentar).\n   • C: estável, mas sPESI ≥ 1 OU troponina/BNP elevados OU disfunção de VD (C1: VD, troponina e pró-BNP normais; C2: VD alterado ou biomarcador alterado; C3: ambos alterados).\n   • sPESI (1 ponto cada): idade > 80 anos; neoplasia; insuficiência cardíaca ou doença pulmonar crônica (juntas valem 1 ponto); FC ≥ 110; PAS < 100 mmHg; SpO2 < 90%.\n6) CATEGORIAS A e B: tratamento ambulatorial se bom acesso ao sistema de saúde, sem hipoxemia e sem contraindicação à anticoagulação oral. Anticoagulante oral (DOAC preferido à varfarina) por no mínimo 3 meses. Ver prescrição de alta.\n7) CATEGORIA C: internar. Anticoagulação parenteral plena, com HBPM preferida à HNF. NÃO fazer trombólise sistêmica (AHA/ACC 2026: não usar em A1 a C2 por risco de sangramento e hemorragia intracraniana). Reavaliar PA, FC e SpO2; se piorar, tratar como categoria D/E.\n8) DURAÇÃO: 3 a 6 meses. Estender se primeiro TEP sem fator de risco reversível maior ou com fator persistente. Suspender ao fim se o fator reversível maior foi resolvido.\n9) FILTRO DE VEIA CAVA: só se contraindicação absoluta à anticoagulação (sangramento ativo, risco hemorrágico elevado) ou recorrência apesar de anticoagulação adequada.",
+    "meds": [
+      {
+        "name": "Apixabana 5 mg",
+        "via": "VO",
+        "qty": "74 comprimidos (1º mês)",
+        "poso": "Categorias A e B: 10 mg (2 comprimidos) de 12/12h por 7 dias, depois 5 mg de 12/12h. Sem redução por idade, peso ou creatinina no TEP (esses critérios valem para FA). Evitar se TFG < 25 mL/min."
+      },
+      {
+        "name": "Enoxaparina (dose plena)",
+        "via": "SC",
+        "qty": "1 mg/kg por dose (70 kg = 70 mg)",
+        "poso": "1 mg/kg SC de 12/12h, sem bólus EV. Se ClCr < 30 mL/min: 1 mg/kg SC 24/24h. Registrar o peso do paciente. Preferida à HNF na AHA/ACC 2026 (categorias C a E1)."
+      },
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL)",
+        "via": "EV em BIC",
+        "qty": "5 mL (25.000 UI) + 245 mL SG 5%",
+        "poso": "Alternativa à HBPM se ClCr < 30 mL/min ou necessidade de reversão rápida. Solução de 100 UI/mL. Bólus de 80 UI/kg (máx. 5.000 UI, conforme manual) e manutenção de 18 UI/kg/h (0,18 mL/kg/h; 70 kg = 12,6 mL/h). PTTa de 6/6h, alvo 2–3x o basal."
+      }
+    ]
+  },
+  {
+    "id": "d_tep_instavel",
+    "name": "Tromboembolismo pulmonar (TEP) instável - categorias D e E (adulto)",
+    "cid": "I26.0",
+    "templateId": "tpl_tep_instavel_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_tep_instavel_internamento"
+    },
+    "hda": "Dispneia súbita, dor torácica, síncope ou pré-síncope, iniciadas há __, com instabilidade: ( ) hipotensão ( ) má perfusão/rebaixamento do nível de consciência ( ) hipoxemia refratária ( ) parada cardiorrespiratória. Investigar fatores de risco (cirurgia/imobilização recente, neoplasia, TEP/TVP prévio, gestação/puerpério, anticoncepcional), sinais de TVP, uso de anticoagulante e contraindicações à trombólise (AVC, sangramento, cirurgia ou trauma recente).",
+    "ef": "Geral: REG/MEG, sudoreico, pálido, agitado/sonolento.\nSinais vitais: FC __, PA __ (PAM __), SpO2 __%, FR __.\nPerfusão: extremidades frias, TEC lentificado, lactato __.\nCV: taquicardia, B2 hiperfonética, estase jugular: __.\nAR: MV+ bilateralmente, estertores?: __.\nMMII: edema assimétrico/sinais de TVP: __.\nPOCUS: VD dilatado (VD/VE > 1), septo retificado, sinal de McConnell, VCI dilatada sem colapso: __.",
+    "conduta": "1) CATEGORIAS (AHA/ACC 2026): D = falência cardiopulmonar iminente (D1: hipotensão transitória responsiva a volume; D2: hipotensão com má perfusão tecidual ou disfunção de órgãos). E = falência cardiopulmonar (E1: hipotensão persistente com choque cardiogênico; E2: hipotensão refratária com choque cardiogênico ou PCR).\n2) SALA DE EMERGÊNCIA: monitorização contínua, 2 acessos calibrosos, POCUS à beira do leito (sem ir à tomografia se instável). Se houver disfunção aguda de VD e outras causas excluídas, iniciar o tratamento do TEP. Acionar equipe de resposta ao TEP (PERT), cardiologia e UTI.\n3) SUPORTE HEMODINÂMICO: cristaloide em bólus de até 500 mL se hipotenso (evitar sobrecarga, pode piorar o VD). Se persistir: noradrenalina (início 5 mL/h na solução de 64 mcg/mL, titular para PAM ≥ 65). Dobutamina se baixo débito: 4 ampolas de 250 mg/20 mL (80 mL) + 170 mL SF 0,9% ou SG 5% (4.000 mcg/mL), 2,5 a 20 mcg/kg/min (70 kg: iniciar 2,6 mL/h).\n4) SUPORTE RESPIRATÓRIO: cateter nasal até 6 L/min ou máscara até 15 L/min (hipoxemia costuma reverter com O2). Se IOT + VM: evitar sedativos hipotensores e usar pressão de platô < 30 cmH2O.\n5) ANTICOAGULAR LOGO, salvo sangramento incontrolável: HBPM (preferida, categorias D a E1). Usar HNF se E2/PCR, ClCr < 30 mL/min, ou se for preciso reversão rápida (procedimento iminente). Em choque, a absorção SC é incerta.\n6) REPERFUSÃO:\n   • E1–E2 e sangramento aceitável: trombólise sistêmica + anticoagulação é razoável (AHA/ACC 2026, 2a).\n   • D1–D2: trombólise sistêmica, trombólise por cateter ou trombectomia podem ser consideradas (2b), se sangramento aceitável.\n   • Trombectomia mecânica e embolectomia cirúrgica: opções nas categorias D1–D2 e E1, sobretudo se houver contraindicação à trombólise ou se esta falhar.\n   • Alteplase: 100 mg em 2 h. Iminência de PCR ou PCR: 50 mg em bólus + 50 mg em 2 h. Alternativas: tenecteplase em bólus por peso ou estreptoquinase 1,5 milhão UI em 2 h.\n7) CONTRAINDICAÇÕES À TROMBÓLISE: ABSOLUTAS: AVC hemorrágico ou de causa desconhecida (qualquer época), AVCi < 6 meses, neoplasia de SNC, trauma grave, cirurgia ou TCE < 3 semanas, discrasia ou sangramento ativo, HDA < 1 mês. RELATIVAS: AIT < 6 meses, anticoagulação oral, gestação ou 1ª semana de puerpério, punção em sítio não compressível, RCP traumática, PAS > 180 refratária, insuficiência hepática, endocardite, úlcera péptica.\n8) APÓS ESTABILIZAR: UTI. Filtro de veia cava só se contraindicação absoluta à anticoagulação ou recorrência apesar de anticoagulação adequada. Em PCR por TEP: seguir ACLS e trombólise.",
+    "meds": [
+      {
+        "name": "Noradrenalina hemitartarato 2 mg/mL = 1 mg/mL de base, ampola 4 mL",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5%",
+        "poso": "Se hipotensão persistente após no máximo 500 mL de cristaloide. Solução de 64 mcg/mL. Iniciar a 5 mL/h (cerca de 0,08 mcg/kg/min em 70 kg) e titular. mL/h = mcg/kg/min × peso (kg) × 0,94. Meta de PAM ≥ 65 mmHg. Pode começar em veia periférica calibrosa com vigilância."
+      },
+      {
+        "name": "Enoxaparina (dose plena)",
+        "via": "SC",
+        "qty": "1 mg/kg por dose (70 kg = 70 mg)",
+        "poso": "1 mg/kg SC de 12/12h, sem bólus EV. Se ClCr < 30 mL/min: 1 mg/kg SC 24/24h. Registrar o peso do paciente. Preferida à HNF na AHA/ACC 2026 (categorias C a E1)."
+      },
+      {
+        "name": "Alteplase (Actilyse) 50 mg (1 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "100 mg (2 ampolas) + 100 mL SF 0,9%",
+        "poso": "Total de 200 mL em BIC a 100 mL/h por 2 horas. Em iminência de PCR ou PCR: 50 mg em bólus + 50 mg em 2 horas. Só se sangramento aceitável (ver contraindicações)."
+      },
+      {
+        "name": "Tenecteplase (Metalyse) 50 mg (5 mg/mL)",
+        "via": "EV (bólus 5 s)",
+        "qty": "Dose única por peso",
+        "poso": "Alternativa à alteplase. < 60 kg: 30 mg (6 mL) | 60–<70 kg: 35 mg (7 mL) | 70–<80 kg: 40 mg (8 mL) | 80–<90 kg: 45 mg (9 mL) | ≥ 90 kg: 50 mg (10 mL)."
+      },
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL)",
+        "via": "EV em BIC",
+        "qty": "5 mL (25.000 UI) + 245 mL SG 5%",
+        "poso": "Se E2/PCR, ClCr < 30 mL/min ou necessidade de reversão rápida. Solução de 100 UI/mL. Bólus de 80 UI/kg (máx. 5.000 UI, conforme manual) e manutenção de 18 UI/kg/h (0,18 mL/kg/h; 70 kg = 12,6 mL/h). PTTa de 6/6h, alvo 2–3x o basal."
+      }
+    ]
   }
 ]
