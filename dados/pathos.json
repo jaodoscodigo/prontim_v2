@@ -908,5 +908,81 @@
         "poso": "Se E2/PCR, ClCr < 30 mL/min ou necessidade de reversão rápida. Solução de 100 UI/mL. Bólus de 80 UI/kg (máx. 5.000 UI, conforme manual) e manutenção de 18 UI/kg/h (0,18 mL/kg/h; 70 kg = 12,6 mL/h). PTTa de 6/6h, alvo 2–3x o basal."
       }
     ]
+  },
+  {
+    "id": "d_politrauma",
+    "name": "Politraumatizado (adulto) - avaliação inicial xABCDE (ATLS 11)",
+    "cid": "T07",
+    "templateId": "tpl_politrauma_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_politrauma_internamento"
+    },
+    "hda": "Vítima de trauma por (acidente automobilístico / moto / atropelamento / queda de altura __ m / agressão por arma branca ou de fogo / outro) há __ h. Cinemática: velocidade __, ejeção ( ), capotamento ( ), cinto ou capacete ( ), morte no local ( ). Pré-hospitalar: torniquete (local e hora) __, via aérea __, fluidos/hemoderivados __, ácido tranexâmico ( ), imobilização cervical ( ). AMPLE: alergias __; medicações (anticoagulante, betabloqueador) __; passado médico __; última refeição __; eventos do trauma __. Gestante? ( ).",
+    "ef": "x: hemorragia externa exsanguinante ( ) não ( ) sim, local __, torniquete às __ h.\nA: fala ( ) via aérea pérvia ( ), sangue/edema, colar cervical.\nB: FR __, SpO2 __%, simetria torácica, MV+ bilateral, desvio de traqueia, enfisema subcutâneo, tórax instável: __.\nC: FC __, PA __, pele (fria/quente), enchimento capilar __, pulsos __, abdome (dor, distensão), pelve (estável/instável), eFAST __.\nD: ECG __ (O __ V __ M __), pupilas __, força e sensibilidade nos 4 membros __, glicemia capilar __.\nE: temperatura __ °C, lesões em dorso e períneo (rolamento em bloco): __.",
+    "conduta": "1) PRINCÍPIOS (ATLS 11): tratar primeiro a maior ameaça à vida; não adiar tratamento por falta de diagnóstico; história detalhada não é essencial para começar. Sequência xABCDE (x = hemorragia externa exsanguinante, antes da via aérea). Reavaliar após cada intervenção. EPI, líder definido, funções distribuídas, relato MIST (Mecanismo, Lesões, Sinais, Tratamento).\n2) x – HEMORRAGIA EXTERNA EXSANGUINANTE: pressão direta e tamponamento da ferida com gaze. Se não controlar rápido, se o sangramento for em jato ou houver amputação: TORNIQUETE 5–8 cm acima da lesão, sobre a pele (nunca sobre roupa ou articulação), apertado até cessar o sangramento e o pulso distal. Se persistir, 2º torniquete 5–8 cm proximal ao 1º. Anotar a hora, de preferência no próprio torniquete. Pescoço, face, virilha e axila: pressão direta. Não pinçar às cegas. Couro cabeludo: pressão, sutura ou grampos.\n3) A – VIA AÉREA com restrição do movimento da coluna cervical: se o paciente fala, a via aérea não está em risco imediato (reavaliar sempre). Aspirar sangue e secreções, elevação da mandíbula. Via aérea definitiva se ECG ≤ 8, obstrução, incapacidade de proteger a via aérea ou hipoxemia/hipoventilação refratária. Falha de intubação: via aérea cirúrgica (cricotireoidostomia).\n   • RESSUSCITAR ANTES DE INTUBAR: sangue e volume primeiro. Vasopressor só como apoio temporário durante a intubação.\n   • RSI: cetamina 0,5–2 mg/kg ou etomidato 0,2–0,3 mg/kg + rocurônio 0,6–1,2 mg/kg ou succinilcolina 1 mg/kg. No choque, reduzir o sedativo (às vezes até 90%).\n   • Pode afrouxar a parte anterior do colar na laringoscopia. Confirmar o tubo com capnografia (ETCO2).\n4) B – RESPIRAÇÃO E VENTILAÇÃO: oxigênio suplementar em todos (máscara com reservatório), SpO2 e ETCO2 contínuos. Inspecionar, palpar e auscultar o tórax. Pneumotórax simples pode virar hipertensivo após ventilação com pressão positiva.\n   • PNEUMOTÓRAX HIPERTENSIVO (diagnóstico clínico: dispneia, hipotensão, MV diminuído, desvio de traqueia): descompressão imediata, sem esperar Rx. Cateter 14G ou maior no 5º espaço intercostal entre as linhas axilares anterior e média (nível da prega inframamária) ou no 2º EIC, linha hemiclavicular; ou toracostomia digital no 5º EIC, seguida de dreno.\n   • PNEUMOTÓRAX ABERTO: curativo oclusivo fixado em 3 lados + dreno em outro local.\n   • HEMOTÓRAX: drenagem torácica. Dreno 14 Fr basta no pneumotórax e no hemotórax simples. Hemotórax maciço ou tensional: dreno ≥ 24 Fr. A cirurgia é indicada pelo estado fisiológico (choque) e pelo sangramento contínuo, não só pelo débito do dreno. Transfundir.\n   • TÓRAX INSTÁVEL, CONTUSÃO PULMONAR, FRATURA DE COSTELAS: analgesia multimodal (paracetamol/dipirona, cetamina, lidocaína, bloqueios regionais), fisioterapia respiratória, evitar sobrecarga de volume. Intubar se insuficiência respiratória ou hipoxemia.\n5) C – CIRCULAÇÃO, HEMORRAGIA E CHOQUE: choque no trauma é hemorrágico até prova em contrário. 2 acessos calibrosos (ou intraósseo). Avaliar FC, PA, pressão de pulso, pele e nível de consciência. Taquicardia é o 1º sinal; hipotensão é tardia (até 30% da volemia perdida).\n   • GRAVIDADE (ATLS 11, tab. 6-2): MENOR: FC e PAS normais, déficit de base 0 a −6. MODERADA: FC > 100, pressão de pulso reduzida, déficit de base −6 a −10, transfusão provável. MAIOR: FC > 120, PAS < 90, rebaixamento da consciência, déficit de base ≤ −10: protocolo de transfusão maciça e controle cirúrgico da hemorragia extremamente provável.\n   • CAUSAS NÃO HEMORRÁGICAS: pneumotórax/hemotórax hipertensivo, tamponamento cardíaco (eFAST/eco), choque neurogênico (hipotensão + bradicardia + pele quente + déficit), cardiogênico (contusão miocárdica, IAM). Mais raros: séptico e anafilático.\n   • FONTES: externa, tórax, abdome, pelve e ossos longos. Hemorragia de tórax, abdome e pelve não é compressível: acionar o cirurgião de trauma e o centro de trauma cedo. eFAST (ou lavado peritoneal) com líquido livre + instabilidade: acionar a cirurgia e/ou a transferência imediatamente (não é terapêutico).\n   • PELVE: suspeita de fratura (mecanismo, instabilidade, hipotensão sem causa): cinta ou lençol pélvico centrado nos trocânteres maiores, não nas cristas ilíacas.\n   • REPOSIÇÃO: sangue total ou hemocomponentes 1:1:1 (hemácias : plasma : plaquetas) são os fluidos ideais. Cristaloide só se não houver hemoderivado: 250–500 mL aquecido a 39 °C, o mínimo possível. Sem tipagem: hemácias O e plasma AB (Rh negativo em mulheres em idade fértil). Coloide e salina hipertônica não ajudam na reposição.\n   • HIPOTENSÃO PERMISSIVA até a hemostasia: PAS ~90 mmHg com alíquotas de 100–200 mL. Se TCE, lesão medular ou HAS prévia: PAS ≥ 110 mmHg.\n   • ÁCIDO TRANEXÂMICO: 1 g EV em 10 min até 3 h da lesão, depois 1 g em 8 h (ou dose única de 2 g). Não iniciar após 3 h, exceto hiperfibrinólise.\n   • EXAMES E METAS: lactato e déficit de base, gasometria, hemograma, TP/INR, TTPa, plaquetas, fibrinogênio, tipagem e prova cruzada. Diurese ≥ 0,5 mL/kg/h. Evitar hipotermia, acidose e coagulopatia.\n   • CHOQUE NEUROGÊNICO: excluir hemorragia antes. Sangue/volume; se persistir, noradrenalina (fenilefrina se lesão abaixo de T6). Lesão medular isolada: PAM 85–90 mmHg por 7 dias.\n6) D – DÉFICIT NEUROLÓGICO: ECG (olho, verbal, motor), pupilas, força e sensibilidade nos 4 membros e glicemia capilar. ECG ≤ 8 em geral pede via aérea definitiva. TC de crânio se ECG ≤ 12 ou indicação clínica (perda de consciência, amnésia).\n   • METAS NO TCE: PAS ≥ 100 mmHg, SpO2 ≥ 94%, ETCO2 35–40 mmHg (hiperventilar só se herniação), INR ≤ 1,4, evitar hipotermia. Ácido tranexâmico no TCE moderado a grave até 3 h.\n   • HERNIAÇÃO/HIC: manitol 20% 1 g/kg (5 mL/kg) em 5–15 min, repetível a cada 4–6 h, ou salina hipertônica 5% 2,5–5 mL/kg. Chamar neurocirurgia. Cabeceira a 30° (manual). Crise convulsiva: seguir o protocolo de crise convulsiva.\n   • COLUNA: manter a restrição de movimento (colar e maca em bloco) até afastar lesão. Suspeitar de lesão medular se déficit, choque neurogênico ou priapismo.\n7) E – EXPOSIÇÃO E AMBIENTE: despir totalmente e inspecionar toda a pele. Rolar em bloco para ver o dorso. Cobertores aquecidos, sala aquecida, fluidos e hemoderivados a 39 °C. Hipotermia (temperatura central < 35 °C) soma-se à acidose e à coagulopatia na tríade letal: aquecimento escalonado. Queimadura ≥ 20% da SCT: Ringer lactato, iniciando na avaliação primária.\n8) ADJUNTOS (sem atrasar a ressuscitação): monitor cardíaco, SpO2, PA e ETCO2 se intubado. eFAST, Rx de tórax e de pelve, gasometria com lactato. Sonda vesical: NÃO passar se sangue no meato uretral, equimose escrotal/perineal ou suspeita de lesão uretral (fazer uretrografia). Sonda gástrica após a intubação (descomprime o estômago e reduz, sem eliminar, o risco de aspiração); por via oral se suspeita de fratura da lâmina cribriforme (face ou base do crânio), evitando instrumentação nasal.\n9) AVALIAÇÃO SECUNDÁRIA (só após estabilizar): AMPLE (alergias, medicações, passado médico, última refeição, eventos do trauma) e exame da cabeça aos pés, incluindo períneo e dorso. TC com contraste conforme estabilidade. Repetir o exame.\n   • FRATURAS: alinhar, imobilizar, checar pulsos e perfusão; vigiar síndrome compartimental.\n   • FRATURA EXPOSTA: antibiótico o mais cedo possível, cefazolina 2 g EV 8/8h. Tipo III: + gentamicina 5 mg/kg 24/24h (ou ceftriaxona 2 g 24/24h). Solo: + metronidazol 500 mg 8/8h. Alergia a β-lactâmico: clindamicina 900 mg 8/8h.\n   • TÉTANO: em todo ferimento aberto significativo, salvo vacinação recente. dT/dTpa 0,5 mL IM; associar imunoglobulina antitetânica se ferida suja e vacinação desconhecida ou < 3 doses.\n   • CONVERSÃO DO TORNIQUETE (após ressuscitação, com curativo e novo torniquete à mão): retirar as compressas antigas. Se não sangra, afrouxar o torniquete devagar sem removê-lo, aplicar curativo compressivo por 3 min observando e deixar o torniquete frouxo no local.\n   • ANALGESIA titulada e multimodal: fentanil 0,5–1 mcg/kg EV, cetamina 0,5 mg/kg, paracetamol ou dipirona. Reduzir as doses no choque.\n10) SITUAÇÕES ESPECIAIS: idoso (betabloqueador e marca-passo escondem a taquicardia; pode precisar de PA mais alta); gestante (deslocar o útero para a esquerda; hipoperfusão placentária mesmo com PA normal); criança: protocolo pediátrico.\n11) DISPOSIÇÃO: reavaliar o xABCDE a cada mudança clínica. Se a necessidade excede os recursos, decidir a transferência cedo, sem atrasá-la por exames. Manter hemostasia, via aérea e temperatura durante o transporte. Passagem de plantão em S-xABCDE-BAR.",
+    "meds": [
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (ataque)",
+        "via": "EV",
+        "qty": "1 g (4 ampolas) + 100 mL SF 0,9%",
+        "poso": "Correr em 10 min (600 mL/h), até 3 h da lesão. Não iniciar após 3 h, salvo hiperfibrinólise."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (manutenção)",
+        "via": "EV (BIC)",
+        "qty": "1 g (4 ampolas) + 250 mL SF 0,9%",
+        "poso": "Correr em 8 h (31 mL/h) logo após o ataque. Alternativa do ATLS: dose única de 2 g."
+      },
+      {
+        "name": "Cetamina (Ketamina) 50 mg/mL",
+        "via": "EV",
+        "qty": "0,5–2 mg/kg",
+        "poso": "RSI: 0,5–2 mg/kg (sedação: 0,5 mg/kg). Pode piorar hipotensão e choque: reduzir a dose se hipovolemia."
+      },
+      {
+        "name": "Etomidato 2 mg/mL",
+        "via": "EV",
+        "qty": "0,2–0,3 mg/kg",
+        "poso": "RSI no trauma (ATLS 11): 0,2–0,3 mg/kg (70 kg: 7–10,5 mL). Reduzir a dose no choque."
+      },
+      {
+        "name": "Rocurônio 10 mg/mL",
+        "via": "EV",
+        "qty": "0,6–1,2 mg/kg",
+        "poso": "RSI no trauma (ATLS 11): 0,6–1,2 mg/kg (70 kg: 4,2–8,4 mL). Só com equipe e material de via aérea difícil prontos. Cricotireoidostomia disponível."
+      },
+      {
+        "name": "Succinilcolina (Suxametônio)",
+        "via": "EV",
+        "qty": "1 mg/kg",
+        "poso": "RSI no trauma (ATLS 11): 1 mg/kg. Alternativa ao rocurônio."
+      },
+      {
+        "name": "Fentanil 50 mcg/mL",
+        "via": "EV",
+        "qty": "0,5–1 mcg/kg",
+        "poso": "Analgesia titulada no trauma: 0,5–1 mcg/kg EV (70 kg: 0,7–1,4 mL), repetir conforme dor. Reduzir a dose no choque."
+      },
+      {
+        "name": "Cefazolina 1 g",
+        "via": "EV",
+        "qty": "2 g (2 frascos) por dose",
+        "poso": "Fratura exposta, o mais cedo possível: 2 g EV de 8/8h. Tipo III: associar gentamicina 5 mg/kg EV 24/24h (ou usar ceftriaxona 2 g 24/24h). Contaminação por solo: associar metronidazol 500 mg EV de 8/8h. Alergia a β-lactâmico: clindamicina 900 mg EV de 8/8h."
+      },
+      {
+        "name": "Manitol 20%",
+        "via": "EV",
+        "qty": "1 g/kg (5 mL/kg)",
+        "poso": "Herniação ou hipertensão intracraniana: bólus em 5–15 min; repetir a cada 4–6 h. Piora a hipotensão por diurese osmótica. Alternativa: salina hipertônica 5% 2,5–5 mL/kg em 5–20 min ou 7,5% 1,5–2,5 mL/kg em 5–20 min."
+      },
+      {
+        "name": "Noradrenalina hemitartarato 2 mg/mL = 1 mg/mL de base, ampola 4 mL",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5%",
+        "poso": "Só se choque neurogênico persistente após sangue/volume ou hipotensão na intubação. Não é 1ª linha no choque hemorrágico. Solução de 64 mcg/mL. Iniciar a 5 mL/h e titular para a PA-alvo (ATLS: 0,1–1 mcg/kg/min). mL/h = mcg/kg/min × peso (kg) × 0,94. Acesso central de preferência; em emergência, veia periférica calibrosa com vigilância."
+      }
+    ]
   }
 ]

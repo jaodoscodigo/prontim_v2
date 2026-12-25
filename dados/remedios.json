@@ -469,7 +469,7 @@
     "via": "EV",
     "qty": "1 mcg/kg",
     "cls": "Analgésico opioide (CVES)",
-    "poso": "Sedoanalgesia CVES: 50 kg: 1,0 mL | 60 kg: 1,2 mL | 70 kg: 1,4 mL | 80 kg: 1,6 mL (+0,2 mL a cada 10 kg)."
+    "poso": "Sedoanalgesia CVES: 50 kg: 1,0 mL | 60 kg: 1,2 mL | 70 kg: 1,4 mL | 80 kg: 1,6 mL (+0,2 mL a cada 10 kg). Analgesia no trauma (ATLS 11): 0,5–1 mcg/kg EV, titular; reduzir a dose no choque."
   },
   {
     "id": "m_etomidato_2",
@@ -477,7 +477,7 @@
     "via": "EV",
     "qty": "0,1 mg/kg",
     "cls": "Hipnótico / Sedativo (CVES)",
-    "poso": "Sedoanalgesia CVES: 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL (+0,5 mL a cada 10 kg)."
+    "poso": "Sedoanalgesia CVES: 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL (+0,5 mL a cada 10 kg). RSI no trauma (ATLS 11): 0,2–0,3 mg/kg; reduzir a dose no choque."
   },
   {
     "id": "m_propofol_10",
@@ -501,7 +501,7 @@
     "via": "EV",
     "qty": "1 a 2 mg/kg",
     "cls": "Anestésico dissociativo (CVES)",
-    "poso": "Sedoanalgesia CVES: 50 kg: 1,0–2,0 mL | 60 kg: 1,2–2,4 mL | 70 kg: 1,4–2,8 mL | 80 kg: 1,6–3,2 mL | 90 kg: 1,8–3,6 mL."
+    "poso": "Sedoanalgesia CVES: 50 kg: 1,0–2,0 mL | 60 kg: 1,2–2,4 mL | 70 kg: 1,4–2,8 mL | 80 kg: 1,6–3,2 mL | 90 kg: 1,8–3,6 mL. RSI no trauma (ATLS 11): 0,5–2 mg/kg (sedação 0,5 mg/kg); reduzir a dose no choque."
   },
   {
     "id": "m_atropina_05",
@@ -566,5 +566,85 @@
     "qty": "4 mL (20 mg)",
     "cls": "Anti-hipertensivo EV (alfa/betabloqueador)",
     "poso": "20 mg EV em 2 min; se PA ≥ 160 e/ou ≥ 110 após 10 min, 40 mg e depois 80 mg a cada 10 min (máx. 300 mg). Evitar em asma, bradicardia, BAV ou insuficiência cardíaca."
+  },
+  {
+    "id": "m_tranexamico_250",
+    "name": "Ácido tranexâmico 250 mg/5 mL (50 mg/mL)",
+    "via": "EV",
+    "qty": "1 g (4 ampolas) + 1 g em 8 h",
+    "cls": "Antifibrinolítico",
+    "poso": "Trauma com hemorragia (ATLS 11): 1 g EV em 10 min (4 ampolas + 100 mL SF 0,9%) até 3 h da lesão, depois 1 g em 8 h (4 ampolas + 250 mL SF 0,9%, 31 mL/h); ou dose única de 2 g. Não iniciar após 3 h, salvo hiperfibrinólise. TCE moderado a grave: dentro de 3 h."
+  },
+  {
+    "id": "m_rocuronio_10",
+    "name": "Rocurônio 10 mg/mL",
+    "via": "EV",
+    "qty": "0,6–1,2 mg/kg",
+    "cls": "Bloqueador neuromuscular (RSI)",
+    "poso": "RSI no trauma (ATLS 11): 0,6–1,2 mg/kg (70 kg: 4,2–8,4 mL). Só com a via aérea assegurada pela equipe."
+  },
+  {
+    "id": "m_succinilcolina",
+    "name": "Succinilcolina (Suxametônio)",
+    "via": "EV",
+    "qty": "1 mg/kg",
+    "cls": "Bloqueador neuromuscular (RSI)",
+    "poso": "RSI no trauma (ATLS 11): 1 mg/kg. Alternativa ao rocurônio."
+  },
+  {
+    "id": "m_cefazolina_1g",
+    "name": "Cefazolina 1 g",
+    "via": "EV",
+    "qty": "2 g (2 frascos) por dose",
+    "cls": "Antibiótico (cefalosporina 1ª G)",
+    "poso": "Fratura exposta (ATLS 11, tab. 10-2): 2 g EV de 8/8h, o mais cedo possível. Tipo III: associar gentamicina 5 mg/kg 24/24h ou usar ceftriaxona 2 g 24/24h. Solo: associar metronidazol 500 mg 8/8h. Alergia a β-lactâmico: clindamicina 900 mg 8/8h."
+  },
+  {
+    "id": "m_gentamicina_80",
+    "name": "Gentamicina 80 mg/2 mL",
+    "via": "EV",
+    "qty": "5 mg/kg",
+    "cls": "Antibiótico (aminoglicosídeo)",
+    "poso": "Fratura exposta tipo III (ATLS 11): 5 mg/kg EV em dose única diária, junto com cefazolina. Cuidado com a função renal."
+  },
+  {
+    "id": "m_metronidazol_500",
+    "name": "Metronidazol 500 mg/100 mL",
+    "via": "EV",
+    "qty": "500 mg",
+    "cls": "Antibiótico (nitroimidazol)",
+    "poso": "Fratura exposta com contaminação por solo (ATLS 11): 500 mg EV de 8/8h, associado à cefazolina ou à ceftriaxona."
+  },
+  {
+    "id": "m_clindamicina_600",
+    "name": "Clindamicina 600 mg/4 mL",
+    "via": "EV",
+    "qty": "900 mg (6 mL)",
+    "cls": "Antibiótico (lincosamida)",
+    "poso": "Fratura exposta com alergia a β-lactâmico (ATLS 11): 900 mg EV de 8/8h."
+  },
+  {
+    "id": "m_manitol_20",
+    "name": "Manitol 20%",
+    "via": "EV",
+    "qty": "1 g/kg (5 mL/kg)",
+    "cls": "Hiperosmolar (osmótico)",
+    "poso": "Herniação ou hipertensão intracraniana (ATLS 11): bólus em 5–15 min; repetir a cada 4–6 h. Efeito em 1–5 min, pico em 20–60 min. Piora a hipotensão por diurese osmótica: ressuscitar antes."
+  },
+  {
+    "id": "m_dtpa",
+    "name": "Vacina dT / dTpa",
+    "via": "IM",
+    "qty": "0,5 mL",
+    "cls": "Imunização (tétano)",
+    "poso": "Ferimento aberto significativo (ATLS 11, tab. 10-3), ≥ 11 anos: indicada se vacinação desconhecida ou < 3 doses, ou se última dose há > 5 anos (ferida suja) ou > 10 anos (ferida limpa). dTpa é preferível se ainda não recebida."
+  },
+  {
+    "id": "m_imunoglobulina_antitetanica",
+    "name": "Imunoglobulina antitetânica humana 250 UI",
+    "via": "IM",
+    "qty": "250 UI",
+    "cls": "Imunização passiva (tétano)",
+    "poso": "Ferida suja ou maior com vacinação desconhecida ou < 3 doses: 250 UI IM, em local diferente da vacina. O ATLS indica a imunoglobulina mas não traz a dose (250 UI é a dose habitual)."
   }
 ]

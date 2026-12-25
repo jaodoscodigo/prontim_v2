@@ -2184,5 +2184,109 @@
         "poso": "Coletar na admissão e reavaliar conforme evolução."
       }
     ]
+  },
+  {
+    "id": "tpl_politrauma_internamento",
+    "name": "Politrauma - sala de emergência e admissão (ATLS 11)",
+    "type": "internamento",
+    "obs": "Prescrição inicial do politraumatizado. Ajustar à lesão: nem todos os itens se aplicam. A cirurgia e a hemostasia definitiva não esperam exames.\n• Choque hemorrágico: repor com sangue total ou hemocomponentes 1:1:1, cristaloide só se não houver hemoderivado (250–500 mL a 39 °C). Hipotensão permissiva (PAS ~90 mmHg; 110 se TCE, lesão medular ou HAS). Protocolo de transfusão maciça se hemorragia maior (FC > 120, PAS < 90, déficit de base ≤ −10).\n• Sonda vesical: não passar se sangue no meato, equimose escrotal/perineal ou suspeita de lesão uretral.\n• TCE: PAS ≥ 100, SpO2 ≥ 94%, ETCO2 35–40 mmHg. Manitol 20% 1 g/kg (5 mL/kg) em 5–15 min só se herniação.\n• Tétano: dT/dTpa 0,5 mL IM em ferimento aberto significativo; imunoglobulina antitetânica se ferida suja e vacinação desconhecida ou < 3 doses.\nReferências: ATLS 11ª ed. (cap. 1, 3 a 8, 10, 14, 15 e 21), que prevalece nas divergências; Manual do Plantão Laranja/Vermelha (TCE, págs. 137–140).",
+    "items": [
+      {
+        "name": "Dieta oral zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta oral zero até a avaliação cirúrgica."
+      },
+      {
+        "name": "Monitorização contínua e 2 acessos calibrosos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG, SpO2, PA e ETCO2 se intubado. 2 acessos venosos calibrosos (ou intraósseo)."
+      },
+      {
+        "name": "Oxigenoterapia",
+        "via": "Inalatória",
+        "qty": "-",
+        "poso": "Máscara com reservatório a 15 L/min. Meta de SpO2 ≥ 94%."
+      },
+      {
+        "name": "Restrição de movimento da coluna",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Colar cervical e maca em bloco até afastar lesão. Rolar em bloco."
+      },
+      {
+        "name": "Aquecimento do paciente",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Cobertores aquecidos e sala aquecida. Fluidos e hemoderivados a 39 °C. Meta: temperatura central ≥ 35 °C."
+      },
+      {
+        "name": "SF 0,9% ou Ringer lactato aquecido (39 °C)",
+        "via": "EV",
+        "qty": "250 a 500 mL no máximo",
+        "poso": "Só se não houver hemoderivado disponível. Usar o mínimo possível. Alíquotas de 100–200 mL na hipotensão permissiva."
+      },
+      {
+        "name": "Hemocomponentes (protocolo de transfusão maciça)",
+        "via": "EV",
+        "qty": "1:1:1",
+        "poso": "Hemácias : plasma : plaquetas na proporção 1:1:1, ou sangue total. Sem tipagem: hemácias O e plasma AB (Rh negativo em mulheres em idade fértil)."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (ataque)",
+        "via": "EV",
+        "qty": "1 g (4 ampolas) + 100 mL SF 0,9%",
+        "poso": "Correr em 10 min (600 mL/h), até 3 h da lesão. Não iniciar após 3 h, salvo hiperfibrinólise."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (manutenção)",
+        "via": "EV (BIC)",
+        "qty": "1 g (4 ampolas) + 250 mL SF 0,9%",
+        "poso": "Correr em 8 h (31 mL/h) logo após o ataque. Alternativa do ATLS: dose única de 2 g."
+      },
+      {
+        "name": "Fentanil 50 mcg/mL",
+        "via": "EV",
+        "qty": "0,5–1 mcg/kg",
+        "poso": "Analgesia titulada (70 kg: 0,7–1,4 mL), repetir conforme dor. Reduzir a dose no choque."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) ACM",
+        "poso": "1 g EV de 6/6h se dor. Paracetamol é alternativa."
+      },
+      {
+        "name": "Cefazolina 1 g (fratura exposta)",
+        "via": "EV",
+        "qty": "2 g (2 frascos) por dose",
+        "poso": "Só se fratura exposta: 2 g EV de 8/8h, o mais cedo possível. Associações no protocolo (tipo III, solo, alergia)."
+      },
+      {
+        "name": "Noradrenalina hemitartarato 2 mg/mL = 1 mg/mL de base, ampola 4 mL",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5%",
+        "poso": "Só se choque neurogênico persistente após sangue/volume ou hipotensão na intubação. Não é 1ª linha no choque hemorrágico. Solução de 64 mcg/mL. Iniciar a 5 mL/h e titular para a PA-alvo (ATLS: 0,1–1 mcg/kg/min). mL/h = mcg/kg/min × peso (kg) × 0,94. Acesso central de preferência; em emergência, veia periférica calibrosa com vigilância."
+      },
+      {
+        "name": "Sonda vesical de demora",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Diurese horária (meta ≥ 0,5 mL/kg/h). Contraindicada se suspeita de lesão uretral."
+      },
+      {
+        "name": "Exames de admissão",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Tipagem ABO/Rh e prova cruzada, hemograma, TP/INR, TTPa, fibrinogênio, gasometria arterial com lactato, ureia, creatinina, eletrólitos, glicemia capilar. Repetir o lactato e o déficit de base."
+      },
+      {
+        "name": "Imagem",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "eFAST, Rx de tórax e de pelve na sala de emergência. TC com contraste só se hemodinamicamente estável."
+      }
+    ]
   }
 ]
