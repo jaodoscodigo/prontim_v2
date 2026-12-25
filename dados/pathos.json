@@ -1048,5 +1048,63 @@
         "poso": "Não é rotina. Só se asma, broncoespasmo persistente ou choque refratário: 200 mg EV de 6/6h."
       }
     ]
+  },
+  {
+    "id": "d_hipercalemia",
+    "name": "Hipercalemia (adulto)",
+    "cid": "E87.5",
+    "templateId": "tpl_hipercalemia_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_hipercalemia_internamento"
+    },
+    "hda": "Potássio sérico __ mEq/L (coleta de __). Sintomas: ( ) assintomático ( ) fraqueza, paralisia flácida ascendente ( ) parestesias ( ) palpitações, síncope. Fatores: insuficiência renal (aguda ou crônica) __; uso de IECA/BRA, espironolactona, AINE, trimetoprim, heparina, suplemento de potássio, betabloqueador __; acidose, rabdomiólise, hemólise, queimadura, insuficiência adrenal, diabetes descompensado, trauma extenso __. Diurese __.",
+    "ef": "Geral: REG/BEG, vigil, orientado.\nSinais vitais: FC __, PA __, FR __, SpO2 __%.\nCV: ritmo regular/irregular, bradicardia: __.\nNeuro: força muscular nos 4 membros, reflexos, paralisia ascendente: __.\nVolemia: edema, estertores, estase jugular, diurese: __.\nECG (12 derivações): T apiculada ( ) PR longo ( ) P achatada ou ausente ( ) QRS alargado ( ) padrão sinusoidal ( ) bradiarritmia ( ).",
+    "conduta": "1) CONFIRMAR E CLASSIFICAR: ECG de 12 derivações e monitor em todo K ≥ 6,0 ou com sintomas. Se assintomático com K muito alto e sem causa óbvia: excluir pseudo-hipercalemia (hemólise da amostra, leucocitose, trombocitose) e repetir a coleta, sem atrasar o tratamento se houver ECG alterado.\n   • LEVE: 5,5–5,9 mEq/L. MODERADA: 6,0–6,4. GRAVE: ≥ 6,5.\n   • É GRAVE em qualquer valor de K ≥ 5,5 se houver ECG alterado (onda T apiculada, PR longo, P achatada, QRS alargado, padrão sinusoidal, bradiarritmia) ou sintomas (fraqueza, paralisia flácida ascendente, parestesias).\n2) EMERGÊNCIA (K ≥ 6,5, ou ECG alterado/sintomas, ou K ≥ 5,5 com disfunção renal e risco de subida rápida): monitorização contínua e acesso venoso calibroso. Fazer as etapas juntas, sem esperar novo K:\n   a) PROTEGER O CORAÇÃO: gluconato de cálcio 10% 30 mL (3 ampolas) EV em 10 min, com monitor. Repetir se as alterações do ECG persistirem. Não baixa o K e dura 30–60 min.\n   b) DESLOCAR O K PARA DENTRO DA CÉLULA: glicemia capilar antes. Insulina regular 10 UI + glicose 25 g (SG 10% 250 mL ou glicose 50% 50 mL) EV em 15–30 min. HGT > 270 mg/dL: só a insulina. HGT < 126 mg/dL: depois, SG 10% 50 mL/h por 5 h. Salbutamol 10–20 mg nebulizado (10 mg se cardiopata ou taquicárdico), em associação e nunca isolado.\n   c) REMOVER O K DO CORPO: ciclossilicato de zircônio 10 g VO de 8/8h por até 48–72 h. Furosemida 40 mg EV se hipervolêmico ou diurese preservada. Hemodiálise se disfunção renal grave, oligúria, K refratário ou ECG que não normaliza (preferir quando já houver acesso e puder ser feita logo). Bicarbonato 8,4% (150 mL + 850 mL SG 5% em 4 h) só se acidose metabólica significativa, nunca isolado.\n3) MONITORIZAÇÃO: HGT 30/30 min por 2 h e depois 1/1 h por pelo menos 6 h (risco de hipoglicemia, maior na DRC). K sérico em 1, 2, 4, 6 e 24 h, porque o efeito do desvio passa em 2–6 h e o K pode voltar a subir. ECG até normalizar. Controlar a diurese.\n4) MODERADA SEM ECG ALTERADO NEM SINTOMAS (K 6,0–6,4): insulina com glicose e salbutamol, e ciclossilicato de zircônio. Cálcio só se o ECG se alterar. Reavaliar o K em 1–2 h.\n5) LEVE (K 5,5–5,9): tratar a causa, ciclossilicato de zircônio ou resina de troca, reavaliar o K em 6–12 h. Se disfunção renal moderada ou grave, ou K subindo, tratar como moderada.\n6) CAUSAS E PREVENÇÃO: suspender IECA/BRA, espironolactona, AINE, trimetoprim, heparina e suplemento de potássio. Tratar IRA e obstrução urinária, acidose, rabdomiólise, insuficiência adrenal e hiperglicemia. Evitar succinilcolina na intubação (usar rocurônio). Seguimento ambulatorial: dieta pobre em potássio e diurético se hipervolemia ou hipertensão.\n7) PCR POR HIPERCALEMIA: ACLS com cálcio EV (cloreto de cálcio 10% 10 mL ou gluconato 30 mL), insulina com glicose e bicarbonato. Considerar diálise.\n8) DESTINO: internar se K ≥ 6,0, ECG alterado ou sintomas. Monitor ou UTI se ECG alterado, K ≥ 6,5 ou refratária. Acionar a nefrologia se disfunção renal grave ou refratariedade. Alta só se K < 6,0, ECG normal, causa corrigida e K reavaliado.",
+    "meds": [
+      {
+        "name": "Gluconato de cálcio 10% (1 g/10 mL)",
+        "via": "EV",
+        "qty": "30 mL (3 ampolas) = 3 g",
+        "poso": "Se ECG alterado ou K ≥ 6,5: 30 mL EV em 10 min com monitor. Repetir se as alterações do ECG persistirem (5–10 min depois). Não baixa o potássio, protege o coração por 30–60 min. Alternativa: cloreto de cálcio 10%, 10 mL em veia calibrosa ou central."
+      },
+      {
+        "name": "Insulina regular + SG 10%",
+        "via": "EV",
+        "qty": "SG 10% 250 mL (25 g) + insulina regular 10 UI",
+        "poso": "Glicemia capilar antes. Correr em 15–30 min. Se HGT > 270 mg/dL: só a insulina, sem glicose. Se HGT < 126 mg/dL: depois da infusão, SG 10% a 50 mL/h por 5 h. HGT a cada 30 min por 2 h e depois de hora em hora por pelo menos 6 h."
+      },
+      {
+        "name": "SG 10% (após a insulina)",
+        "via": "EV",
+        "qty": "250 mL a 50 mL/h por 5 h",
+        "poso": "Só se HGT < 126 mg/dL antes da insulina, ou HGT que caia abaixo de 126 durante o monitoramento. Previne hipoglicemia tardia."
+      },
+      {
+        "name": "Salbutamol 5 mg/mL (nebulização)",
+        "via": "Inalatória",
+        "qty": "40 a 80 gotas (10–20 mg) + 4 mL SF 0,9%",
+        "poso": "Nebulizar em 10 min, junto com a insulina e nunca como único tratamento. Usar 10 mg (40 gotas) se cardiopatia isquêmica ou taquicardia importante. Início em cerca de 30 min. Dose 4 a 8x maior que a da broncodilatação."
+      },
+      {
+        "name": "Ciclossilicato de zircônio sódico 10 g (Lokelma)",
+        "via": "VO",
+        "qty": "10 g por dose",
+        "poso": "10 g diluídos em meio copo de água, de 8/8h por até 48–72 h. Início da ação em cerca de 1 h. Indicado no K ≥ 6,5 e na hipercalemia moderada."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (4 mL)",
+        "poso": "Só se hipervolemia ou diurese preservada: 40 mg EV em bólus; doses maiores se hipervolêmico. Não usar como único tratamento."
+      },
+      {
+        "name": "Bicarbonato de sódio 8,4%",
+        "via": "EV",
+        "qty": "150 mL + 850 mL de SG 5%",
+        "poso": "Só se acidose metabólica significativa. Solução isotônica (150 mEq/L), correr em 4 h. Benefício questionável e nunca como único tratamento."
+      }
+    ]
   }
 ]

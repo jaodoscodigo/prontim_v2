@@ -149,7 +149,7 @@
     "via": "Inalatória",
     "qty": "10 a 20 gotas + 4 mL SF 0,9%",
     "cls": "Broncodilatador (SABA)",
-    "poso": "Nebulização a cada 20 min na 1ª hora; reavaliar e espaçar conforme melhora clínica."
+    "poso": "Nebulização a cada 20 min na 1ª hora; reavaliar e espaçar conforme melhora clínica. Hipercalemia: 10–20 mg (40–80 gotas de 5 mg/mL) em 4 mL SF, 10 mg se cardiopata; sempre com insulina e glicose."
   },
   {
     "id": "m_fenoterol_neb",
@@ -349,7 +349,7 @@
     "via": "EV",
     "qty": "10 mL (1 ampola)",
     "cls": "Antídoto (intoxicação por MgSO4)",
-    "poso": "Intoxicação por sulfato de magnésio: 10 mL (1 g) EV lentamente."
+    "poso": "Intoxicação por sulfato de magnésio: 10 mL (1 g) EV lentamente. Hipercalemia com ECG alterado ou K ≥ 6,5: 30 mL (3 ampolas, 3 g) EV em 10 min com monitor; repetir se o ECG não normalizar. Não baixa o K."
   },
   {
     "id": "m_metoclopramida_ev_10",
@@ -389,7 +389,7 @@
     "via": "EV",
     "qty": "4 ampolas",
     "cls": "Solução hipertônica",
-    "poso": "Se HGT < 60 mg/dL: administrar 4 ampolas EV e rechecar glicemia capilar."
+    "poso": "Se HGT < 60 mg/dL: administrar 4 ampolas EV e rechecar glicemia capilar. Hipercalemia: 25 g (50 mL) junto com 10 UI de insulina regular EV em 15–30 min; HGT de hora em hora por 6 h."
   },
   {
     "id": "m_metoprolol_ev_5",
@@ -654,5 +654,37 @@
     "qty": "50 mg + 100 mL SF 0,9%",
     "cls": "Anti-histamínico H1",
     "poso": "Anafilaxia (2ª linha, só para urticária/prurido, nunca antes da adrenalina): 50 mg EV de 4/4h, máx. 400 mg/dia. O manual grafa 'dinenidramina'. Confirmar a disponibilidade da apresentação injetável; se indisponível, usar outro anti-H1."
+  },
+  {
+    "id": "m_insulina_regular",
+    "name": "Insulina regular 100 UI/mL",
+    "via": "EV",
+    "qty": "10 UI",
+    "cls": "Hormônio (insulina)",
+    "poso": "Hipercalemia (UKKA 2026): 10 UI EV com 25 g de glicose (SG 10% 250 mL) em 15–30 min. Se HGT > 270 mg/dL, só a insulina. Risco de hipoglicemia por 6 h ou mais, maior na DRC: HGT a cada 30 min por 2 h e depois de hora em hora."
+  },
+  {
+    "id": "m_furosemida_20",
+    "name": "Furosemida 20 mg/2 mL",
+    "via": "EV",
+    "qty": "40 mg (4 mL)",
+    "cls": "Diurético de alça",
+    "poso": "Hipercalemia com hipervolemia ou diurese preservada: 40 mg EV em bólus; doses maiores se hipervolêmico. Não usar isolada."
+  },
+  {
+    "id": "m_bicarbonato_84",
+    "name": "Bicarbonato de sódio 8,4%",
+    "via": "EV",
+    "qty": "150 mL + 850 mL de SG 5%",
+    "cls": "Alcalinizante",
+    "poso": "Hipercalemia só com acidose metabólica significativa: solução isotônica (150 mEq/L) em 4 h. Benefício questionável, nunca isolado."
+  },
+  {
+    "id": "m_zirconio_10",
+    "name": "Ciclossilicato de zircônio sódico 10 g (Lokelma)",
+    "via": "VO",
+    "qty": "10 g por dose",
+    "cls": "Quelante de potássio",
+    "poso": "Hipercalemia: 10 g em meio copo de água, 8/8h por até 48–72 h. Início em cerca de 1 h. Indicado no K ≥ 6,5 e na moderada."
   }
 ]

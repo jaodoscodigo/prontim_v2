@@ -2400,5 +2400,91 @@
         "poso": "Investigar a causa e orientar a prevenção."
       }
     ]
+  },
+  {
+    "id": "tpl_hipercalemia_internamento",
+    "name": "Hipercalemia - sala de emergência e internamento",
+    "type": "internamento",
+    "obs": "Ajustar à gravidade: o cálcio é para ECG alterado ou K ≥ 6,5; insulina com glicose e salbutamol valem para K ≥ 6,0. Insulina com glicose e salbutamol não são tratamento isolado: sempre associar remoção do K (ciclossilicato de zircônio, diurético, diálise). Risco de hipoglicemia por até 6 h ou mais.\n• Divergência com o manual: o manual usa 10 mL de gluconato de cálcio em 5 min e 50 g de glicose com 10 UI de insulina. Foram mantidos 30 mL em 10 min e 25 g de glicose (diretrizes atuais).\n• O manual cita tiazídico entre os fármacos que elevam o potássio: o tiazídico causa hipocalemia, por isso não foi incluído.\nReferências: UKKA 2026 (hipercalemia no adulto) e diretrizes do NHS que a seguem; Manual do Plantão Laranja/Vermelha, págs. 126–127. Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Dieta pobre em potássio",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Dieta pobre em potássio. Evitar suplementos e sal de potássio."
+      },
+      {
+        "name": "Monitorização contínua e acesso venoso calibroso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG contínuo e acesso venoso calibroso. Repetir o ECG de 12 derivações até normalizar."
+      },
+      {
+        "name": "Gluconato de cálcio 10% (1 g/10 mL)",
+        "via": "EV",
+        "qty": "30 mL (3 ampolas) = 3 g",
+        "poso": "Se ECG alterado ou K ≥ 6,5: 30 mL EV em 10 min com monitor. Repetir se as alterações do ECG persistirem (5–10 min depois). Não baixa o potássio, protege o coração por 30–60 min. Alternativa: cloreto de cálcio 10%, 10 mL em veia calibrosa ou central."
+      },
+      {
+        "name": "Insulina regular + SG 10%",
+        "via": "EV",
+        "qty": "SG 10% 250 mL (25 g) + insulina regular 10 UI",
+        "poso": "Glicemia capilar antes. Correr em 15–30 min. Se HGT > 270 mg/dL: só a insulina, sem glicose. Se HGT < 126 mg/dL: depois da infusão, SG 10% a 50 mL/h por 5 h. HGT a cada 30 min por 2 h e depois de hora em hora por pelo menos 6 h."
+      },
+      {
+        "name": "SG 10% (após a insulina)",
+        "via": "EV",
+        "qty": "250 mL a 50 mL/h por 5 h",
+        "poso": "Só se HGT < 126 mg/dL antes da insulina, ou HGT que caia abaixo de 126 durante o monitoramento. Previne hipoglicemia tardia."
+      },
+      {
+        "name": "Salbutamol 5 mg/mL (nebulização)",
+        "via": "Inalatória",
+        "qty": "40 a 80 gotas (10–20 mg) + 4 mL SF 0,9%",
+        "poso": "Nebulizar em 10 min, junto com a insulina e nunca como único tratamento. Usar 10 mg (40 gotas) se cardiopatia isquêmica ou taquicardia importante. Início em cerca de 30 min. Dose 4 a 8x maior que a da broncodilatação."
+      },
+      {
+        "name": "Ciclossilicato de zircônio sódico 10 g (Lokelma)",
+        "via": "VO",
+        "qty": "10 g por dose",
+        "poso": "10 g diluídos em meio copo de água, de 8/8h por até 48–72 h. Início da ação em cerca de 1 h. Indicado no K ≥ 6,5 e na hipercalemia moderada."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (4 mL)",
+        "poso": "Só se hipervolemia ou diurese preservada: 40 mg EV em bólus; doses maiores se hipervolêmico. Não usar como único tratamento."
+      },
+      {
+        "name": "Bicarbonato de sódio 8,4%",
+        "via": "EV",
+        "qty": "150 mL + 850 mL de SG 5%",
+        "poso": "Só se acidose metabólica significativa. Solução isotônica (150 mEq/L), correr em 4 h. Benefício questionável e nunca como único tratamento."
+      },
+      {
+        "name": "Glicemia capilar",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "A cada 30 min por 2 h e depois de hora em hora por pelo menos 6 h após a insulina. Tratar HGT < 70 mg/dL."
+      },
+      {
+        "name": "Potássio sérico seriado",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "K em 1, 2, 4, 6 e 24 h do tratamento, mais ureia, creatinina, gasometria venosa."
+      },
+      {
+        "name": "Suspender fármacos que elevam o potássio",
+        "via": "-",
+        "qty": "-",
+        "poso": "Suspender IECA/BRA, espironolactona, AINE, trimetoprim, heparina e suplemento de potássio. Se intubar, evitar succinilcolina (usar rocurônio)."
+      },
+      {
+        "name": "Controle de diurese",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Registrar a diurese. Avisar se oligúria (< 0,5 mL/kg/h)."
+      }
+    ]
   }
 ]
