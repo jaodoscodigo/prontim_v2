@@ -514,10 +514,10 @@
   {
     "id": "m_adrenalina_1",
     "name": "Adrenalina 1 mg/mL",
-    "via": "EV em BIC",
+    "via": "IM / EV em BIC",
     "qty": "10 mL + 90 mL SF 0,9% ou SG 5%",
     "cls": "Vasopressor / Cronotrópico",
-    "poso": "Concentração 100 mcg/mL (2ª linha): iniciar 2 mL/h e aumentar 2 em 2 mL/h a cada 5 min (máx. 24 mL/h / 40 mcg/min). Meta FC 50–60 bpm."
+    "poso": "Bradicardia (AHA 2025, 2ª linha após atropina): 100 mcg/mL (10 mL + 90 mL SF/SG), 2–10 mcg/min = 1,2–6 mL/h, titular pela resposta. Anafilaxia: IM 0,01 mg/kg (máx. 0,5 mg) no vasto lateral, repetir a cada 5–15 min; refratária: BIC 0,1 mcg/kg/min (0,05–0,2) com 6 mg + 94 mL SF (60 mcg/mL; mL/h = mcg/kg/min × peso)."
   },
   {
     "id": "m_dopamina_50",
@@ -533,7 +533,7 @@
     "via": "EV",
     "qty": "2 a 10 mg (ataque)",
     "cls": "Antídoto (intoxicação por BB)",
-    "poso": "Intoxicação por betabloqueador: 2–10 mg EV em bólus, depois 1–15 mg/h. Antecipar vômitos."
+    "poso": "Intoxicação por betabloqueador: 2–10 mg EV em bólus, depois 1–15 mg/h. Antecipar vômitos. Anafilaxia refratária em uso de betabloqueador: 1–5 mg EV lento em 5 min, depois 5–15 mcg/min."
   },
   {
     "id": "m_adenosina_6",
@@ -646,5 +646,13 @@
     "qty": "250 UI",
     "cls": "Imunização passiva (tétano)",
     "poso": "Ferida suja ou maior com vacinação desconhecida ou < 3 doses: 250 UI IM, em local diferente da vacina. O ATLS indica a imunoglobulina mas não traz a dose (250 UI é a dose habitual)."
+  },
+  {
+    "id": "m_difenidramina_50",
+    "name": "Difenidramina 50 mg/mL",
+    "via": "EV",
+    "qty": "50 mg + 100 mL SF 0,9%",
+    "cls": "Anti-histamínico H1",
+    "poso": "Anafilaxia (2ª linha, só para urticária/prurido, nunca antes da adrenalina): 50 mg EV de 4/4h, máx. 400 mg/dia. O manual grafa 'dinenidramina'. Confirmar a disponibilidade da apresentação injetável; se indisponível, usar outro anti-H1."
   }
 ]

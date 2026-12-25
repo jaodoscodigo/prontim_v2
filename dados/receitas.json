@@ -2288,5 +2288,117 @@
         "poso": "eFAST, Rx de tórax e de pelve na sala de emergência. TC com contraste só se hemodinamicamente estável."
       }
     ]
+  },
+  {
+    "id": "tpl_anafilaxia_internamento",
+    "name": "Anafilaxia - sala de emergência e observação",
+    "type": "internamento",
+    "obs": "A adrenalina IM é a primeira medida e não deve esperar o acesso nem outros itens. Reaplicar a cada 5–15 min se não melhorar; sem melhora após 2–3 doses IM: BIC e UTI. Anti-histamínico e corticoide são de 2ª linha: só os itens marcados com 'se' e nunca antes da adrenalina. Observação por 4–8 h após a resolução (prolongar se mais de 1 dose de adrenalina, hipotensão, hipoxemia ou reação bifásica prévia).\n• Divergência: o fluxograma do manual (pág. 242) usa BIC de 1–10 mcg/min e repetir a adrenalina IM 1–2 vezes; a prescrição (pág. 243) usa 0,1 mcg/kg/min e até 3 repetições. Foi mantido 0,1 mcg/kg/min (AAAAI/Campbell & Kelso 2025).\nReferências: Manual do Plantão Laranja/Vermelha, págs. 241–243; AAAAI 2023, Campbell & Kelso 2025 e RCUK 2021 (conforme resumos). Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Dieta oral zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta oral zero até estabilizar."
+      },
+      {
+        "name": "Monitorização contínua e 2 acessos calibrosos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG, SpO2 e PA contínuos. Material de via aérea difícil à beira do leito."
+      },
+      {
+        "name": "Posição",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Decúbito dorsal com pernas elevadas. Semissentado se dispneia ou vômitos. Gestante: decúbito lateral esquerdo. Não levantar de repente."
+      },
+      {
+        "name": "Oxigenoterapia se SpO2 < 92%",
+        "via": "Inalatória",
+        "qty": "-",
+        "poso": "Cateter nasal ou máscara com reservatório, conforme a hipoxemia."
+      },
+      {
+        "name": "Adrenalina 1 mg/mL (IM)",
+        "via": "IM",
+        "qty": "0,01 mg/kg (máx. 0,5 mg) = 0,5 mL",
+        "poso": "Imediata, no vasto lateral (terço médio-lateral da coxa). Adulto: 0,3–0,5 mg (70 kg ou mais: 0,5 mL). Repetir a cada 5–15 min se não melhorar; a maioria precisa de 2 ou mais doses. Sem contraindicação absoluta."
+      },
+      {
+        "name": "SF 0,9% ou Ringer lactato",
+        "via": "EV",
+        "qty": "1.000 a 2.000 mL",
+        "poso": "Se hipotensão: infundir rápido e reavaliar. Pode precisar de volumes bem maiores (vários litros)."
+      },
+      {
+        "name": "Adrenalina 1 mg/mL (BIC)",
+        "via": "EV (BIC)",
+        "qty": "6 mL (6 mg) + 94 mL SF 0,9%",
+        "poso": "Só se refratária (sem melhora após 2–3 doses IM). Solução de 60 mcg/mL: mL/h = mcg/kg/min × peso (kg) (70 kg: 7 mL/h). Iniciar 0,1 mcg/kg/min (faixa 0,05–0,2), titular pela PA/PAM ≥ 65. Sem dose máxima. Monitorização contínua, UTI. Bólus EV só por especialista."
+      },
+      {
+        "name": "Salbutamol 5 mg/mL (nebulização)",
+        "via": "Inalatória",
+        "qty": "10 a 20 gotas em 4 mL SF 0,9%",
+        "poso": "Se broncoespasmo persistente após a adrenalina: a cada 20 min na 1ª hora. Alternativa: spray 100 mcg, 4 a 10 puffs a cada 20 min."
+      },
+      {
+        "name": "Brometo de Ipratrópio 0,25 mg/mL",
+        "via": "Inalatória",
+        "qty": "20 a 40 gotas em 4 mL SF 0,9%",
+        "poso": "Associar ao salbutamol se broncoespasmo moderado a grave: a cada 20 min na 1ª hora."
+      },
+      {
+        "name": "Glucagon 1 mg",
+        "via": "EV",
+        "qty": "1 a 5 mg",
+        "poso": "Só se uso de betabloqueador e refratária à adrenalina: 1–5 mg EV lento em 5 min, depois infusão de 5–15 mcg/min. Antecipar vômitos."
+      },
+      {
+        "name": "Difenidramina 50 mg/mL",
+        "via": "EV",
+        "qty": "50 mg + 100 mL SF 0,9%",
+        "poso": "Só se urticária/prurido após estabilizar, nunca antes da adrenalina. 50 mg EV de 4/4h, máx. 400 mg/dia. Se indisponível, outro anti-H1."
+      },
+      {
+        "name": "Hidrocortisona 100 mg",
+        "via": "EV",
+        "qty": "200 mg (2 frascos)",
+        "poso": "Não é rotina. Só se asma, broncoespasmo persistente ou choque refratário: 200 mg EV de 6/6h."
+      },
+      {
+        "name": "Observação",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Manter em observação por 4–8 h após a resolução (risco de reação bifásica). Avisar se retorno de sintomas."
+      }
+    ]
+  },
+  {
+    "id": "tpl_anafilaxia_alta",
+    "name": "Anafilaxia - alta após observação",
+    "type": "comum",
+    "obs": "Só após a observação (4–8 h, mais se houver fatores de gravidade) e sem sintomas. Entregar o plano de ação por escrito. Anti-histamínico e corticoide orais não evitam a reação bifásica e não fazem parte da alta de rotina.\nReferências: Manual do Plantão Laranja/Vermelha, págs. 241–243; AAAAI 2023, Campbell & Kelso 2025 e RCUK 2021 (conforme resumos). Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Adrenalina autoinjetável 0,3 mg",
+        "via": "IM",
+        "qty": "2 dispositivos",
+        "poso": "Se disponível. Aplicar na face lateral da coxa ao primeiro sinal de reação grave e ir ao pronto-socorro. Pode repetir após 5–15 min com o 2º dispositivo. Levar sempre consigo."
+      },
+      {
+        "name": "Plano de ação e gatilho",
+        "via": "-",
+        "qty": "-",
+        "poso": "Evitar o gatilho identificado. Voltar ao pronto-socorro se falta de ar, edema de língua ou garganta, tontura/desmaio ou piora, mesmo após aplicar adrenalina."
+      },
+      {
+        "name": "Encaminhamento ao alergista",
+        "via": "-",
+        "qty": "-",
+        "poso": "Investigar a causa e orientar a prevenção."
+      }
+    ]
   }
 ]

@@ -984,5 +984,69 @@
         "poso": "Só se choque neurogênico persistente após sangue/volume ou hipotensão na intubação. Não é 1ª linha no choque hemorrágico. Solução de 64 mcg/mL. Iniciar a 5 mL/h e titular para a PA-alvo (ATLS: 0,1–1 mcg/kg/min). mL/h = mcg/kg/min × peso (kg) × 0,94. Acesso central de preferência; em emergência, veia periférica calibrosa com vigilância."
       }
     ]
+  },
+  {
+    "id": "d_anafilaxia",
+    "name": "Anafilaxia (adulto)",
+    "cid": "T78.2",
+    "templateId": "tpl_anafilaxia_internamento",
+    "templateIds": {
+      "comum": "tpl_anafilaxia_alta",
+      "especial": "",
+      "internamento": "tpl_anafilaxia_internamento"
+    },
+    "hda": "Início súbito (minutos a horas) após exposição a (alimento / medicação / picada de inseto / contraste / látex / desconhecido) __, às __ h. Sintomas: ( ) urticária, prurido, rubor ( ) edema de lábios, língua ou úvula ( ) dispneia, sibilos, estridor, rouquidão ( ) dor abdominal intensa, vômitos ( ) tontura, síncope ( ) hipotensão. Já tomou adrenalina antes da chegada? __. Antecedentes: asma, alergia prévia/anafilaxia, uso de betabloqueador ou IECA, mastocitose, gestação.",
+    "ef": "Geral: REG/MEG, ansioso, sudoreico, agitado ou sonolento.\nPele: urticária, rubor, edema (face, lábios, língua, úvula) __.\nVia aérea: voz (rouquidão), estridor, edema de língua/úvula __.\nAR: FR __, SpO2 __%, sibilos, tiragem: __.\nCV: FC __, PA __ (PAS < 90 ou queda > 30% da basal?), perfusão __.\nNeuro: nível de consciência __.\nAbdome: dor, vômitos, diarreia __.",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO (basta 1 critério; não esperar exames):\n   • Critério 1: início súbito com pele/mucosa (urticária, prurido, rubor, edema de lábios/língua/úvula) + pelo menos 1: sintoma respiratório (dispneia, broncoespasmo, estridor, hipoxemia), hipotensão ou disfunção de órgão (hipotonia, síncope, incontinência) ou sintomas gastrointestinais graves (dor abdominal intensa, vômitos incoercíveis).\n   • Critério 2: exposição a alérgeno provável ou conhecido + hipotensão (PAS < 90 ou queda > 30% da basal), broncoespasmo ou acometimento de laringe, mesmo sem sintomas de pele.\n2) NOS PRIMEIROS MINUTOS: chamar ajuda; retirar o gatilho se possível (parar a infusão da droga suspeita, remover o ferrão). A ADRENALINA IM VEM PRIMEIRO: não esperar acesso venoso nem anti-histamínico. Deitar com as pernas elevadas e não deixar levantar de repente (se dispneia ou vômitos: semissentado; gestante: decúbito lateral esquerdo). 2 acessos calibrosos, monitorização contínua (ECG, SpO2, PA). Oxigênio se SpO2 < 92% ou desconforto respiratório.\n3) ADRENALINA IM: 0,01 mg/kg da solução 1 mg/mL (0,01 mL/kg), máximo 0,5 mg (adulto: 0,3–0,5 mg), no vasto lateral da coxa. Repetir a cada 5–15 min se não melhorar. Sem contraindicação absoluta.\n4) VIA AÉREA: considerar difícil. Limiar baixo para IOT se estridor, rouquidão, edema de língua/úvula ou piora rápida. Preparar material de via aérea difícil e cricotireoidostomia; chamar anestesia cedo.\n5) HIPOTENSÃO/CHOQUE: SF 0,9% ou Ringer lactato 1.000–2.000 mL rápido, reavaliar e repetir. Podem ser necessários vários litros.\n6) REFRATÁRIA (sem melhora após 2–3 doses IM): adrenalina EV em BIC 0,1 mcg/kg/min (faixa 0,05–0,2), titulando pela resposta (PAM ≥ 65). Solução de 60 mcg/mL (6 mg + 94 mL SF 0,9%): mL/h = mcg/kg/min × peso. Sem dose máxima. Internar em UTI; considerar outros vasopressores. Bólus EV de adrenalina só por especialista.\n   • Uso de betabloqueador e refratária: glucagon 1–5 mg EV lento em 5 min, depois 5–15 mcg/min.\n7) BRONCOESPASMO que persiste após a adrenalina: salbutamol nebulizado (10–20 gotas em 4 mL SF) a cada 20 min na 1ª hora; associar ipratrópio (20–40 gotas) se moderado ou grave.\n8) 2ª LINHA (não tratam via aérea nem choque; nunca antes da adrenalina):\n   • Anti-histamínico H1: só para urticária/prurido, depois de estabilizar. Difenidramina 50 mg EV 4/4h (máx. 400 mg/dia).\n   • Corticoide: sem benefício comprovado na fase aguda e sem prevenir reação bifásica; as diretrizes atuais não recomendam de rotina. Reservar para asma, broncoespasmo persistente ou choque refratário: hidrocortisona 200 mg EV 6/6h ou metilprednisolona 125 mg EV 6/6h.\n9) OBSERVAÇÃO: todos que receberam adrenalina ficam em observação por 4–8 h após a resolução, por risco de reação bifásica. Prolongar ou internar se mais de 1 dose de adrenalina, hipotensão, hipoxemia, sintomas persistentes ou reação bifásica prévia. Reação grave ou refratária: UTI.\n10) ALTA (assintomático após a observação): plano de ação por escrito, evitar o gatilho, adrenalina autoinjetável 0,3 mg (2 dispositivos) quando disponível e encaminhamento ao alergista.",
+    "meds": [
+      {
+        "name": "Adrenalina 1 mg/mL (IM)",
+        "via": "IM",
+        "qty": "0,01 mg/kg (máx. 0,5 mg) = 0,5 mL",
+        "poso": "Imediata, no vasto lateral (terço médio-lateral da coxa). Adulto: 0,3–0,5 mg (70 kg ou mais: 0,5 mL). Repetir a cada 5–15 min se não melhorar; a maioria precisa de 2 ou mais doses. Sem contraindicação absoluta."
+      },
+      {
+        "name": "SF 0,9% ou Ringer lactato",
+        "via": "EV",
+        "qty": "1.000 a 2.000 mL",
+        "poso": "Se hipotensão: infundir rápido e reavaliar. Pode precisar de volumes bem maiores (vários litros)."
+      },
+      {
+        "name": "Adrenalina 1 mg/mL (BIC)",
+        "via": "EV (BIC)",
+        "qty": "6 mL (6 mg) + 94 mL SF 0,9%",
+        "poso": "Só se refratária (sem melhora após 2–3 doses IM). Solução de 60 mcg/mL: mL/h = mcg/kg/min × peso (kg) (70 kg: 7 mL/h). Iniciar 0,1 mcg/kg/min (faixa 0,05–0,2), titular pela PA/PAM ≥ 65. Sem dose máxima. Monitorização contínua, UTI. Bólus EV só por especialista."
+      },
+      {
+        "name": "Salbutamol 5 mg/mL (nebulização)",
+        "via": "Inalatória",
+        "qty": "10 a 20 gotas em 4 mL SF 0,9%",
+        "poso": "Se broncoespasmo persistente após a adrenalina: a cada 20 min na 1ª hora. Alternativa: spray 100 mcg, 4 a 10 puffs a cada 20 min."
+      },
+      {
+        "name": "Brometo de Ipratrópio 0,25 mg/mL",
+        "via": "Inalatória",
+        "qty": "20 a 40 gotas em 4 mL SF 0,9%",
+        "poso": "Associar ao salbutamol se broncoespasmo moderado a grave: a cada 20 min na 1ª hora."
+      },
+      {
+        "name": "Glucagon 1 mg",
+        "via": "EV",
+        "qty": "1 a 5 mg",
+        "poso": "Só se uso de betabloqueador e refratária à adrenalina: 1–5 mg EV lento em 5 min, depois infusão de 5–15 mcg/min. Antecipar vômitos."
+      },
+      {
+        "name": "Difenidramina 50 mg/mL",
+        "via": "EV",
+        "qty": "50 mg + 100 mL SF 0,9%",
+        "poso": "Só se urticária/prurido após estabilizar, nunca antes da adrenalina. 50 mg EV de 4/4h, máx. 400 mg/dia. Se indisponível, outro anti-H1."
+      },
+      {
+        "name": "Hidrocortisona 100 mg",
+        "via": "EV",
+        "qty": "200 mg (2 frascos)",
+        "poso": "Não é rotina. Só se asma, broncoespasmo persistente ou choque refratário: 200 mg EV de 6/6h."
+      }
+    ]
   }
 ]
