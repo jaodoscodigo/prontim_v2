@@ -2630,5 +2630,73 @@
         "poso": "Em 7 a 14 dias, para ajustar a terapia. Voltar antes ao pronto-socorro se piora da falta de ar, edema, tontura ou desmaio."
       }
     ]
+  },
+  {
+    "id": "tpl_ica_b_internamento",
+    "name": "IC aguda perfil B - sala de emergência e internamento",
+    "type": "internamento",
+    "obs": "Perfil B: congestionado e bem perfundido. Diurético de alça EV é a base. Vasodilatador só se PAS > 110 mmHg e sintomas importantes. Não suspender betabloqueador, IECA/BRA/ARNI nem espironolactona, salvo choque ou hipotensão sintomática. Se hipoperfusão, tratar como perfil C.\n• Divergências com o manual: furosemida 40 mg EV sem uso prévio (o manual usa 1 mg/kg) e 2x a dose oral nos usuários (o manual usa 2,5x); vasodilatador se PAS > 110 (o manual usa > 100); iniciar SGLT2i e dar profilaxia de TVP.\n• Alternativa ao nitrato, se sem SCA: nitroprussiato 25 mg/mL, 2 mL + 248 mL SG 5% (200 mcg/mL), mL/h = mcg/kg/min × peso × 0,3; iniciar 0,1–0,3 mcg/kg/min (70 kg: 2,1–6,3 mL/h), proteger a bolsa da luz.\n• Morfina só em dispneia refratária: 1 mL (10 mg) + 9 mL SF, 2 a 4 mL em bólus.\nReferências: Manual do Plantão Laranja/Vermelha, págs. 89–93; ESC 2026 de insuficiência cardíaca (conforme trechos e resumos) e ESC 2021 para vasodilatador, opioide e VNI. Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Dieta zero até estabilizar",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Dieta zero até estabilização clínica; depois dieta hipossódica."
+      },
+      {
+        "name": "Cabeceira 45° e monitorização contínua",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Cabeceira elevada a 45°. ECG, SpO2 e PA contínuos. 2 acessos calibrosos."
+      },
+      {
+        "name": "Oxigenoterapia se SpO2 < 90%",
+        "via": "Inalatória",
+        "qty": "-",
+        "poso": "Cateter nasal até 6 L/min ou máscara com reservatório até 15 L/min. Meta de SpO2 90–94%. VNI em CPAP (10 cmH2O, subir de 2 em 2) se esforço respiratório, acidose ou hipoxemia apesar do O2."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (2 ampolas = 4 mL) ou 2x a dose oral diária",
+        "poso": "Sem diurético prévio: 40 mg EV em bólus (ESC 2026; faixa 20–40 mg; o manual usa 1 mg/kg). Com diurético de alça prévio: 2x a dose oral diária EV (o manual usa 2,5x). Em até 60 min da chegada. Se diurese < 100 mL/h em 6 h ou sódio urinário < 70 mmol/L em 2 h: dobrar a dose. Dose máxima de furosemida: 600 mg/dia (até 1.000 mg se DRC grave)."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5% (200 mcg/mL)",
+        "poso": "Só se PAS > 110 mmHg e sintomas importantes; preferir se SCA associada. 1 mL/h = 3,3 mcg/min: iniciar 3–6 mL/h (10–20 mcg/min; o manual inicia a 10 mL/h) e subir a cada 5–10 min até 60 mL/h (200 mcg/min). Reduzir ou suspender se PAS < 100 mmHg. Não é rotina."
+      },
+      {
+        "name": "Manter terapia crônica da IC",
+        "via": "VO",
+        "qty": "-",
+        "poso": "Manter betabloqueador, IECA/BRA/ARNI e espironolactona. Suspender só se choque, hipotensão sintomática, hipercalemia ou piora grave da função renal. Se só hipotensão, reduzir a dose pela metade."
+      },
+      {
+        "name": "Dapagliflozina 10 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Se ainda sem uso e já estabilizado (ESC 2026: iniciar na internação): 10 mg 1x/dia. TFGe mínima conforme a bula. Evitar em diabetes tipo 1 ou cetoacidose prévia."
+      },
+      {
+        "name": "Enoxaparina 40 mg",
+        "via": "SC",
+        "qty": "40 mg (0,4 mL) 1x/dia",
+        "poso": "Profilaxia de TVP se internado sem anticoagulação plena. ClCr < 30 mL/min: 20 mg 1x/dia."
+      },
+      {
+        "name": "Balanço hídrico e peso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Diurese horária (sonda vesical se necessário). Peso diário. Sódio urinário pontual em 2 h e diurese de 6 h. Avisar se diurese < 100 mL/h em 6 h, PAS < 90 mmHg ou extremidades frias."
+      },
+      {
+        "name": "Exames seriados",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Creatinina, Na, K e Mg diários (12/12h se diurético em dose alta). Manter K entre 4 e 5 mEq/L."
+      }
+    ]
   }
 ]

@@ -1174,5 +1174,51 @@
         "poso": "1 comprimido 1x/dia, em IC sintomática com qualquer fração de ejeção, se ainda sem uso. TFGe mínima conforme a bula (cerca de 25 mL/min/1,73 m²). Evitar em diabetes tipo 1 ou cetoacidose prévia. Suspender em doença aguda com jejum ou desidratação. Alternativa: empagliflozina 10 mg."
       }
     ]
+  },
+  {
+    "id": "d_ica_perfil_b",
+    "name": "IC aguda - perfil B: quente e úmido (adulto)",
+    "cid": "I50.1",
+    "templateId": "tpl_ica_b_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_ica_b_internamento"
+    },
+    "hda": "Dispneia progressiva há __ dias, ortopneia (__ travesseiros), dispneia paroxística noturna, edema de membros inferiores, ganho de peso __ kg, tosse, diminuição da tolerância ao esforço. IC conhecida? ( ) sim, FEVE __%, etiologia __ ( ) não (primeiro episódio). Medicações (diurético e dose, betabloqueador, IECA/BRA/ARNI, espironolactona, SGLT2i): __. Adesão e dieta: __. Gatilhos: ( ) falta de adesão ( ) sal ( ) infecção ( ) arritmia ( ) dor torácica/SCA ( ) HAS descontrolada ( ) AINE ( ) anemia ( ) outro: __.",
+    "ef": "Geral: REG/BEG, taquipneico, sentado, vigil, extremidades quentes e perfundidas.\nSinais vitais: FC __, PA __, FR __, SpO2 __% em ar ambiente, temperatura __ °C.\nPerfusão: sem sinais de baixo débito (pele quente, enchimento capilar normal, diurese preservada, pressão de pulso normal).\nCongestão: estase jugular __ cm, refluxo hepatojugular ( ), B3 ( ), estertores crepitantes bilaterais __, sibilos ( ), ascite ( ), edema de MMII __ (+/4).\nPOCUS (se feito): linhas B __, VCI dilatada sem colapso __, derrame pleural __.\nECG: __. Rx de tórax: cefalização, linhas septais, infiltrado peri-hilar, cardiomegalia, seios abolidos: __.",
+    "conduta": "1) CONFIRMAR O PERFIL B (quente e úmido): congestão (ortopneia, DPN, estase jugular, B3, estertores, edema, ascite, derrame pleural) COM perfusão preservada (pele quente, sensório normal, diurese mantida, pressão de pulso normal). Rx de tórax (cefalização, linhas septais, infiltrado peri-hilar, cardiomegalia, seios abolidos) e POCUS (linhas B, VCI dilatada) ajudam. Se aparecer hipoperfusão, reclassificar como perfil C.\n2) ABORDAGEM INICIAL: cabeceira a 45°, monitorização contínua, 2 acessos calibrosos. Oxigênio só se SpO2 < 90% (cateter até 6 L/min ou máscara com reservatório até 15 L/min), meta 90–94%. ECG, Rx de tórax, hemograma, ureia, creatinina, Na, K, Mg, glicemia, TGO/TGP, troponina e NT-proBNP/BNP; gasometria se desconforto. Ecocardiograma. Procurar e tratar o gatilho: SCA, arritmia (FA com resposta rápida), HAS descontrolada, infecção, anemia, falta de adesão, AINE, TEP.\n3) DIURÉTICO DE ALÇA EV (1ª linha, em até 60 min): furosemida EV em bólus. Sem uso prévio: 40 mg (faixa 20–40 mg; o manual usa 1 mg/kg). Com uso prévio: 2x a dose oral diária (o manual usa 2,5x).\n   • AVALIAR A RESPOSTA: sódio urinário pontual em 2 h ≥ 70 mmol/L e diurese ≥ 100–150 mL/h em 6 h. Resposta adequada: manter a dose 12/12h.\n   • RESPOSTA INSUFICIENTE: dobrar a dose e/ou associar acetazolamida 500 mg EV 1x/dia ou hidroclorotiazida VO (bloqueio sequencial do néfron; o manual cita tiazídico e espironolactona). Dose máxima de furosemida 600 mg/dia (até 1.000 mg se DRC grave).\n   • Manter o EV até descongestionar e depois passar para VO. Corrigir K (meta 4–5 mEq/L) e Mg.\n4) INSUFICIÊNCIA RESPIRATÓRIA (esforço respiratório, hipoxemia apesar de O2, acidose respiratória): VNI em CPAP (preferência), iniciar com 10 cmH2O e subir de 2 em 2 até melhorar a congestão; FiO2 para SpO2 90–94%. A VNI diminui a necessidade de IOT. IOT + VM se contraindicação, falha ou rebaixamento.\n5) VASODILATADOR EV: só se PAS > 110 mmHg e sintomas importantes (a ESC não recomenda de rotina; o manual usa PAS > 100). Nitroglicerina (preferir se SCA) ou nitroprussiato (se sem SCA), em BIC. Suspender ou reduzir se PAS < 100 mmHg. Vasodilatador pode aliviar rápido os sintomas e evitar IOT.\n6) NÃO FAZER DE ROTINA: morfina (reservar para dispneia refratária; piora o desfecho), restrição hídrica rígida. Não suspender betabloqueador nem IECA/BRA/ARNI/espironolactona, salvo choque ou hipotensão sintomática. Se só hipotensão, reduzir a dose pela metade.\n7) OUTRAS MEDIDAS: dieta zero até estabilizar e depois hipossódica (o manual indica restrição hídrica de cerca de 1.000 mL/dia; a ESC reserva a restrição para hiponatremia ou congestão refratária). Sonda vesical se precisar medir a diurese, balanço hídrico e peso diários. Profilaxia de TVP (enoxaparina 40 mg SC 1x/dia) se sem anticoagulação. Iniciar SGLT2i (dapagliflozina ou empagliflozina 10 mg) após estabilizar.\n8) REAVALIAR em 2 h (sódio urinário) e em 6 h (diurese). Se piorar, hipotensão, extremidades frias ou oligúria, tratar como perfil C. Resistência ao diurético ou piora respiratória: UTI.\n9) DESTINO: internar se sinais vitais alterados, desconforto importante, hipoxemia, suspeita de resistência ao diurético, SCA ou arritmia associada. Congestão leve, sem sintomas importantes e com seguimento rigoroso pode ser acompanhada em ambulatório. Antes da alta: passar para diurético VO, peso seco, terapia dos 4 pilares da IC otimizada, creatinina e K em 1 semana e retorno em 7 dias.",
+    "meds": [
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (2 ampolas = 4 mL) ou 2x a dose oral diária",
+        "poso": "Sem diurético prévio: 40 mg EV em bólus (ESC 2026; faixa 20–40 mg; o manual usa 1 mg/kg). Com diurético de alça prévio: 2x a dose oral diária EV (o manual usa 2,5x). Em até 60 min da chegada. Se diurese < 100 mL/h em 6 h ou sódio urinário < 70 mmol/L em 2 h: dobrar a dose. Dose máxima de furosemida: 600 mg/dia (até 1.000 mg se DRC grave)."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5% (200 mcg/mL)",
+        "poso": "Só se PAS > 110 mmHg e sintomas importantes; preferir se SCA associada. 1 mL/h = 3,3 mcg/min: iniciar 3–6 mL/h (10–20 mcg/min; o manual inicia a 10 mL/h) e subir a cada 5–10 min até 60 mL/h (200 mcg/min). Reduzir ou suspender se PAS < 100 mmHg. Não é rotina."
+      },
+      {
+        "name": "Nitroprussiato 25 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "2 mL + 248 mL SG 5% (200 mcg/mL)",
+        "poso": "Alternativa ao nitrato se sem SCA e PAS > 110 mmHg. mL/h = mcg/kg/min × peso × 0,3 (70 kg: 0,1 mcg/kg/min = 2,1 mL/h). Iniciar 0,1–0,3 mcg/kg/min e subir a cada 5–10 min (ESC até 5 mcg/kg/min; o manual cita até 10). Proteger a bolsa da luz, uso curto e vigilância da PA (de preferência PA invasiva). Risco de toxicidade por cianeto."
+      },
+      {
+        "name": "Dapagliflozina 10 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Se ainda sem uso e já estabilizado (ESC 2026: iniciar na internação): 10 mg 1x/dia. TFGe mínima conforme a bula. Evitar em diabetes tipo 1 ou cetoacidose prévia."
+      },
+      {
+        "name": "Enoxaparina 40 mg",
+        "via": "SC",
+        "qty": "40 mg (0,4 mL) 1x/dia",
+        "poso": "Profilaxia de TVP se internado sem anticoagulação plena. ClCr < 30 mL/min: 20 mg 1x/dia."
+      }
+    ]
   }
 ]

@@ -669,7 +669,7 @@
     "via": "EV",
     "qty": "40 mg (4 mL)",
     "cls": "Diurético de alça",
-    "poso": "Hipercalemia com hipervolemia ou diurese preservada: 40 mg EV em bólus; doses maiores se hipervolêmico. Não usar isolada."
+    "poso": "Hipercalemia com hipervolemia ou diurese preservada: 40 mg EV em bólus; doses maiores se hipervolêmico. Não usar isolada. IC aguda congesta (ESC 2026): 40 mg EV em bólus sem uso prévio (20–40 mg), ou 2x a dose oral diária em usuários crônicos; dobrar se sódio urinário < 70 mmol/L em 2 h ou diurese < 100 mL/h em 6 h; máx. 600 mg/dia."
   },
   {
     "id": "m_bicarbonato_84",
@@ -718,5 +718,21 @@
     "qty": "30 comprimidos",
     "cls": "Inibidor de SGLT2",
     "poso": "IC sintomática com qualquer FEVE (ESC 2026): 10 mg 1x/dia. Pode iniciar na internação após estabilizar. TFGe mínima conforme a bula (cerca de 20). Evitar em diabetes tipo 1 ou cetoacidose prévia; suspender em jejum ou doença aguda."
+  },
+  {
+    "id": "m_nitroglicerina_5",
+    "name": "Nitroglicerina 5 mg/mL",
+    "via": "EV (BIC)",
+    "qty": "10 mL + 240 mL SG 5% (200 mcg/mL)",
+    "cls": "Vasodilatador (nitrato)",
+    "poso": "IC aguda congesta com PAS > 110 mmHg: 1 mL/h = 3,3 mcg/min. Iniciar 3–6 mL/h (10–20 mcg/min) e subir a cada 5–10 min até 60 mL/h (200 mcg/min). Preferir se SCA associada. Suspender ou reduzir se PAS < 100 mmHg."
+  },
+  {
+    "id": "m_nitroprussiato_25",
+    "name": "Nitroprussiato 25 mg/mL",
+    "via": "EV (BIC)",
+    "qty": "2 mL + 248 mL SG 5% (200 mcg/mL)",
+    "cls": "Vasodilatador",
+    "poso": "IC aguda congesta sem SCA e PAS > 110 mmHg: mL/h = mcg/kg/min × peso × 0,3. Iniciar 0,1–0,3 mcg/kg/min e subir a cada 5–10 min até 5 mcg/kg/min. Proteger a bolsa da luz, uso curto, vigiar a PA e o risco de cianeto."
   }
 ]
