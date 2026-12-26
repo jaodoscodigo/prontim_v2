@@ -219,23 +219,31 @@
     }
 
     @media print {
-      body * {
-        visibility: hidden;
+      body {
+        background: #ffffff !important;
       }
-      #print-area, #print-area * {
-        visibility: visible;
-      }
-      #print-area {
-        position: fixed;
-        inset: 0;
-        width: 100%;
-        padding: 16mm;
-        background: #ffffff;
-        color: #0f172a;
-        z-index: 99999;
-      }
+      body > :not(#print-area),
       .no-print {
         display: none !important;
+      }
+      #print-area {
+        display: block !important;
+        visibility: visible !important;
+        position: static !important;
+        width: 100% !important;
+        padding: 12mm !important;
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      #print-area * {
+        visibility: visible !important;
+      }
+      .print-page-break {
+        page-break-before: always;
+        break-before: page;
+        border-top: none !important;
+        padding-top: 0 !important;
+        margin-top: 0 !important;
       }
     }
 
@@ -1156,6 +1164,7 @@
               state.data.medications = mergeById(state.data.medications, prevData.medications);
               state.data.templates = mergeById(state.data.templates, prevData.templates);
               state.data.diseases = mergeById(state.data.diseases, prevData.diseases);
+              state.data = normalizeData(state.data);
             }
           } catch (_) {}
           saveData();
@@ -1243,28 +1252,45 @@
       if (el) el.value = buildInternarPreviewText();
     }
 
+    function copyText(text, successMsg) {
+      const fallbackCopy = () => {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try {
+          ok = document.execCommand('copy');
+        } catch (_) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        if (ok) {
+          showToast(successMsg);
+        } else {
+          showToast('Não foi possível copiar automaticamente.', 'error');
+        }
+      };
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast(successMsg))
+          .catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    }
+
     function copyInternarPrescription() {
       const text = buildInternarPreviewText();
       if (!text) {
         showToast('Nada para copiar.', 'error');
         return;
       }
-      const fallbackCopy = () => {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        showToast('Prescrição copiada!');
-      };
-      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-        navigator.clipboard.writeText(text)
-          .then(() => showToast('Prescrição copiada!'))
-          .catch(fallbackCopy);
-      } else {
-        fallbackCopy();
-      }
+      copyText(text, 'Prescrição copiada!');
     }
 
     function switchTab(tab) {
@@ -1370,7 +1396,8 @@
 
     function updateDoctorHeader() {
       const d = state.data.doctor || {};
-      document.getElementById('header-doctor-label').textContent = `${d.name || 'Médico'} • ${d.crm || ''}`;
+      const name = d.name || 'Médico';
+      document.getElementById('header-doctor-label').textContent = d.crm ? `${name} • ${d.crm}` : name;
     }
 
     function saveDoctorData() {
@@ -1474,13 +1501,7 @@
         showToast('Nada para copiar.', 'error');
         return;
       }
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      document.body.removeChild(ta);
-      showToast('Evolução copiada!');
+      copyText(text, 'Evolução copiada!');
     }
 
     function applyDiseaseToForm(d) {
@@ -1523,10 +1544,13 @@
     function onSelectTemplateInput() {
       const val = document.getElementById('rx-template-select').value.trim().toLowerCase();
       const activeType = state.rxType || 'comum';
-      const tpl = (state.data.templates || []).find((t) => (t.name || '').toLowerCase() === val && (t.type || 'comum') === activeType)
-        || (state.data.templates || []).find((t) => (t.name || '').toLowerCase() === val);
+      const tpl = (state.data.templates || []).find((t) => (t.name || '').trim().toLowerCase() === val && (t.type || 'comum') === activeType)
+        || (state.data.templates || []).find((t) => (t.name || '').trim().toLowerCase() === val);
       if (!tpl) return;
       const cat = RX_CATEGORIES.includes(tpl.type) ? tpl.type : 'comum';
+      if (cat !== activeType) {
+        syncCurrentDraftFromUI();
+      }
       state.rxDrafts[cat] = {
         templateName: tpl.name,
         obs: tpl.obs || '',
@@ -1538,7 +1562,7 @@
 
     function onSelectMedInput() {
       const val = document.getElementById('rx-med-search').value.trim().toLowerCase();
-      const med = (state.data.medications || []).find((m) => m.name.toLowerCase() === val);
+      const med = (state.data.medications || []).find((m) => (m.name || '').trim().toLowerCase() === val);
       if (!med) return;
       document.getElementById('rx-item-name').value = med.name || '';
       document.getElementById('rx-item-via').value = med.via || '';
@@ -1592,6 +1616,7 @@
           ondragstart="onDragStartRx(${idx})"
           ondragover="onDragOverRx(event, ${idx})"
           ondragleave="onDragLeaveRx(event)"
+          ondragend="onDragEndRx()"
           ondrop="onDropRx(event, ${idx})"
           class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-white transition">
           <span class="cursor-grab text-slate-400 hover:text-slate-700 pt-0.5"><i data-lucide="grip-vertical" class="w-4 h-4"></i></span>
@@ -1623,22 +1648,25 @@
       e.currentTarget.classList.remove('drag-over');
     }
 
+    function onDragEndRx() {
+      state.dragIndex = null;
+      document.querySelectorAll('#rx-items-list .drag-over').forEach((el) => el.classList.remove('drag-over'));
+    }
+
     function onDropRx(e, targetIdx) {
       e.preventDefault();
       e.currentTarget.classList.remove('drag-over');
       const fromIdx = state.dragIndex;
-      if (fromIdx === null || fromIdx === targetIdx) return;
+      state.dragIndex = null;
+      if (fromIdx === null || fromIdx === undefined || fromIdx === targetIdx) return;
       const [moved] = state.rxItems.splice(fromIdx, 1);
       state.rxItems.splice(targetIdx, 0, moved);
-      state.dragIndex = null;
       syncCurrentDraftFromUI();
       renderRxItems();
     }
 
-    function buildRxPreviewHtml() {
+    function buildRxSheetHtml(typeLabel) {
       const doc = state.data.doctor || {};
-      const type = state.rxType || 'comum';
-      const typeLabel = type === 'especial' ? 'RECEITUÁRIO DE CONTROLE ESPECIAL (2 VIAS)' : type === 'internamento' ? 'PRESCRIÇÃO DE INTERNAMENTO' : 'RECEITUÁRIO COMUM';
       const patName = document.getElementById('pat-name').value.trim() || '___________________________';
       const obs = document.getElementById('rx-obs').value.trim();
       const dateStr = new Date().toLocaleDateString('pt-BR');
@@ -1646,36 +1674,48 @@
       const itemsHtml = state.rxItems.length
         ? state.rxItems.map((it, i) => `
           <div class="py-2 border-b border-slate-100">
-            <div class="flex justify-between text-xs font-bold">
+            <div class="flex justify-between gap-4 text-xs font-bold">
               <span>${i + 1}. ${escapeHtml(it.name)} (${escapeHtml(it.via || 'VO')})</span>
-              <span>${escapeHtml(it.qty || '')}</span>
+              <span class="shrink-0">${escapeHtml(it.qty || '')}</span>
             </div>
-            <p class="text-xs text-slate-700 mt-0.5">${escapeHtml(it.poso || '')}</p>
+            <p class="text-xs text-slate-700 mt-0.5 whitespace-pre-line">${escapeHtml(it.poso || '')}</p>
           </div>
         `).join('')
         : '<p class="text-xs text-slate-400 italic py-4">Nenhum item prescrito.</p>';
 
       return `
         <div class="space-y-4">
-          <div class="border-b-2 border-slate-900 pb-3 flex justify-between items-start">
+          <div class="border-b-2 border-slate-900 pb-3 flex justify-between items-start gap-3">
             <div>
               <h4 class="text-sm font-extrabold uppercase">${escapeHtml(doc.clinic || 'Unidade de Saúde')}</h4>
               <p class="text-xs text-slate-600">${escapeHtml(doc.city || '')}</p>
             </div>
-            <span class="text-[11px] font-extrabold px-2.5 py-1 border border-slate-900 rounded">${typeLabel}</span>
+            <span class="text-[11px] font-extrabold px-2.5 py-1 border border-slate-900 rounded text-right">${escapeHtml(typeLabel)}</span>
           </div>
-          <div class="text-xs flex justify-between">
+          <div class="text-xs flex justify-between gap-4">
             <span><strong>Paciente:</strong> ${escapeHtml(patName)}</span>
-            <span><strong>Data:</strong> ${dateStr}</span>
+            <span class="shrink-0"><strong>Data:</strong> ${dateStr}</span>
           </div>
           <div>${itemsHtml}</div>
-          ${obs ? `<div class="text-xs bg-slate-50 p-3 rounded border border-slate-200"><strong>Observações:</strong> ${escapeHtml(obs)}</div>` : ''}
+          ${obs ? `<div class="text-xs bg-slate-50 p-3 rounded border border-slate-200 whitespace-pre-line"><strong>Observações:</strong> ${escapeHtml(obs)}</div>` : ''}
           <div class="pt-10 text-center text-xs">
             <div class="w-64 mx-auto border-t border-slate-800 pt-1 font-bold">${escapeHtml(doc.name || '')}</div>
             <div class="text-slate-600">${escapeHtml(doc.crm || '')}</div>
           </div>
         </div>
       `;
+    }
+
+    function buildRxPreviewHtml() {
+      const type = state.rxType || 'comum';
+      if (type === 'especial') {
+        return buildRxSheetHtml('RECEITUÁRIO DE CONTROLE ESPECIAL — 1ª VIA (RETENÇÃO DA FARMÁCIA)')
+          + '<div class="print-page-break border-t-2 border-dashed border-slate-300 mt-8 pt-8">'
+          + buildRxSheetHtml('RECEITUÁRIO DE CONTROLE ESPECIAL — 2ª VIA (ORIENTAÇÃO AO PACIENTE)')
+          + '</div>';
+      }
+      const typeLabel = type === 'internamento' ? 'PRESCRIÇÃO DE INTERNAMENTO' : 'RECEITUÁRIO COMUM';
+      return buildRxSheetHtml(typeLabel);
     }
 
     function openRxPreviewModal() {
@@ -1775,7 +1815,9 @@
         hda,
         ef,
         conduta,
-        meds: (state.rxDrafts.comum.items || []).map((it) => ({ ...it }))
+        meds: (state.rxDrafts.comum.items && state.rxDrafts.comum.items.length > 0)
+          ? state.rxDrafts.comum.items.map((it) => ({ ...it }))
+          : (existingDisease && Array.isArray(existingDisease.meds) ? existingDisease.meds.map((it) => ({ ...it })) : [])
       };
 
       if (existingDiseaseIdx >= 0) {
@@ -1784,6 +1826,7 @@
         state.data.diseases.push(diseasePayload);
       }
 
+      onSelectDiseaseInput._lastId = diseasePayload.id;
       saveData();
       populateDatalists();
       renderTemplatesGrid();
@@ -1824,7 +1867,7 @@
 
     function renderTemplatesGrid() {
       const grid = document.getElementById('templates-grid');
-      const list = sortByName((state.data.templates || []).filter((t) => state.templateFilter === 'all' || t.type === state.templateFilter));
+      const list = sortByName((state.data.templates || []).filter((t) => state.templateFilter === 'all' || (t.type || 'comum') === state.templateFilter));
       if (!list.length) {
         grid.innerHTML = '<div class="col-span-full text-center text-xs text-slate-400 py-8">Nenhum modelo encontrado.</div>';
         return;
@@ -1856,6 +1899,9 @@
       const tpl = (state.data.templates || []).find((t) => t.id === id);
       if (!tpl) return;
       const cat = RX_CATEGORIES.includes(tpl.type) ? tpl.type : 'comum';
+      if (cat !== state.rxType) {
+        syncCurrentDraftFromUI();
+      }
       state.rxDrafts[cat] = {
         templateName: tpl.name,
         obs: tpl.obs || '',
@@ -1947,9 +1993,26 @@
     function deleteTemplate(id) {
       if (!confirm('Excluir este modelo?')) return;
       state.data.templates = (state.data.templates || []).filter((t) => t.id !== id);
+      state.data.diseases = (state.data.diseases || []).map((d) => {
+        const tids = getDiseaseTemplateIds(d);
+        let changed = false;
+        RX_CATEGORIES.forEach((cat) => {
+          if (tids[cat] === id) {
+            tids[cat] = '';
+            changed = true;
+          }
+        });
+        if (!changed && d.templateId !== id) return d;
+        return {
+          ...d,
+          templateIds: tids,
+          templateId: tids.comum || tids.especial || tids.internamento || ''
+        };
+      });
       saveData();
       populateDatalists();
       renderTemplatesGrid();
+      renderDiseasesGrid();
       showToast('Modelo removido.');
     }
 
@@ -2215,8 +2278,10 @@
       const a = document.createElement('a');
       a.href = url;
       a.download = filename;
+      document.body.appendChild(a);
       a.click();
-      URL.revokeObjectURL(url);
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
     }
 
     function confirmExportData() {
@@ -2240,12 +2305,12 @@
       reader.onload = () => {
         try {
           const parsed = JSON.parse(reader.result);
-          const lower = file.name.toLowerCase();
+          const normalizedName = file.name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
           let next;
           if (Array.isArray(parsed)) {
-            const key = /remedio|medicac/.test(lower) ? 'medications'
-              : /receita|receituario|template/.test(lower) ? 'templates'
-              : /patho|doenc/.test(lower) ? 'diseases' : null;
+            const key = /remedio|medicac/.test(normalizedName) ? 'medications'
+              : /receita|receituario|template/.test(normalizedName) ? 'templates'
+              : /patho|doenc/.test(normalizedName) ? 'diseases' : null;
             if (!key) {
               showToast('Nome de arquivo não reconhecido. Nada foi alterado.', 'error');
               return;

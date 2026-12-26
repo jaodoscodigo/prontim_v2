@@ -2698,5 +2698,135 @@
         "poso": "Creatinina, Na, K e Mg diários (12/12h se diurético em dose alta). Manter K entre 4 e 5 mEq/L."
       }
     ]
+  },
+  {
+    "id": "tpl_ica_c_internamento",
+    "name": "IC aguda perfil C - sala de emergência e UTI",
+    "type": "internamento",
+    "obs": "Paciente frio e úmido (congestão + hipoperfusão / espectro de choque cardiogênico). Internar em UTI com monitorização contínua e PA invasiva (PAi). Prioridade: restaurar perfusão (noradrenalina se PAS < 90 mmHg/PAM < 65 mmHg + dobutamina) e descongestionar com cautela.\n• Divergências: (1) Vasodilatadores EV: o manual indica se PAS > 100 mmHg (cautela entre 85–100); a ESC 2026 restringe a PAS > 110 mmHg e evita no choque/hipoperfusão. (2) Milrinona e levosimendana: evitar bólus de ataque no choque/hipotensão. (3) Dopamina e adrenalina não são 1ª linha no choque cardiogênico (maior risco de arritmias e choque refratário). (4) Restrição hídrica: manual sugere ~1.000 mL/dia; ESC reserva para hiponatremia ou congestão refratária. (5) Furosemida: manual cita 1 mg/kg (ou 2,5x dose VO); ESC/PUSH-AHF usa 40 mg (ou 2x VO) guiado por sódio urinário em 2 h e diurese em 6 h.\nReferências: Manual do Plantão Laranja/Vermelha, págs. 94–95 e 275–280; ESC 2026 Heart Failure Guidelines; Diretriz Brasileira de IC (SBC).",
+    "items": [
+      {
+        "name": "Dieta zero até estabilização",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Jejum até estabilidade hemodinâmica e respiratória. Após estabilizar: dieta hipossódica (restrição hídrica só se hiponatremia ou congestão refratária)."
+      },
+      {
+        "name": "Suporte de O2 e VNI (CPAP)",
+        "via": "Inalatório",
+        "qty": "-",
+        "poso": "O2 se SpO2 < 90% (alvo 90–94%). Se esforço respiratório, hipoxemia ou acidose respiratória (sem rebaixamento/choque refratário): CPAP inicial 10 cmH2O, subir de 2 em 2 (VT 6–8 mL/kg ideal). IOT + VM se falha, contraindicação ou choque grave."
+      },
+      {
+        "name": "Noradrenalina 4 mg/4 mL (1 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5% (64 mcg/mL)",
+        "poso": "Iniciar ANTES dos inotrópicos se PAS < 90 mmHg ou PAM < 65 mmHg. Fórmula: mL/h = mcg/kg/min × peso × 0,9375 (70 kg: iniciar 5 mL/h ≈ 0,08 mcg/kg/min; titular 0,01–1,5 mcg/kg/min) para PAM ≥ 65 mmHg. Usar diluição concentrada (128 mcg/mL) se restrição hídrica. Preferir acesso central."
+      },
+      {
+        "name": "Dobutamina 250 mg/20 mL (12,5 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 mL) + 230 mL SF 0,9% ou SG 5% (1.000 mcg/mL)",
+        "poso": "Inotrópico de 1ª linha na hipoperfusão/choque cardiogênico (após/junto à noradrenalina se PAS < 90 mmHg). Fórmula: mL/h = mcg/kg/min × peso × 0,06. Iniciar 2,5 mcg/kg/min (70 kg: 10,5 mL/h) até 20 mcg/kg/min (84 mL/h). Se hipervolemia grave: concentrada 4.000 mcg/mL (70 kg: 2,6 a 21 mL/h). Alternativas se PAS ≥ 90 mmHg e uso prévio de betabloqueador: milrinona ou levosimendana (sem bólus)."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (4 mL) ou 2x a dose oral diária",
+        "poso": "Iniciar com cautela conforme perfusão (evitar depleção abrupta se hipotenso). Sem uso prévio: 40 mg EV bólus (manual: 1 mg/kg); usuário crônico: 2x dose VO diária (manual: 2,5x). Meta: sódio urinário em 2 h ≥ 70 mmol/L e diurese ≥ 100–150 mL/h em 6 h. Se refratário: dobrar dose e/ou associar acetazolamida/tiazídico. Máx. 600 mg/dia."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5% (200 mcg/mL)",
+        "poso": "NÃO é rotina no perfil C. Considerar APENAS se PAS > 110 mmHg e congestão importante (preferir se SCA associada; sem SCA, alternativa: nitroprussiato). 1 mL/h = 3,3 mcg/min: iniciar 3–6 mL/h (10–20 mcg/min). Contraindicado se PAS < 100 mmHg ou hipotensão em curso."
+      },
+      {
+        "name": "Suspender fármacos depressores/hipotensores",
+        "via": "VO",
+        "qty": "-",
+        "poso": "Suspender IECA/BRA/ARNI, vasodilatadores e demais hipotensores no choque/hipoperfusão. Suspender betabloqueador se choque cardiogênico (se apenas hipotensão leve, reduzir pela metade). SGLT2i: iniciar somente após estabilização clínica e suspensão de vasopressor/inotrópico."
+      },
+      {
+        "name": "Enoxaparina 40 mg",
+        "via": "SC",
+        "qty": "40 mg (0,4 mL) 1x/dia",
+        "poso": "Profilaxia de TVP se internado sem anticoagulação plena. Se ClCr < 30 mL/min ou disfunção renal grave/choque: 20 mg SC 1x/dia (ou avaliar HNF SC)."
+      },
+      {
+        "name": "Monitorização hemodinâmica invasiva e SVD",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Monitorização eletrocardiográfica contínua, SpO2, acesso venoso central (para vasopressores/inotrópicos), PA invasiva (PAi) e sonda vesical de demora para diurese horária. POCUS seriado. Se choque refratário: avaliar precocemente suporte circulatório mecânico temporário (BIA, Impella ou VA-ECMO)."
+      },
+      {
+        "name": "Exames seriados de perfusão",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Lactato arterial e gasometria seriados (a cada 2–4 h até clareamento), creatinina, ureia, Na, K, Mg, TGO/TGP e bilirrubinas diários (12/12h se instável). Manter K entre 4 e 5 mEq/L e Mg > 2 mg/dL."
+      }
+    ]
+  },
+  {
+    "id": "tpl_ica_l_internamento",
+    "name": "IC aguda perfil L - sala de emergência e UTI",
+    "type": "internamento",
+    "obs": "Paciente frio e seco (hipoperfusão SEM congestão). Muitas vezes secundário a excesso de diurético ou vasodilatador. NÃO fazer diurético. Conduta central: prova de volume cautelosa + reavaliação após cada alíquota; se persistir hipoperfusão com volemia adequada, iniciar noradrenalina (se PAS < 90 mmHg) e inotrópico.\n• Divergências: o manual cita 250–500 mL de SF 0,9% em 1 h (fluxograma: 250 mL). As diretrizes (ESC 2026/SBC) preferem alíquotas cautelosas de 250 mL de cristaloide em 15–30 min (ou mais lento se alto risco de congestão) com reavaliação clínica/POCUS após cada dose. Evitar bólus de ataque de milrinona/levosimendana se hipotensão.\nReferências: Manual do Plantão Laranja/Vermelha, págs. 96–97 e 275–280; ESC 2026 Heart Failure Guidelines; Diretriz Brasileira de IC (SBC).",
+    "items": [
+      {
+        "name": "Dieta zero até estabilização",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Jejum até estabilização hemodinâmica. Após estabilizar: dieta hipossódica (SEM restrição hídrica enquanto hipovolêmico/seco)."
+      },
+      {
+        "name": "Suporte de O2",
+        "via": "Inalatório",
+        "qty": "-",
+        "poso": "O2 suplementar apenas se SpO2 < 90% (alvo 90–94%). Reavaliar necessidade de VNI/IOT apenas se surgir congestão ou insuficiência respiratória."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (prova de volume)",
+        "via": "EV",
+        "qty": "250 mL",
+        "poso": "Fazer 250 mL EV em 15–30 min (manual: 250–500 mL em 1 h). Reavaliar perfusão (TEC, sensório, PA, diurese, lactato) e congestão (estertores, linhas B no POCUS, VCI) antes de repetir nova alíquota de 250 mL. Suspender volume se surgirem sinais de congestão (passa a ser perfil C)."
+      },
+      {
+        "name": "Noradrenalina 4 mg/4 mL (1 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5% (64 mcg/mL)",
+        "poso": "APENAS se mantiver hipoperfusão com PAS < 90 mmHg (ou PAM < 65 mmHg) após prova de volume adequada. Titular antes da dobutamina. Fórmula: mL/h = mcg/kg/min × peso × 0,9375 (70 kg: iniciar 5 mL/h ≈ 0,08 mcg/kg/min) para PAM ≥ 65 mmHg. Preferir acesso central."
+      },
+      {
+        "name": "Dobutamina 250 mg/20 mL (12,5 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 mL) + 230 mL SF 0,9% ou SG 5% (1.000 mcg/mL)",
+        "poso": "APENAS se mantiver hipoperfusão após volemia adequada (e após noradrenalina se PAS < 90 mmHg). Fórmula: mL/h = mcg/kg/min × peso × 0,06. Faixa: 2,5–20 mcg/kg/min (70 kg: 10,5 a 84 mL/h). Se PAS ≥ 90 mmHg e uso prévio de betabloqueador, alternativas: milrinona ou levosimendana (sem bólus)."
+      },
+      {
+        "name": "Suspender diuréticos, betabloqueador e hipotensores",
+        "via": "VO",
+        "qty": "-",
+        "poso": "Revisar e suspender diuréticos em excesso, vasodilatadores, betabloqueador e considerar suspensão de IECA/BRA/ARNI. NÃO iniciar diurético EV enquanto seco. Suspender SGLT2i durante hipovolemia/jejum/choque."
+      },
+      {
+        "name": "Enoxaparina 40 mg",
+        "via": "SC",
+        "qty": "40 mg (0,4 mL) 1x/dia",
+        "poso": "Profilaxia de TVP se internado sem anticoagulação plena. Se ClCr < 30 mL/min: 20 mg SC 1x/dia."
+      },
+      {
+        "name": "Monitorização hemodinâmica invasiva e SVD",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Monitorização contínua, SpO2, SVD para diurese horária (meta ≥ 0,5 mL/kg/h inicialmente), PA invasiva (PAi) e acesso central se uso de vasopressor/inotrópico. POCUS seriado para guiar volemia (VCI, linhas B, débito cardíaco)."
+      },
+      {
+        "name": "Exames seriados de perfusão",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Lactato arterial e gasometria seriados (a cada 2–4 h até clareamento), creatinina, ureia, Na, K, Mg, TGO/TGP e bilirrubinas diários. Vigiar hipoperfusão orgânica e transição para perfil C ou A."
+      }
+    ]
   }
 ]

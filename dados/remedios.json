@@ -734,5 +734,37 @@
     "qty": "2 mL + 248 mL SG 5% (200 mcg/mL)",
     "cls": "Vasodilatador",
     "poso": "IC aguda congesta sem SCA e PAS > 110 mmHg: mL/h = mcg/kg/min × peso × 0,3. Iniciar 0,1–0,3 mcg/kg/min e subir a cada 5–10 min até 5 mcg/kg/min. Proteger a bolsa da luz, uso curto, vigiar a PA e o risco de cianeto."
+  },
+  {
+    "id": "m_noradrenalina_4",
+    "name": "Noradrenalina 4 mg/4 mL (1 mg/mL)",
+    "via": "EV (BIC)",
+    "qty": "4 ampolas (16 mL) + 234 mL SG 5% (64 mcg/mL)",
+    "cls": "Vasopressor",
+    "poso": "Vasopressor de 1ª linha no choque cardiogênico com hipotensão (PAS < 90 mmHg ou PAM < 65 mmHg; ESC 2026/SBC). Fórmula: mL/h = mcg/kg/min × peso × 0,9375. Faixa: 0,01–1,5 mcg/kg/min (70 kg: iniciar 5 mL/h ≈ 0,08 mcg/kg/min) e titular para PAM ≥ 65 mmHg. Diluição concentrada se hipervolemia: 8 amp (32 mL) + 218 mL SG 5% (128 mcg/mL). Preferir acesso venoso central."
+  },
+  {
+    "id": "m_dobutamina_250",
+    "name": "Dobutamina 250 mg/20 mL (12,5 mg/mL)",
+    "via": "EV (BIC)",
+    "qty": "1 ampola (20 mL) + 230 mL SF 0,9% ou SG 5% (1.000 mcg/mL)",
+    "cls": "Inotrópico",
+    "poso": "Inotrópico de 1ª linha na hipoperfusão/choque cardiogênico (perfis C e L refratário a volume). Se PAS < 90 mmHg, estabilizar PA com noradrenalina antes/junto. Fórmula: mL/h = mcg/kg/min × peso × 0,06. Faixa: 2,5–20 mcg/kg/min (70 kg: 10,5 a 84 mL/h). Diluição concentrada se restrição hídrica: 4 amp (80 mL) + 170 mL (4.000 mcg/mL; 70 kg: 2,6 a 21 mL/h). Vigiar taquiarritmias."
+  },
+  {
+    "id": "m_milrinona_20",
+    "name": "Milrinona 20 mg/20 mL (1 mg/mL)",
+    "via": "EV (BIC)",
+    "qty": "1 ampola (20 mL) + 80 mL SF 0,9% ou SG 5% (200 mcg/mL)",
+    "cls": "Inodilatador (inibidor de PDE-3)",
+    "poso": "Alternativa à dobutamina (útil se uso crônico de betabloqueador ou hipertensão pulmonar). Contraindicada se PAS < 90 mmHg; evitar bólus de ataque no choque/hipotensão. Fórmula: mL/h = mcg/kg/min × peso × 0,3. Manutenção: 0,375–0,750 mcg/kg/min (70 kg: 7,9 a 15,8 mL/h). Ajuste renal: ClCr 50 → máx 0,43 | ClCr 30 → 0,33 | ClCr 5 → 0,2 mcg/kg/min. Atenção ao risco arritmogênico."
+  },
+  {
+    "id": "m_levosimendana_125",
+    "name": "Levosimendana 2,5 mg/mL",
+    "via": "EV (BIC)",
+    "qty": "5 mL (12,5 mg) + 495 mL SG 5% (25 mcg/mL)",
+    "cls": "Inodilatador (sensibilizador de cálcio)",
+    "poso": "Alternativa inodilatadora em uso crônico de betabloqueador. Contraindicada se PAS < 90 mmHg; evitar bólus de ataque se hipotensão ou risco de queda pressórica. Fórmula: mL/h = mcg/kg/min × peso × 2,4. Infusão contínua por 24 h: 0,05–0,2 mcg/kg/min (70 kg: 8,4 a 33,6 mL/h). Efeito prolongado por metabólitos ativos."
   }
 ]

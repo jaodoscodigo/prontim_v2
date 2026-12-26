@@ -1220,5 +1220,91 @@
         "poso": "Profilaxia de TVP se internado sem anticoagulação plena. ClCr < 30 mL/min: 20 mg 1x/dia."
       }
     ]
+  },
+  {
+    "id": "d_ica_perfil_c",
+    "name": "IC aguda - perfil C: frio e úmido (adulto)",
+    "cid": "I50.9",
+    "templateId": "tpl_ica_c_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_ica_c_internamento"
+    },
+    "hda": "Dispneia intensa/ortopneia, edema de MMII ou anasarca, associados a sintomas de baixo débito (sonolência/confusão, oligúria, tontura, extremidades frias, sudorese fria) há __. IC conhecida? ( ) sim, FEVE __%, etiologia __ ( ) não (primeiro episódio). Medicações (diurético e dose, betabloqueador, IECA/BRA/ARNI, espironolactona, SGLT2i): __. Adesão e dieta: __. Gatilhos: ( ) SCA/dor torácica ( ) arritmia ( ) infecção/sepse ( ) TEP ( ) falta de adesão ( ) insuficiência valvar aguda ( ) AINE ( ) outro: __.",
+    "ef": "Geral: REG/MEG, taquipneico, sudorético, agitado/sonolento, extremidades frias e pegajosas.\nSinais vitais: FC __, PA __ (PAM __ mmHg, PP __), FR __, SpO2 __% em ar ambiente, temperatura __ °C.\nPerfusão: SINAIS DE BAIXO DÉBITO (TEC > 3 s, extremidades frias/moteadas, oligúria, alteração do sensório, PP estreita).\nCongestão: estase jugular __ cm, refluxo hepatojugular ( ), B3 ( ), estertores crepitantes bilaterais __, sibilos ( ), ascite ( ), edema de MMII __ (+/4).\nPOCUS (se feito): linhas B __, VCI dilatada sem colapso __, derrame pleural __, contratilidade/VD __.\nECG: __. Rx de tórax: cefalização, linhas septais, infiltrado peri-hilar, cardiomegalia, seios abolidos: __.",
+    "conduta": "1) CONFIRMAR O PERFIL C (frio e úmido): congestão (ortopneia, estase jugular, B3, estertores, edema, ascite) COM hipoperfusão tecidual (extremidades frias, TEC > 3 s, oligúria, alteração do sensório, pressão de pulso estreita, lactato elevado). Espectro de choque cardiogênico (considerar CID R57.0 se choque instalado). Se sem congestão, reclassificar como perfil L; se boa perfusão, perfil B.\n2) ABORDAGEM INICIAL (UTI/SALA DE EMERGÊNCIA): monitorização contínua, 2 acessos calibrosos (planejar acesso central e PA invasiva), cabeceira elevada (se PA tolerar), dieta zero, SVD para débito urinário horário. Oxigênio se SpO2 < 90% (meta 90–94%). Exames: ECG, Rx tórax, ecocardiograma, hemograma, ureia, creatinina, Na, K, Mg, glicemia, TGO/TGP, bilirrubinas, PCR, troponina, BNP/NT-proBNP, gasometria arterial e LACTATO (obrigatório na hipoperfusão). Procurar e tratar causa reversível imediatamente (SCA/revascularização, arritmia, tamponamento, TEP, infecção, lesão valvar aguda).\n3) VASOPRESSOR E INOTRÓPICOS (ESC 2026 / SBC / manual):\n   • SE PAS < 90 mmHg (ou PAM < 65 mmHg): INICIAR NORADRENALINA ANTES dos inotrópicos (vasopressor de 1ª linha; titular para PAM ≥ 65 mmHg). Assim que estabilizar a PA (ou em paralelo se choque grave), associar DOBUTAMINA (2,5–20 mcg/kg/min; 1ª linha inotrópica).\n   • SE PAS ≥ 90 mmHg com hipoperfusão: iniciar inotrópico — dobutamina (preferencial pela meia-vida curta); alternativas: milrinona (0,375–0,750 mcg/kg/min; ajustar na DRC) ou levosimendana (0,05–0,2 mcg/kg/min por 24 h), especialmente úteis em usuários crônicos de betabloqueador. Contraindicar milrinona/levosimendana se PAS < 90 mmHg e evitar bólus de ataque se risco de hipotensão.\n   • EVITAR de rotina: dopamina (mais arritmias) e adrenalina (maior risco de choque refratário e acidose lática).\n4) DIURÉTICO DE ALÇA EV (com cautela): iniciar furosemida EV quando perfusão permitir, sem provocar hipotensão/depleção abrupta. Sem uso prévio: 40 mg EV (manual: 1 mg/kg); usuário crônico: 2x dose VO diária (manual: 2,5x). Meta: sódio urinário em 2 h ≥ 70 mmol/L e diurese ≥ 100–150 mL/h em 6 h. Se refratário: dobrar dose e/ou bloqueio sequencial (acetazolamida 500 mg EV ou tiazídico). Dose máxima: 600 mg/dia.\n5) VASODILATADOR EV: NÃO usar de rotina no perfil C. Se PAS < 85–90 mmHg ou hipotensão sintomática: CONTRAINDICADO. Apenas considerar se PAS > 110 mmHg e congestão importante (divergência: manual indica se PAS > 100 mmHg e cautela entre 85–100 mmHg). Nitroglicerina se SCA; nitroprussiato se sem SCA.\n6) VENTILAÇÃO: VNI em CPAP (iniciar 10 cmH2O, subir de 2 em 2, VT 6–8 mL/kg ideal, FiO2 para SpO2 90–94%) se desconforto respiratório/hipoxemia sem choque refratário ou rebaixamento. IOT + VM se contraindicação, falha ou choque cardiogênico grave.\n7) MEDICAÇÕES CRÔNICAS E OUTRAS MEDIDAS: suspender betabloqueador se choque cardiogênico (se só hipotensão leve, reduzir pela metade); suspender IECA/BRA/ARNI e demais hipotensores. Não usar morfina de rotina. SGLT2i somente após estabilização clínica sem vasopressor/inotrópico. Profilaxia de TVP (enoxaparina ajustada à função renal). Corrigir K (4–5 mEq/L) e Mg.\n8) REFRATARIEDADE E DESTINO: internação OBRIGATÓRIA em UTI com PA invasiva (PAi) e lactato seriado (2–4 h). Se hipoperfusão refratária à terapia farmacológica otimizada: acionar precocemente equipe de choque/hemodinâmica para suporte circulatório mecânico temporário (balão intra-aórtico, Impella ou ECMO-VA).",
+    "meds": [
+      {
+        "name": "Noradrenalina 4 mg/4 mL (1 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5% (64 mcg/mL)",
+        "poso": "1ª linha se PAS < 90 mmHg ou PAM < 65 mmHg (iniciar antes do inotrópico). mL/h = mcg/kg/min × peso × 0,9375 (70 kg: iniciar 5 mL/h ≈ 0,08 mcg/kg/min; titular 0,01–1,5 mcg/kg/min) para PAM ≥ 65 mmHg. Preferir acesso central."
+      },
+      {
+        "name": "Dobutamina 250 mg/20 mL (12,5 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 mL) + 230 mL SF 0,9% ou SG 5% (1.000 mcg/mL)",
+        "poso": "Inotrópico de 1ª linha. mL/h = mcg/kg/min × peso × 0,06 (70 kg: 10,5 a 84 mL/h para 2,5–20 mcg/kg/min). Concentrada (4.000 mcg/mL) se hipervolemia grave. Vigiar arritmias."
+      },
+      {
+        "name": "Milrinona 20 mg/20 mL (1 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 mL) + 80 mL SF 0,9% ou SG 5% (200 mcg/mL)",
+        "poso": "Alternativa se PAS ≥ 90 mmHg e uso prévio de betabloqueador ou hipertensão pulmonar. Sem bólus de ataque. 0,375–0,750 mcg/kg/min (70 kg: 7,9 a 15,8 mL/h). Ajustar na DRC."
+      },
+      {
+        "name": "Levosimendana 2,5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "5 mL (12,5 mg) + 495 mL SG 5% (25 mcg/mL)",
+        "poso": "Alternativa se PAS ≥ 90 mmHg e uso prévio de betabloqueador. Sem bólus de ataque. 0,05–0,2 mcg/kg/min por 24 h (70 kg: 8,4 a 33,6 mL/h)."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (4 mL) ou 2x a dose oral diária",
+        "poso": "Com cautela conforme perfusão. Sem uso prévio: 40 mg EV (manual: 1 mg/kg); uso crônico: 2x dose VO diária (manual: 2,5x). Meta: sódio urinário 2 h ≥ 70 mmol/L e diurese ≥ 100–150 mL/h em 6 h."
+      }
+    ]
+  },
+  {
+    "id": "d_ica_perfil_l",
+    "name": "IC aguda - perfil L: frio e seco (adulto)",
+    "cid": "I50.9",
+    "templateId": "tpl_ica_l_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_ica_l_internamento"
+    },
+    "hda": "Tontura, síncope/pré-síncope, fraqueza intensa, confusão mental, oligúria ou extremidades frias há __, SEM dispneia importante em repouso/ortopneia. IC conhecida? ( ) sim, FEVE __%, etiologia __ ( ) não. Medicações (atenção a aumento recente ou excesso de diurético, vasodilatador, ARNI/IECA/BRA, betabloqueador, SGLT2i): __. Perdas volêmicas recentes (diarreia, vômitos, baixa ingesta, febre): __. Gatilhos: ( ) excesso de diurético/hipovolemia ( ) infecção/sepse ( ) SCA/IAM de VD ( ) arritmia ( ) TEP ( ) tamponamento ( ) outro: __.",
+    "ef": "Geral: REG/MEG, vigil ou sonolento, palidez, extremidades frias e mal perfundidas.\nSinais vitais: FC __, PA __ (PAM __ mmHg, PP __), FR __, SpO2 __% em ar ambiente, temperatura __ °C.\nPerfusão: SINAIS DE BAIXO DÉBITO (TEC > 3 s, extremidades frias, pulsos finos, oligúria, alteração do sensório, PP estreita).\nCongestão: SEM congestão relevante (pulmões limpos, sem ortopneia, sem estase jugular, sem B3 congestivo ou edema importante).\nPOCUS (se feito): VCI fina/colapsável (ou avaliar VD/derrame pericárdico), ausência de linhas B difusas __.\nECG: __. Rx de tórax: campos pulmonares limpos (sem infiltrado peri-hilar/cefalização): __.",
+    "conduta": "1) CONFIRMAR O PERFIL L (frio e seco): hipoperfusão tecidual (extremidades frias, TEC > 3 s, pulsos finos, oligúria, confusão, hipotensão/PP estreita, lactato elevado) SEM sinais de congestão pulmonar ou sistêmica. Cerca de 5% dos casos; frequentemente iatrogênico (excesso de diurético/vasodilatador) ou associado a IAM de VD/tamponamento. Se surgir congestão durante o manejo, reclassificar como perfil C.\n2) ABORDAGEM INICIAL (UTI/SALA DE EMERGÊNCIA): monitorização contínua, 2 acessos calibrosos, dieta zero até estabilizar, SVD para diurese horária. Oxigênio se SpO2 < 90% (meta 90–94%). Exames: ECG (afastar IAM de VD/arritmia), Rx tórax, ecocardiograma (volemia, função de VE/VD, pericárdio), hemograma, ureia, creatinina, Na, K, Mg, glicemia, TGO/TGP, bilirrubinas, PCR, troponina, BNP/NT-proBNP, gasometria arterial e LACTATO (obrigatório).\n3) PROVA DE VOLUME CAUTELOSA (1ª medida se ausência de congestão):\n   • Fazer alíquotas de 250 mL de SF 0,9% (ou cristaloide balanceado) EV em 15–30 min (divergência: manual indica 250–500 mL em 1 h; fluxograma cita 250 mL em 1 h).\n   • REAVALIAR após cada alíquota: perfusão (TEC, sensório, PA, lactato, diurese) e congestão (estertores, linhas B no POCUS, VCI). Se melhorar a hipoperfusão sem congestionar, manter volume cauteloso e monitorar.\n   • NÃO fazer diurético enquanto perfil seco/hipovolêmico. Se surgirem sinais de congestão, parar volume e tratar como perfil C.\n4) SE NÃO MELHORAR APÓS VOLEMIA ADEQUADA (falência primária de bomba):\n   • SE PAS < 90 mmHg (ou PAM < 65 mmHg): iniciar NORADRENALINA até estabilizar PA (PAS > 90 mmHg / PAM ≥ 65 mmHg) e associar DOBUTAMINA (2,5–20 mcg/kg/min). Evitar milrinona e levosimendana se hipotensão.\n   • SE PAS ≥ 90 mmHg: iniciar inotrópico — dobutamina (1ª escolha); alternativas: milrinona (0,375–0,750 mcg/kg/min; ajuste renal) ou levosimendana (0,05–0,2 mcg/kg/min por 24 h), sem bólus de ataque se risco de hipotensão.\n5) MEDICAÇÕES E CUIDADOS: avaliar e suspender dose excessiva de diurético e vasodilatadores; suspender betabloqueador; considerar suspender IECA/BRA/ARNI e suspender SGLT2i durante hipovolemia/jejum/choque. Não prescrever restrição hídrica enquanto seco. Profilaxia de TVP (enoxaparina ajustada à função renal). Corrigir eletrólitos (K 4–5 mEq/L, Mg).\n6) DESTINO E ESCALONAMENTO: internação em UTI com PA invasiva (PAi), acesso central (se vasopressor/inotrópico) e lactato seriado (2–4 h). Se choque cardiogênico refratário apesar de volemia adequada + vasopressor/inotrópico, avaliar precocemente suporte circulatório mecânico temporário e causas específicas (IAM de VD, tamponamento, TEP).",
+    "meds": [
+      {
+        "name": "Noradrenalina 4 mg/4 mL (1 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5% (64 mcg/mL)",
+        "poso": "Apenas se persistir hipoperfusão com PAS < 90 mmHg ou PAM < 65 mmHg após prova de volume adequada (iniciar antes do inotrópico). mL/h = mcg/kg/min × peso × 0,9375 (70 kg: iniciar 5 mL/h) para PAM ≥ 65 mmHg."
+      },
+      {
+        "name": "Dobutamina 250 mg/20 mL (12,5 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 mL) + 230 mL SF 0,9% ou SG 5% (1.000 mcg/mL)",
+        "poso": "Apenas se persistir hipoperfusão após volemia adequada. mL/h = mcg/kg/min × peso × 0,06 (70 kg: 10,5 a 84 mL/h para 2,5–20 mcg/kg/min). Vigiar arritmias."
+      },
+      {
+        "name": "Milrinona 20 mg/20 mL (1 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 mL) + 80 mL SF 0,9% ou SG 5% (200 mcg/mL)",
+        "poso": "Alternativa se refratário a volume, PAS ≥ 90 mmHg e uso prévio de betabloqueador. Sem bólus de ataque. 0,375–0,750 mcg/kg/min (70 kg: 7,9 a 15,8 mL/h). Ajustar na DRC."
+      },
+      {
+        "name": "Levosimendana 2,5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "5 mL (12,5 mg) + 495 mL SG 5% (25 mcg/mL)",
+        "poso": "Alternativa se refratário a volume, PAS ≥ 90 mmHg e uso prévio de betabloqueador. Sem bólus de ataque. 0,05–0,2 mcg/kg/min por 24 h (70 kg: 8,4 a 33,6 mL/h)."
+      }
+    ]
   }
 ]
