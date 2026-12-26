@@ -1152,5 +1152,27 @@
         "poso": "Hipoglicemia por sulfonilureia/glinida que recorre apesar da glicose: 50–100 mcg SC de 6/6h por cerca de 24 h (suprime a secreção de insulina). Manter HGT de hora em hora."
       }
     ]
+  },
+  {
+    "id": "d_ica_perfil_a",
+    "name": "IC aguda - perfil A: quente e seco (adulto)",
+    "cid": "I50.9",
+    "templateId": "tpl_ica_a_alta",
+    "templateIds": {
+      "comum": "tpl_ica_a_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Dispneia, cansaço, edema ou outro sintoma que levou à suspeita de insuficiência cardíaca, há __. IC conhecida? ( ) sim, FEVE __%, etiologia __ ( ) não. Medicações em uso (betabloqueador, IECA/BRA/ARNI, espironolactona, SGLT2i, diurético): __. Adesão e dieta: __. Peso habitual __ kg, atual __ kg. Ortopneia/DPN ( ) não. Febre, tosse, dor torácica, palpitações, uso de AINE ou corticoide: __.",
+    "ef": "Geral: BEG/REG, vigil, orientado, extremidades quentes, perfundido.\nSinais vitais: FC __, PA __, FR __, SpO2 __%, temperatura __ °C.\nCongestão: SEM estase jugular, B3, estertores, ascite ou edema relevante: __.\nPerfusão: sem sinais de baixo débito (pele quente, enchimento capilar normal, diurese preservada, PP normal): __.\nAR: MV+ bilateralmente, sem estertores ou sibilos: __.\nPOCUS (se feito): VCI __, linhas B ausentes/presentes __.",
+    "conduta": "1) CONFIRMAR O PERFIL A (quente e seco): perfusão preservada (extremidades quentes, sensório normal, pressão de pulso normal, diurese mantida) E sem congestão (sem ortopneia/DPN, estase jugular, B3, estertores, ascite ou edema relevante). Se houver congestão, tratar como perfil B; se houver hipoperfusão, perfil C ou L. Reexaminar após alguns minutos e usar POCUS (linhas B, VCI) quando em dúvida.\n2) NÃO É DESCOMPENSAÇÃO: não prescrever diurético EV, vasodilatador, morfina ou VNI empírica. O sintoma tem outra causa até prova em contrário.\n3) PROCURAR OUTRA CAUSA DOS SINTOMAS: TEP (ver protocolo de TEP), exacerbação de DPOC/asma, pneumonia, SCA, arritmia (FA, bradiarritmia, TSV), anemia, disfunção tireoidiana, insuficiência renal, derrame pleural, obesidade, ansiedade, efeito de fármaco (AINE, corticoide).\n   • Pedir ECG, Rx de tórax, hemograma, ureia, creatinina, Na, K, Mg e glicemia; TSH se arritmia ou suspeita. Troponina se dor ou ECG alterado, gasometria se hipoxemia.\n   • BNP/NT-proBNP: BNP < 100 ou NT-proBNP < 300 pg/mL torna IC improvável. BNP 100–400 / NT-proBNP 300–2.000 não afasta. BNP > 400 / NT-proBNP > 2.000 torna IC provável. Obesidade reduz o valor; idade, FA e DRC aumentam.\n   • Ecocardiograma se IC sem diagnóstico firmado ou sem eco recente.\n4) IC CONHECIDA E COMPENSADA: manter a terapia crônica e não suspender betabloqueador, IECA/BRA/ARNI nem espironolactona, salvo hipotensão sintomática, hipercalemia ou piora grave da função renal. Revisar adesão, sal e fármacos que descompensam (AINE, corticoide, glitazona, bloqueador de canal de cálcio não di-hidropiridínico, antiarrítmico).\n5) OTIMIZAR O TRATAMENTO MODIFICADOR DE DOENÇA: a ESC 2026 recomenda SGLT2i (dapagliflozina ou empagliflozina) em IC sintomática com qualquer FEVE, e iniciar e subir as doses dos 4 pilares de forma rápida, com visitas frequentes nas primeiras 6 semanas. Não iniciar vários fármacos novos no PS sem seguimento garantido: se não houver uso, começar o SGLT2i e encaminhar. Pilares em FEVE reduzida: ARNI ou IECA/BRA, betabloqueador, espironolactona e SGLT2i.\n6) DIURÉTICO: manter a dose habitual. Ajustar só se ganho de peso ou congestão. Se estável, sem congestão e com peso seco, não aumentar.\n7) INTERNAR SE: causa grave associada (pneumonia, TEP, SCA, arritmia), hipoxemia, hipotensão, insuficiência renal, hipercalemia, IC nova sem seguimento garantido ou suspeita de baixa adesão sem suporte.\n8) ALTA E SEGUIMENTO: retorno com cardiologia ou ambulatório de IC em 7–14 dias. Creatinina e K em 1 semana se mudou IECA/BRA/ARNI, espironolactona, diurético ou SGLT2i. Orientar: pesar-se todos os dias, evitar excesso de sal e voltar se ganho de mais de 2 kg em 3 dias, piora da falta de ar, edema, tontura ou desmaio.",
+    "meds": [
+      {
+        "name": "Dapagliflozina 10 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido 1x/dia, em IC sintomática com qualquer fração de ejeção, se ainda sem uso. TFGe mínima conforme a bula (cerca de 25 mL/min/1,73 m²). Evitar em diabetes tipo 1 ou cetoacidose prévia. Suspender em doença aguda com jejum ou desidratação. Alternativa: empagliflozina 10 mg."
+      }
+    ]
   }
 ]

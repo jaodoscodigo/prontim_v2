@@ -702,5 +702,21 @@
     "qty": "50 a 100 mcg",
     "cls": "Análogo da somatostatina",
     "poso": "Hipoglicemia por sulfonilureia/glinida que recorre apesar da glicose: 50–100 mcg SC de 6/6h por cerca de 24 h. HGT de hora em hora."
+  },
+  {
+    "id": "m_dapagliflozina_10",
+    "name": "Dapagliflozina 10 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Inibidor de SGLT2",
+    "poso": "IC sintomática com qualquer FEVE (ESC 2026): 10 mg 1x/dia. Pode iniciar na internação após estabilizar. TFGe mínima conforme a bula (cerca de 25). Evitar em diabetes tipo 1 ou cetoacidose prévia; suspender em jejum ou doença aguda."
+  },
+  {
+    "id": "m_empagliflozina_10",
+    "name": "Empagliflozina 10 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Inibidor de SGLT2",
+    "poso": "IC sintomática com qualquer FEVE (ESC 2026): 10 mg 1x/dia. Pode iniciar na internação após estabilizar. TFGe mínima conforme a bula (cerca de 20). Evitar em diabetes tipo 1 ou cetoacidose prévia; suspender em jejum ou doença aguda."
   }
 ]

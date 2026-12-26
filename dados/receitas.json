@@ -2586,5 +2586,49 @@
         "poso": "Medir o HGT antes das refeições e ao deitar; sempre que houver sintoma. Retornar ao pronto-socorro se hipoglicemia que não corrige ou se repetir."
       }
     ]
+  },
+  {
+    "id": "tpl_ica_a_alta",
+    "name": "IC aguda perfil A - alta e seguimento",
+    "type": "comum",
+    "obs": "Paciente quente e seco: sem congestão e com boa perfusão. Não é IC descompensada: a conduta é tratar a causa do sintoma, manter e otimizar a terapia crônica e garantir o seguimento. Mudar de perfil e tratar como B, C ou L se aparecer congestão ou hipoperfusão.\n• Divergência: o manual só diz para procurar outra causa. A ESC 2026 acrescenta a otimização precoce dos 4 pilares e o seguimento em até 6 semanas, e foram incluídos.\nReferências: Manual do Plantão Laranja/Vermelha, págs. 89–91; ESC 2026 de insuficiência cardíaca (conforme trechos e resumos). Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Manter medicações de uso contínuo da IC",
+        "via": "VO",
+        "qty": "-",
+        "poso": "Manter betabloqueador, IECA/BRA/ARNI, espironolactona e diurético nas doses habituais. Suspender só se hipotensão sintomática, hipercalemia ou piora grave da função renal."
+      },
+      {
+        "name": "Dapagliflozina 10 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "1 comprimido 1x/dia, em IC sintomática com qualquer fração de ejeção, se ainda sem uso. TFGe mínima conforme a bula (cerca de 25 mL/min/1,73 m²). Evitar em diabetes tipo 1 ou cetoacidose prévia. Suspender em doença aguda com jejum ou desidratação. Alternativa: empagliflozina 10 mg."
+      },
+      {
+        "name": "Pesar-se diariamente",
+        "via": "-",
+        "qty": "-",
+        "poso": "Pesar-se todas as manhãs, após urinar. Voltar se ganho de mais de 2 kg em 3 dias."
+      },
+      {
+        "name": "Dieta com pouco sal",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Evitar excesso de sal e alimentos industrializados."
+      },
+      {
+        "name": "Exames em 1 semana",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Creatinina e potássio em 1 semana se houve mudança de IECA/BRA/ARNI, espironolactona, diurético ou SGLT2i."
+      },
+      {
+        "name": "Retorno com cardiologia ou ambulatório de IC",
+        "via": "-",
+        "qty": "-",
+        "poso": "Em 7 a 14 dias, para ajustar a terapia. Voltar antes ao pronto-socorro se piora da falta de ar, edema, tontura ou desmaio."
+      }
+    ]
   }
 ]
