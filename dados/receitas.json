@@ -2486,5 +2486,105 @@
         "poso": "Registrar a diurese. Avisar se oligúria (< 0,5 mL/kg/h)."
       }
     ]
+  },
+  {
+    "id": "tpl_hipoglicemia_internamento",
+    "name": "Hipoglicemia - sala de emergência e observação",
+    "type": "internamento",
+    "obs": "Hipoglicemia leve (consciente, que deglute): usar só a glicose oral e o HGT, sem os outros itens. Hipoglicemia grave: glicose EV ou glucagon sem esperar exames. HGT de 15 em 15 min até > 70 mg/dL e estável. Se a causa for sulfonilureia ou insulina de ação longa, observar 24 h ou mais com HGT de hora em hora.\n• Divergências com o manual: glucagon pode ser repetido 1 vez após 15 min (o manual diz que não pode repetir); glicose 50% em 4 a 5 ampolas (20–25 g), dentro da faixa recomendada de 10 a 25 g. Tratar HGT < 70 mg/dL em diabético, e não só < 50.\nReferências: ADA Standards of Care 2026 (hipoglicemia) e protocolos hospitalares que a seguem; Manual do Plantão Laranja/Vermelha, págs. 118–119. Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Monitorização contínua e acesso venoso calibroso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG, SpO2 e PA. Acesso venoso calibroso (a glicose a 50% irrita a veia)."
+      },
+      {
+        "name": "Glicose VO (se consciente e deglute)",
+        "via": "Oral",
+        "qty": "15 a 20 g",
+        "poso": "150 mL de refrigerante comum, 200 mL de suco de laranja natural ou 3 sachês de 5 g de açúcar em 200 mL de água. Repetir em 15 min se HGT < 70 mg/dL."
+      },
+      {
+        "name": "Tiamina 100 mg/mL",
+        "via": "EV",
+        "qty": "100 mg (1 mL) + 100 mL SF 0,9% ou SG 5%",
+        "poso": "Se etilista, desnutrido, hepatopata, vômitos prolongados ou pós-bariátrica: antes ou junto da glicose, sem atrasar a glicose na hipoglicemia grave. Manutenção: 100 mg + 100 mL SG 5% de 8/8h. Sem tiamina isolada: complexo B tem 8 mg por ampola (13 ampolas = 100 mg)."
+      },
+      {
+        "name": "Glicose hipertônica 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "4 a 5 ampolas (20–25 g)",
+        "poso": "Hipoglicemia grave com acesso venoso: 4–5 ampolas EV em bólus lento, em veia calibrosa. Repetir em 15 min se HGT < 70 mg/dL. Alternativa: SG 10% 150–250 mL."
+      },
+      {
+        "name": "Glucagon 1 mg",
+        "via": "IM / SC",
+        "qty": "1 mg (1 mL)",
+        "poso": "Só se sem acesso venoso ou sem como tratar por via oral: 1 mg IM ou SC. Efeito em 5–15 min. Pode repetir 1 vez após 15 min. Menos eficaz em etilista, hepatopata, desnutrido, jejum prolongado e uso de sulfonilureia. Posição lateral e proteger a via aérea."
+      },
+      {
+        "name": "SG 10%",
+        "via": "EV",
+        "qty": "75 a 100 mL/h",
+        "poso": "Se hipoglicemia recorrente, sulfonilureia ou insulina de ação longa: manter após o bólus e titular pelo HGT. Em jejum, manter aporte de glicose."
+      },
+      {
+        "name": "Octreotida 100 mcg/mL",
+        "via": "SC",
+        "qty": "50 a 100 mcg",
+        "poso": "Hipoglicemia por sulfonilureia/glinida que recorre apesar da glicose: 50–100 mcg SC de 6/6h por cerca de 24 h (suprime a secreção de insulina). Manter HGT de hora em hora."
+      },
+      {
+        "name": "Glicemia capilar (HGT)",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "15/15 min até > 70 mg/dL e estável; depois de hora em hora; manter de hora em hora se sulfonilureia, glinida ou insulina de ação longa. Avisar se HGT < 70 mg/dL."
+      },
+      {
+        "name": "Dieta",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Liberar dieta assim que acordado e deglutindo, com carboidrato de absorção lenta. Em jejum: manter aporte de glicose EV."
+      },
+      {
+        "name": "Suspender ou ajustar insulina/antidiabético",
+        "via": "-",
+        "qty": "-",
+        "poso": "Suspender sulfonilureia/glinida e revisar a dose de insulina até a reavaliação clínica."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Glicemia plasmática, K, ureia, creatinina, TGO/TGP, lactato e hemograma. Em não diabético sem causa clara: insulina, peptídeo C e pró-insulina na crise."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hipoglicemia_alta",
+    "name": "Hipoglicemia - alta (paciente em uso de insulina ou de risco)",
+    "type": "comum",
+    "obs": "Só após HGT estável > 70 mg/dL, paciente comendo, causa corrigida e acompanhante. Prescrever glucagon para todo paciente em uso de insulina ou com risco alto de hipoglicemia (ADA 2026) e ensinar a família a aplicar. Revisar a dose da insulina/antidiabético com o médico assistente.\nReferências: ADA Standards of Care 2026 (hipoglicemia) e protocolos hospitalares que a seguem; Manual do Plantão Laranja/Vermelha, págs. 118–119. Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Glucagon 1 mg (kit de emergência)",
+        "via": "IM / SC",
+        "qty": "1 kit",
+        "poso": "Familiar aplica 1 mg IM ou SC se o paciente não acordar, não conseguir engolir ou estiver convulsionando. Depois levar ao pronto-socorro."
+      },
+      {
+        "name": "Regra dos 15 (se consciente)",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "15 g de carboidrato de ação rápida (150 mL de refrigerante comum, 200 mL de suco de laranja ou 3 sachês de açúcar), refazer o HGT em 15 min e repetir se < 70 mg/dL. Depois comer."
+      },
+      {
+        "name": "Medir a glicemia",
+        "via": "-",
+        "qty": "-",
+        "poso": "Medir o HGT antes das refeições e ao deitar; sempre que houver sintoma. Retornar ao pronto-socorro se hipoglicemia que não corrige ou se repetir."
+      }
+    ]
   }
 ]

@@ -1106,5 +1106,51 @@
         "poso": "Só se acidose metabólica significativa. Solução isotônica (150 mEq/L), correr em 4 h. Benefício questionável e nunca como único tratamento."
       }
     ]
+  },
+  {
+    "id": "d_hipoglicemia",
+    "name": "Hipoglicemia (adulto)",
+    "cid": "E16.2",
+    "templateId": "tpl_hipoglicemia_internamento",
+    "templateIds": {
+      "comum": "tpl_hipoglicemia_alta",
+      "especial": "",
+      "internamento": "tpl_hipoglicemia_internamento"
+    },
+    "hda": "HGT na chegada __ mg/dL. Sintomas há __: ( ) tremor, sudorese, palpitações, fome ( ) cefaleia, confusão, sonolência ( ) convulsão ( ) coma ( ) déficit focal. Diabetes? ( ) sim, em uso de __ (insulina, sulfonilureia, glinida, outros) ( ) não. Última dose __ h; jejum ou vômitos ( ); álcool ( ); infecção ( ); insuficiência renal, hepática ou adrenal ( ); gastroplastia ( ); outros fármacos __. Necessitou ajuda de terceiros? __.",
+    "ef": "Geral: REG/MEG, sudoreico, pálido, agitado ou rebaixado.\nSinais vitais: FC __, PA __, FR __, SpO2 __%, temperatura __ °C.\nNeuro: Glasgow __, déficit focal, convulsão: __.\nCV/AR: sem alterações ou __.\nPele: sudorese, local de aplicação da insulina, sinais de hepatopatia: __.\nHGT: __ mg/dL; após tratamento __ mg/dL.",
+    "conduta": "1) CONFIRMAR: glicemia capilar em todo rebaixamento da consciência, convulsão, déficit focal, sudorese ou tremor. Tratar sem esperar a glicemia plasmática. Em diabético, tratar se HGT < 70 mg/dL (ADA: nível 1 < 70, nível 2 < 54; nível 3 = grave, com necessidade de ajuda, em qualquer valor). Em não diabético vale a tríade de Whipple: sintomas + glicemia baixa (manual: < 50 mg/dL) + melhora após a correção.\n2) CONSCIENTE E CONSEGUE DEGLUTIR: 15–20 g de glicose VO (150 mL de refrigerante comum, 200 mL de suco de laranja natural ou 3 sachês de 5 g de açúcar em 200 mL de água). Refazer o HGT em 15 min e repetir se ainda < 70 mg/dL. Depois que corrigir, dar carboidrato de absorção lenta ou refeição se a próxima não for imediata.\n3) RISCO DE ENCEFALOPATIA DE WERNICKE (etilista, desnutrido, hepatopata, vômitos prolongados, pós-bariátrica): tiamina 100 mg EV antes ou junto da glicose, sem atrasar a glicose na hipoglicemia grave.\n4) GRAVE (inconsciente, convulsão, não deglute) COM ACESSO VENOSO: glicose 50% 4–5 ampolas (20–25 g) EV em bólus lento, em veia calibrosa. Repetir em 15 min se HGT < 70 mg/dL. Alternativa: SG 10% 150–250 mL.\n5) SEM ACESSO VENOSO: glucagon 1 mg IM ou SC (efeito em 5–15 min; pode repetir 1 vez após 15 min). Menos eficaz em etilista, hepatopata, desnutrido, jejum prolongado e uso de sulfonilureia: obter acesso e dar glicose EV. Posição lateral e proteger a via aérea.\n6) APÓS A CORREÇÃO: HGT de 15/15 min até ficar > 70 mg/dL e estável, depois de hora em hora. Alimentar assim que acordado e deglutindo. Se recorrência, sulfonilureia/glinida, insulina de ação longa ou NPH, ou jejum: SG 10% 75–100 mL/h titulando pelo HGT.\n7) SULFONILUREIA OU GLINIDA REFRATÁRIA: SG 10% em infusão e octreotida 50–100 mcg SC de 6/6h por cerca de 24 h. HGT de hora em hora e observar por 24 h ou mais (o efeito dura mais que o de uma dose de glicose).\n8) INVESTIGAR A CAUSA: erro ou excesso de insulina/antidiabético, jejum, insuficiência renal (acúmulo de insulina ou sulfonilureia), álcool, sepse, insuficiência hepática ou adrenal, fármacos (fluoroquinolonas, outros), pós-bariátrica, insulinoma. Pedir glicemia plasmática, K, ureia, creatinina, TGO/TGP, lactato, hemograma. Em não diabético sem causa clara: coletar insulina, peptídeo C e pró-insulina na crise, antes da correção se isso não atrasar o tratamento.\n9) DESTINO: internar se hipoglicemia grave por sulfonilureia ou insulina de ação longa, recorrência após a correção, insuficiência renal ou hepática, sepse, causa desconhecida ou rebaixamento que não melhora. Alta só se assintomático, HGT estável > 70 mg/dL comendo, causa corrigida e o paciente com quem o acompanhe. Revisar a dose da insulina/antidiabético. Prescrever glucagon para todo paciente em uso de insulina ou com risco alto (ADA 2026) e ensinar a família a aplicar.",
+    "meds": [
+      {
+        "name": "Glicose hipertônica 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "4 a 5 ampolas (20–25 g)",
+        "poso": "Hipoglicemia grave com acesso venoso: 4–5 ampolas EV em bólus lento, em veia calibrosa. Repetir em 15 min se HGT < 70 mg/dL. Alternativa: SG 10% 150–250 mL."
+      },
+      {
+        "name": "SG 10%",
+        "via": "EV",
+        "qty": "75 a 100 mL/h",
+        "poso": "Se hipoglicemia recorrente, sulfonilureia ou insulina de ação longa: manter após o bólus e titular pelo HGT. Em jejum, manter aporte de glicose."
+      },
+      {
+        "name": "Glucagon 1 mg",
+        "via": "IM / SC",
+        "qty": "1 mg (1 mL)",
+        "poso": "Só se sem acesso venoso ou sem como tratar por via oral: 1 mg IM ou SC. Efeito em 5–15 min. Pode repetir 1 vez após 15 min. Menos eficaz em etilista, hepatopata, desnutrido, jejum prolongado e uso de sulfonilureia. Posição lateral e proteger a via aérea."
+      },
+      {
+        "name": "Tiamina 100 mg/mL",
+        "via": "EV",
+        "qty": "100 mg (1 mL) + 100 mL SF 0,9% ou SG 5%",
+        "poso": "Se etilista, desnutrido, hepatopata, vômitos prolongados ou pós-bariátrica: antes ou junto da glicose, sem atrasar a glicose na hipoglicemia grave. Manutenção: 100 mg + 100 mL SG 5% de 8/8h. Sem tiamina isolada: complexo B tem 8 mg por ampola (13 ampolas = 100 mg)."
+      },
+      {
+        "name": "Octreotida 100 mcg/mL",
+        "via": "SC",
+        "qty": "50 a 100 mcg",
+        "poso": "Hipoglicemia por sulfonilureia/glinida que recorre apesar da glicose: 50–100 mcg SC de 6/6h por cerca de 24 h (suprime a secreção de insulina). Manter HGT de hora em hora."
+      }
+    ]
   }
 ]

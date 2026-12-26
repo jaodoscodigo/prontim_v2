@@ -387,9 +387,9 @@
     "id": "m_glicose_50",
     "name": "Glicose hipertônica 50%",
     "via": "EV",
-    "qty": "4 ampolas",
+    "qty": "4 a 5 ampolas (20–25 g)",
     "cls": "Solução hipertônica",
-    "poso": "Se HGT < 60 mg/dL: administrar 4 ampolas EV e rechecar glicemia capilar. Hipercalemia: 25 g (50 mL) junto com 10 UI de insulina regular EV em 15–30 min; HGT de hora em hora por 6 h."
+    "poso": "Hipoglicemia grave (ADA 2026): 4–5 ampolas (20–25 g) EV em bólus lento; repetir em 15 min se HGT < 70 mg/dL. Tratar HGT < 70 em diabético. Hipercalemia: 25 g (50 mL) junto com 10 UI de insulina regular EV em 15–30 min; HGT de hora em hora por 6 h."
   },
   {
     "id": "m_metoprolol_ev_5",
@@ -530,10 +530,10 @@
   {
     "id": "m_glucagon_1",
     "name": "Glucagon 1 mg",
-    "via": "EV",
+    "via": "EV / IM / SC",
     "qty": "2 a 10 mg (ataque)",
     "cls": "Antídoto (intoxicação por BB)",
-    "poso": "Intoxicação por betabloqueador: 2–10 mg EV em bólus, depois 1–15 mg/h. Antecipar vômitos. Anafilaxia refratária em uso de betabloqueador: 1–5 mg EV lento em 5 min, depois 5–15 mcg/min."
+    "poso": "Intoxicação por betabloqueador: 2–10 mg EV em bólus, depois 1–15 mg/h. Antecipar vômitos. Anafilaxia refratária em uso de betabloqueador: 1–5 mg EV lento em 5 min, depois 5–15 mcg/min. Hipoglicemia sem acesso venoso: 1 mg IM ou SC, pode repetir 1 vez após 15 min."
   },
   {
     "id": "m_adenosina_6",
@@ -686,5 +686,21 @@
     "qty": "10 g por dose",
     "cls": "Quelante de potássio",
     "poso": "Hipercalemia: 10 g em meio copo de água, 8/8h por até 48–72 h. Início em cerca de 1 h. Indicado no K ≥ 6,5 e na moderada."
+  },
+  {
+    "id": "m_tiamina_100",
+    "name": "Tiamina 100 mg/mL",
+    "via": "EV",
+    "qty": "100 mg (1 mL) + 100 mL SF 0,9% ou SG 5%",
+    "cls": "Vitamina B1",
+    "poso": "Hipoglicemia em etilista, desnutrido ou com risco de Wernicke: 100 mg EV antes ou junto da glicose; manutenção 100 mg + 100 mL SG 5% de 8/8h. Sem tiamina isolada, o complexo B tem 8 mg por ampola (13 ampolas = 100 mg)."
+  },
+  {
+    "id": "m_octreotida_100",
+    "name": "Octreotida 100 mcg/mL",
+    "via": "SC",
+    "qty": "50 a 100 mcg",
+    "cls": "Análogo da somatostatina",
+    "poso": "Hipoglicemia por sulfonilureia/glinida que recorre apesar da glicose: 50–100 mcg SC de 6/6h por cerca de 24 h. HGT de hora em hora."
   }
 ]
