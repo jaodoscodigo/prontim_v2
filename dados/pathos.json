@@ -1454,5 +1454,63 @@
         "poso": "Se hipomagnesemia ou hipocalemia refratária (bolsa separada do KCl!): grave (< 1,0) correr em 1 h; leve na hidratação 12/12–24/24h."
       }
     ]
+  },
+  {
+    "id": "d_crise_adrenal",
+    "name": "Crise adrenal / insuficiência adrenal (adulto)",
+    "cid": "E27.2",
+    "templateId": "tpl_crise_adrenal_internamento",
+    "templateIds": {
+      "comum": "tpl_crise_adrenal_alta",
+      "especial": "",
+      "internamento": "tpl_crise_adrenal_internamento"
+    },
+    "hda": "Fraqueza intensa, náuseas, vômitos ou diarreia, dor abdominal, confusão ou rebaixamento, tontura ao levantar, iniciados há __. Insuficiência adrenal conhecida? ( ) sim (Addison, hipofisária, outra) ( ) não. Uso de corticoide: ( ) sim, __ mg/dia de __ por __ semanas, suspenso há __ ( ) infiltração articular recente ( ) inalatório em dose alta ( ) não. Gatilho: ( ) gastroenterite ( ) infecção ( ) corticoide esquecido ou vomitado ( ) cirurgia/trauma/parto ( ) IAM ( ) outro: __. Outros fatores: inibidor de checkpoint, anticoagulante, ritonavir/itraconazol com corticoide inalatório, rifampicina/fenitoína/carbamazepina, TB, HIV, metástase adrenal, cefaleia súbita com perda visual.",
+    "ef": "Geral: REG/MEG, desidratado, sonolento ou confuso.\nSinais vitais: PA __ (PAS < 100 ou queda ≥ 20 do basal?), FC __, FR __, temperatura __ °C, SpO2 __%, HGT __ mg/dL.\nPele: hiperpigmentação (pregas palmares, cicatrizes, mucosa oral) ( ), vitiligo ( ), aspecto cushingoide ( ).\nCV/AR: sem alterações ou __.\nAbdome: dor difusa, defesa, vômitos (pode simular abdome agudo): __.\nNeuro: nível de consciência __, campo visual e oftalmoplegia (apoplexia hipofisária): __.\nPerfusão: enchimento capilar __, diurese __.",
+    "conduta": "1) SUSPEITAR: o diagnóstico é clínico e, no paciente de risco, a hidrocortisona NÃO espera a hipotensão. Basta 1 dos achados: PAS < 100 mmHg (ou queda ≥ 20 do basal), vômitos ou diarreia que impedem o corticoide oral, rebaixamento, hipoglicemia, hiponatremia ou hipercalemia, ou doença aguda grave.\n   • RISCO: Addison ou doença hipofisária; prednisona ≥ 5 mg/dia (ou equivalente) por 3 a 4 semanas, em uso ou suspensa há menos de 12 meses; infiltração articular nos últimos 2 meses; corticoide inalatório em dose alta; inibidor de checkpoint; ritonavir ou itraconazol com fluticasona/budesonida; anticoagulação, SAAF ou meningococcemia (hemorragia adrenal); cefaleia súbita com perda visual (apoplexia hipofisária).\n   • PISTAS: choque refratário a volume e vasopressor sem foco, hipoglicemia que volta depois da glicose, Na < 135 com K > 5, dor abdominal difusa com vômitos, eosinofilia no paciente chocado, hiperpigmentação.\n2) HIDROCORTISONA AGORA (não esperar cortisol nem ACTH): 100 mg EV em bólus (reconstituir em 2 mL de AD, diluir em 20 mL de SF e correr em 2–3 min). Sem acesso: 100 mg IM. Manutenção: 50 mg EV de 6/6h (200 mg/24 h) ou infusão contínua de 200 mg/24 h. Não há risco de superdose na emergência. Colher cortisol e ACTH antes, só se não atrasar a dose (sob estresse, cortisol < 5 µg/dL confirma e > 20 torna a crise improvável).\n   • SEM HIDROCORTISONA: metilprednisolona 20 mg EV de 12/12h (plano B). Dexametasona 4 mg EV de 12/12h só se não houver outra: não repõe mineralocorticoide, suprime o eixo e deve ser evitada em gestante e na primária com K alto.\n   • APOPLEXIA HIPOFISÁRIA (cefaleia súbita, perda visual, oftalmoplegia): hidrocortisona 100 mg antes da imagem, RM ou TC de sela e neurocirurgia. HEMORRAGIA ADRENAL: hidrocortisona 100 mg e TC de abdome.\n3) VOLUME: SF 0,9% 1.000 mL em 30 a 60 min. No choque, repetir bólus de 500 mL guiado pela resposta, até 20–30 mL/kg. Idoso, IC e DRC: bólus de 500 mL e reavaliar (ausculta, SpO2, POCUS). Depois 250–500 mL/h conforme a resposta; as primeiras 24 h somam 4 a 6 L, menos no idoso, cardiopata e renal crônico. Meta: PAM ≥ 65 mmHg e diurese ≥ 0,5 mL/kg/h.\n   • VASOPRESSOR: noradrenalina se PAM < 65 mmHg depois de 1–2 L (ou antes se muito baixa). A resposta ao corticoide costuma ser rápida: sem resposta em 1–2 h, rever a causa do choque (sepse oculta, hemorragia adrenal, takotsubo).\n4) GLICOSE: HGT na chegada e de 1/1 h até estabilizar (30/30 min se hipoglicemia). HGT < 70: glicose 50% 40 mL (4 ampolas) EV em bólus lento. Em jejum: glicose no soro de manutenção.\n5) ELETRÓLITOS: ECG na chegada e K de 4/4 h. ECG alterado ou K ≥ 6,5: gluconato de cálcio e medidas para hipercalemia (ver o protocolo de hipercalemia). Glicoinsulina só com glicemia normal e HGT de 1/1 h, pois a crise adrenal faz hipoglicemia fácil.\n   • SÓDIO: Na de 2/2 a 4/4 h nas primeiras 24 h. Com o corticoide o ADH cai e a diurese aquosa pode corrigir demais. Subir no máximo 8 mEq/L em 24 h; no alto risco (Na ≤ 105, alcoolismo, desnutrição, hipocalemia, hepatopatia), 4 a 6 mEq/L.\n6) TRATAR O GATILHO: gastroenterite e infecção são os mais comuns, depois cirurgia, trauma, parto, IAM e suspensão do corticoide. Se infecção: culturas e antibiótico na 1ª hora.\n7) EXAMES: glicemia, Na, K, ureia, creatinina, Ca, Mg, gasometria venosa com lactato, hemograma (eosinófilos e linfócitos), ECG, culturas, urina tipo I, Rx de tórax, troponina se dor torácica, beta-hCG em mulher em idade fértil. TSH e T4 livre se suspeita de doença da hipófise.\n8) INTUBAÇÃO: hidrocortisona antes da indução. Escolher o indutor pela hemodinâmica, em dose reduzida. Nunca etomidato em infusão contínua. Com hipercalemia, rocurônio em vez de succinilcolina.\n9) DESTINO: UTI se PAM < 65 depois de 1–2 L, vasopressor, rebaixamento ou hipoglicemia recorrente. Enfermaria se estável, sem vasopressor e aceitando via oral.\n10) DESMAME em 24 a 72 h (estável, gatilho controlado, comendo): hidrocortisona 100 mg em 24 h no dia seguinte e depois via oral no dobro da dose habitual por 48 h, até voltar à dose de casa. Primeira crise, sem dose de casa: hidrocortisona VO 40 mg/dia em 2–3 tomadas (ou prednisona/prednisolona 10 mg/dia) até a endocrinologia. Fludrocortisona só na primária, quando a hidrocortisona cair abaixo de 50 mg/dia. Quem usa rifampicina, fenitoína, carbamazepina ou fenobarbital precisa de dose de manutenção maior.\n11) ANTES DA ALTA: ninguém sai sem o plano do dia de doença por escrito e sem saber aplicar a hidrocortisona IM 100 mg em casa. Febre > 38 °C: dobrar a dose oral por 2 a 5 dias; febre > 39 °C: triplicar. Vômitos ou diarreia que impeçam o comprimido, trauma importante ou cirurgia de urgência: injeção IM e pronto-socorro. Avisar o anestesista antes de qualquer cirurgia ou sedação.",
+    "meds": [
+      {
+        "name": "Hidrocortisona succinato 100 mg (ataque)",
+        "via": "EV",
+        "qty": "1 frasco (100 mg)",
+        "poso": "NÃO esperar o cortisol. Reconstituir 100 mg em 2 mL de água destilada, diluir em 20 mL de SF 0,9% e correr em 2–3 min. Sem acesso venoso: 100 mg IM. Não há risco de superdose na emergência. Colher cortisol e ACTH antes só se não atrasar."
+      },
+      {
+        "name": "Hidrocortisona succinato 100 mg (manutenção)",
+        "via": "EV",
+        "qty": "50 mg (1/2 frasco) por dose",
+        "poso": "50 mg EV de 6/6h (200 mg/24 h): 1 mL do frasco reconstituído em 2 mL + 100 mL SF 0,9% em 30 min. Alternativa: 200 mg/24 h em infusão contínua. No dia seguinte, se estável: 100 mg em 24 h."
+      },
+      {
+        "name": "SF 0,9% (1ª hora)",
+        "via": "EV",
+        "qty": "1.000 mL em 30 a 60 min",
+        "poso": "No choque, repetir bólus de 500 mL guiado pela resposta (até 20–30 mL/kg). Idoso, IC, DRC: bólus de 500 mL e reavaliar com ausculta, SpO2 e POCUS."
+      },
+      {
+        "name": "SF 0,9% (manutenção)",
+        "via": "EV",
+        "qty": "250 a 500 mL/h",
+        "poso": "Depois da 1ª hora, titular pela resposta. As primeiras 24 h costumam somar 4 a 6 L, menos no idoso, no cardiopata e no renal crônico. Meta: PAM ≥ 65 mmHg e diurese ≥ 0,5 mL/kg/h."
+      },
+      {
+        "name": "Glicose hipertônica 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "40 mL (4 ampolas)",
+        "poso": "Se HGT < 70 mg/dL: bólus lento. Em jejum: glicose no soro de manutenção. A hipoglicemia costuma corrigir com volume e hidrocortisona em poucas horas."
+      },
+      {
+        "name": "Noradrenalina hemitartarato 2 mg/mL = 1 mg/mL de base, ampola 4 mL",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5%",
+        "poso": "Se PAM < 65 mmHg depois de 1–2 L, ou antes se a PAM estiver muito baixa. Solução de 64 mcg/mL. Iniciar a 5 mL/h e titular. mL/h = mcg/kg/min × peso (kg) × 0,94. Sem resposta, rever a causa do choque."
+      },
+      {
+        "name": "Fludrocortisona 0,1 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Só na insuficiência adrenal PRIMÁRIA e quando a hidrocortisona cair abaixo de 50 mg/dia: 0,05 a 0,2 mg 1x/dia. Não precisa na secundária nem na induzida por corticoide."
+      }
+    ]
   }
 ]

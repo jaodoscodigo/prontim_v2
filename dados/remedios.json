@@ -181,7 +181,7 @@
     "via": "EV",
     "qty": "1 frasco",
     "cls": "Corticosteroide sistêmico",
-    "poso": "Se VO indisponível (escolha do manual): 40 mg EV de 6/6h por 72 horas."
+    "poso": "Se VO indisponível (escolha do manual): 40 mg EV de 6/6h por 72 horas. Crise adrenal sem hidrocortisona (plano B): 20 mg EV de 12/12h (40 mg/dia)."
   },
   {
     "id": "m_hidrocortisona_100",
@@ -189,7 +189,7 @@
     "via": "EV",
     "qty": "2 frascos (ataque) / 1 frasco (manutenção)",
     "cls": "Corticosteroide sistêmico",
-    "poso": "Alternativa EV: 200 mg EV ataque, seguidos de 100 mg EV de 8/8h por 5 a 7 dias."
+    "poso": "Alternativa EV: 200 mg EV ataque, seguidos de 100 mg EV de 8/8h por 5 a 7 dias. Crise adrenal: 100 mg EV em bólus (ou IM sem acesso) sem esperar o cortisol, depois 50 mg EV de 6/6h (200 mg/24 h) ou infusão contínua; dia seguinte 100 mg em 24 h. Não há risco de superdose na emergência."
   },
   {
     "id": "m_sulfato_magnesio_50",
@@ -333,7 +333,7 @@
     "via": "IM",
     "qty": "1,5 mL (6 mg)",
     "cls": "Corticosteroide (maturação pulmonar)",
-    "poso": "1,5 mL (6 mg) IM de 12/12 horas por 2 dias."
+    "poso": "1,5 mL (6 mg) IM de 12/12 horas por 2 dias. Crise adrenal só se não houver outra opção: 4 mg EV de 12/12h; não repõe mineralocorticoide e suprime o eixo; evitar em gestante e na primária com K alto."
   },
   {
     "id": "m_fenitoina_250",
@@ -798,5 +798,21 @@
     "qty": "1 frasco (225 mL)",
     "cls": "Eletrólito (≈ 0,8 mEq K+/mL)",
     "poso": "Hipocalemia leve (3,1–3,5 mEq/L) ou dificuldade de deglutição: 15 mL (~12 mEq) VO de 8/8h por 5 dias, diluído em água/suco após refeição."
+  },
+  {
+    "id": "m_fludrocortisona_01",
+    "name": "Fludrocortisona 0,1 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Mineralocorticoide",
+    "poso": "Insuficiência adrenal primária, quando a hidrocortisona cair abaixo de 50 mg/dia: 0,05 a 0,2 mg 1x/dia. Não precisa na secundária nem na induzida por corticoide."
+  },
+  {
+    "id": "m_hidrocortisona_vo_10",
+    "name": "Hidrocortisona 10 mg (comprimido)",
+    "via": "VO",
+    "qty": "120 comprimidos (30 dias)",
+    "cls": "Glicocorticoide",
+    "poso": "Reposição na insuficiência adrenal e alta após crise: 40 mg/dia em 2 a 3 tomadas (primeira crise, até a endocrinologia). Sick day: dobrar a dose se febre > 38 °C e triplicar se > 39 °C, por 2 a 5 dias. Confirmar a disponibilidade da apresentação."
   }
 ]
