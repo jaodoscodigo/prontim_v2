@@ -1306,5 +1306,153 @@
         "poso": "Alternativa se refratário a volume, PAS ≥ 90 mmHg e uso prévio de betabloqueador. Sem bólus de ataque. 0,05–0,2 mcg/kg/min por 24 h (70 kg: 8,4 a 33,6 mL/h)."
       }
     ]
+  },
+  {
+    "id": "d_oxigenoterapia",
+    "name": "Oxigenoterapia na emergência (adulto)",
+    "cid": "R09.0",
+    "templateId": "tpl_oxigenoterapia_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_oxigenoterapia_internamento"
+    },
+    "hda": "Dispneia, dessaturação ou insuficiência respiratória aguda há __. Doença pulmonar/cardíaca prévia: ( ) DPOC/retentor de CO2 ( ) asma ( ) ICC ( ) IAM ( ) TEP ( ) AVC ( ) sepse ( ) pós-PCR ( ) nenhuma. Sintomas associados (tosse, febre, chiado, dor torácica, rebaixamento): __. Uso prévio de O2 domiciliar? ( ) não ( ) sim, __ L/min.",
+    "ef": "Geral: BEG/REG/MEG, esforço respiratório (uso de musculatura acessória, tiragem), fala (frases completas/palavras), cianose, nível de consciência.\nSinais vitais: FR __, SpO2 __% (em __), FC __, PA __, temperatura __ °C.\nAR: MV __, estertores, sibilos, roncos ou tórax silencioso __.\nExtremidades: perfusão periférica (TEC), hipotermia, esmalte/pigmentação ungueal (confiabilidade da oximetria).",
+    "conduta": "1) CHECAR A CONFIABILIDADE DA SpO2: descartar artefatos antes de escalonar O2 — anemia grave, baixa perfusão tecidual, hipotermia, movimento do paciente, interferência luminosa e esmalte/pigmentação nas unhas.\n2) DEFINIR A META DE SpO2 (EVITAR HIPERÓXIA — causa vasoconstrição coronariana e sistêmica):\n   • Geral: 90–96% (manual; BTS: 94–98% sem risco de hipercapnia).\n   • DPOC ou risco de hipercapnia: 88–92%.\n   • Sepse, AVC e pós-PCR: > 92% (pós-PCR: 92–98%).\n   • IAM, TEP e ICC: > 90% (ofertar O2 apenas se SpO2 < 90%).\n   • Crise asmática (GINA 2026): ofertar O2 se SpO2 < 92%.\n3) ESCOLHER O DISPOSITIVO CONFORME GRAVIDADE:\n   • Cateter nasal (CN): até 6 L/min (FiO2 imprecisa; hipoxemia leve; permite falar e comer; adicionar umidificador se fluxo alto/uso prolongado).\n   • Máscara de Venturi: FiO2 fixa 24–50% — ideal para DPOC; respeitar fluxo gravado na válvula (aumentar o fluxo NÃO aumenta a FiO2).\n   • Máscara simples: 5–12 L/min (até ~60% FiO2; mínimo 5 L/min para não reinalar CO2).\n   • Máscara com reservatório não reinalante (MNR): 10–15 L/min (até ~90%; manter bolsa inflada!). Hipoxemia grave (< 85%). Em flush rate (> 40 L/min): FiO2 próxima a 100% na pré-oxigenação.\n   • Bolsa-válvula-máscara (Ambu): inconsciente sem drive, IRpA grave ou pré-oxigenação (técnica C-E, idealmente 4 mãos).\n4) INVESTIGAR A CAUSA E ESCALONAR: a oxigenoterapia é ponte enquanto se trata a causa (asma, DPOC, TEP, EAP, pneumonia, pneumotórax, anemia). Se esforço respiratório, acidose respiratória ou hipoxemia refratária → VNI (CPAP/BiPAP) ou IOT + ventilação mecânica.\n5) MONITORIZAÇÃO: oximetria contínua, gasometria arterial se grave/suspeita de hipercapnia, reavaliar FR e consciência. Desmamar gradualmente para manter dentro da meta.",
+    "meds": [
+      {
+        "name": "Oxigênio por cateter nasal (CN)",
+        "via": "Inalatório",
+        "qty": "1 a 6 L/min",
+        "poso": "Hipoxemia leve (FiO2 imprecisa). Máximo 6 L/min; adicionar umidificador se fluxo alto ou uso prolongado."
+      },
+      {
+        "name": "Oxigênio por máscara de Venturi",
+        "via": "Inalatório",
+        "qty": "FiO2 fixa 24% a 50%",
+        "poso": "Ideal para DPOC (meta SpO2 88–92%). Respeitar o fluxo gravado na válvula."
+      },
+      {
+        "name": "Oxigênio por máscara com reservatório não reinalante (MNR)",
+        "via": "Inalatório",
+        "qty": "10 a 15 L/min",
+        "poso": "Hipoxemia grave (SpO2 < 85%). Bolsa sempre inflada. Pré-oxigenação: flush rate (> 40 L/min)."
+      }
+    ]
+  },
+  {
+    "id": "d_tv_estavel",
+    "name": "Taquicardia ventricular (TV) estável (adulto)",
+    "cid": "I47.2",
+    "templateId": "tpl_tv_estavel_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_tv_estavel_internamento"
+    },
+    "hda": "Palpitações rápidas, tontura leve ou desconforto torácico inespecífico iniciados há __, SEM critérios de instabilidade (Os 5 D's): ( ) dor torácica anginosa; ( ) dispneia/ICC/EAP; ( ) dessaturação; ( ) ↓ consciência/síncope; ( ) hipotensão/choque. História de IAM prévio, IC, cardiomiopatia, CDI, distúrbios de K/Mg, uso de drogas que prolongam QT ou estimulantes: __.",
+    "ef": "Geral: BEG/REG, vigil, orientado, perfundido.\nCV: ritmo regular (monomórfica) ou irregular (polimórfica/FA com aberrância), taquicárdico, pulsos presentes e simétricos, sem sinais de baixo débito ou B3/estase jugular.\nAR: MV+ bilateralmente, sem estertores crepitantes.\nExtremidades: quentes, TEC < 3 s, sem edema importante.",
+    "conduta": "1) TODO PACIENTE COM TV VAI PARA A SALA DE EMERGÊNCIA (mesmo estável): monitorização contínua, 2 acessos calibrosos, desfibrilador com pás/pads à beira do leito. Toda taquicardia de QRS largo (≥ 120 ms) é TV até prova em contrário!\n2) CONFIRMAR ESTABILIDADE E MORFOLOGIA (ECG 12 derivações):\n   • Sem os 5 D's (dor torácica, dispneia/ICC, dessaturação, ↓ consciência, hipotensão/choque). Se surgir qualquer um → TV INSTÁVEL (choque elétrico imediato!).\n   • Se irregularmente irregular e monomórfica: suspeitar de FA com aberrância de condução (tratar como FA).\n   • ATENÇÃO (PDF pág. 64–65): diferente da FA, a TV NÃO tem risco aumentado de evento cardioembólico na reversão — a CVES (100 J bifásico com sedoanalgesia) é a opção mais segura e eficaz mesmo em TV estável se baixo risco anestésico!\n3) TV MONOMÓRFICA ESTÁVEL (se optar por antiarrítmico):\n   • 1ª linha: AMIODARONA EV — ataque 150 mg + 100 mL SG 5% em 10 min (pode repetir se recorrência) + manutenção 900 mg (18 mL) + 482 mL SG 5% em BIC (33 mL/h por 6 h; depois 16 mL/h por 18 h).\n   • 2ª linha / isquemia / refratária: LIDOCAÍNA 2% (sem vasoconstritor) — ataque 1–1,5 mg/kg EV lento + manutenção 1–4 mg/min (15–60 mL/h da solução 4 mg/mL).\n   • Alternativas AHA ACLS (não disponíveis em todo serviço no Brasil): procainamida (20–50 mg/min, máx. 17 mg/kg; evitar em ICFEr e QT longo) ou sotalol (100 mg EV em 5 min; evitar se QT longo).\n   • Não reverteu? Seguir CVES 100 J (OSASCO).\n4) TV POLIMÓRFICA (geralmente instável → desfibrilar 200 J!):\n   • COM QT longo (Torsades de Pointes): SULFATO DE MAGNÉSIO 2 g EV em 15 min (mesmo se Mg normal; manutenção 0,5–1 g/h se recorrência), suspender fármacos que prolongam QT e manter K > 4,5 mEq/L. Se pausas/recorrente: considerar overdrive pacing/isoproterenol.\n   • COM QT normal: maior causa é SCA/isquemia aguda → urgenciar CATE/angioplastia primária, betabloqueador (metoprolol EV se sem IC/choque) e amiodarona.\n5) PÓS-REVERSÃO E DESTINO: ECG 12 derivações em ritmo sinusal (medir QTc e pesquisar isquemia), eletrólitos (K, Mg, Ca), troponina, função renal, TSH. Internar em UTI/unidade coronariana e solicitar cardiologia/eletrofisiologia (investigar cardiopatia estrutural, avaliar CDI e ablação por cateter — ESC 2022).",
+    "meds": [
+      {
+        "name": "Amiodarona 150 mg/3 mL",
+        "via": "EV (BIC)",
+        "qty": "Ataque 1 amp (150 mg) + manutenção 6 amp (900 mg)",
+        "poso": "1ª linha na TV monomórfica estável: ataque 150 mg + 100 mL SG 5% em 10 min; manutenção 900 mg + 482 mL SG 5% em BIC (33 mL/h por 6 h; depois 16 mL/h por 18 h)."
+      },
+      {
+        "name": "Lidocaína 2% (20 mg/mL)",
+        "via": "EV (BIC)",
+        "qty": "100 mL (2.000 mg) + 400 mL SG 5% (4 mg/mL)",
+        "poso": "2ª linha / isquemia / refratária: ataque 1–1,5 mg/kg EV lento; manutenção 1–4 mg/min (15–60 mL/h)."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "4 mL (2 g) + 100 mL SG 5%",
+        "poso": "TV polimórfica com QT longo (Torsades de Pointes), mesmo se Mg normal: EV em 15 min (manutenção 0,5–1 g/h se recorrência)."
+      }
+    ]
+  },
+  {
+    "id": "d_tv_instavel",
+    "name": "Taquicardia ventricular (TV) instável (adulto)",
+    "cid": "I47.2",
+    "templateId": "tpl_tv_instavel_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_tv_instavel_internamento"
+    },
+    "hda": "Palpitações súbitas, síncope, dor torácica, dispneia intensa ou rebaixamento há __, COM critério(s) de instabilidade (Os 5 D's): ( ) dor torácica anginosa; ( ) dispneia (ICC/EAP); ( ) dessaturação; ( ) ↓ consciência/síncope; ( ) hipotensão/choque. História de IAM prévio, IC, CDI, drogas que prolongam QT ou distúrbios eletrolíticos: __.",
+    "ef": "Geral: REG/MEG, sudorético, agitado ou sonolento, palidez/cianose.\nCV: ritmo taquicárdico (regular ou irregular), pulsos finos (confirmar pulso central — se ausente, iniciar PCR/ACLS!), sinais de choque/baixo débito, B3 ou estase jugular.\nAR: MV+ com/sem estertores crepitantes difusos (EAP).\nExtremidades: frias, TEC > 3 s.",
+    "conduta": "1) CHECAR PULSO CENTRAL IMEDIATAMENTE: se SEM pulso → protocolo de PCR / FV-TVsp (RCP + desfibrilação imediata + adrenalina + amiodarona/lidocaína).\n2) TV INSTÁVEL COM PULSO (qualquer um dos 5 D's: dor torácica, dispneia/ICC/EAP, dessaturação, ↓ consciência, hipotensão/choque): CHOQUE ELÉTRICO IMEDIATO — NÃO atrasar por exames ou sedação se deterioração rápida!\n   • TV MONOMÓRFICA (QRS largo e regular): CARDIOVERSÃO ELÉTRICA SINCRONIZADA (modo SYNC LIGADO — confirmar espículas em cima do QRS!). Carga inicial: 100 J bifásico (AHA 2025; seguir o aparelho; se desconhecida, carga máxima). Escalonar se não reverter.\n   • TV POLIMÓRFICA (QRS largo e variável): DESFIBRILAÇÃO IMEDIATA (modo SYNC DESLIGADO — o aparelho não sincroniza QRS polimórfico!). Carga inicial: 200 J bifásico e cargas progressivas se não reverter.\n3) PROTOCOLO O.S.A.S.C.O. PARA CVES (págs. 66–68): orientar/monitorizar (pads anterolateral ou anteroposterior com pressão firme); sedoanalgesia se consciente (Fentanil 1 mcg/kg + Etomidato 0,1 mg/kg; alternativas: Propofol 0,5 mg/kg se sem hipotensão, Cetamina 1–2 mg/kg ou Midazolam 0,02 mg/kg de 1 mg/mL); ambuzar com O2 100%; SYNC (só se monomórfica!); cardioverter; observar.\n4) SEM RISCO CARDIOEMBÓLICO (PDF pág. 65): diferente da FA, não há contraindicação por tempo de arritmia — cardioversão é segura e imediata em qualquer paciente.\n5) TRATAR E EVITAR RECORRÊNCIA APÓS CHOQUE:\n   • TV monomórfica recorrente/refratária: AMIODARONA EV (150 mg em 10 min + BIC 33 mL/h 6 h → 16 mL/h 18 h). 2ª linha/isquemia: lidocaína 2% EV.\n   • TV polimórfica com QT longo (Torsades de Pointes): SULFATO DE MAGNÉSIO 2 g EV em 15 min (mesmo se Mg normal), suspender QT-prolongadores e manter K > 4,5 mEq/L.\n   • TV polimórfica com QT normal: alta suspeita de SCA → urgenciar CATE/revascularização, betabloqueador (se sem choque/IC) e amiodarona.\n6) PÓS-REVERSÃO E DESTINO: internação em UTI/unidade coronariana com monitorização contínua, ECG de 12 derivações (isquemia e QTc), eletrólitos (K, Mg, Ca), troponina e gasometria; O2 se SpO2 < 90% (pós-PCR: 92–98%). Acionar cardiologia/eletrofisiologia (CDI, ablação).",
+    "meds": [
+      {
+        "name": "Fentanil 50 mcg/mL",
+        "via": "EV",
+        "qty": "1 mcg/kg",
+        "poso": "Analgesia para CVES se consciente (não atrasar choque se deterioração): 50 kg: 1,0 mL | 60 kg: 1,2 mL | 70 kg: 1,4 mL | 80 kg: 1,6 mL."
+      },
+      {
+        "name": "Etomidato 2 mg/mL",
+        "via": "EV",
+        "qty": "0,1 mg/kg",
+        "poso": "Sedação para CVES se consciente (melhor perfil hemodinâmico): 50 kg: 2,5 mL | 60 kg: 3,0 mL | 70 kg: 3,5 mL | 80 kg: 4,0 mL."
+      },
+      {
+        "name": "Amiodarona 150 mg/3 mL",
+        "via": "EV (BIC)",
+        "qty": "Ataque 1 amp (150 mg) + manutenção 6 amp (900 mg)",
+        "poso": "Recorrência/refratariedade ou TVP com QT normal: 150 mg + 100 mL SG 5% em 10 min; manutenção 900 mg + 482 mL SG 5% em BIC (33 mL/h 6 h → 16 mL/h 18 h)."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "4 mL (2 g) + 100 mL SG 5%",
+        "poso": "Se TV polimórfica com QT longo (Torsades de Pointes), mesmo com Mg normal: EV em 15 min (recorrência: 0,5–1 g/h em BIC)."
+      }
+    ]
+  },
+  {
+    "id": "d_hipocalemia",
+    "name": "Hipocalemia (adulto)",
+    "cid": "E87.6",
+    "templateId": "tpl_hipocalemia_internamento",
+    "templateIds": {
+      "comum": "tpl_hipocalemia_alta",
+      "especial": "",
+      "internamento": "tpl_hipocalemia_internamento"
+    },
+    "hda": "Potássio sérico __ mEq/L. Sintomas: fadiga, mal-estar, câimbras, parestesias, fraqueza muscular (pesquisar padrão ascendente), náuseas/vômitos, constipação/distensão abdominal, palpitações, tontura ou síncope há __. Causas comuns: ( ) vômitos ( ) diarreia ( ) diurético de alça/tiazídico ( ) insulina/beta-2-agonista ( ) baixa ingesta ( ) anfotericina/laxativos ( ) outro: __. Uso de digoxina ou cardiopatia? ( ) não ( ) sim: __.",
+    "ef": "Geral: BEG/REG/MEG, hidratado ou desidratado, vigil.\nCV: ritmo regular/irregular (pesquisar extrassístoles/arritmias), bulhas normofonéticas.\nAbdome: plano/distendido, RHA presentes ou diminuídos/ausentes (íleo paralítico).\nNeurológico: força muscular em 4 membros (fraqueza proximal/ascendente?), reflexos profundos (hiporreflexia?).",
+    "conduta": "1) CLASSIFICAR E CHECAR GRAVIDADE (PDF pág. 125):\n   • Leve: K+ 3,1–3,5 mEq/L (em geral assintomática).\n   • Moderada: K+ 2,5–3,0 mEq/L (fadiga, mal-estar; pode exigir EV se sintomática/alteração no ECG/cardiopata).\n   • Grave: K+ < 2,5 mEq/L (risco de fraqueza ascendente/paralisia, íleo paralítico, alcalose metabólica e arritmias graves).\n2) DESCARTAR PSEUDO-HIPOCALEMIA E REALIZAR ECG: em moderada/grave ou sintomática → ECG 12 derivações (onda T achatada/invertida, infra de ST, onda U proeminente, QT longo, arritmias) + monitorização contínua. Dosar magnésio, cálcio, ureia, creatinina e gasometria.\n3) REPOSIÇÃO ORAL (leve 3,1–3,5 mEq/L assintomática, ou adjuvante se tolerar VO):\n   • Slow-K (KCl 600 mg ≈ 8 mEq): 1 cp VO 8/8h por 5 dias (com alimento e água; não deitar logo após).\n   • Ou Xarope KCl 6% (≈ 0,8 mEq/mL): 15 mL VO 8/8h por 5 dias.\n4) REPOSIÇÃO ENDOVENOSA (grave < 2,5, moderada sintomática, alteração ECG, cardiopata/digoxina ou intolerância VO):\n   • NUNCA fazer KCl EV em bólus direto (parada cardíaca!).\n   • DILUENTE PREFERENCIAL: SF 0,9% (evitar SG 5% inicialmente, pois libera insulina e piora a hipocalemia!).\n   • Acesso periférico (AVP): KCl 19,1% 8 mL (~20,5 mEq) + 500 mL SF 0,9% (~40 mEq/L) em BIC a 125 mL/h (4 h). Limites AVP: até 40 mEq/L e 10 mEq/h.\n   • Acesso central (CVC): KCl 19,1% 20 mL (~51 mEq) + 500 mL SF 0,9% (~100 mEq/L) em BIC a 200 mL/h (2,5 h). Limites padrão CVC: até 20 mEq/h (concentração 80–120 mEq/L; até 40 mEq/h só em UTI sob monitorização contínua se arritmia maligna).\n   • Associar reposição VO se tolerar e sem íleo paralítico.\n5) SEMPRE CHECAR E REPOR MAGNÉSIO (hipocalemia refratária não corrige com Mg baixo; NÃO misturar KCl e MgSO4 na mesma bolsa!):\n   • Leve: MgSO4 50% 4 mL (2 g; eq. 20 mL de MgSO4 10%) na hidratação de 12/12h a 24/24h.\n   • Grave (Mg < 1,0 mg/dL): MgSO4 50% 4 mL (2 g) + 100 mL SF 0,9% ou SG 5% EV em BI em 1 h.\n6) REAVALIAÇÃO E CAUSA: repetir K+ em 1–4 h após reposição EV. Meta geral: ≥ 3,5 mEq/L (cardiopatas/IAM/IC/digoxina: ≥ 4,0 mEq/L; Torsades: > 4,5 mEq/L). Tratar causa (suspender/ajustar diuréticos, controlar vômitos/diarreia). Alta apenas se K+ em elevação/estável, assintomático e ECG normal.",
+    "meds": [
+      {
+        "name": "Cloreto de potássio (KCl) 19,1%",
+        "via": "EV (BIC)",
+        "qty": "8 mL (AVP) ou 20 mL (CVC) + 500 mL SF 0,9%",
+        "poso": "NUNCA em bólus! AVP: 8 mL + 500 mL SF 0,9% a 125 mL/h (4 h). CVC: 20 mL + 500 mL SF 0,9% a 200 mL/h (2,5 h)."
+      },
+      {
+        "name": "Cloreto de potássio 600 mg (Slow-K)",
+        "via": "VO",
+        "qty": "15 comprimidos",
+        "poso": "1 cp VO de 8/8h por 5 dias (com alimento e água; não deitar em 30 min)."
+      },
+      {
+        "name": "Cloreto de potássio xarope 6%",
+        "via": "VO",
+        "qty": "1 frasco (225 mL)",
+        "poso": "Alternativa ao comprimido: 15 mL VO de 8/8h por 5 dias, após refeição."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "4 mL (2 g) + 100 mL SF 0,9%",
+        "poso": "Se hipomagnesemia ou hipocalemia refratária (bolsa separada do KCl!): grave (< 1,0) correr em 1 h; leve na hidratação 12/12–24/24h."
+      }
+    ]
   }
 ]

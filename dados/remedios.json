@@ -766,5 +766,37 @@
     "qty": "5 mL (12,5 mg) + 495 mL SG 5% (25 mcg/mL)",
     "cls": "Inodilatador (sensibilizador de cálcio)",
     "poso": "Alternativa inodilatadora em uso crônico de betabloqueador. Contraindicada se PAS < 90 mmHg; evitar bólus de ataque se hipotensão ou risco de queda pressórica. Fórmula: mL/h = mcg/kg/min × peso × 2,4. Infusão contínua por 24 h: 0,05–0,2 mcg/kg/min (70 kg: 8,4 a 33,6 mL/h). Efeito prolongado por metabólitos ativos."
+  },
+  {
+    "id": "m_lidocaina_2",
+    "name": "Lidocaína 2% (20 mg/mL)",
+    "via": "EV (BIC)",
+    "qty": "100 mL (2.000 mg) + 400 mL SG 5% (4 mg/mL)",
+    "cls": "Antiarrítmico (classe Ib)",
+    "poso": "TV refratária à amiodarona ou associada à isquemia (sem vasoconstritor!). Ataque: 1–1,5 mg/kg EV em bólus lento (70 kg: 3,5–5,2 mL da solução 2% pura; manual: 1,5 mg/kg). Pode repetir 0,5–0,75 mg/kg a cada 5–10 min (máx. 3 mg/kg). Manutenção em BIC (4 mg/mL): 1–4 mg/min = 15 a 60 mL/h por 24 h. Reduzir dose na hepatopatia, IC grave e idosos; vigiar neurotoxicidade (parestesias, sonolência, convulsão)."
+  },
+  {
+    "id": "m_kcl_191",
+    "name": "Cloreto de potássio (KCl) 19,1%",
+    "via": "EV (BIC)",
+    "qty": "8 mL (AVP) ou 20 mL (CVC) + 500 mL SF 0,9%",
+    "cls": "Eletrólito (1 mL ≈ 2,56 mEq K+)",
+    "poso": "NUNCA fazer em bólus direto (risco de PCR)! Preferir SF 0,9% (evitar SG 5% inicialmente). AVP: 8 mL (~20,5 mEq) + 500 mL SF 0,9% (~40 mEq/L) a 125 mL/h em BIC (4 h; teto AVP: 40 mEq/L e 10 mEq/h). CVC: 20 mL (~51 mEq) + 500 mL SF 0,9% (~100 mEq/L) a 200 mL/h em BIC (2,5 h; teto padrão: 20 mEq/h — até 40 mEq/h apenas em UTI sob monitorização contínua se arritmia maligna)."
+  },
+  {
+    "id": "m_kcl_600_vo",
+    "name": "Cloreto de potássio 600 mg (Slow-K)",
+    "via": "VO",
+    "qty": "15 comprimidos",
+    "cls": "Eletrólito (≈ 8 mEq K+/cp)",
+    "poso": "Hipocalemia leve (3,1–3,5 mEq/L) ou reposição complementar: 600 mg (1 cp) VO de 8/8h por 5 dias (em moderada assintomática pode usar 1–2 cp 8/8h). Tomar com refeição e bastante água; não deitar por 30 min (risco de irritação esofágica)."
+  },
+  {
+    "id": "m_kcl_xarope_6",
+    "name": "Cloreto de potássio xarope 6%",
+    "via": "VO",
+    "qty": "1 frasco (225 mL)",
+    "cls": "Eletrólito (≈ 0,8 mEq K+/mL)",
+    "poso": "Hipocalemia leve (3,1–3,5 mEq/L) ou dificuldade de deglutição: 15 mL (~12 mEq) VO de 8/8h por 5 dias, diluído em água/suco após refeição."
   }
 ]
