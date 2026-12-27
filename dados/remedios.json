@@ -1406,5 +1406,213 @@
     "qty": "15 comprimidos",
     "cls": "Anti-inflamatório não esteroidal (AINE)",
     "poso": "Guia da UPA pág. 67: 1 comprimido (50 mg) VO de 8/8h por até 5 dias (preferir após as refeições). Evitar em DRC, doença cardiovascular significativa, úlcera péptica e gestação."
+  },
+  {
+    "id": "m_oseltamivir_75",
+    "name": "Fosfato de oseltamivir 75 mg",
+    "via": "VO",
+    "qty": "10 cápsulas",
+    "cls": "Antiviral (inibidor da neuraminidase)",
+    "poso": "Manual Ficha Verde/Amarela págs. 22–24 / Ministério da Saúde: 75 mg VO de 12/12h por 5 dias (preferir nas primeiras 48 h; indicado em SRAG/internação ou fatores de risco/piora clínica — disponível no SUS). Ajuste renal: ClCr > 60 = 75 mg 12/12h; ClCr > 30–60 = 30 mg 12/12h; ClCr > 10–30 = 30 mg 24/24h; HD = 30 mg após cada sessão; DP = 30 mg 1x/semana."
+  },
+  {
+    "id": "m_dexclorfeniramina_2",
+    "name": "Dexclorfeniramina 2 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Anti-histamínico H1 de 1ª geração",
+    "poso": "Guia da UPA pág. 16 (Histamin®): 1 comprimido (2 mg) VO de 8/8h por 3 a 5 dias. Causa sonolência e efeitos anticolinérgicos (não dirigir; evitar em idosos, glaucoma e retenção urinária). Preferir anti-histamínicos de 2ª geração (loratadina/cetirizina) quando disponíveis."
+  },
+  {
+    "id": "m_dexclorfeniramina_betametasona",
+    "name": "Dexclorfeniramina 2 mg + Betametasona 0,25 mg (Celestrat)",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Anti-histamínico H1 + corticosteroide sistêmico",
+    "poso": "Guia da UPA pág. 17: 1 comprimido VO de 8/8h por curto prazo (3–5 dias) apenas em crises alérgicas intensas refratárias. Não é tratamento de rotina da rinite alérgica (preferir corticoide intranasal + anti-histamínico de 2ª geração). Causa sonolência; cautela em DM, HAS, úlcera e idosos."
+  },
+  {
+    "id": "m_cloperastina_354",
+    "name": "Cloperastina 3,54 mg/mL (xarope)",
+    "via": "VO",
+    "qty": "1 frasco",
+    "cls": "Antitussígeno",
+    "poso": "Manual pág. 34: adulto — 10 mL VO de 8/8h por curto prazo (se tosse seca incômoda). Evitar em tosse produtiva; pode causar leve sonolência."
+  },
+  {
+    "id": "m_levodropropizina_6",
+    "name": "Levodropropizina 6 mg/mL (xarope)",
+    "via": "VO",
+    "qty": "1 frasco",
+    "cls": "Antitussígeno periférico",
+    "poso": "Adulto (bula brasileira / Percof®): 10 mL (60 mg) VO até 3x/dia, intervalo mínimo de 6 h (dose máx. 30 mL/dia = 180 mg/dia), por até 4–7 dias. Nota: corrige o Guia da UPA pág. 16 (que cita 15 mL de 6/6h = 60 mL/dia, acima da bula). Evitar em gestação, lactação, hepatopatia grave e hipersecreção brônquica."
+  },
+  {
+    "id": "m_codeina_30",
+    "name": "Codeína 30 mg",
+    "via": "VO",
+    "qty": "1 caixa (uso restrito)",
+    "cls": "Antitussígeno opioide (receita de controle especial)",
+    "poso": "RESERVA ESTRITA (Manual pág. 34 contraindica na tosse aguda viral; Guia da UPA pág. 16 cita 30 mg VO de 8/8h): se exceção clínica para tosse seca intratável, usar menor dose/tempo eficaz (ex.: 15–30 mg VO 8/8h por poucos dias). Risco de sedação, depressão respiratória, constipação e dependência; evitar em idosos, apneia do sono, asma/DPOC exacerbado e gestação."
+  },
+  {
+    "id": "m_metronidazol_vo_250",
+    "name": "Metronidazol 250 mg",
+    "via": "VO",
+    "qty": "28 comprimidos",
+    "cls": "Antibiótico / antiprotozoário (nitroimidazólico)",
+    "poso": "Vaginose bacteriana ou tricomoníase (Manual págs. 134 e 136; Guia da UPA pág. 104): 2 comprimidos (500 mg) VO de 12/12h por 7 dias (= 28 comprimidos; corrige erro de quantidade \"14 cp\" do Manual pág. 136). Dose única alternativa na tricomoníase: 8 cp (2 g) VO (menor eficácia em mulheres). Efeitos: gosto metálico, náuseas, cefaleia; evitar álcool durante o uso e por 24–72 h após."
+  },
+  {
+    "id": "m_metronidazol_gel_100",
+    "name": "Metronidazol gel/geleia vaginal 100 mg/g",
+    "via": "Vaginal",
+    "qty": "1 bisnaga + aplicadores",
+    "cls": "Antibiótico tópico vaginal (nitroimidazólico)",
+    "poso": "Vaginose bacteriana (Manual pág. 134): aplicar 1 aplicador cheio (5 g = 500 mg) intravaginal ao deitar por 7 noites (nota: Guia da UPA pág. 103 cita 14 noites; PCDT/CDC recomendam 5–7 noites). Não usar como rotina na tricomoníase (exige terapia oral sistêmica). Pode danificar preservativos de látex durante o uso."
+  },
+  {
+    "id": "m_clindamicina_creme_2",
+    "name": "Clindamicina creme vaginal 2%",
+    "via": "Vaginal",
+    "qty": "1 bisnaga + aplicadores",
+    "cls": "Antibiótico tópico vaginal (lincosamida)",
+    "poso": "Vaginose bacteriana — alternativa/gestantes (Manual pág. 134 / CDC): aplicar 1 aplicador cheio (5 g) intravaginal ao deitar por 7 noites. Pode enfraquecer preservativos e diafragma de látex por até 5 dias após o término."
+  },
+  {
+    "id": "m_fluconazol_150",
+    "name": "Fluconazol 150 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Antifúngico triazólico",
+    "poso": "Candidíase vulvovaginal não complicada (Manual pág. 135 / Guia da UPA pág. 103): 1 comprimido (150 mg) VO em dose única. CONTRAINDICADO em gestantes e lactantes (usar via vaginal)."
+  },
+  {
+    "id": "m_miconazol_creme_2",
+    "name": "Miconazol creme vaginal 2% (20 mg/g)",
+    "via": "Vaginal",
+    "qty": "1 bisnaga + aplicadores",
+    "cls": "Antifúngico imidazólico tópico",
+    "poso": "Candidíase vulvovaginal (Manual pág. 135 / PCDT-MS): aplicar 1 aplicador cheio (5 g) intravaginal ao deitar por 7 noites. Seguro em gestantes e lactantes. Pode enfraquecer preservativos de látex."
+  },
+  {
+    "id": "m_nistatina_creme_25000",
+    "name": "Nistatina creme vaginal 25.000 UI/g",
+    "via": "Vaginal",
+    "qty": "1 bisnaga + aplicadores",
+    "cls": "Antifúngico poliênico tópico",
+    "poso": "Candidíase vulvovaginal (Guia da UPA pág. 103 / SUS): aplicar 1 aplicador cheio intravaginal ao deitar por 14 noites. Seguro em gestantes e lactantes."
+  },
+  {
+    "id": "m_ciprofloxacino_colirio_03",
+    "name": "Ciprofloxacino 0,3% (solução oftálmica)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Antibiótico oftálmico (fluoroquinolona)",
+    "poso": "Conjuntivite bacteriana (Manual pág. 147): pingar 1 gota no(s) olho(s) afetado(s) de 6/6h por 7 dias. Boa cobertura inclusive para usuários de lentes de contato (suspender uso das lentes). Não encostar a ponta do frasco no olho."
+  },
+  {
+    "id": "m_tobramicina_colirio_03",
+    "name": "Tobramicina 0,3% (3 mg/mL — solução oftálmica)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Antibiótico oftálmico (aminoglicosídeo)",
+    "poso": "Conjuntivite bacteriana leve (Guia da UPA pág. 25): pingar 1 gota no(s) olho(s) afetado(s) de 6/6h por 7 dias. Nota: tobramicina isolada NÃO é contraindicada no glaucoma (cautela real aplica-se a colírios com corticoide). Em usuários de lente de contato, preferir fluoroquinolona."
+  },
+  {
+    "id": "m_moxifloxacino_colirio_05",
+    "name": "Moxifloxacino 0,5% (solução oftálmica)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Antibiótico oftálmico (fluoroquinolona de 4ª geração)",
+    "poso": "Alternativa na conjuntivite bacteriana (Manual pág. 147): 1 gota de 6/6h por 7 dias (bula/AAO padrão: 1 gota de 8/8h por 7 dias). Boa opção para usuários de lentes de contato ou falha inicial."
+  },
+  {
+    "id": "m_gatifloxacino_colirio_03",
+    "name": "Gatifloxacino 0,3% (solução oftálmica)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Antibiótico oftálmico (fluoroquinolona de 4ª geração)",
+    "poso": "Alternativa na conjuntivite bacteriana (Manual pág. 147): pingar 1 gota no olho acometido de 6/6h por 7 a 10 dias (manual cita 10 dias)."
+  },
+  {
+    "id": "m_carmelose_colirio_05",
+    "name": "Carmelose sódica 0,5% (colírio lubrificante)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Lubrificante ocular / lágrima artificial",
+    "poso": "Conjuntivites viral, bacteriana e alérgica (Manual págs. 147–149): aplicar 1 a 2 gotas no(s) olho(s) afetado(s) até 4x/dia (ou mais vezes conforme conforto). Aguardar 5–10 min entre diferentes colírios."
+  },
+  {
+    "id": "m_olopatadina_colirio_01",
+    "name": "Olopatadina 0,1% (solução oftálmica)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Anti-histamínico e estabilizador de mastócitos oftálmico",
+    "poso": "Conjuntivite alérgica (opção tópica de 1ª linha — AAO, sem corticoide): pingar 1 gota no(s) olho(s) afetado(s) de 12/12h (ou 0,2% 1x/dia)."
+  },
+  {
+    "id": "m_tobramicina_pomada_03",
+    "name": "Tobramicina 0,3% (pomada oftálmica)",
+    "via": "Oftálmico",
+    "qty": "1 bisnaga",
+    "cls": "Antibiótico oftálmico sem corticoide (aminoglicosídeo)",
+    "poso": "Hordéolo (opção segura sem corticoide no PS): aplicar pequena quantidade (aprox. 1 cm) no saco conjuntival inferior e/ou borda palpebral afetada de 8/8h por 7 dias. Associar a compressas mornas 4x/dia."
+  },
+  {
+    "id": "m_cipro_dexa_pomada_oftal",
+    "name": "Ciprofloxacino 3,5 mg/g + Dexametasona 1 mg/g (pomada oftálmica)",
+    "via": "Oftálmico",
+    "qty": "1 bisnaga",
+    "cls": "Antibiótico + corticoide oftálmico",
+    "poso": "Hordéolo / blefarite intensa (Manual pág. 154; corrige concentração invertida \"1 mg/mL + 3 mg/mL\" do Guia da UPA pág. 84): aplicar fina camada na pálpebra acometida até 3x/dia por até 7 dias (evitar 15 dias sem oftalmologista). ATENÇÃO: evitar se suspeita de ceratite herpética, úlcera de córnea ou glaucoma."
+  },
+  {
+    "id": "m_saesc_saa",
+    "name": "Soro antiescorpiônico (SAEsc) ou Soro antiaracnídico (SAA)",
+    "via": "EV",
+    "qty": "3 ou 6 frascos-ampolas",
+    "cls": "Antiveneno heterólogo (imunoglobulinas equinas)",
+    "poso": "PCDT Acidentes Escorpiônicos MS 2025 / Manual Laranja-Vermelha pág. 263 (mesma dose para adulto e criança): MODERADO = 3 frascos-ampolas EV; GRAVE = 6 frascos-ampolas EV (NÃO ultrapassar 6 frascos no total). Leve = NÃO indicar soro. Diluir em SF 0,9% ou SG 5% na proporção 1:1 a 1:5 (ideal 1:2 a 1:5) e infundir em 10 a 15 minutos sob vigilância para anafilaxia (adrenalina IM pronta). Excepcionalmente por via IO."
+  },
+  {
+    "id": "m_lidocaina_2_local_sv",
+    "name": "Lidocaína 2% SEM vasoconstritor (bloqueio/infiltração local)",
+    "via": "Local (SC/infiltração)",
+    "qty": "1 frasco-ampola (máx. 4,5 mg/kg)",
+    "cls": "Anestésico local",
+    "poso": "Acidente escorpiônico — dor local intensa: infiltração/bloqueio local ao redor da picada ou troncular com lidocaína 2% SEM vasoconstritor (dose máx. 4,5 mg/kg, até ~300 mg em adulto), repetível se recorrência da dor durante observação. NÃO usar em necrose/infecção franca e NÃO associar gelo."
+  },
+  {
+    "id": "m_salox_saa",
+    "name": "Soro antiloxoscélico (SALox) ou Soro antiaracnídico (SAA)",
+    "via": "EV",
+    "qty": "Conforme espécie e gravidade",
+    "cls": "Antiveneno heterólogo (imunoglobulinas equinas)",
+    "poso": "Manual Laranja/Vermelha pág. 265 / MS: PHONEUTRIA (armadeira) — moderado 2–4 amp EV (MS: 3 amp), grave 5–10 amp EV (MS: 6 amp) de SAA. LOXOSCELES (aranha-marrom) — moderado 5 amp EV, grave cutâneo > 3 cm 5 amp EV, grave cutâneo-visceral/hemolítico 10 amp EV de SALox ou SAA. Infundir puro ou diluído (1:2 a 1:5 em SF 0,9% ou SG 5%) em 20–60 min sob vigilância para anafilaxia (adrenalina IM pronta)."
+  },
+  {
+    "id": "m_salatr",
+    "name": "Soro antilatrodéctico (SALatr)",
+    "via": "IM",
+    "qty": "1 ou 2 ampolas",
+    "cls": "Antiveneno específico (imunoglobulina)",
+    "poso": "Manual Laranja/Vermelha págs. 264–265: LATRODECTUS (viúva-negra) — moderado 1 ampola IM; grave 2 ampolas IM. ATENÇÃO: NÃO há produção regular no Brasil há mais de uma década (importação/disponibilidade excepcional); na prática, o tratamento costuma ser sintomático/de suporte (analgesia + benzodiazepínico ± consulta ao CIATox)."
+  },
+  {
+    "id": "m_diazepam_ev_10",
+    "name": "Diazepam 10 mg/2 mL",
+    "via": "EV",
+    "qty": "1 ampola",
+    "cls": "Benzodiazepínico",
+    "poso": "Latrodectismo moderado/grave (espasmos, contraturas e rigidez muscular): 5 a 10 mg EV lento (titulado, sob monitorização de FR/SpO₂ e nível de consciência). Não diluir em soluções incompatíveis; atenção a sedação e depressão respiratória."
+  },
+  {
+    "id": "m_ciproeptadina_xarope",
+    "name": "Ciproeptadina xarope 4 mg/5 mL (ou comprimido 4 mg)",
+    "via": "VO / SNE",
+    "qty": "1 frasco (uso hospitalar)",
+    "cls": "Antagonista serotoninérgico (5-HT2A) / anti-histamínico",
+    "poso": "Manual Laranja/Vermelha pág. 246 / UpToDate (casos moderados ou refratários a benzodiazepínicos): ATAQUE = 15 mL (12 mg) VO ou por SNE imediatamente; MANUTENÇÃO = 5 a 10 mL (4 a 8 mg) VO/SNE de 6/6h conforme persistência dos sintomas (máx. 32 mg/24 h). Nota: evidência limitada — NÃO substitui benzodiazepínico, resfriamento físico e suporte intensivo; disponível no Brasil apenas por via enteral."
   }
 ]

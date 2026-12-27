@@ -3012,5 +3012,621 @@
         "poso": "Alternativa antiemética: 4 mg VO até 8/8h."
       }
     ]
+  },
+  {
+    "id": "d_sindrome_gripal",
+    "name": "Influenza / Síndrome gripal (adulto)",
+    "cid": "J11.1",
+    "templateId": "tpl_sindrome_gripal_alta",
+    "templateIds": {
+      "comum": "tpl_sindrome_gripal_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Adulto com febre (mesmo que referida) associada a tosse ou dor de garganta e pelo menos um dos sintomas: mialgia, cefaleia ou artralgia, há __ dias (início < 48 h? ( ) sim ( ) não). Pesquisa de dispneia/dor torácica ( ), exacerbação de comorbidades ( ) e sinais de piora clínica (febre > 3 dias, prostração/confusão, desidratação). Avaliar fatores de risco (≥ 60 anos, gestante, IMC > 30, imunossuprimido, doença crônica, profissional de saúde/cuidador).",
+    "ef": "Geral: avaliar estado geral, temperatura, hidratação e nível de consciência. Sinais vitais: PA, FC, FR, Tax e SpO₂ em ar ambiente (atenção se < 95%). Respiratório: pesquisar sinais de esforço respiratório, tiragens, sibilância, estertores ou sinais de consolidação pulmonar. Oroscopia/rinoscopia: hiperemia de orofaringe sem exsudato sugestivo de estreptococcia; edema/secreção hialina nasal. Ausência de instabilidade hemodinâmica.",
+    "conduta": "1) DEFINIÇÃO DE SÍNDROME GRIPAL (MS / Manual pág. 23): febre (mesmo referida) + tosse ou dor de garganta + ≥ 1 sintoma (mialgia, cefaleia ou artralgia).\n2) ESTRATIFICAÇÃO DE GRAVIDADE (Manual pág. 23):\n   • SEM sinais de gravidade e SEM fatores de risco/piora → ambulatorial apenas com sintomáticos + hidratação + retorno se piora.\n   • COM fatores de risco ou sinais de piora clínica (febre > 3 dias, miosite/CPK 2–3x, alteração do sensório, desidratação) → ambulatorial com OSELTAMIVIR 75 mg VO 12/12h por 5 dias (preferir < 48 h; disponível no SUS; ajustar se ClCr ≤ 60 mL/min) + radiografia se indicado + retorno em 48 h.\n   • SINAIS DE SRAG / INTERNAÇÃO: dispneia, desconforto respiratório, SpO₂ < 95% em AA ou exacerbação de doença de base → internação (UTI se choque, disfunção orgânica, insuficiência respiratória ou instabilidade) + oseltamivir + radiografia + ATB amplo espectro se pneumonia associada (ver protocolos de PAC).\n3) SINTOMÁTICOS (Manual pág. 24 / Guia da UPA pág. 16): dipirona 1 g ou paracetamol 500 mg; acetilcisteína 600 mg opcional; flurbiprofeno pastilha se odinofagia; bromoprida 10 mg ou ondansetrona 4 mg se náuseas; budesonida nasal 50 mcg, lavagem com SF 0,9% e oximetazolina (máx. 5 dias). Dexclorfeniramina 2 mg é opcional se coriza intensa (sedante).\n4) ISOLAMENTO: precaução de gotículas (máscara cirúrgica pelo paciente; transmissível até 7 dias).\n5) REFERÊNCIAS: Manual Ficha Verde/Amarela págs. 22–24; Protocolo Influenza MS; Guia da UPA 2026 pág. 16.",
+    "meds": [
+      {
+        "name": "Fosfato de oseltamivir 75 mg",
+        "via": "VO",
+        "qty": "10 cápsulas",
+        "poso": "Se fator de risco/piora/SRAG (< 48 h ideal): 75 mg VO 12/12h por 5 dias (SUS). Ajustar se ClCr ≤ 60 mL/min."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Se dor ou febre: 1 comp VO até 6/6h."
+      },
+      {
+        "name": "Paracetamol 500 mg",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Alternativa à dipirona: 500 mg VO até 6/6h."
+      },
+      {
+        "name": "Acetilcisteína 600 mg (granulado) / 40 mg/mL",
+        "via": "VO",
+        "qty": "1 caixa ou frasco",
+        "poso": "Opcional (Manual pág. 24): 600 mg ou 15 mL VO 1x/dia por 5 dias."
+      },
+      {
+        "name": "Flurbiprofeno 8,75 mg (pastilha)",
+        "via": "Oral (uso tópico)",
+        "qty": "1 caixa",
+        "poso": "Se odinofagia: 1 pastilha até 6/6h (máx. 5/dia, até 3 dias)."
+      },
+      {
+        "name": "Bromoprida 10 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Se náuseas/vômitos: 10 mg VO até 8/8h."
+      },
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Alternativa antiemética: 4 mg VO até 8/8h."
+      },
+      {
+        "name": "Budesonida spray nasal 50 mcg/jato",
+        "via": "Nasal",
+        "qty": "1 frasco",
+        "poso": "1–2 jatos/narina 12/12h por 10 dias."
+      },
+      {
+        "name": "Cloridrato de oximetazolina 0,5 mg/mL",
+        "via": "Nasal",
+        "qty": "1 frasco",
+        "poso": "Somente congestão intensa: 1–2 gotas/narina 12/12h por no máx. 5 dias."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (lavagem nasal)",
+        "via": "Nasal",
+        "qty": "1 frasco + seringa/bomba",
+        "poso": "Lavagem nasal 2–4x/dia."
+      },
+      {
+        "name": "Dexclorfeniramina 2 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Opcional se coriza intensa (Guia da UPA pág. 16): 2 mg VO 8/8h por 3–5 dias."
+      }
+    ]
+  },
+  {
+    "id": "d_rinite_alergica",
+    "name": "Rinite alérgica (adulto)",
+    "cid": "J30.4",
+    "templateId": "tpl_rinite_alergica_alta",
+    "templateIds": {
+      "comum": "tpl_rinite_alergica_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Adulto com episódios recorrentes ou persistentes de espirros em salva, prurido nasal/ocular, coriza hialina e obstrução nasal, geralmente desencadeados por alérgenos (poeira, ácaros, mofo, pelos, mudança climática). Pesquisar ausência de febre, dor facial unilateral intensa ou secreção purulenta (que sugerem rinossinusite aguda), bem como história de asma associada ou uso crônico de descongestionantes nasais tópicos.",
+    "ef": "Geral: BEG, afebril, eupneico. Rinoscopia anterior: mucosa nasal pálida/azulada ou edemaciada, cornetos hipertrofiados, secreção hialina/clara. Ausência de dor à palpação dos seios da face ou gotejamento purulento. Oroscopia: sem exsudato. Ausculta pulmonar: sem sibilos (descartar broncoespasmo associado em asmáticos).",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO: sintomas típicos desencadeados por alérgenos + rinoscopia com mucosa pálida/edemaciada e secreção clara, sem sinais infecciosos agudos.\n2) TRATAMENTO DE 1ª LINHA (Guia da UPA 2026 pág. 17 + diretrizes ARIA/ASBAI):\n   • Corticoide intranasal: Budesonida 50 mcg/jato (1–2 jatos/narina 12/12h; equivalente a 1 jato de 100 mcg 12/12h citado no Guia da UPA).\n   • Lavagem nasal com SF 0,9% 2–4x/dia (antes do corticoide nasal).\n   • Anti-histamínico oral de 2ª geração (não sedante): Loratadina 10 mg ou Cetirizina 10 mg VO 1x/dia.\n3) CRISE INTENSA REFRATÁRIA (uso curto — Guia da UPA pág. 17): Dexclorfeniramina 2 mg + Betametasona 0,25 mg (Celestrat®) 1 cp VO 8/8h por 3–5 dias (não usar de rotina; sedante).\n4) CUIDADO COM \"SORINE\" (Guia da UPA pág. 17): diferenciar Sorine SSC (solução salina 0,9%, seguro) de Sorine clássico (nafazolina, vasoconstritor — NÃO usar repetidamente por risco de rinite medicamentosa e efeito cardiovascular). Oximetazolina somente congestão intensa por no máx. 5 dias.\n5) CONTROLE AMBIENTAL E RETORNO: reduzir exposição a poeira, ácaros, mofo e cigarro. Encaminhar/reavaliar se sibilos/dispneia, sintomas > 10 dias com piora ou febre (suspeita de rinossinusite bacteriana).\n6) REFERÊNCIAS: Guia da UPA 2026 pág. 17; Diretrizes ARIA / ASBAI.",
+    "meds": [
+      {
+        "name": "Budesonida spray nasal 50 mcg/jato",
+        "via": "Nasal",
+        "qty": "1 frasco",
+        "poso": "1ª linha: 1–2 jatos/narina 12/12h (equivale a 1 jato de 100 mcg 12/12h)."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (lavagem nasal)",
+        "via": "Nasal",
+        "qty": "1 frasco + seringa/bomba",
+        "poso": "Lavagem nasal 2–4x/dia (antes do corticoide nasal)."
+      },
+      {
+        "name": "Loratadina 10 mg",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "Anti-histamínico de 2ª geração: 10 mg VO 1x/dia."
+      },
+      {
+        "name": "Cetirizina 10 mg",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "Alternativa de 2ª geração: 10 mg VO 1x/dia."
+      },
+      {
+        "name": "Dexclorfeniramina 2 mg + Betametasona 0,25 mg (Celestrat)",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Crise intensa refratária (Guia da UPA pág. 17): 1 cp VO 8/8h por 3–5 dias."
+      },
+      {
+        "name": "Cloridrato de oximetazolina 0,5 mg/mL",
+        "via": "Nasal",
+        "qty": "1 frasco",
+        "poso": "Somente congestão intensa: 1–2 gotas/narina 12/12h por no máx. 5 dias."
+      }
+    ]
+  },
+  {
+    "id": "d_tosse_seca",
+    "name": "Tosse seca aguda (adulto)",
+    "cid": "R05",
+    "templateId": "tpl_tosse_seca_alta",
+    "templateIds": {
+      "comum": "tpl_tosse_seca_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Adulto com queixa de tosse seca há __ dias/semanas (classificar: aguda < 3 sem, subaguda 3–8 sem ou crônica > 8 sem). Pesquisar pródromos virais, coriza/gotejamento pós-nasal, pirose/refluxo, sibilância, tabagismo, uso de IECA e sinais de alarme (dispneia, febre persistente, hemoptise, dor torácica, perda ponderal, sudorese noturna ou contato com tuberculose).",
+    "ef": "Geral: BEG, afebril, eupneico, SpO₂ normal em AA. Ausculta respiratória: murmúrio vesicular preservado bilateralmente, sem estertores, sibilos ou sinais de consolidação. Via aérea superior: pesquisar hiperemia de orofaringe, secreção em parede posterior da faringe (gotejamento pós-nasal) ou edema/palidez nasal.",
+    "conduta": "1) CLASSIFICAÇÃO TEMPORAL (Manual pág. 34):\n   • Aguda (< 3 sem): resfriado comum, rinite alérgica, bronquite aguda, PAC.\n   • Subaguda (3–8 sem): pós-infecciosa, coqueluche.\n   • Crônica (> 8 sem): investigar asma, DRGE, DPOC, bronquiectasias, TB e uso de IECA.\n2) DESCARTAR SINAIS DE ALARME: dispneia, SpO₂ < 95%, febre persistente, dor torácica, hemoptise, perda de peso ou sudorese noturna (solicitar radiografia de tórax / investigar tuberculose e PAC).\n3) MEDIDAS NÃO FARMACOLÓGICAS (Manual pág. 34 — base): mel, líquidos mornos/chá, hidratação oral e cessação do tabagismo.\n4) SINTOMÁTICOS (escolher conforme perfil):\n   • Cloperastina 3,54 mg/mL (Manual pág. 34): 10 mL VO 8/8h.\n   • Levodropropizina 6 mg/mL (bula BR; corrige Guia da UPA pág. 16 que cita 15 mL 6/6h): 10 mL (60 mg) VO até 3x/dia (máx. 30 mL/dia, intervalo ≥ 6 h).\n   • Se gotejamento pós-nasal / componente alérgico (Manual pág. 34): SF 0,9% nasal + budesonida spray 50 mcg (1–2 jatos/narina 12/12h por 10 dias).\n   • Se evolução com secreção (opcional — Manual pág. 34): acetilcisteína 600 mg VO 1x/dia por 5 dias.\n   • Codeína 30 mg: NÃO recomendada na tosse aguda viral (Manual pág. 34); reservar apenas para exceções refratárias por curto prazo (receita controlada).\n5) REFERÊNCIAS: Manual Ficha Verde/Amarela pág. 34; Guia da UPA 2026 pág. 16.",
+    "meds": [
+      {
+        "name": "Cloperastina 3,54 mg/mL (xarope)",
+        "via": "VO",
+        "qty": "1 frasco",
+        "poso": "Manual pág. 34: 10 mL VO 8/8h por 4–7 dias."
+      },
+      {
+        "name": "Levodropropizina 6 mg/mL (xarope)",
+        "via": "VO",
+        "qty": "1 frasco",
+        "poso": "Alternativa (bula BR; corrige Guia da UPA): 10 mL VO até 3x/dia (máx. 30 mL/dia, intervalo ≥ 6 h)."
+      },
+      {
+        "name": "Acetilcisteína 600 mg (granulado) / 40 mg/mL",
+        "via": "VO",
+        "qty": "1 caixa ou frasco",
+        "poso": "Opcional se secreção (Manual pág. 34): 600 mg ou 15 mL VO 1x/dia por 5 dias."
+      },
+      {
+        "name": "Budesonida spray nasal 50 mcg/jato",
+        "via": "Nasal",
+        "qty": "1 frasco",
+        "poso": "Se gotejamento pós-nasal: 1–2 jatos/narina 12/12h por 10 dias."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (lavagem nasal)",
+        "via": "Nasal",
+        "qty": "1 frasco + seringa/bomba",
+        "poso": "Lavagem nasal 2–4x/dia se sintomas nasais."
+      },
+      {
+        "name": "Codeína 30 mg",
+        "via": "VO",
+        "qty": "1 caixa (uso restrito)",
+        "poso": "Reserva estrita (não usar na tosse viral — Manual pág. 34): 15–30 mg VO até 8/8h."
+      }
+    ]
+  },
+  {
+    "id": "d_vaginose_bacteriana",
+    "name": "Vaginose bacteriana (adulto)",
+    "cid": "N76.0",
+    "templateId": "tpl_vaginose_bacteriana_alta",
+    "templateIds": {
+      "comum": "tpl_vaginose_bacteriana_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Mulher com corrimento vaginal branco-acinzentado, fino e homogêneo há __ dias, associado a odor fétido característico (\"odor de peixe\"), com piora após relação sexual desprotegida ou período menstrual. Pesquisar ausência de febre, dor pélvica intensa ou sangramento anormal (descartar DIP). Checar gestação/lactação, alergias e episódios recorrentes.",
+    "ef": "Geral: BEG, afebril, hemodinamicamente estável. Exame especular: corrimento branco-acinzentado, fluido/homogêneo, aderido às paredes vaginais, sem hiperemia vulvovaginal acentuada nem friabilidade/mucopus cervical. Toque bimanual (se dor): ausência de dor à mobilização do colo ou anexos (descarta DIP). Critérios de Amsel (≥ 3/4 quando disponíveis): corrimento homogêneo, pH > 4,5, teste das aminas positivo, clue cells.",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO (Manual pág. 133 / PCDT-MS): vaginose bacteriana é a vulvovaginite mais comum (30–40%), por disbiose/proliferação de anaeróbios (Gardnerella). Corrimento fino/homogêneo + odor de peixe (piora pós-coito/menstruação).\n2) ESCOLHER APENAS UM ESQUEMA:\n   • 1ª escolha: Metronidazol 250 mg — 2 cp (500 mg) VO 12/12h por 7 dias (= 28 cp) OU Metronidazol gel vaginal 100 mg/g — 1 aplicador (5 g) ao deitar por 7 noites (nota: Guia da UPA pág. 103 cita 14 noites; PCDT/CDC: 5–7 noites).\n   • Alternativa / alergia / 1º trimestre gestacional (PCDT-MS): Clindamicina 300 mg VO 12/12h por 7 dias OU Clindamicina creme vaginal 2% por 7 noites.\n3) GESTANTES: Manual pág. 134 cita somente via vaginal; PCDT-IST/MS (2022) recomenda Clindamicina 300 mg VO no 1º trimestre e Metronidazol VO (ou creme vaginal) após o 1º trimestre.\n4) PARCEIROS: NÃO é IST clássica — não tratar parceiro masculino assintomático (orientar parceiras femininas quanto aos sintomas).\n5) ORIENTAÇÕES: evitar álcool durante metronidazol e 24–72 h após; abstinência/preservativo (cremes podem danificar látex); evitar duchas vaginais.\n6) REFERÊNCIAS: Manual Ficha Verde/Amarela págs. 133–134; Guia da UPA 2026 pág. 103; PCDT-IST/MS 2022.",
+    "meds": [
+      {
+        "name": "Metronidazol 250 mg",
+        "via": "VO",
+        "qty": "28 comprimidos",
+        "poso": "1ª escolha: 2 cp (500 mg) VO 12/12h por 7 dias (evitar no 1º tri gestacional)."
+      },
+      {
+        "name": "Metronidazol gel/geleia vaginal 100 mg/g",
+        "via": "Vaginal",
+        "qty": "1 bisnaga + aplicadores",
+        "poso": "Alternativa tópica (Manual pág. 134): 1 aplicador ao deitar por 7 noites (Guia da UPA cita 14)."
+      },
+      {
+        "name": "Clindamicina 300 mg",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "Alternativa / 1º trimestre gestacional (PCDT-MS): 300 mg VO 12/12h por 7 dias."
+      },
+      {
+        "name": "Clindamicina creme vaginal 2%",
+        "via": "Vaginal",
+        "qty": "1 bisnaga + aplicadores",
+        "poso": "Alternativa tópica / gestantes: 1 aplicador ao deitar por 7 noites."
+      }
+    ]
+  },
+  {
+    "id": "d_candidiase_vaginal",
+    "name": "Candidíase vulvovaginal (adulto)",
+    "cid": "B37.3",
+    "templateId": "tpl_candidiase_vaginal_alta",
+    "templateIds": {
+      "comum": "tpl_candidiase_vaginal_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Mulher com prurido vulvovaginal intenso e queimação há __ dias, associado a corrimento branco, espesso e grumoso (\"leite coalhado\"), dispareunia superficial/de penetração e disúria externa. Sem odor fétido marcante. Investigar fatores predisponentes (uso recente de antibiótico, diabetes mellitus, imunossupressão, roupas apertadas/úmida), episódios prévios (recorrente ≥ 4x/ano) e gestação/lactação.",
+    "ef": "Geral: BEG, afebril. Inspeção vulvar: eritema, edema vulvar, eventuais fissuras ou escoriações por coçadura. Exame especular: placas brancas aderidas / corrimento grumoso em aspecto de \"leite coalhado\", mucosa vaginal hiperemiada, sem mucopus cervical (pH vaginal normal < 4,5 quando disponível). Descartar dor pélvica ou lesões ulceradas.",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO (Manual pág. 133): prurido vulvar intenso + corrimento branco grumoso (\"leite coalhado\") + hiperemia vulvovaginal (pH normal < 4,5).\n2) ESCOLHER APENAS UM ESQUEMA:\n   • Não gestante / não lactante (não complicada): Fluconazol 150 mg VO dose única OU Miconazol creme vaginal 2% (1 aplicador/noite por 7 noites) OU Nistatina creme vaginal 25.000 UI/g (1 aplicador/noite por 14 noites).\n   • GESTANTES E LACTANTES: SOMENTE via vaginal (Miconazol 2% por 7 noites ou Nistatina por 14 noites). FLUCONAZOL VO É CONTRAINDICADO NA GESTAÇÃO.\n3) PARCEIROS: NÃO é IST — não tratar parceiro masculino assintomático (tratar somente se balanopostite sintomática).\n4) RECORRENTE / COMPLICADA (≥ 4x/ano, sintomas graves, DM descompensado, imunossupressão): encaminhar para acompanhamento ginecológico.\n5) ORIENTAÇÕES: calcinha de algodão, evitar roupas apertadas/úmidas e duchas vaginais, dormir sem calcinha, abstinência/preservativo até término.\n6) REFERÊNCIAS: Manual Ficha Verde/Amarela págs. 133 e 135; Guia da UPA 2026 pág. 103; PCDT-IST/MS 2022.",
+    "meds": [
+      {
+        "name": "Fluconazol 150 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "Não gestantes/não lactantes: 150 mg VO dose única."
+      },
+      {
+        "name": "Miconazol creme vaginal 2% (20 mg/g)",
+        "via": "Vaginal",
+        "qty": "1 bisnaga + aplicadores",
+        "poso": "1ª escolha em gestantes/lactantes (Manual pág. 135): 1 aplicador ao deitar por 7 noites."
+      },
+      {
+        "name": "Nistatina creme vaginal 25.000 UI/g",
+        "via": "Vaginal",
+        "qty": "1 bisnaga + aplicadores",
+        "poso": "Alternativa segura em gestantes/SUS (Guia da UPA pág. 103): 1 aplicador ao deitar por 14 noites."
+      }
+    ]
+  },
+  {
+    "id": "d_tricomoniase",
+    "name": "Tricomoníase (adulto)",
+    "cid": "A59.0",
+    "templateId": "tpl_tricomoniase_alta",
+    "templateIds": {
+      "comum": "tpl_tricomoniase_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Mulher com corrimento vaginal abundante amarelo-esverdeado, eventualmente bolhoso e de odor fétido há __ dias, associado a queimação vulvovaginal, dispareunia e disúria. Considerada IST (Trichomonas vaginalis). Pesquisar histórico de parceiros, uso de preservativo, gestação/lactação e sinais de alerta para DIP (febre, dor pélvica intensa, sangramento intermenstrual).",
+    "ef": "Geral: BEG, afebril, estável. Exame especular: corrimento amarelo-esverdeado bolhoso/fétido, hiperemia difusa de paredes vaginais e colo uterino em \"framboesa/morango\" (colpite macular/petéquias). Toque bimanual (se dor): descartar dor à mobilização cervical ou anexial (DIP). pH vaginal elevado (geralmente > 4,5–5,0) quando disponível.",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO (Manual pág. 133): IST com corrimento amarelo-esverdeado fétido + colpite / colo em \"morango\" (pH > 4,5; exame a fresco mostra protozoário móvel se disponível).\n2) TRATAMENTO SISTÊMICO ORAL — 1ª ESCOLHA (Manual pág. 136 corrigido / Guia da UPA pág. 104 / PCDT-MS / CDC):\n   • Metronidazol 250 mg — 2 cp (500 mg) VO de 12/12h por 7 dias (= 28 COMPRIMIDOS; corrige erro de quantidade \"14 cp\" do Manual pág. 136!).\n   • Dose única alternativa: 2 g (8 cp de 250 mg) VO — menor eficácia em mulheres (preferir 7 dias).\n   • Nota: Guia da UPA pág. 104 adiciona metronidazol gel vaginal ao oral, porém o tratamento é exclusivamente sistêmico oral (gel vaginal NÃO é eficaz nem necessário de rotina).\n3) CONDUTA DE IST (OBRIGATÓRIA): tratar TODAS as parcerias sexuais simultaneamente (mesmo assintomáticas) + abstinência sexual até término de ambos + solicitar rastreio de ISTs (TR HIV, HBsAg/Anti-HBs/Anti-HBc, Anti-HCV e VDRL/sífilis — Guia da UPA pág. 104).\n4) GESTANTES: evitar dose única alta no 1º trimestre; avaliar esquema fracionado conforme PCDT-MS.\n5) ORIENTAÇÕES: evitar álcool durante o uso e 24–72 h após; não fazer duchas vaginais.\n6) REFERÊNCIAS: Manual Ficha Verde/Amarela págs. 133 e 136; Guia da UPA 2026 pág. 104; PCDT-IST/MS 2022.",
+    "meds": [
+      {
+        "name": "Metronidazol 250 mg",
+        "via": "VO",
+        "qty": "28 comprimidos",
+        "poso": "1ª escolha: 2 cp (500 mg) VO 12/12h por 7 dias (= 28 cp). Tratar parceria(s)!"
+      }
+    ]
+  },
+  {
+    "id": "d_conjuntivite_bacteriana",
+    "name": "Conjuntivite bacteriana aguda (adulto)",
+    "cid": "H10.0",
+    "templateId": "tpl_conjuntivite_bacteriana_alta",
+    "templateIds": {
+      "comum": "tpl_conjuntivite_bacteriana_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Adulto com hiperemia ocular e secreção purulenta espessa (que se refaz rapidamente e costuma \"colar\" os cílios ao acordar) há __ dias, uni ou bilateral. Pesquisar uso de lentes de contato (risco de Pseudomonas e ceratite!), trauma ocular, baixa acuidade visual, dor ocular intensa, fotofobia, secreção hiperaguda (suspeita gonocócica) e IVAS concomitante.",
+    "ef": "Geral: BEG, afebril. Ocular: hiperemia conjuntival difusa com secreção mucopurulenta/purulenta em fundo de saco, sem adenopatia pré-auricular típica. Pupilas isocóricas e fotorreagentes, motilidade ocular extrínseca preservada e indolor, ausência de proptose/edema orbitário, córnea aparentemente transparente e acuidade visual preservada (encaminhar se qualquer alteração visual ou dor intensa!).",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO (Manual pág. 146): secreção purulenta que se refaz rapidamente + hiperemia conjuntival + geralmente sem adenopatia pré-auricular.\n2) INTERNAÇÃO / OFTALMOLOGIA URGENTE (Manual pág. 146): conjuntivite hiperaguda (risco gonocócico), comprometimento corneano/úlcera, redução da acuidade visual, dor ocular intensa, fotofobia, usuário de lente de contato com dor/infiltrado ou celulite orbitária.\n3) ANTIBIÓTICO TÓPICO (escolher APENAS UM — SEM corticoide no PS geral!):\n   • 1ª escolha (Manual pág. 147 / usuários de lente): Ciprofloxacino 0,3% colírio — 1 gota 6/6h por 7 dias.\n   • Opção leve sem lente (Guia da UPA pág. 25): Tobramicina 0,3% — 1 gota 6/6h por 7 dias (alerta de glaucoma no guia refere-se a corticoides, não à tobramicina isolada).\n   • Alternativas (Manual pág. 147): Moxifloxacino 0,5% (bula 8/8h; manual 6/6h) por 7 dias OU Gatifloxacino 0,3% 6/6h por 7–10 dias.\n4) SUPORTE: carmelose sódica 0,5% até 4x/dia + lavagem/compressas frias com SF 0,9% sem conservantes.\n5) ORIENTAÇÕES: suspender lentes de contato imediatamente, higiene das mãos, separar toalhas/maquiagem, retorno se piora ou ausência de melhora em 48–72 h.\n6) REFERÊNCIAS: Manual Ficha Verde/Amarela págs. 146–147; Guia da UPA 2026 pág. 25; AAO.",
+    "meds": [
+      {
+        "name": "Ciprofloxacino 0,3% (solução oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "1ª escolha (Manual pág. 147 / lentes): 1 gota 6/6h por 7 dias."
+      },
+      {
+        "name": "Tobramicina 0,3% (3 mg/mL — solução oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "Opção leve sem lente (Guia da UPA pág. 25): 1 gota 6/6h por 7 dias."
+      },
+      {
+        "name": "Moxifloxacino 0,5% (solução oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "Alternativa (Manual pág. 147): 1 gota 6/6h–8/8h por 7 dias."
+      },
+      {
+        "name": "Gatifloxacino 0,3% (solução oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "Alternativa (Manual pág. 147): 1 gota 6/6h por 7–10 dias."
+      },
+      {
+        "name": "Carmelose sódica 0,5% (colírio lubrificante)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "1–2 gotas até 4x/dia."
+      }
+    ]
+  },
+  {
+    "id": "d_conjuntivite_viral",
+    "name": "Conjuntivite viral aguda (adulto)",
+    "cid": "B30.9",
+    "templateId": "tpl_conjuntivite_viral_alta",
+    "templateIds": {
+      "comum": "tpl_conjuntivite_viral_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Adulto com hiperemia ocular, lacrimejamento/secreção aquosa e sensação de \"areia nos olhos\" há __ dias (geralmente inicia unilateral e bilateraliza em dias), frequentemente associada a IVAS recente ou contato com caso semelhante. Pesquisar sinais de alarme (dor ocular intensa, fotofobia, baixa visual, vesículas palpebrais sugestivas de herpes, uso de lentes de contato).",
+    "ef": "Geral: BEG, afebril. Ocular: hiperemia conjuntival com secreção aquosa/serosa, reação folicular (folículos translúcidos) em conjuntiva tarsal, podendo apresentar linfadenopatia pré-auricular palpável. Acuidade visual preservada, pupilas isocóricas e fotorreagentes, motilidade preservada, sem vesículas em dermátomo V1/ponta nasal (descartar herpes zóster oftálmico).",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO (Manual pág. 146): secreção aquosa, sensação de areia, folículos, adenopatia pré-auricular e frequentemente pródromo de IVAS.\n2) TRATAMENTO DE SUPORTE (autolimitada em 1–2 semanas): NÃO indicar antibiótico nem corticoide tópico no PS geral!\n   • Carmelose sódica 0,5% (1–2 gotas até 4x/dia).\n   • Lavagem e compressas frias com SF 0,9% sem conservantes (3x/dia por 10 min).\n3) PREVENÇÃO DE CONTÁGIO: doença altamente transmissível — lavar mãos, não coçar os olhos, não compartilhar toalhas/fronhas/objetos pessoais, suspender lentes de contato.\n4) ENCAMINHAMENTO URGENTE: baixa visual, dor intensa, fotofobia, suspeita de herpes ocular ou piora após 7–10 dias.\n5) REFERÊNCIAS: Manual Ficha Verde/Amarela págs. 146 e 148; AAO.",
+    "meds": [
+      {
+        "name": "Carmelose sódica 0,5% (colírio lubrificante)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "1–2 gotas até 4x/dia (ou SN conforto)."
+      }
+    ]
+  },
+  {
+    "id": "d_conjuntivite_alergica",
+    "name": "Conjuntivite alérgica (adulto)",
+    "cid": "H10.1",
+    "templateId": "tpl_conjuntivite_alergica_alta",
+    "templateIds": {
+      "comum": "tpl_conjuntivite_alergica_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Adulto com prurido ocular bilateral predominante, ardência, lacrimejamento e secreção mucoide clara, frequentemente com história pessoal/familiar de atopia (rinite alérgica, asma, dermatite) ou exposição recente a alérgenos (poeira, pólen, pelos, fumaça). Pesquisar ausência de dor intensa, fotofobia, baixa acuidade visual ou secreção purulenta.",
+    "ef": "Geral: BEG, afebril. Ocular: hiperemia conjuntival bilateral difusa, quemose/edema palpebral leve, secreção mucoide hialina (sem secreção purulenta espessa nem adenopatia pré-auricular). Pupilas normais, motilidade preservada, acuidade visual preservada.",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO (Manual pág. 146): prurido bilateral predominante + ardência + edema/quemose + secreção mucoide + contexto atópico.\n2) TRATAMENTO (SEM corticoide no PS geral!):\n   • Carmelose sódica 0,5% (1–2 gotas até 4x/dia) + compressas frias com SF 0,9% sem conservantes.\n   • Opção tópica de 1ª linha (AAO, sem corticoide): Olopatadina 0,1% (1 gota em cada olho 12/12h).\n   • Anti-histamínico oral (Manual pág. 149): Loratadina 10 mg VO 1x/dia (útil se rinite alérgica associada).\n3) CUIDADOS: evitar coçar os olhos, afastar alérgenos, suspender lentes durante a crise. Reavaliar se dor, fotofobia, baixa visual ou secreção purulenta.\n4) REFERÊNCIAS: Manual Ficha Verde/Amarela págs. 146 e 149; AAO.",
+    "meds": [
+      {
+        "name": "Carmelose sódica 0,5% (colírio lubrificante)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "1–2 gotas até 4x/dia."
+      },
+      {
+        "name": "Olopatadina 0,1% (solução oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "Opção tópica de 1ª linha (AAO): 1 gota em cada olho 12/12h."
+      },
+      {
+        "name": "Loratadina 10 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Manual pág. 149: 10 mg VO 1x/dia até melhora."
+      }
+    ]
+  },
+  {
+    "id": "d_hordeolo_calazio",
+    "name": "Hordéolo e calázio (adulto)",
+    "cid": "H00.0",
+    "templateId": "tpl_hordeolo_calazio_alta",
+    "templateIds": {
+      "comum": "tpl_hordeolo_calazio_alta",
+      "especial": "",
+      "internamento": ""
+    },
+    "hda": "Adulto com nódulo localizado na pálpebra superior ou inferior há __ dias/semanas. Diferenciar: hordéolo (terçol) é agudo, doloroso e hiperemiado (infecção de Zeiss/Moll ou Meibômio); calázio é geralmente subagudo/crônico, firme e indolor (obstrução inflamatória não infecciosa de Meibômio). Pesquisar blefarite/rosácea prévia, uso de maquiagem/lentes e sinais de celulite pré-septal ou orbitária (edema difuso, febre, dor à movimentação ocular, proptose, baixa visual).",
+    "ef": "Geral: BEG, afebril. Ocular/palpebral: nódulo palpebral localizado (externo na margem ciliar ou interno na face conjuntival ao everter a pálpebra), dor à palpação no hordéolo vs indolor no calázio. Sem edema/hiperemia difusa periorbitária extensa, sem dor ou limitação da motilidade ocular extrínseca, sem proptose e acuidade visual preservada.",
+    "conduta": "1) DIAGNÓSTICO CLÍNICO (Manual pág. 154): nódulo palpebral agudo doloroso (hordéolo) vs subagudo/crônico indolor não infeccioso (calázio).\n2) BASE DO TRATAMENTO (ambos): compressas MORNAS por 10 min, 4x/dia + massagem suave na área afetada. Nunca espremer/perfurar!\n3) POMADA OFTÁLMICA (se hordéolo/blefarite associada; calázio isolado indolor costuma responder apenas às compressas):\n   • Opção preferencial sem corticoide no PS geral: Tobramicina 0,3% pomada oftálmica 8/8h por 7 dias.\n   • Opção com corticoide (Manual pág. 154; corrige inversão \"1 mg/mL + 3 mg/mL\" do Guia da UPA pág. 84): Ciprofloxacino 3,5 mg/g + Dexametasona 1 mg/g pomada oftálmica até 3x/dia por até 7 dias (evitar se glaucoma, ceratite herpética ou lesão corneana; evitar 15 dias sem oftalmologista).\n4) SINAIS DE ALARME / ENCAMINHAMENTO: celulite pré-septal/orbitária (febre, edema difuso, dor à movimentação ocular, proptose, baixa visual) → urgência/ATB sistêmico. Persistência > 2–4 semanas → encaminhar ao oftalmologista para drenagem.\n5) REFERÊNCIAS: Manual Ficha Verde/Amarela págs. 146 e 154; Guia da UPA 2026 pág. 84.",
+    "meds": [
+      {
+        "name": "Tobramicina 0,3% (pomada oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 bisnaga",
+        "poso": "Opção preferencial sem corticoide: fina camada na pálpebra 8/8h por 7 dias."
+      },
+      {
+        "name": "Ciprofloxacino 3,5 mg/g + Dexametasona 1 mg/g (pomada oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 bisnaga",
+        "poso": "Manual pág. 154 (corrige inversão do Guia da UPA): até 3x/dia por até 7 dias."
+      }
+    ]
+  },
+  {
+    "id": "d_acidente_escorpionico",
+    "name": "Acidente escorpiônico (picada de escorpião)",
+    "cid": "T63.2",
+    "templateId": "tpl_escorpionico_ps",
+    "templateIds": {
+      "comum": "tpl_escorpionico_alta",
+      "especial": "",
+      "internamento": "tpl_escorpionico_ps"
+    },
+    "hda": "Paciente vítima de picada de escorpião há __ horas/minutos em __ (local anatômico). Espécie identificada/cor (se visto ou foto): ( ) T. serrulatus (amarelo — mais grave) ( ) T. bahiensis (marrom) ( ) T. stigmurus (Nordeste) ( ) T. obscurus (preto) ( ) não identificado. Dor local intensa imediata ( ), parestesia/sudorese local ( ). Sintomas sistêmicos: náuseas/vômitos (quantos episódios? __), sudorese profusa ( ), sialorreia ( ), agitação/sonolência ( ), dispneia ( ), priapismo ( ). Checar idade (risco maior em crianças e idosos), medidas prévias aplicadas e vacinação antitetânica.",
+    "ef": "Geral: avaliar nível de consciência, agitação/sonolência, sudorese difusa e sialorreia. Sinais vitais: PA, FC, FR, Tax, SpO₂ (atenção a taqui/bradicardia, hiper/hipotensão e taquidispneia). Cardiopulmonar: sinais de insuficiência cardíaca ou edema agudo de pulmão (estertores crepitantes, B3, desconforto respiratório, hipoxemia). Local da picada: eritema, edema discreto, parestesia, ponto de inoculação, sudorese/piloereção local (sem necrose extensa). Neurológico: convulsões ou rebaixamento do sensório. Urológico (se aplicável): priapismo.",
+    "conduta": "1) CLASSIFICAÇÃO DE GRAVIDADE (Manual Laranja/Vermelha págs. 262–263 / PCDT MS 2025):\n   • SEM CLÍNICA DE ENVENENAMENTO: observar ≥ 4 h; se mantiver assintomático, alta com orientações.\n   • LEVE (dor, eritema, parestesia, sudorese local ± náuseas/vômitos/taquicardia discretos pela dor): SEM SORO! Observar por 6–12 h, analgesia adequada (bloqueio local + VO/EV) e compressa morna.\n   • MODERADO (local + manifestações sistêmicas leves: sudorese, náuseas, alguns vômitos, alteração leve FC/PA, agitação, sem choque): 3 frascos-ampolas EV de SAEsc ou SAA.\n   • GRAVE (vômitos incoercíveis, sudorese profusa, sialorreia, agitação/sonolência/coma, taquidispneia, convulsões, priapismo, choque cardiogênico, EAP): 6 frascos-ampolas EV de SAEsc ou SAA (MÁXIMO total: 6 frascos!) + suporte em CTI.\n2) SOROTERAPIA (mesma dose para adulto e criança!): diluir SAEsc ou SAA em SF 0,9% ou SG 5% (1:1 a 1:5; usual 1:2 a 1:5) e infundir EV (ou IO em exceção) em 10–15 min sob vigilância para anafilaxia (adrenalina IM pronta).\n3) EXAMES: Leves = hemograma, glicemia, K+, Na+, CPK, amilase e ECG. Graves = associar gasometria venosa + lactato, troponina, radiografia de tórax e ecocardiograma (ou POCUS para EAP/disfunção ventricular).\n4) ANALGESIA / CUIDADOS LOCAIS: infiltração/bloqueio com lidocaína 2% SEM vasoconstritor (máx. 4,5 mg/kg) + dipirona EV (± tramadol EV se refratária) + ondansetrona EV se vômitos + compressa morna. NÃO aplicar gelo (piora a dor!), torniquete, sucção ou cortes.\n5) ALERTA CRÍTICO: EVITAR excesso de volume IV (risco de EAP!). Se choque cardiogênico/EAP, considerar dobutamina e suporte ventilatório.\n6) PROFILAXIA & NOTIFICAÇÃO: avaliar vacina antitetânica (dT/dTpa) e realizar NOTIFICAÇÃO COMPULSÓRIA (SINAN).\n7) REFERÊNCIAS: Manual Laranja/Vermelha págs. 262–263; PCDT Acidentes Escorpiônicos MS 2025.",
+    "meds": [
+      {
+        "name": "Soro antiescorpiônico (SAEsc) ou Soro antiaracnídico (SAA)",
+        "via": "EV",
+        "qty": "3 ou 6 frascos-ampolas",
+        "poso": "MODERADO: 3 frascos EV. GRAVE: 6 frascos EV (máx. 6). LEVE: NÃO indicar. Diluir 1:1–1:5 em SF 0,9%/SG 5% (10–15 min)."
+      },
+      {
+        "name": "Lidocaína 2% SEM vasoconstritor (bloqueio/infiltração local)",
+        "via": "Local (SC/infiltração)",
+        "qty": "1 frasco-ampola",
+        "poso": "Dor local intensa: infiltração/bloqueio (máx. 4,5 mg/kg)."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "1 g EV lento 6/6h se dor."
+      },
+      {
+        "name": "Tramadol 100 mg/2 mL",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "Dor refratária: 100 mg EV lento (diluído) até 8/8h."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "Se náuseas/vômitos: 4–8 mg EV até 8/8h."
+      },
+      {
+        "name": "Adrenalina 1 mg/mL",
+        "via": "IM",
+        "qty": "1 ampola (pronta-resposta)",
+        "poso": "Somente se anafilaxia ao soro: 0,5 mg IM."
+      },
+      {
+        "name": "Dobutamina 250 mg/20 mL",
+        "via": "EV (BIC)",
+        "qty": "Conforme CTI",
+        "poso": "Grave com choque cardiogênico/EAP (evitar sobrecarga volêmica)."
+      },
+      {
+        "name": "Vacina dT / dTpa",
+        "via": "IM",
+        "qty": "1 dose (se indicada)",
+        "poso": "Atualizar esquema antitetânico conforme carteira vacinal."
+      }
+    ]
+  },
+  {
+    "id": "d_acidente_aracnideo",
+    "name": "Acidente aracnídico (picada de aranha)",
+    "cid": "T63.3",
+    "templateId": "tpl_aracnideo_ps",
+    "templateIds": {
+      "comum": "tpl_aracnideo_alta",
+      "especial": "",
+      "internamento": "tpl_aracnideo_ps"
+    },
+    "hda": "Paciente vítima de picada de aranha há __ horas/dias em __ (local anatômico). Características da aranha (se vista/foto): pequena vs grande; rápida vs lenta; teia geométrica vs irregular; provável gênero ( ) Phoneutria/armadeira ( ) Loxosceles/marrom ( ) Latrodectus/viúva-negra ( ) Lycosa/caranguejeira ( ) desconhecida. Dor imediata intensa (sugere Phoneutria/Latrodectus) vs picada inicialmente indolor com evolução tardia 12–48 h (sugere Loxosceles). Pesquisar sintomas sistêmicos: sudorese, vômitos, agitação, espasmos/contraturas, priapismo, febre, icterícia ou urina escura (hemoglobinúria). Checar vacina antitetânica.",
+    "ef": "Geral: avaliar nível de consciência, sudorese, agitação/prostração, icterícia/palidez (hemólise em Loxosceles) e fácies latrodectísmica (trismo/contratura facial). Sinais vitais: PA, FC, FR, Tax, SpO₂. Cardiopulmonar: arritmias/bradicardia, sinais de IC/EAP. Local da picada: edema, eritema, necrose, bolhas, placa marmórea (medir tamanho: < 3 cm vs > 3 cm!) e sinais de isquemia ou infecção secundária. Neurológico/muscular: tremores, contraturas, espasmos ou priapismo.",
+    "conduta": "1) IDENTIFICAÇÃO CLÍNICA (Manual Laranja/Vermelha pág. 264):\n   • Aranha grande + muita dor imediata → Phoneutria (armadeira).\n   • Aranha pequena + pouca dor inicial + sinais de isquemia/placa marmórea → Loxosceles (aranha-marrom).\n   • Dor intensa + espasmos/contraturas/fácies latrodectísmica → Latrodectus (viúva-negra).\n   • Aranha de jardim (Lycosa) ou caranguejeira → geralmente leve (apenas sintomáticos).\n2) CLASSIFICAÇÃO & SOROTERAPIA (Manual pág. 265 / MS):\n   • PHONEUTRIA: leve = sem soro (observar até 6 h + anestesia local/analgesia); moderado = SAA 2–4 amp EV (MS: 3 amp); grave = SAA 5–10 amp EV (MS: 6 amp) + CTI.\n   • LOXOSCELES: leve = sem soro; moderado (< 3 cm, sem hemólise) = SALox ou SAA 5 amp EV + Prednisona 40 mg/dia VO por 5 dias; grave (> 3 cm ou hemólise/cutâneo-visceral) = 5 amp EV (cutânea) ou 10 amp EV (cutâneo-visceral) + Prednisona 40 mg/dia VO por 7 dias + hidratação adequada.\n   • LATRODECTUS: leve = sintomáticos; moderado = sintomáticos + benzodiazepínico ± SALatr 1 amp IM; grave = idem ± SALatr 2 amp IM. ATENÇÃO: NÃO há produção regular de SALatr no Brasil — manejo focado em suporte/analgesia/benzodiazepínico.\n3) EXAMES (suspeita Loxosceles moderado/grave): hemograma, reticulócitos, bilirrubinas, DHL, ureia, creatinina, EAS (hemoglobinúria), TP/TTPa.\n4) PREPARO DO SORO (Manual pág. 265): EV puro ou diluído (1:2–1:5 em SF 0,9% ou SG 5%) em 20–60 min (8–12 mL/min se puro) — EXCETO SALatr que é IM! Vigilância para anafilaxia (adrenalina IM pronta).\n5) PROFILAXIA & NOTIFICAÇÃO: atualizar vacina antitetânica (dT/dTpa) e realizar NOTIFICAÇÃO COMPULSÓRIA no SINAN (acionar CIATox se dúvida).\n6) REFERÊNCIAS: Manual Laranja/Vermelha págs. 264–265; Guia de Vigilância em Saúde / MS.",
+    "meds": [
+      {
+        "name": "Soro antiloxoscélico (SALox) ou Soro antiaracnídico (SAA)",
+        "via": "EV",
+        "qty": "Conforme espécie e gravidade",
+        "poso": "Phoneutria: mod 2–4 amp (MS 3), grave 5–10 (MS 6). Loxosceles: mod/cutânea 5 amp; hemolítica 10 amp."
+      },
+      {
+        "name": "Soro antilatrodéctico (SALatr)",
+        "via": "IM",
+        "qty": "1 ou 2 ampolas",
+        "poso": "Latrodectus: mod 1 amp IM, grave 2 amp IM (sem produção regular no BR)."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "10 a 14 comprimidos",
+        "poso": "Loxosceles (Manual pág. 265): 40 mg/dia por 5 dias (mod) ou 7 dias (grave)."
+      },
+      {
+        "name": "Lidocaína 2% SEM vasoconstritor (bloqueio/infiltração local)",
+        "via": "Local (SC/infiltração)",
+        "qty": "1 frasco-ampola",
+        "poso": "Phoneutria/dor local intensa (máx. 4,5 mg/kg)."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "1 g EV lento 6/6h se dor."
+      },
+      {
+        "name": "Tramadol 100 mg/2 mL",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "Dor refratária: 100 mg EV lento até 8/8h."
+      },
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "Latrodectus com espasmos: 5–10 mg EV lento."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "Se náuseas/vômitos: 4–8 mg EV até 8/8h."
+      },
+      {
+        "name": "Adrenalina 1 mg/mL",
+        "via": "IM",
+        "qty": "1 ampola",
+        "poso": "Anafilaxia ao soro: 0,5 mg IM."
+      },
+      {
+        "name": "Vacina dT / dTpa",
+        "via": "IM",
+        "qty": "1 dose (se indicada)",
+        "poso": "Atualizar esquema antitetânico."
+      }
+    ]
+  },
+  {
+    "id": "d_sindrome_serotoninergica",
+    "name": "Síndrome serotoninérgica (adulto)",
+    "cid": "T43.2",
+    "templateId": "tpl_sindrome_serotoninergica_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_sindrome_serotoninergica_ps"
+    },
+    "hda": "Paciente em uso recente, aumento de dose, associação ou intoxicação por agente(s) serotoninérgico(s) — ISRS, IRSN, tricíclicos, IMAO, linezolida, azul de metileno, lítio, tramadol, fentanil, ondansetrona, dextrometorfano, MDMA/ecstasy, cocaína ou erva-de-são-joão — evoluindo com início agudo (horas a < 24 h) de agitação/confusão, sudorese, tremores, mioclonias, diarreia ou febre. Investigar tempo de ingestão (carvão ativado se < 1–2 h e via aérea protegida) e coingestão de outros fármacos.",
+    "ef": "Geral: agitação psicomotora, confusão/delirium, diaforese profusa (diferencia de toxíndrome anticolinérgica, que tem pele seca!). Sinais vitais: taquicardia, hipertensão lábil ou hipotensão tardia, taquipneia, hipertermia (atenção se ≥ 40 °C). Ocular: midríase e CLÔNUS OCULAR (nistagmo horizontal/vertical). Neurológico/muscular (Critérios de Hunter!): hiperreflexia e clônus espontâneo ou induzível (predomínio em MMII!), tremor e hipertonia/rigidez. Abdome: ruídos hidroaéreos aumentados (diarreia).",
+    "conduta": "1) DIAGNÓSTICO — CRITÉRIOS DE HUNTER (exposição a agente serotoninérgico + ≥ 1):\n   • Clônus espontâneo;\n   • Clônus induzível + agitação ou diaforese;\n   • Clônus ocular + agitação ou diaforese;\n   • Tremor + hiperreflexia;\n   • Hipertonia + temperatura > 38 °C + clônus ocular ou induzível.\n   (Diferenciais principais: síndrome neuroléptica maligna — instalação em dias, rigidez \"em cano de chumbo\" + hiporreflexia; anticolinérgica — pele seca, RHA diminuídos, retenção urinária, sem clônus; hipertermia maligna.)\n2) SUSPENDER IMEDIATAMENTE todas as medicações serotoninérgicas (incluindo tramadol, fentanil e ondansetrona!).\n3) CONDUTA DE 1ª LINHA (Manual Laranja/Vermelha pág. 246 / UpToDate):\n   • Benzodiazepínicos (base do tratamento): Diazepam 5 mg VO (leves) ou 5–10 mg EV titulado (moderados/graves).\n   • Resfriamento físico imediato (packs de gelo, nebulização + ventiladores, imersão/manta fria). Antitérmicos (dipirona/paracetamol) NÃO funcionam!\n   • Hidratação EV (Ringer lactato) para prevenção de IRA por rabdomiólise.\n   • Ciproeptadina xarope 4 mg/5 mL (Manual pág. 246 — moderados/refratários): ataque 15 mL (12 mg) VO/SNE + manutenção 5–10 mL (4–8 mg) VO/SNE 6/6h (máx. 32 mg/24 h).\n4) CASOS GRAVES (T > 40–41 °C, rigidez severa, acidose, disautonomia): IOT precoce + sedação (propofol/benzodiazepínico) + bloqueador neuromuscular NÃO despolarizante (ROCURÔNIO). NÃO USAR succinilcolina (hipercalemia fatal!).\n5) EVITAR: contenção física isolada, bromocriptina, dantrolene e haloperidol/antipsicóticos típicos.\n6) EXAMES: CPK, K+, Na+, Cr/U, gasometria + lactato, coagulograma (CIVD), EAS (mioglobinúria), ECG. Notificar intoxicação (SINAN) / acionar CIATox se dúvida.\n7) REFERÊNCIAS: Manual Laranja/Vermelha pág. 246; Critérios de Hunter / UpToDate.",
+    "meds": [
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "Conforme titulação",
+        "poso": "1ª linha (mod/grave): 5–10 mg EV lento titulado para agitação/clônus."
+      },
+      {
+        "name": "Diazepam 5 mg",
+        "via": "VO",
+        "qty": "Conforme evolução",
+        "poso": "Manual pág. 246 (casos leves): 5 mg VO."
+      },
+      {
+        "name": "Ciproeptadina xarope 4 mg/5 mL (ou comp. 4 mg)",
+        "via": "VO / SNE",
+        "qty": "1 frasco",
+        "poso": "Ataque 15 mL (12 mg); manutenção 5–10 mL (4–8 mg) 6/6h (máx. 32 mg/24 h)."
+      },
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme volemia",
+        "poso": "Hidratação EV / prevenção de IRA por rabdomiólise."
+      },
+      {
+        "name": "Propofol 10 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "Conforme CTI",
+        "poso": "Sedação pós-IOT em casos graves."
+      },
+      {
+        "name": "Rocurônio 10 mg/mL",
+        "via": "EV",
+        "qty": "1,2 mg/kg",
+        "poso": "SRI em casos graves (NÃO usar succinilcolina!)."
+      },
+      {
+        "name": "Esmolol 2500 mg/10 mL",
+        "via": "EV (BIC)",
+        "qty": "Conforme CTI",
+        "poso": "Hipertensão/taquicardia lábeis (ação ultracurta)."
+      },
+      {
+        "name": "Nitroprussiato de sódio 50 mg/2 mL",
+        "via": "EV (BIC)",
+        "qty": "Conforme CTI",
+        "poso": "Alternativa titulável se HAS grave."
+      }
+    ]
   }
 ]
