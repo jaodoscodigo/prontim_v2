@@ -5602,5 +5602,217 @@
         "poso": "Acionar o CIATox da região. Notificar a intoxicação exógena (SINAN)."
       }
     ]
+  },
+  {
+    "id": "tpl_diarreia_alta",
+    "name": "Diarreia aguda não inflamatória - alta (sem antibiótico)",
+    "type": "comum",
+    "obs": "Sem antibiótico. O antidiarreico (racecadotrila) só se sem febre, sangue ou muco. Dieta leve e hidratação.\n• Divergência com o manual: o manual prescreve Saccharomyces boulardii (Floratil), que a ACG 2016 e outras diretrizes não recomendam em adultos, e por isso não foi incluído. Simeticona fica opcional.\nReferências: Manual do Plantão Pronto Socorro Adulto (Ficha Verde e Amarela), págs. 109–111; ACG 2016, IDSA 2017 e diretriz filipina de diarreia infecciosa (conforme resumos). Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Sais de reidratação oral (SRO)",
+        "via": "VO",
+        "qty": "10 sachês",
+        "poso": "1 sachê em 1 litro de água. Tomar aos poucos, repondo de 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro: 1 L de água + 1 colher de sopa bem cheia de açúcar (20 g) + 1 colher de café de sal (3,5 g)."
+      },
+      {
+        "name": "Racecadotrila 100 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "1 comprimido de 8/8h, antes das refeições, por até 7 dias. Só sem febre nem sangue ou muco nas fezes. Suspender se constipação."
+      },
+      {
+        "name": "Simeticona 125 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "1 comprimido 1x/dia por 5 dias, se distensão ou gases (opcional)."
+      },
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Se enjoo ou vômitos: 1 comprimido de 8/8h. Alternativa: bromoprida 10 mg VO de 8/8h."
+      },
+      {
+        "name": "Dipirona 500 mg",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "1 a 2 comprimidos de 6/6h se dor ou febre. Evitar AINEs se desidratado (risco renal)."
+      },
+      {
+        "name": "Dieta e hidratação",
+        "via": "-",
+        "qty": "-",
+        "poso": "Beber bastante líquido (2 a 3 L por dia): água, suco de frutas, chás, água de coco e SRO. Manter a alimentação leve e evitar gorduras, frituras, café e leite."
+      },
+      {
+        "name": "Sinais para voltar",
+        "via": "-",
+        "qty": "-",
+        "poso": "Voltar se febre acima de 37,8 °C por mais de 48 h, tontura ou pressão baixa, sangramento, vômitos persistentes, dor abdominal intensa, mais de 6 evacuações por dia ou sangue, muco ou pus nas fezes."
+      }
+    ]
+  },
+  {
+    "id": "tpl_disenteria_alta",
+    "name": "Diarreia aguda inflamatória - alta (com antibiótico)",
+    "type": "comum",
+    "obs": "Só se tolera via oral e sem sinal de gravidade. Antibiótico empírico para febre com sangue ou muco, imunossuprimido ou quadro grave; sem antibiótico se diarreia sanguinolenta sem febre (risco de STEC). Sem antidiarreico. Coletar as fezes antes do antibiótico.\n• Divergências com o manual: azitromicina como 1ª escolha (o manual lista ciprofloxacino primeiro) e sem cefuroxima oral, que não é recomendada; sem probiótico.\nReferências: Manual do Plantão Pronto Socorro Adulto (Ficha Verde e Amarela), págs. 109–111; ACG 2016, IDSA 2017 e diretriz filipina de diarreia infecciosa (conforme resumos). Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Azitromicina 500 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "1 comprimido 1x/dia por 3 dias. Alternativa: 1 g em dose única. 1ª escolha (ACG 2016)."
+      },
+      {
+        "name": "Sais de reidratação oral (SRO)",
+        "via": "VO",
+        "qty": "10 sachês",
+        "poso": "1 sachê em 1 litro de água. Tomar aos poucos, repondo de 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro: 1 L de água + 1 colher de sopa bem cheia de açúcar (20 g) + 1 colher de café de sal (3,5 g)."
+      },
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Se enjoo ou vômitos: 1 comprimido de 8/8h. Alternativa: bromoprida 10 mg VO de 8/8h."
+      },
+      {
+        "name": "Dipirona 500 mg",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "1 a 2 comprimidos de 6/6h se dor ou febre. Evitar AINEs se desidratado (risco renal)."
+      },
+      {
+        "name": "Dieta e hidratação",
+        "via": "-",
+        "qty": "-",
+        "poso": "Beber bastante líquido (2 a 3 L por dia) e manter alimentação leve. Evitar gorduras, frituras, café e leite. Não usar loperamida nem racecadotrila."
+      },
+      {
+        "name": "Sinais para voltar",
+        "via": "-",
+        "qty": "-",
+        "poso": "Voltar se febre acima de 37,8 °C por mais de 48 h, tontura ou pressão baixa, sangramento, vômitos persistentes, dor abdominal intensa, mais de 6 evacuações por dia ou sangue, muco ou pus nas fezes. Voltar também se urina diminuída ou palidez."
+      }
+    ]
+  },
+  {
+    "id": "tpl_diarreia_internamento",
+    "name": "Diarreia aguda não inflamatória - hidratação e observação",
+    "type": "internamento",
+    "obs": "Para desidratação moderada a grave, vômitos que impedem a via oral ou comorbidade. Sem antibiótico de rotina. Passar para SRO e alta assim que hidratado e tolerando a via oral.\nReferências: Manual do Plantão Pronto Socorro Adulto (Ficha Verde e Amarela), págs. 109–111; ACG 2016, IDSA 2017 e diretriz filipina de diarreia infecciosa (conforme resumos). Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Dieta leve",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Dieta leve conforme aceitação. SRO em pequenos volumes."
+      },
+      {
+        "name": "Acesso venoso e sinais vitais",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Acesso venoso periférico. Sinais vitais e diurese. Avisar se PAS < 90, FC > 120, diurese < 0,5 mL/kg/h ou confusão."
+      },
+      {
+        "name": "Ringer lactato ou SF 0,9%",
+        "via": "EV",
+        "qty": "500 a 1.000 mL em bólus",
+        "poso": "Desidratação moderada a grave ou vômitos que impedem a via oral: bólus de 500–1.000 mL e reavaliar (PA, FC, diurese); repetir se necessário e passar para SRO assim que tolerar. Idoso: reavaliar a cada bólus (volume habitual, não vem do manual)."
+      },
+      {
+        "name": "Sais de reidratação oral (SRO)",
+        "via": "VO",
+        "qty": "10 sachês",
+        "poso": "1 sachê em 1 litro de água. Tomar aos poucos, repondo de 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro: 1 L de água + 1 colher de sopa bem cheia de açúcar (20 g) + 1 colher de café de sal (3,5 g)."
+      },
+      {
+        "name": "Bromoprida 10 mg/2 mL",
+        "via": "EV",
+        "qty": "10 mg + 18 mL SF 0,9%",
+        "poso": "Bólus EV de 8/8h se vômitos. Alternativa: ondansetrona 4–8 mg EV de 8/8h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) 6/6h",
+        "poso": "Se dor ou febre. Evitar AINEs se desidratado."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma, creatinina, ureia, Na, K, PCR. Coprocultura ou parasitológico se indicado. Repetir creatinina e eletrólitos se desidratação grave."
+      }
+    ]
+  },
+  {
+    "id": "tpl_disenteria_internamento",
+    "name": "Diarreia aguda inflamatória - internamento",
+    "type": "internamento",
+    "obs": "Para desidratação grave, sepse, dor abdominal intensa, imunossupressão, idoso frágil, intolerância oral ou suspeita de síndrome hemolítico-urêmica. Coletar as fezes e hemoculturas antes do antibiótico, sem atrasá-lo no quadro grave. Sem antibiótico se diarreia sanguinolenta sem febre com suspeita de STEC. Sem antidiarreico.\nReferências: Manual do Plantão Pronto Socorro Adulto (Ficha Verde e Amarela), págs. 109–111; ACG 2016, IDSA 2017 e diretriz filipina de diarreia infecciosa (conforme resumos). Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Dieta leve ou zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Dieta zero se dor intensa, distensão ou suspeita de abdome agudo; senão dieta leve. SRO conforme tolerância."
+      },
+      {
+        "name": "Monitorização e acesso venoso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Sinais vitais e diurese. Acesso venoso calibroso. Avisar se PAS < 90, FC > 120, febre alta, distensão ou diurese < 0,5 mL/kg/h."
+      },
+      {
+        "name": "Ringer lactato ou SF 0,9%",
+        "via": "EV",
+        "qty": "500 a 1.000 mL em bólus",
+        "poso": "Desidratação moderada a grave ou vômitos que impedem a via oral: bólus de 500–1.000 mL e reavaliar (PA, FC, diurese); repetir se necessário e passar para SRO assim que tolerar. Idoso: reavaliar a cada bólus (volume habitual, não vem do manual)."
+      },
+      {
+        "name": "Sais de reidratação oral (SRO)",
+        "via": "VO",
+        "qty": "10 sachês",
+        "poso": "1 sachê em 1 litro de água. Tomar aos poucos, repondo de 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro: 1 L de água + 1 colher de sopa bem cheia de açúcar (20 g) + 1 colher de café de sal (3,5 g)."
+      },
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "2 g (2 frascos) 1x/dia",
+        "poso": "Só na disenteria grave sem via oral ou com sepse: 2 g EV 1x/dia. Passar para azitromicina VO quando tolerar, ajustando à cultura."
+      },
+      {
+        "name": "Azitromicina 500 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "1 comprimido 1x/dia por 3 dias. Alternativa: 1 g em dose única. 1ª escolha (ACG 2016)."
+      },
+      {
+        "name": "Bromoprida 10 mg/2 mL",
+        "via": "EV",
+        "qty": "10 mg + 18 mL SF 0,9%",
+        "poso": "Bólus EV de 8/8h se vômitos. Alternativa: ondansetrona 4–8 mg EV de 8/8h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) 6/6h",
+        "poso": "Se dor ou febre. Evitar AINEs se desidratado."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma com plaquetas, PCR, ureia, creatinina, Na, K, lactato se sepse. Coprocultura ou painel de patógenos entéricos, C. difficile se risco, hemoculturas se febre alta ou sepse. Plaquetas, hemoglobina e creatinina seriadas se suspeita de síndrome hemolítico-urêmica."
+      },
+      {
+        "name": "Isolamento de contato",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Precauções de contato e higiene das mãos até o resultado."
+      }
+    ]
   }
 ]

@@ -221,7 +221,7 @@
     "via": "EV",
     "qty": "1 frasco",
     "cls": "Antibiótico (cefalosporina 3ª G)",
-    "poso": "DPOC exacerbado sem risco de P. aeruginosa (manual): 1 g EV de 12/12h."
+    "poso": "DPOC exacerbado sem risco de P. aeruginosa (manual): 1 g EV de 12/12h. Disenteria grave sem via oral: 2 g EV 1x/dia."
   },
   {
     "id": "m_pipetazo_4_5g",
@@ -861,7 +861,7 @@
     "via": "EV",
     "qty": "10 mL/kg + 1,5 mL/kg/h",
     "cls": "Cristaloide",
-    "poso": "Pancreatite aguda (ACG 2024, IAP 2025): preferir ao SF 0,9%. Bólus de 10 mL/kg só se hipovolemia e depois 1,5 mL/kg/h. Evitar 3 mL/kg/h ou mais."
+    "poso": "Pancreatite aguda (ACG 2024, IAP 2025): preferir ao SF 0,9%. Bólus de 10 mL/kg só se hipovolemia e depois 1,5 mL/kg/h. Evitar 3 mL/kg/h ou mais. Gastroenterite com desidratação moderada ou grave: bólus de 500–1.000 mL e reavaliar, depois SRO."
   },
   {
     "id": "m_cetoprofeno_100",
@@ -933,7 +933,7 @@
     "via": "VO",
     "qty": "5 comprimidos",
     "cls": "Antibiótico (macrolídeo)",
-    "poso": "Faringoamigdalite bacteriana (alergia grave à penicilina): 500 mg VO 1x/dia por 5 dias (manual págs. 19 e 21). Pela IDSA: 500 mg no D1 seguido de 250 mg/dia de D2 a D5 (atenção à resistência a macrolídeos)."
+    "poso": "Faringoamigdalite bacteriana (alergia grave à penicilina): 500 mg VO 1x/dia por 5 dias (manual págs. 19 e 21). Pela IDSA: 500 mg no D1 seguido de 250 mg/dia de D2 a D5 (atenção à resistência a macrolídeos). Diarreia inflamatória com febre, imunossuprimido ou quadro grave: 500 mg 1x/dia por 3 dias ou 1 g em dose única (ACG 2016, 1ª escolha). Não dar se diarreia sanguinolenta sem febre com suspeita de STEC."
   },
   {
     "id": "m_clindamicina_300_vo",
@@ -1622,5 +1622,45 @@
     "qty": "50 g (1 g/kg)",
     "cls": "Descontaminante",
     "poso": "Intoxicação oral há menos de 1 h, com via aérea protegida e paciente cooperativo. Não induzir vômito; evitar em cáusticos. Dose habitual de 1 g/kg (o manual, págs. 244–245, não especifica)."
+  },
+  {
+    "id": "m_ciprofloxacino_500",
+    "name": "Ciprofloxacino 500 mg",
+    "via": "VO",
+    "qty": "6 comprimidos",
+    "cls": "Antibiótico (quinolona)",
+    "poso": "Alternativa na diarreia inflamatória: 500 mg de 12/12h por 3 dias (até 5). Resistência de Campylobacter e Shigella e riscos da classe (tendinopatia, QT): reservar."
+  },
+  {
+    "id": "m_racecadotrila_100",
+    "name": "Racecadotrila 100 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Antidiarreico (inibidor da encefalinase)",
+    "poso": "Diarreia aguda não inflamatória: 100 mg de 8/8h antes das refeições por até 7 dias, só sem febre, sangue ou muco. Suspender se constipação."
+  },
+  {
+    "id": "m_loperamida_2",
+    "name": "Loperamida 2 mg",
+    "via": "VO",
+    "qty": "2 comprimidos (4 mg) e depois 1 após cada evacuação líquida",
+    "cls": "Antimotilidade",
+    "poso": "Diarreia aguda aquosa em adulto imunocompetente, depois de hidratar: 4 mg e depois 2 mg após cada evacuação líquida, máx. 16 mg/dia (ACG/IDSA; bula de venda livre: 8 mg/dia). Contraindicada se febre, sangue ou muco, suspeita de colite ou megacólon."
+  },
+  {
+    "id": "m_simeticona_125",
+    "name": "Simeticona 125 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Antiflatulento",
+    "poso": "Gases e distensão na gastroenterite: 1 comprimido 1x/dia por até 5 dias (opcional)."
+  },
+  {
+    "id": "m_sro",
+    "name": "Sais de reidratação oral (SRO)",
+    "via": "VO",
+    "qty": "10 sachês",
+    "cls": "Reidratação",
+    "poso": "1 sachê em 1 L de água, tomar aos poucos repondo 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro: 1 L de água + 20 g de açúcar + 3,5 g de sal."
   }
 ]

@@ -3710,5 +3710,115 @@
         "poso": "Só se ingesta oral há menos de 1 h, via aérea protegida e paciente cooperativo. Não induzir vômito. A dose é a habitual; o manual não a especifica."
       }
     ]
+  },
+  {
+    "id": "d_diarreia_nao_inflamatoria",
+    "name": "Diarreia aguda não inflamatória - GEA (adulto)",
+    "cid": "A09",
+    "templateId": "tpl_diarreia_alta",
+    "templateIds": {
+      "comum": "tpl_diarreia_alta",
+      "especial": "",
+      "internamento": "tpl_diarreia_internamento"
+    },
+    "hda": "Diarreia líquida há __ dias (__ evacuações/dia), sem sangue nem muco ( ); náuseas e vômitos ( ), cólica ( ), distensão ( ), febre baixa ( ). Ingestão oral __; urina __. Alimento suspeito, contato com doentes ou viagem __. Antibiótico ou internação recente ( ). Comorbidades: __; imunossupressão (HIV, transplante, imunobiológico, quimioterapia) ( ).",
+    "ef": "Geral: BEG/REG, hidratado ( ) / desidratado (+/4+), vigil, orientado.\nSinais vitais: FC __, PA __ (ortostática __), temperatura __ °C, SpO2 __%.\nMucosas __, turgor __, diurese __.\nAbdome: RHA aumentados, dor leve difusa, sem defesa nem peritonite ( ).\nPerfusão: enchimento capilar __.",
+    "conduta": "1) CLASSIFICAR: diarreia de até 2 semanas, causada por vírus em 95 a 98% dos casos. NÃO INFLAMATÓRIA: líquida, sem sangue ou muco, febre baixa ou ausente, cólica, náuseas e vômitos. Se houver sangue ou muco ou febre mais alta, usar o protocolo de diarreia inflamatória.\n2) AVALIAR A DESIDRATAÇÃO: FC, PA (inclusive ortostática), mucosas, turgor, diurese e consciência. Grave se hipotensão, taquicardia, oligúria ou confusão.\n3) EXAMES NÃO SÃO DE ROTINA. Pedir só se: febre persistente, dor abdominal intensa, sangue ou muco, desidratação grave; imunossupressão (HIV, transplante, imunobiológico, oncológico); idade > 70 anos ou fragilidade. Nesses casos: hemograma, PCR, creatinina e eletrólitos; coprocultura ou painel de patógenos e parasitológico se indicado; pesquisa de C. difficile se antibiótico, internação ou quimioterapia recentes.\n4) REIDRATAÇÃO É A BASE: SRO de baixa osmolaridade (1 sachê em 1 L de água), repondo 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro (manual): 1 L de água + 20 g de açúcar + 3,5 g de sal. Evitar gorduras, frituras, café e leite (manual). Idoso: limiar baixo para via venosa.\n   • VIA VENOSA se desidratação moderada ou grave, vômitos que impedem a via oral ou intolerância à SRO: Ringer lactato ou SF 0,9% em bólus de 500–1.000 mL, reavaliando a cada bólus, e passar para SRO assim que tolerar.\n5) SINTOMÁTICOS: dor ou febre com dipirona ou paracetamol (evitar AINE se desidratado). Vômitos: ondansetrona 4 mg ou bromoprida 10 mg de 8/8h. Simeticona 125 mg se gases. ANTIDIARREICO só depois de hidratar e sem febre, sangue ou muco: racecadotrila 100 mg de 8/8h antes das refeições por até 7 dias (manual) ou loperamida 4 mg e depois 2 mg após cada evacuação líquida, no máximo 16 mg/dia (ACG/IDSA; a bula de venda livre limita em 8 mg/dia).\n6) NÃO FAZER DE ROTINA: antibiótico (quase sempre viral e autolimitada); probiótico (o manual prescreve S. boulardii, mas a ACG 2016 e outras diretrizes não recomendam em adultos); antidiarreico se imunossuprimido ou suspeita de quadro inflamatório.\n7) INTERNAR SE: desidratação grave ou intolerância à SRO, hipotensão, insuficiência renal ou distúrbio eletrolítico, sepse, idoso frágil, imunossupressão com febre ou dor abdominal intensa.\n8) ALTA E RETORNO: manter a SRO e a alimentação leve. Voltar se febre acima de 37,8 °C por mais de 48 h, tontura ou pressão baixa, sangramento, vômitos persistentes, dor abdominal intensa, mais de 6 evacuações por dia ou sangue, muco ou pus nas fezes. Diarreia por mais de 14 dias: reavaliar (parasitose, C. difficile, doença inflamatória intestinal).",
+    "meds": [
+      {
+        "name": "Sais de reidratação oral (SRO)",
+        "via": "VO",
+        "qty": "10 sachês",
+        "poso": "1 sachê em 1 litro de água. Tomar aos poucos, repondo de 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro: 1 L de água + 1 colher de sopa bem cheia de açúcar (20 g) + 1 colher de café de sal (3,5 g)."
+      },
+      {
+        "name": "Ringer lactato ou SF 0,9%",
+        "via": "EV",
+        "qty": "500 a 1.000 mL em bólus",
+        "poso": "Desidratação moderada a grave ou vômitos que impedem a via oral: bólus de 500–1.000 mL e reavaliar (PA, FC, diurese); repetir se necessário e passar para SRO assim que tolerar. Idoso: reavaliar a cada bólus (volume habitual, não vem do manual)."
+      },
+      {
+        "name": "Racecadotrila 100 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "1 comprimido de 8/8h, antes das refeições, por até 7 dias. Só sem febre nem sangue ou muco nas fezes. Suspender se constipação."
+      },
+      {
+        "name": "Simeticona 125 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "1 comprimido 1x/dia por 5 dias, se distensão ou gases (opcional)."
+      },
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Se enjoo ou vômitos: 1 comprimido de 8/8h. Alternativa: bromoprida 10 mg VO de 8/8h."
+      },
+      {
+        "name": "Dipirona 500 mg",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "1 a 2 comprimidos de 6/6h se dor ou febre. Evitar AINEs se desidratado (risco renal)."
+      }
+    ]
+  },
+  {
+    "id": "d_diarreia_inflamatoria",
+    "name": "Diarreia aguda inflamatória - disenteria (adulto)",
+    "cid": "A09",
+    "templateId": "tpl_disenteria_alta",
+    "templateIds": {
+      "comum": "tpl_disenteria_alta",
+      "especial": "",
+      "internamento": "tpl_disenteria_internamento"
+    },
+    "hda": "Diarreia com sangue ou muco ( ) há __ dias, pequeno volume, tenesmo ( ), dor abdominal __, febre __ °C. Início, alimento suspeito, contato com doentes ou viagem (local) __. Antibiótico ou internação recente ( ). Imunossupressão ( ), comorbidades __. Urina __; sinais de síndrome hemolítico-urêmica (palidez, urina escura, oligúria) ( ).",
+    "ef": "Geral: REG/MEG, desidratado (+/4+), febril ( ).\nSinais vitais: FC __, PA __ (ortostática __), temperatura __ °C, FR __, SpO2 __%.\nAbdome: dor à palpação __, distensão ( ), defesa ( ), descompressão ( ), RHA __.\nToque retal / fezes: sangue ( ), muco ( ), pus ( ).\nPele e mucosas: palidez, petéquias ( ); perfusão __; diurese __.",
+    "conduta": "1) RECONHECER: diarreia com sangue ou muco, em geral de pequeno volume, com febre mais alta, dor e tenesmo, por invasão da mucosa (Shigella, Salmonella, Campylobacter, Entamoeba, E. coli enterohemorrágica, C. difficile).\n2) AVALIAR GRAVIDADE: desidratação, PA, sinais de sepse e de abdome agudo ou megacólon tóxico (distensão, defesa, dor desproporcional, febre alta). Imunossuprimido, idoso e frágil têm risco maior.\n3) EXAMES (indicados): hemograma, PCR, ureia, creatinina, Na e K; lactato se sepse; coprocultura ou painel molecular de patógenos entéricos (Salmonella, Shigella, Campylobacter, Yersinia e STEC); pesquisa de C. difficile se antibiótico, internação ou quimioterapia recentes; parasitológico se viagem ou suspeita de ameba; hemoculturas se febre alta, sepse ou imunossupressão; imagem se suspeita de megacólon ou perfuração. Coletar as fezes antes do antibiótico, sem atrasá-lo na doença grave. Não usar leucócitos fecais nem lactoferrina para decidir (IDSA).\n4) REIDRATAÇÃO: SRO (1 sachê em 1 L), repondo 1,5 a 2 vezes o volume perdido. Se desidratação moderada ou grave, vômitos ou intolerância: Ringer lactato ou SF 0,9% em bólus de 500–1.000 mL, reavaliando.\n5) ANTIBIÓTICO EMPÍRICO: se febre alta com sangue ou muco, sepse, imunossupressão ou quadro grave: azitromicina 500 mg VO 1x/dia por 3 dias (1ª escolha, ACG 2016; alternativa 1 g em dose única). Alternativa: ciprofloxacino 500 mg VO de 12/12h por 3 dias, reservado pela resistência de Campylobacter e Shigella e pelos riscos da classe. Grave sem via oral: ceftriaxona 2 g EV 1x/dia. Ajustar pela cultura. O manual também cita cefuroxima oral, que não é recomendada para diarreia infecciosa.\n   • NÃO DAR ANTIBIÓTICO se diarreia sanguinolenta SEM febre com suspeita de E. coli produtora de toxina Shiga: aumenta o risco de síndrome hemolítico-urêmica. Aguardar as fezes e acompanhar hemograma, plaquetas e creatinina.\n6) NÃO USAR ANTIDIARREICO (loperamida, racecadotrila) na diarreia inflamatória: risco de megacólon tóxico e retenção do agente.\n7) SINTOMÁTICOS: dipirona ou paracetamol (evitar AINE); ondansetrona 4 mg ou bromoprida 10 mg de 8/8h se vômitos.\n8) INTERNAR SE: desidratação grave, sepse, dor abdominal intensa ou abdome agudo, imunossupressão, idoso frágil, insuficiência renal, intolerância oral, plaquetopenia, anemia ou piora da creatinina (suspeita de síndrome hemolítico-urêmica) ou diarreia sanguinolenta com instabilidade.\n9) VIGILÂNCIA: surto ou suspeita de cólera exige notificação à vigilância epidemiológica. Lavagem das mãos e cuidados com água e alimentos.\n10) ALTA E RETORNO: SRO e alimentação leve. Voltar se febre acima de 37,8 °C por mais de 48 h, tontura ou pressão baixa, sangramento, vômitos persistentes, dor abdominal intensa, mais de 6 evacuações por dia, piora do sangue, muco ou pus nas fezes ou diminuição da urina.",
+    "meds": [
+      {
+        "name": "Sais de reidratação oral (SRO)",
+        "via": "VO",
+        "qty": "10 sachês",
+        "poso": "1 sachê em 1 litro de água. Tomar aos poucos, repondo de 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro: 1 L de água + 1 colher de sopa bem cheia de açúcar (20 g) + 1 colher de café de sal (3,5 g)."
+      },
+      {
+        "name": "Azitromicina 500 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "1 comprimido 1x/dia por 3 dias. Alternativa: 1 g em dose única. 1ª escolha (ACG 2016)."
+      },
+      {
+        "name": "Ciprofloxacino 500 mg",
+        "via": "VO",
+        "qty": "6 comprimidos",
+        "poso": "Alternativa à azitromicina: 1 comprimido de 12/12h por 3 dias (até 5). Há resistência de Campylobacter e Shigella e os riscos da classe (tendinopatia, QT); reservar."
+      },
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "2 g (2 frascos) 1x/dia",
+        "poso": "Só na disenteria grave sem via oral ou com sepse: 2 g EV 1x/dia. Passar para azitromicina VO quando tolerar, ajustando à cultura."
+      },
+      {
+        "name": "Ringer lactato ou SF 0,9%",
+        "via": "EV",
+        "qty": "500 a 1.000 mL em bólus",
+        "poso": "Desidratação moderada a grave ou vômitos que impedem a via oral: bólus de 500–1.000 mL e reavaliar (PA, FC, diurese); repetir se necessário e passar para SRO assim que tolerar. Idoso: reavaliar a cada bólus (volume habitual, não vem do manual)."
+      },
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "Se enjoo ou vômitos: 1 comprimido de 8/8h. Alternativa: bromoprida 10 mg VO de 8/8h."
+      },
+      {
+        "name": "Dipirona 500 mg",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "1 a 2 comprimidos de 6/6h se dor ou febre. Evitar AINEs se desidratado (risco renal)."
+      }
+    ]
   }
 ]
