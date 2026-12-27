@@ -854,5 +854,37 @@
     "qty": "5 g (2 frascos)",
     "cls": "Reversor de dabigatrana",
     "poso": "Hemorragia intracraniana em uso de dabigatrana (ATLS 11): 5 g EV. Confirmar a disponibilidade no serviço."
+  },
+  {
+    "id": "m_ringer_lactato",
+    "name": "Ringer lactato",
+    "via": "EV",
+    "qty": "10 mL/kg + 1,5 mL/kg/h",
+    "cls": "Cristaloide",
+    "poso": "Pancreatite aguda (ACG 2024, IAP 2025): preferir ao SF 0,9%. Bólus de 10 mL/kg só se hipovolemia e depois 1,5 mL/kg/h. Evitar 3 mL/kg/h ou mais."
+  },
+  {
+    "id": "m_cetoprofeno_100",
+    "name": "Cetoprofeno 100 mg",
+    "via": "EV",
+    "qty": "100 mg + 100 mL SF 0,9%",
+    "cls": "AINE",
+    "poso": "Dor (pancreatite): 100 mg EV de 12/12h, só sem contraindicação (insuficiência renal, sangramento, anticoagulante)."
+  },
+  {
+    "id": "m_tramadol_100",
+    "name": "Tramadol 100 mg/2 mL",
+    "via": "EV",
+    "qty": "100 mg + 100 mL SF 0,9%",
+    "cls": "Opioide",
+    "poso": "Dor (pancreatite): 100 mg EV em 30 min, até de 6/6h."
+  },
+  {
+    "id": "m_meropenem_1g",
+    "name": "Meropeném 1 g",
+    "via": "EV",
+    "qty": "1 g por dose",
+    "cls": "Antibiótico (carbapenêmico)",
+    "poso": "Infecção (necrose pancreática infectada): 1 g EV de 8/8h. Nunca como profilaxia na pancreatite."
   }
 ]

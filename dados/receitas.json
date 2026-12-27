@@ -3352,5 +3352,109 @@
         "poso": "Hemograma, plaquetas, TP/INR, TTPa, fibrinogênio, gasometria arterial, lactato, Na, K, glicemia, tipagem. TC de controle conforme a neurocirurgia ou se piora."
       }
     ]
+  },
+  {
+    "id": "tpl_pancreatite_internamento",
+    "name": "Pancreatite aguda - internamento",
+    "type": "internamento",
+    "obs": "Todos os pacientes com pancreatite aguda são internados. Hidratação guiada por metas, sem sobrecarga. Antibiótico, insulina em infusão e tiamina entram só se houver infecção, hipertrigliceridemia grave ou etilismo. Leve a UTI se os critérios do protocolo.\n• Divergência com o manual: nenhuma de conduta. Acrescentadas da diretriz: colecistectomia na mesma internação (litíase leve), insulina na hipertrigliceridemia, vigilância de sobrecarga com a hidratação e reavaliação em 6 h e 24–48 h.\nReferências: Manual do Plantão Laranja/Vermelha, págs. 229–232; ACG 2024 e IAP/APA 2025 (conforme resumos), que prevalecem nas divergências.",
+    "items": [
+      {
+        "name": "Dieta zero até melhora da dor",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Dieta zero no início. Assim que a dor melhorar e houver peristaltismo, dieta oral pobre em gordura em até 24–48 h, sem esperar a dor acabar. Se não tolerar em 72 h, nutrição enteral."
+      },
+      {
+        "name": "Monitorização e acesso venoso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Sinais vitais, PAM e SpO2. Acesso venoso calibroso. Diurese horária e balanço hídrico."
+      },
+      {
+        "name": "Ringer lactato (bólus)",
+        "via": "EV",
+        "qty": "10 mL/kg (70 kg = 700 mL)",
+        "poso": "Só se hipovolemia. Seguir com a manutenção. Reavaliar em 6 h e em 24–48 h: PAM 65–85 mmHg, FC < 120, diurese > 0,5–1 mL/kg/h, hematócrito 35–44% e ureia."
+      },
+      {
+        "name": "Ringer lactato (manutenção)",
+        "via": "EV",
+        "qty": "1,5 mL/kg/h (70 kg = cerca de 105 mL/h)",
+        "poso": "Preferir ao SF 0,9%. Evitar 3 mL/kg/h ou mais (sobrecarga sem benefício). Em média 3–4 L nas primeiras 24 h. Reduzir ou parar se sobrecarga (estertores, queda da SpO2, edema) e não manter hidratação agressiva depois de 24 h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL)",
+        "poso": "1 g EV lento, até de 4/4h. Base da analgesia, associar a outros se a dor persistir."
+      },
+      {
+        "name": "Cetoprofeno 100 mg",
+        "via": "EV",
+        "qty": "100 mg + 100 mL SF 0,9%",
+        "poso": "100 mg EV de 12/12h, só sem contraindicação (insuficiência renal, sangramento, uso de anticoagulante)."
+      },
+      {
+        "name": "Tramadol 100 mg/2 mL",
+        "via": "EV",
+        "qty": "100 mg + 100 mL SF 0,9%",
+        "poso": "100 mg EV em 30 min, até de 6/6h."
+      },
+      {
+        "name": "Morfina 10 mg/mL (diluída)",
+        "via": "EV",
+        "qty": "1 mL (10 mg) + 9 mL SG 5% (1 mg/mL)",
+        "poso": "Dor intensa: 2 a 4 mL (2–4 mg) EV em bólus, até de 4/4h. Opioide é seguro na pancreatite."
+      },
+      {
+        "name": "Bromoprida 10 mg/2 mL",
+        "via": "EV",
+        "qty": "10 mg + 18 mL SF 0,9%",
+        "poso": "Bólus EV de 8/8h se náusea ou vômitos."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "8 mg",
+        "poso": "Bólus EV de 8/8h se náusea ou vômitos. Alternativa à bromoprida."
+      },
+      {
+        "name": "Tiamina 100 mg/mL",
+        "via": "EV",
+        "qty": "100 mg (1 mL) + 100 mL SF 0,9%",
+        "poso": "Se etilismo ou desnutrição: 100 mg EV 1x/dia, antes da glicose."
+      },
+      {
+        "name": "Insulina regular em infusão (se triglicerídeos > 1.000 mg/dL)",
+        "via": "EV (BIC)",
+        "qty": "50 UI + 50 mL SF 0,9% (1 UI/mL)",
+        "poso": "Considerar conforme o serviço: 0,1–0,2 UI/kg/h (70 kg: 7–14 mL/h), com HGT de 1/1 h e glicose se não diabético. A IAP 2025 recomenda em diabéticos e admite em não diabéticos (a dose é a habitual, não vem do manual)."
+      },
+      {
+        "name": "Enoxaparina 40 mg",
+        "via": "SC",
+        "qty": "40 mg (0,4 mL) 1x/dia",
+        "poso": "Profilaxia de TEV se internado sem contraindicação. ClCr < 30 mL/min: 20 mg 1x/dia."
+      },
+      {
+        "name": "Reavaliação da hidratação",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Em 6 h e em 24–48 h: PAM 65–85 mmHg, FC < 120, diurese > 0,5–1 mL/kg/h, hematócrito 35–44%, ureia. Avisar se estertores, SpO2 < 94%, PAS < 90 ou diurese < 0,5 mL/kg/h."
+      },
+      {
+        "name": "Exames seriados",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma, ureia, creatinina, Na, K, Ca, gasometria com lactato e glicemia de 12/12 a 24/24h. Triglicerídeos se não houver causa. USG de abdome na admissão. TC com contraste após 72 h se piora."
+      },
+      {
+        "name": "Antibiótico só se infecção",
+        "via": "-",
+        "qty": "-",
+        "poso": "Sem profilaxia. Se infecção: piperacilina-tazobactam 4,5 g EV 6/6h ou meropeném 1 g EV 8/8h, ou cefepime 2 g 8/8h + metronidazol 500 mg 8/8h."
+      }
+    ]
   }
 ]

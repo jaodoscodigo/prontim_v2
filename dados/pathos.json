@@ -1604,5 +1604,87 @@
         "poso": "Se HGT < 70 mg/dL: bólus lento e repetir o HGT em 15 min. Evitar hipoglicemia no TCE."
       }
     ]
+  },
+  {
+    "id": "d_pancreatite_aguda",
+    "name": "Pancreatite aguda (adulto)",
+    "cid": "K85.9",
+    "templateId": "tpl_pancreatite_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_pancreatite_internamento"
+    },
+    "hda": "Dor abdominal em epigástrio e hipocôndrio, constante, em barra para as costas, iniciada há __ h (início súbito ( ) / gradual ( )), com náuseas e vômitos ( ), febre ( ), icterícia ( ). Álcool: __ (última ingesta __). Litíase biliar prévia/cólica biliar ( ); CPRE recente ( ); hipertrigliceridemia ou diabetes ( ); fármacos ( ); hipercalcemia ( ); trauma ( ). Outros: __.",
+    "ef": "Geral: REG/MEG, desidratado ( ), prostrado ( ).\nSinais vitais: FC __, PA __ (PAM __), FR __, temperatura __ °C, SpO2 __%.\nAbdome: dor em epigástrio/hipocôndrio, defesa ( ), distensão ( ), peritonite ( ), RHA __.\nSinais de Grey-Turner (equimose em flancos) ( ), Cullen (periumbilical) ( ).\nIcterícia ( ). Sinal de Murphy ( ).\nAR: derrame pleural, estertores __.\nNeuro: nível de consciência __.",
+    "conduta": "1) DIAGNÓSTICO (2 de 3): dor abdominal típica; lipase ou amilase > 3x o limite superior; imagem compatível. A lipase é mais específica. O diagnóstico não depende da imagem.\n2) EXAMES INICIAIS: hemograma, PCR, gasometria com lactato, amilase e lipase, TGO/TGP, FA/GGT, bilirrubinas, ureia, creatinina, Na, K, Ca, P, glicemia, EAS e triglicerídeos. USG de abdome em todos (litíase e vias biliares). TC de abdome com contraste após 72 h do início, para complicações; antes disso só se dúvida diagnóstica ou suspeita de piora.\n3) CLASSIFICAR (Atlanta 2012): LEVE (sem disfunção orgânica nem complicações); MODERADAMENTE GRAVE (disfunção orgânica por até 48 h, com ou sem complicação local); GRAVE (disfunção orgânica por mais de 48 h). Nas primeiras 48 h não se distingue moderadamente grave de grave: manejo igual.\n   • DISFUNÇÃO (Marshall modificado ≥ 2 em um sistema): PAS < 90 mmHg (mesmo respondendo a volume), PaO2/FiO2 ≤ 300 ou creatinina ≥ 1,9 mg/dL.\n   • BISAP (1 ponto cada): ureia > 25 mg/dL, alteração da consciência, ≥ 2 critérios de SIRS, idade > 60 anos, derrame pleural. Mais de 3 pontos: mortalidade alta (15%).\n4) HIDRATAÇÃO POR METAS (ACG 2024, IAP 2025): Ringer lactato (preferir ao SF 0,9%). Euvolêmico: 1,5 mL/kg/h. Hipovolêmico: bólus de 10 mL/kg e depois 1,5 mL/kg/h. Evitar 3 mL/kg/h ou mais (sobrecarga sem benefício). Em média 3 a 4 L nas primeiras 24 h.\n   • REAVALIAR em 6 h e em 24–48 h: PAM 65–85 mmHg, FC < 120, diurese > 0,5–1 mL/kg/h, hematócrito 35–44% e tendência da ureia. Reduzir ou suspender se sobrecarga (estertores, queda da SpO2, edema). Não manter hidratação agressiva depois de 24 h.\n5) ANALGESIA multimodal desde o início (opioide é seguro): dipirona 1 g EV até de 4/4h, cetoprofeno 100 mg EV 12/12h (só sem contraindicação), tramadol 100 mg EV até de 6/6h e morfina 2–4 mg EV até de 4/4h se dor intensa. Antiemético: bromoprida 10 mg, ondansetrona 8 mg ou metoclopramida 10 mg, de 8/8h.\n6) DIETA: sem jejum prolongado. Dieta oral pobre em gordura, sólida, assim que a dor melhorar e houver peristaltismo, em até 24–48 h; não precisa esperar a dor acabar nem a enzima normalizar. Dieta zero só no início. Se não tolerar em 72 h: nutrição enteral (sonda nasogástrica serve); parenteral só se a enteral não for possível.\n7) ANTIBIÓTICO: NÃO é profilático, nem na PA grave nem na necrose estéril. Leucocitose, febre e PCR são comuns e não indicam infecção. Só se infecção comprovada ou suspeita (colangite, necrose infectada, outro foco): piperacilina-tazobactam 4,5 g 6/6h, ou meropeném 1 g 8/8h, ou cefepime 2 g 8/8h + metronidazol 500 mg 8/8h.\n8) CAUSA E CPRE: litíase biliar (40–60%), álcool (20–30%), triglicerídeos > 1.000 mg/dL, pós-CPRE, fármacos, hipercalcemia. CPRE em até 24 h só se colangite associada ou obstrução biliar com colestase progressiva, não na PA grave isolada.\n   • LITÍASE LEVE: colecistectomia na mesma internação (ACG 2024), para evitar recidiva.\n   • ÁLCOOL: aconselhamento breve, tiamina e vigilância de abstinência.\n   • HIPERTRIGLICERIDEMIA (> 1.000 mg/dL): suporte habitual e considerar insulina regular em infusão (IAP 2025: recomendada em diabéticos, opcional nos demais).\n9) COMPLICAÇÕES: choque, insuficiência respiratória ou renal: UTI. Necrose infectada: antibiótico e intervenção minimamente invasiva tardia, guiada pelo quadro clínico. Piora tardia, febre ou dor persistente: TC com contraste.\n10) DESTINO: todos internam. UTI se FC < 40 ou > 150 bpm, PAS < 80 ou PAM < 60 mmHg, FR > 35, Na < 110 ou > 170, K < 2 ou > 7, PaO2 < 50, pH < 7,1 ou > 7,7, glicemia > 800, Ca > 15, anúria ou coma, e na falência orgânica persistente.",
+    "meds": [
+      {
+        "name": "Ringer lactato (bólus)",
+        "via": "EV",
+        "qty": "10 mL/kg (70 kg = 700 mL)",
+        "poso": "Só se hipovolemia. Seguir com a manutenção. Reavaliar em 6 h e em 24–48 h: PAM 65–85 mmHg, FC < 120, diurese > 0,5–1 mL/kg/h, hematócrito 35–44% e ureia."
+      },
+      {
+        "name": "Ringer lactato (manutenção)",
+        "via": "EV",
+        "qty": "1,5 mL/kg/h (70 kg = cerca de 105 mL/h)",
+        "poso": "Preferir ao SF 0,9%. Evitar 3 mL/kg/h ou mais (sobrecarga sem benefício). Em média 3–4 L nas primeiras 24 h. Reduzir ou parar se sobrecarga (estertores, queda da SpO2, edema) e não manter hidratação agressiva depois de 24 h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL)",
+        "poso": "1 g EV lento, até de 4/4h. Base da analgesia, associar a outros se a dor persistir."
+      },
+      {
+        "name": "Cetoprofeno 100 mg",
+        "via": "EV",
+        "qty": "100 mg + 100 mL SF 0,9%",
+        "poso": "100 mg EV de 12/12h, só sem contraindicação (insuficiência renal, sangramento, uso de anticoagulante)."
+      },
+      {
+        "name": "Tramadol 100 mg/2 mL",
+        "via": "EV",
+        "qty": "100 mg + 100 mL SF 0,9%",
+        "poso": "100 mg EV em 30 min, até de 6/6h."
+      },
+      {
+        "name": "Morfina 10 mg/mL (diluída)",
+        "via": "EV",
+        "qty": "1 mL (10 mg) + 9 mL SG 5% (1 mg/mL)",
+        "poso": "Dor intensa: 2 a 4 mL (2–4 mg) EV em bólus, até de 4/4h. Opioide é seguro na pancreatite."
+      },
+      {
+        "name": "Bromoprida 10 mg/2 mL",
+        "via": "EV",
+        "qty": "10 mg + 18 mL SF 0,9%",
+        "poso": "Bólus EV de 8/8h se náusea ou vômitos."
+      },
+      {
+        "name": "Tiamina 100 mg/mL",
+        "via": "EV",
+        "qty": "100 mg (1 mL) + 100 mL SF 0,9%",
+        "poso": "Se etilismo ou desnutrição: 100 mg EV 1x/dia, antes da glicose."
+      },
+      {
+        "name": "Insulina regular em infusão (se triglicerídeos > 1.000 mg/dL)",
+        "via": "EV (BIC)",
+        "qty": "50 UI + 50 mL SF 0,9% (1 UI/mL)",
+        "poso": "Considerar conforme o serviço: 0,1–0,2 UI/kg/h (70 kg: 7–14 mL/h), com HGT de 1/1 h e glicose se não diabético. A IAP 2025 recomenda em diabéticos e admite em não diabéticos (a dose é a habitual, não vem do manual)."
+      },
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g",
+        "via": "EV",
+        "qty": "4,5 g por dose",
+        "poso": "Só se infecção comprovada ou suspeita (colangite, necrose infectada, outro foco): 4,5 g EV de 6/6h. Nunca como profilaxia."
+      },
+      {
+        "name": "Meropeném 1 g",
+        "via": "EV",
+        "qty": "1 g por dose",
+        "poso": "Só se infecção (opção ao pip/tazo): 1 g EV de 8/8h."
+      }
+    ]
   }
 ]
