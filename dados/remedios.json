@@ -886,5 +886,525 @@
     "qty": "1 g por dose",
     "cls": "Antibiótico (carbapenêmico)",
     "poso": "Infecção (necrose pancreática infectada): 1 g EV de 8/8h. Nunca como profilaxia na pancreatite."
+  },
+  {
+    "id": "m_amoxicilina_500",
+    "name": "Amoxicilina 500 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Antibiótico (penicilina)",
+    "poso": "Faringoamigdalite bacteriana (1ª linha): 500 mg VO de 12/12h por 10 dias (IDSA e receita pág. 21). No fluxograma da pág. 19 do manual consta 8/8h por 10 dias (30 comprimidos)."
+  },
+  {
+    "id": "m_penicilina_benzatina_12",
+    "name": "Penicilina G benzatina 1.200.000 UI",
+    "via": "IM",
+    "qty": "1 frasco-ampola (1.200.000 UI)",
+    "cls": "Antibiótico (penicilina)",
+    "poso": "Faringoamigdalite bacteriana (1ª linha, boa opção se baixa adesão): 1.200.000 UI IM profunda no glúteo, dose única."
+  },
+  {
+    "id": "m_penicilina_v_500",
+    "name": "Penicilina V 500 mg",
+    "via": "VO",
+    "qty": "20 a 30 comprimidos",
+    "cls": "Antibiótico (penicilina)",
+    "poso": "Faringoamigdalite bacteriana (opção de 1ª linha): 500 mg VO de 8/8h (manual pág. 19) ou de 12/12h (IDSA) por 10 dias."
+  },
+  {
+    "id": "m_cefalexina_500",
+    "name": "Cefalexina 500 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Antibiótico (cefalosporina 1ª geração)",
+    "poso": "Faringoamigdalite bacteriana (alergia não anafilática à penicilina): 500 mg VO de 12/12h por 10 dias. Evitar em alergia grave/anafilática."
+  },
+  {
+    "id": "m_cefuroxima_500",
+    "name": "Cefuroxima 500 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Antibiótico (cefalosporina 2ª geração)",
+    "poso": "Faringoamigdalite bacteriana (alergia não anafilática à penicilina): 500 mg VO de 12/12h por 10 dias. Evitar em alergia grave/anafilática."
+  },
+  {
+    "id": "m_azitromicina_500",
+    "name": "Azitromicina 500 mg",
+    "via": "VO",
+    "qty": "5 comprimidos",
+    "cls": "Antibiótico (macrolídeo)",
+    "poso": "Faringoamigdalite bacteriana (alergia grave à penicilina): 500 mg VO 1x/dia por 5 dias (manual págs. 19 e 21). Pela IDSA: 500 mg no D1 seguido de 250 mg/dia de D2 a D5 (atenção à resistência a macrolídeos)."
+  },
+  {
+    "id": "m_clindamicina_300_vo",
+    "name": "Clindamicina 300 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Antibiótico (lincosamida)",
+    "poso": "Faringoamigdalite bacteriana (alergia anafilática à penicilina, alternativa IDSA): 300 mg VO de 8/8h por 10 dias."
+  },
+  {
+    "id": "m_flurbiprofeno_875",
+    "name": "Flurbiprofeno 8,75 mg (pastilha)",
+    "via": "Oral (uso tópico)",
+    "qty": "1 caixa",
+    "cls": "AINE tópico oral",
+    "poso": "Odinofagia (faringoamigdalite): 1 pastilha até de 6/6h, dissolver lentamente na boca. Evitar se doença renal crônica, úlcera péptica, sangramento, gestação (3º trimestre) ou uso de anticoagulante."
+  },
+  {
+    "id": "m_dipirona_vo_1g",
+    "name": "Dipirona 1 g",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Analgésico / Antitérmico",
+    "poso": "Dor ou febre: 1 comprimido (1 g) VO até de 6/6h se necessário."
+  },
+  {
+    "id": "m_bromoprida_vo_10",
+    "name": "Bromoprida 10 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Antiemético",
+    "poso": "Náusea ou vômitos: 1 comprimido (10 mg) VO até de 8/8h se necessário."
+  },
+  {
+    "id": "m_ondansetrona_vo_4",
+    "name": "Ondansetrona 4 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Antiemético",
+    "poso": "Náusea ou vômitos: 1 comprimido (4 mg) VO até de 8/8h se necessário."
+  },
+  {
+    "id": "m_prometazina_50",
+    "name": "Prometazina 50 mg/2 mL",
+    "via": "IM",
+    "qty": "1 ampola (2 mL)",
+    "cls": "Anti-histamínico H1 (1ª geração)",
+    "poso": "Urticária aguda no PS (alternativa à difenidramina): 50 mg (2 mL) IM profunda, dose única. Evitar na alta (sedação intensa/efeitos anticolinérgicos, sobretudo em idosos)."
+  },
+  {
+    "id": "m_metilprednisolona_125",
+    "name": "Metilprednisolona 125 mg/2 mL",
+    "via": "EV",
+    "qty": "62,5 mg (1 mL)",
+    "cls": "Corticoide sistêmico",
+    "poso": "Urticária aguda moderada/grave no PS (alternativa à hidrocortisona): 62,5 mg EV (diluída ou lenta conforme protocolo do serviço), dose única."
+  },
+  {
+    "id": "m_loratadina_10",
+    "name": "Loratadina 10 mg",
+    "via": "VO",
+    "qty": "5 comprimidos",
+    "cls": "Anti-histamínico H1 (2ª geração)",
+    "poso": "Urticária aguda (1ª linha): 10 mg VO 1x/dia por 5 dias (manual pág. 39). Se refratária, diretriz EAACI permite aumento gradual até 4x a dose padrão."
+  },
+  {
+    "id": "m_cetirizina_10",
+    "name": "Cetirizina 10 mg",
+    "via": "VO",
+    "qty": "5 a 10 comprimidos",
+    "cls": "Anti-histamínico H1 (2ª geração)",
+    "poso": "Urticária aguda (alternativa de 1ª linha EAACI): 10 mg VO 1x/dia por 5 dias (pode causar sedação leve em alguns pacientes; até 4x/dia se refratária)."
+  },
+  {
+    "id": "m_prednisolona_20",
+    "name": "Prednisolona 20 mg",
+    "via": "VO",
+    "qty": "10 comprimidos",
+    "cls": "Corticoide sistêmico",
+    "poso": "Urticária aguda moderada/grave (curso curto): 40 mg (2 comprimidos) VO 1x/dia pela manhã por 5 dias (manual pág. 39 cita 40 mg/dia; EAACI sugere 20–50 mg/dia por 3–5 dias, máx. 10 dias). Não prolongar."
+  },
+  {
+    "id": "m_cetorolaco_30",
+    "name": "Cetorolaco de trometamol 30 mg/mL",
+    "via": "EV",
+    "qty": "15 a 30 mg (0,5 a 1 mL)",
+    "cls": "AINE",
+    "poso": "Cólica nefrética (1ª linha): bula/EAU/AUA recomendam 30 mg EV de 6/6h (< 65 anos, máx. 120 mg/dia) ou 15 mg EV de 6/6h (≥ 65 anos, < 50 kg ou DRC leve, máx. 60 mg/dia), por até 5 dias. Manual pág. 62 cita 15 mg EV até de 4/4h. Evitar em DRC grave, úlcera péptica, sangramento ou gestação."
+  },
+  {
+    "id": "m_tenoxicam_20",
+    "name": "Tenoxicam 20 mg",
+    "via": "EV / IM",
+    "qty": "20 a 40 mg (1 a 2 frascos)",
+    "cls": "AINE",
+    "poso": "Cólica nefrética (alternativa de 1ª linha): 20 a 40 mg EV ou IM, 1x/dia (manual pág. 62). Evitar em DRC, úlcera péptica, sangramento, anticoagulante ou gestação."
+  },
+  {
+    "id": "m_tansulosina_04",
+    "name": "Tansulosina 0,4 mg",
+    "via": "VO",
+    "qty": "1 caixa (30 comprimidos)",
+    "cls": "Alfabloqueador (terapia expulsiva)",
+    "poso": "Terapia expulsiva (maior benefício em cálculos ureterais distais de 5–10 mm, AUA/EAU): 0,4 mg VO 1x/dia, por 4 a 6 semanas (após refeição). Alertar sobre hipotensão ortostática/tontura e ejaculação retrógrada. Não indicada de rotina para cálculos < 5 mm."
+  },
+  {
+    "id": "m_naproxeno_500",
+    "name": "Naproxeno 500 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "AINE",
+    "poso": "Ureterolitíase na alta: manual pág. 64 cita 500 mg VO 1x/dia por 5 dias; posologia usual de bula/diretrizes é 250–500 mg VO de 12/12h (com proteção gástrica se risco). Evitar em DRC, úlcera péptica, sangramento, anticoagulante ou gestação."
+  },
+  {
+    "id": "m_tramadol_vo_50",
+    "name": "Tramadol 50 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Opioide fraco",
+    "poso": "Dor intensa refratária na alta (manual pág. 64): 50 mg VO de 8/8h por 3 dias se necessário. Evitar associar com ondansetrona (reduz efeito analgésico). Prescrição em receita de controle especial (2 vias)."
+  },
+  {
+    "id": "m_tiocolchicosideo_4",
+    "name": "Tiocolchicosídeo 4 mg/2 mL",
+    "via": "IM",
+    "qty": "1 ampola (2 mL)",
+    "cls": "Miorrelaxante",
+    "poso": "Contratura muscular aguda no PS (manual pág. 78): 4 mg IM. Contraindicado em gestação, lactação e mulheres em idade fértil sem anticoncepção eficaz (alerta EMA/ANVISA de genotoxicidade); uso restrito a curto prazo."
+  },
+  {
+    "id": "m_ciclobenzaprina_10",
+    "name": "Ciclobenzaprina 10 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Miorrelaxante",
+    "poso": "Lombalgia aguda com espasmo muscular (ACP/bula): 5 a 10 mg VO à noite ou até de 8/8h por 3 a 5 dias (preferir 5 mg em idosos ou se sonolência excessiva). Nota: o manual (pág. 80) grafa 'ciclobenzaprina 10 mg + cafeína 5 mg', associação não comercializada isoladamente no Brasil."
+  },
+  {
+    "id": "m_fosfomicina_3g",
+    "name": "Fosfomicina trometamol 3 g (5,631 g)",
+    "via": "VO",
+    "qty": "1 envelope",
+    "cls": "Antibiótico urinário",
+    "poso": "Cistite aguda não complicada (1ª linha): dissolver 1 envelope (5,631 g = 3 g base) em 200 mL de água e tomar em dose única VO (preferencialmente à noite após esvaziar a bexiga). NÃO usar se suspeita de pielonefrite."
+  },
+  {
+    "id": "m_nitrofurantoina_100",
+    "name": "Nitrofurantoína 100 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Antibiótico urinário",
+    "poso": "Cistite aguda não complicada (1ª linha): 100 mg VO de 6/6h por 5 dias (macrocristais; formulação monohidrato/macrocristais: 100 mg 12/12h por 5 dias). NÃO usar em pielonefrite; evitar se ClCr < 30 mL/min ou termo da gestação."
+  },
+  {
+    "id": "m_cefuroxima_250",
+    "name": "Cefuroxima 250 mg",
+    "via": "VO",
+    "qty": "10 comprimidos",
+    "cls": "Antibiótico (cefalosporina 2ª geração)",
+    "poso": "Cistite aguda (2ª linha): 250 mg VO de 12/12h por 5 dias (manual págs. 58 e 60)."
+  },
+  {
+    "id": "m_smx_tmp_800",
+    "name": "Sulfametoxazol + Trimetoprim 800/160 mg",
+    "via": "VO",
+    "qty": "6 comprimidos",
+    "cls": "Antibiótico (sulfonamida + trimetoprim)",
+    "poso": "Cistite aguda (alternativa se resistência local < 20% ou sensibilidade conhecida): 800/160 mg VO de 12/12h por 3 dias. Altas taxas de resistência no Brasil. Evitar no 3º trimestre da gestação."
+  },
+  {
+    "id": "m_fenazopiridina_200",
+    "name": "Fenazopiridina 200 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Analgésico urinário",
+    "poso": "Disúria/desconforto urinário: 200 mg VO de 8/8h por 2 dias (aviso: deixa a urina avermelhada/alaranjada). Evitar em DRC (ClCr < 50 mL/min); não ultrapassar 2 dias para não mascarar piora clínica."
+  },
+  {
+    "id": "m_ciprofloxacino_vo_500",
+    "name": "Ciprofloxacino 500 mg",
+    "via": "VO",
+    "qty": "14 comprimidos",
+    "cls": "Antibiótico (fluoroquinolona)",
+    "poso": "Pielonefrite aguda ambulatorial (se resistência local < 10%): 500 mg VO de 12/12h por 7 dias. Evitar em cistite não complicada e em gestantes. Alertar sobre tendinopatia/efeitos musculoesqueléticos e prolongamento de QT."
+  },
+  {
+    "id": "m_ciprofloxacino_ev_400",
+    "name": "Ciprofloxacino 400 mg",
+    "via": "EV",
+    "qty": "1 frasco-ampola",
+    "cls": "Antibiótico (fluoroquinolona)",
+    "poso": "Pielonefrite aguda internada (alternativa se alergia grave a betalactâmico/TSA): 400 mg EV de 12/12h por 7 dias (manual pág. 58). Ajustar conforme função renal e antibiograma."
+  },
+  {
+    "id": "m_levofloxacino_vo_750",
+    "name": "Levofloxacino 750 mg",
+    "via": "VO",
+    "qty": "5 comprimidos",
+    "cls": "Antibiótico (fluoroquinolona)",
+    "poso": "Pielonefrite aguda ambulatorial (se resistência local < 10%): 750 mg VO 1x/dia por 5 dias. Evitar em cistite não complicada e em gestantes. Alertar sobre tendinopatia e prolongamento de QT."
+  },
+  {
+    "id": "m_ivermectina_6",
+    "name": "Ivermectina 6 mg",
+    "via": "VO",
+    "qty": "4 a 6 comprimidos",
+    "cls": "Antiparasitário",
+    "poso": "Escabiose (200 mcg/kg, 2 doses: D1 e D7–D14; tomar com refeição gordurosa). Por peso: 51–65 kg = 2 cp (12 mg); 66–79 kg = 2,5 cp (15 mg); ≥ 80 kg = 3 cp (18 mg). Manual pág. 45 cita 2 cp hoje + 2 cp em 7 dias. Evitar em gestação, lactação e < 15 kg."
+  },
+  {
+    "id": "m_permetrina_5",
+    "name": "Permetrina 5% (loção/emulsão)",
+    "via": "Tópico",
+    "qty": "1 frasco (60 mL)",
+    "cls": "Escabicida tópico",
+    "poso": "Escabiose (1ª linha, inclusive em gestantes/lactantes): aplicar do pescoço para baixo (incluindo plantas, punhos e dobras; em calvos/crianças/idosos incluir couro cabeludo e têmporas, evitando olhos e boca). Deixar por 8–14 h antes do banho (manual pág. 45 cita 6 h) e repetir em 7 dias."
+  },
+  {
+    "id": "m_hidroxizina_25",
+    "name": "Hidroxizina 25 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Anti-histamínico H1 (1ª geração)",
+    "poso": "Prurido da escabiose (manual pág. 45): 25 mg VO de 12/12h por 5 dias (até 8/8h se prurido intenso). Causa sonolência (não dirigir); evitar em idosos/glaucoma/retenção urinária. Alternativa diurna não sedante: loratadina 10 mg ou cetirizina 10 mg."
+  },
+  {
+    "id": "m_permetrina_1",
+    "name": "Permetrina 1% (loção/xampu)",
+    "via": "Tópico capilar",
+    "qty": "1 frasco (60 mL)",
+    "cls": "Pediculicida tópico",
+    "poso": "Pediculose capilar (CDC/diretrizes europeias): aplicar nos cabelos limpos e úmidos, deixar agir 10 min e enxaguar; usar pente fino. Repetir aplicação em 7 dias. (Em áreas com resistência a piretroides, considerar agentes oclusivos como dimeticona.)"
+  },
+  {
+    "id": "m_oxacilina_500",
+    "name": "Oxacilina 500 mg (2 g/dose)",
+    "via": "EV",
+    "qty": "4 frascos (2 g) por dose",
+    "cls": "Antibiótico (penicilina antiestafilocócica)",
+    "poso": "Celulite/erisipela hospitalar (MSSA/estreptococo): 2 g EV de 4/4h por 7–14 dias (manual pág. 41). Alternativa: cefazolina 1–2 g EV de 8/8h."
+  },
+  {
+    "id": "m_cefadroxila_500",
+    "name": "Cefadroxila 500 mg",
+    "via": "VO",
+    "qty": "14 comprimidos",
+    "cls": "Antibiótico (cefalosporina 1ª geração)",
+    "poso": "Celulite/erisipela leve sem risco de MRSA (alternativa à cefalexina): 500 mg VO de 12/12h por 5 a 14 dias (manual pág. 41)."
+  },
+  {
+    "id": "m_permanganato_100",
+    "name": "Permanganato de potássio 100 mg (comprimido)",
+    "via": "Tópico (banho)",
+    "qty": "1 caixa",
+    "cls": "Antisséptico tópico",
+    "poso": "Adjuvante em lesões úmidas/bolhosas (manual pág. 41): diluir 1 comprimido (100 mg) em 2 L de água morna (solução 1:20.000) e aplicar 2x/dia no banho/compressa. Uso estritamente externo; não ingerir."
+  },
+  {
+    "id": "m_vancomicina_500",
+    "name": "Vancomicina 500 mg",
+    "via": "EV",
+    "qty": "15 a 20 mg/kg/dose",
+    "cls": "Antibiótico (glicopeptídeo)",
+    "poso": "Eron IV / sepse / suspeita de fasceíte necrotizante ou MRSA grave (IDSA): ataque 20–25 mg/kg EV se sepse/choque, seguido de 15–20 mg/kg EV de 8/8h–12/12h (infusão lenta ≥ 60 min). Ajustar por função renal e nível sérico."
+  },
+  {
+    "id": "m_dimenidrinato_ev_50",
+    "name": "Dimenidrinato 50 mg/mL",
+    "via": "EV / IM",
+    "qty": "1 ampola (50 mg)",
+    "cls": "Antiemético (anti-histamínico H1)",
+    "poso": "Náuseas/vômitos (especialmente vestibular/cinetose ou gestante): 50 mg IM ou EV diluído (100 mL SF 0,9%, infusão lenta) de 6/6h–8/8h. Atenção à apresentação disponível no serviço (no Brasil há Dramin B6 DL EV com 30 mg/10 mL). Sedante — cautela em idosos, glaucoma e retenção urinária."
+  },
+  {
+    "id": "m_dimenidrinato_vo_50",
+    "name": "Dimenidrinato 50 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Antiemético (anti-histamínico H1)",
+    "poso": "Náuseas/vômitos (vestibular/cinetose ou 1ª linha alternativa em gestantes): 50 mg VO de 6/6h–8/8h se necessário. Pode causar sonolência (não dirigir); cautela em idosos, glaucoma e retenção urinária."
+  },
+  {
+    "id": "m_haloperidol_5",
+    "name": "Haloperidol 5 mg/mL",
+    "via": "EV / IM",
+    "qty": "1 a 2,5 mg (0,2 a 0,5 mL)",
+    "cls": "Antiemético de resgate (antagonista D2)",
+    "poso": "Vômitos refratários / síndrome dos vômitos cíclicos no PS (ACEP/UpToDate): 1 a 2,5 mg EV lento ou IM, dose única. Risco de prolongamento de QT (checar ECG e eletrólitos K/Mg antes!) e sintomas extrapiramidais/sedação."
+  },
+  {
+    "id": "m_sro_sache",
+    "name": "Sais de reidratação oral (SRO)",
+    "via": "VO",
+    "qty": "4 a 6 envelopes",
+    "cls": "Reidratação oral",
+    "poso": "Diluir 1 envelope em 1 L de água filtrada ou fervida (fria). Ingerir em pequenos goles frequentes após cada vômito ou diarreia (2 a 3 L/dia se tolerado). Descartar solução após 24 h."
+  },
+  {
+    "id": "m_budesonida_nasal_50",
+    "name": "Budesonida spray nasal 50 mcg/jato",
+    "via": "Nasal",
+    "qty": "1 frasco",
+    "cls": "Corticoide intranasal",
+    "poso": "Rinossinusite aguda (manual págs. 32 e 33): 1 a 2 jatos em cada narina de 12/12h por 10 dias. Na rinossinusite alérgica, pode ser mantida por mais tempo conforme controle clínico. Direcionar o jato para a parede lateral (fora do septo nasal) para evitar epistaxe."
+  },
+  {
+    "id": "m_oximetazolina_05",
+    "name": "Cloridrato de oximetazolina 0,5 mg/mL",
+    "via": "Nasal",
+    "qty": "1 frasco",
+    "cls": "Descongestionante nasal tópico",
+    "poso": "Somente se congestão nasal intensa (manual págs. 32 e 33): pingar 1 a 2 gotas em cada narina de 12/12h (manhã e noite), por no máximo 5 dias. (Nota: a pág. 31 cita limite de 10 dias, mas as receitas e diretrizes AAO-HNS/IDSA orientam ≤ 3 a 5 dias para evitar rinite medicamentosa.) Cautela em HAS não controlada, coronariopatia, arritmias, glaucoma e hipertireoidismo."
+  },
+  {
+    "id": "m_sf09_nasal",
+    "name": "Soro fisiológico 0,9% (lavagem nasal)",
+    "via": "Nasal",
+    "qty": "1 frasco (250 a 500 mL) + seringa ou bomba",
+    "cls": "Solução isotônica nasal",
+    "poso": "Inclinar a cabeça para o lado oposto ao da narina irrigada, abrir a boca e aplicar com seringa ou bomba nasal até sair pela outra narina; repetir no outro lado (manual págs. 32 e 33), 2 a 4x/dia ou conforme necessidade. Usar SF 0,9% estéril ou água filtrada e fervida."
+  },
+  {
+    "id": "m_doxiciclina_100",
+    "name": "Doxiciclina 100 mg",
+    "via": "VO",
+    "qty": "10 a 14 comprimidos",
+    "cls": "Antibiótico (tetraciclina)",
+    "poso": "Rinossinusite bacteriana aguda — opção em alergia à penicilina (fluxograma manual pág. 31 / IDSA): 100 mg VO de 12/12h por 5 a 7 dias. Tomar com bastante água e permanecer ereto por 30 min (risco de esofagite); evitar exposição solar intensa (fotossensibilidade); contraindicada na gestação e lactação."
+  },
+  {
+    "id": "m_tranexamico_vo_250",
+    "name": "Ácido tranexâmico 250 mg",
+    "via": "VO",
+    "qty": "30 a 48 comprimidos",
+    "cls": "Antifibrinolítico",
+    "poso": "SUA agudo (FEBRASGO/ACOG): 1 g (4 comp de 250 mg) VO de 8/8h por 4 a 5 dias. (Nota: Guia da UPA 2026 pág. 102 cita 500 mg = 2 comp VO de 8/8h — útil em casos leves/manutenção; conferir quantidade dispensada para cobrir 4–5 dias.) Contraindicado em TEV ativo/recente e hematúria do trato urinário superior; ajustar na DRC; cautela ao associar com estrogênio em risco trombótico."
+  },
+  {
+    "id": "m_piroxicam_20",
+    "name": "Piroxicam 20 mg",
+    "via": "VO",
+    "qty": "5 a 10 comprimidos",
+    "cls": "AINE",
+    "poso": "Ressalva de segurança: o Guia da UPA 2026 pág. 102 prescreve 20 mg VO 12/12h por 5 dias, porém a bula e diretrizes recomendam 20 mg VO 1x/dia (máx. 40 mg/dia por apenas 2 dias em dor aguda severa). No SUA agudo, preferir ibuprofeno 600 mg 8/8h ou naproxeno 500 mg 12/12h por 3–5 dias. Evitar em gestação, úlcera péptica, DRC, coagulopatia e anticoagulantes."
+  },
+  {
+    "id": "m_aco_lng_ee",
+    "name": "Levonorgestrel 0,15 mg + Etinilestradiol 0,03 mg",
+    "via": "VO",
+    "qty": "2 a 4 caixas",
+    "cls": "Anticoncepcional oral combinado (ACO monofásico)",
+    "poso": "SUA agudo — 1ª linha hormonal se SEM contraindicação a estrogênio (FEBRASGO/ACOG): 1 comp VO de 8/8h por 7 dias (ou 8/8h até cessar por 48h, seguido de desmame até completar 21–28 dias). Esquema alternativo do Guia da UPA 2026 (págs. 102–103): 1 comp 6/6h por 4 dias → 8/8h por 4 dias → 12/12h por 4 dias → 1 comp/dia por 2 meses (alta dose = náusea frequente; considerar antiemético!). EXCLUIR gestação, TEV/trombofilia, enxaqueca com aura, tabagismo ≥ 35 anos, HAS descontrolada, hepatopatia e neoplasia hormônio-dependente."
+  },
+  {
+    "id": "m_medroxiprogesterona_10",
+    "name": "Acetato de medroxiprogesterona 10 mg",
+    "via": "VO",
+    "qty": "21 a 42 comprimidos",
+    "cls": "Progestagênio oral isolado",
+    "poso": "SUA agudo — escolha hormonal quando há contraindicação ao estrogênio (FEBRASGO/ACOG): 10 a 20 mg VO de 8/8h por 7 dias, seguido de redução/manutenção (ex.: 1 comp/dia por 3–6 semanas). (No Brasil pode haver falta da apresentação oral — alternativa: acetato de noretisterona 5 mg.) EXCLUIR gestação antes de iniciar!"
+  },
+  {
+    "id": "m_noretisterona_5",
+    "name": "Acetato de noretisterona 5 mg",
+    "via": "VO",
+    "qty": "21 a 30 comprimidos",
+    "cls": "Progestagênio oral isolado",
+    "poso": "SUA agudo — alternativa oral prática quando há contraindicação ao estrogênio ou indisponibilidade de medroxiprogesterona oral (FEBRASGO/ACOG): 5 mg VO de 8/8h por 7 dias (ou até cessar por 48h, seguido de redução gradual). EXCLUIR gestação antes de iniciar!"
+  },
+  {
+    "id": "m_ibuprofeno_600",
+    "name": "Ibuprofeno 600 mg",
+    "via": "VO",
+    "qty": "15 comprimidos",
+    "cls": "AINE",
+    "poso": "SUA agudo (alternativa AINE com melhor evidência — FEBRASGO/ACOG): 600 mg VO de 8/8h por 3 a 5 dias, após alimentação. Evitar em gestação, DRC, úlcera péptica, dengue/plaquetopenia, coagulopatia e uso de anticoagulantes."
+  },
+  {
+    "id": "m_sulfato_ferroso_300",
+    "name": "Sulfato ferroso 300 mg (60 mg Fe elementar)",
+    "via": "VO",
+    "qty": "30 comprimidos (1 caixa)",
+    "cls": "Reposição de ferro oral",
+    "poso": "Se anemia ferropriva (Guia da UPA 2026 pág. 103): 1 comprimido VO 1x/dia, 1 h antes ou 2 h após refeição (preferir com suco de laranja ou limão — vitamina C aumenta absorção; evitar leite, café, chá e antiácidos no mesmo horário). Se intolerância gástrica, considerar em dias alternados."
+  },
+  {
+    "id": "m_claritromicina_vo_500",
+    "name": "Claritromicina 500 mg",
+    "via": "VO",
+    "qty": "14 comprimidos",
+    "cls": "Antibiótico (macrolídeo)",
+    "poso": "PAC ambulatorial (manual págs. 27 e 29): 500 mg VO de 12/12h por 5 a 7 dias. Atenção a prolongamento de QT e interações CYP3A4 (estatinas, varfarina, bloqueadores de canal de cálcio)."
+  },
+  {
+    "id": "m_claritromicina_ev_500",
+    "name": "Claritromicina 500 mg (EV)",
+    "via": "EV",
+    "qty": "1 frasco-ampola",
+    "cls": "Antibiótico (macrolídeo EV)",
+    "poso": "PAC internada (manual pág. 28; Guia da UPA pág. 19): 500 mg EV diluído em 250 mL de SF 0,9% ou SG 5%, infundir em 60 min, de 12/12h. Atenção a prolongamento de QT, flebite e interações medicamentosas."
+  },
+  {
+    "id": "m_azitromicina_ev_500",
+    "name": "Azitromicina 500 mg (EV)",
+    "via": "EV",
+    "qty": "1 frasco-ampola",
+    "cls": "Antibiótico (macrolídeo EV)",
+    "poso": "PAC internada (manual pág. 28): 500 mg EV diluído em 250 a 500 mL de SF 0,9% (ou SG 5%), infundir em 60 min, 1x/dia. Atenção a prolongamento de QT e hipocalemia/hipomagnesemia."
+  },
+  {
+    "id": "m_moxifloxacino_vo_400",
+    "name": "Moxifloxacino 400 mg",
+    "via": "VO",
+    "qty": "5 a 7 comprimidos",
+    "cls": "Antibiótico (fluoroquinolona respiratória)",
+    "poso": "PAC ambulatorial com comorbidades/alergia grave a betalactâmicos (manual pág. 30; Guia da UPA pág. 19): 400 mg VO 1x/dia por 5 a 7 dias. Não cobre Pseudomonas e não usar em ITU. Alerta FDA: risco de tendinopatia, neuropatia, QT longo e delirium; cuidado para não mascarar tuberculose."
+  },
+  {
+    "id": "m_levofloxacino_ev_750",
+    "name": "Levofloxacino 750 mg (EV)",
+    "via": "EV",
+    "qty": "1 bolsa pronta",
+    "cls": "Antibiótico (fluoroquinolona respiratória EV)",
+    "poso": "PAC internada — opção em alergia grave a betalactâmicos ou esquema combinado para P. aeruginosa (manual pág. 28): 750 mg EV infundido em 90 min, 1x/dia. Ajustar dose se ClCr < 50 mL/min. Atenção a QT longo, tendinopatia e delirium."
+  },
+  {
+    "id": "m_acetilcisteina_600",
+    "name": "Acetilcisteína 600 mg (granulado) / 40 mg/mL",
+    "via": "VO",
+    "qty": "1 caixa ou frasco",
+    "cls": "Mucolítico (sintomático opcional)",
+    "poso": "Manual págs. 29 e 30: 1 envelope (600 mg) dissolvido em 1/2 copo de água ou 15 mL do xarope (40 mg/mL) VO 1x/dia por 5 dias. Nota: evidência limitada para uso rotineiro em PAC nas diretrizes ATS/SBPT — uso opcional."
+  },
+  {
+    "id": "m_cipro_hidrocort_otol",
+    "name": "Ciprofloxacino + Hidrocortisona (suspensão otológica)",
+    "via": "Otológico",
+    "qty": "1 frasco",
+    "cls": "Antibiótico (fluoroquinolona) + corticoide otológico",
+    "poso": "Manual Ficha Verde/Amarela pág. 157: pingar 3 gotas na orelha acometida de 12/12h por 7 dias (AAO-HNS: 7 a 10 dias). Agitar antes de usar. ATENÇÃO (bula Anvisa): contraindicada em perfuração conhecida ou suspeita da membrana timpânica."
+  },
+  {
+    "id": "m_cipro_dexa_otol",
+    "name": "Ciprofloxacino 0,3% + Dexametasona 0,1% (suspensão otológica)",
+    "via": "Otológico",
+    "qty": "1 frasco",
+    "cls": "Antibiótico (fluoroquinolona) + corticoide otológico",
+    "poso": "Guia da UPA pág. 67: pingar 4 gotas no ouvido acometido de 12/12h por 7 dias (AAO-HNS: 7 a 10 dias). Agitar antes de usar. Formulação otológica não ototóxica preferencial quando há perfuração timpânica ou impossibilidade de visualizar a MT."
+  },
+  {
+    "id": "m_neomic_polimix_hidrocort_otol",
+    "name": "Neomicina + Polimixina B + Hidrocortisona (Otosporin)",
+    "via": "Otológico",
+    "qty": "1 frasco",
+    "cls": "Associação antibiótica + corticoide otológico",
+    "poso": "Guia da UPA pág. 67 / bula Otosporin (neomicina 5 mg/mL + polimixina B 10.000 UI/mL + hidrocortisona 10 mg/mL — 1%; corrige erro gráfico \"11%\" do guia): pingar 4 gotas no ouvido acometido de 6/6h por 7 a 10 dias. CONTRAINDICADA se perfuração ou suspeita de perfuração da membrana timpânica (risco de ototoxicidade)."
+  },
+  {
+    "id": "m_cetoprofeno_vo_150",
+    "name": "Cetoprofeno 150 mg",
+    "via": "VO",
+    "qty": "10 comprimidos",
+    "cls": "Anti-inflamatório não esteroidal (AINE)",
+    "poso": "Manual Ficha Verde/Amarela págs. 156 e 157: 1 comprimido (150 mg) VO de 12/12h por até 5 dias (dose máx. 300 mg/dia; na liberação prolongada, usar preferencialmente junto às refeições e pelo menor tempo eficaz). Evitar em DRC, úlcera péptica, ICC, sangramento ativo e gestação."
+  },
+  {
+    "id": "m_diclofenaco_vo_50",
+    "name": "Diclofenaco 50 mg",
+    "via": "VO",
+    "qty": "15 comprimidos",
+    "cls": "Anti-inflamatório não esteroidal (AINE)",
+    "poso": "Guia da UPA pág. 67: 1 comprimido (50 mg) VO de 8/8h por até 5 dias (preferir após as refeições). Evitar em DRC, doença cardiovascular significativa, úlcera péptica e gestação."
   }
 ]
