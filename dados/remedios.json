@@ -77,7 +77,7 @@
     "via": "VO",
     "qty": "1 comprimido",
     "cls": "iECA",
-    "poso": "5 a 40 mg VO de 12/12h (indicado se DM, HAS ou ICFEr; se intolerância, usar BRA)."
+    "poso": "5 a 40 mg VO de 12/12h"
   },
   {
     "id": "m_metoprolol_25",
@@ -85,7 +85,7 @@
     "via": "VO",
     "qty": "1 comprimido",
     "cls": "Betabloqueador",
-    "poso": "25 a 100 mg VO de 24/24h (alvo FC ~60 bpm). CI: PR > 240 ms, BAV complexo, broncoespasmo, risco de choque cardiogênico, cocaína."
+    "poso": "25 a 100 mg VO de 24/24h (alvo FC ~60 bpm)."
   },
   {
     "id": "m_espironolactona_25",
@@ -93,7 +93,7 @@
     "via": "VO",
     "qty": "1 comprimido",
     "cls": "Antagonista da Aldosterona",
-    "poso": "25 mg VO 1x/dia (indicado se disfunção sistólica FE < 40% e insuficiência cardíaca)."
+    "poso": "25 mg VO 1x/dia"
   },
   {
     "id": "m_pantoprazol_40",
@@ -101,7 +101,7 @@
     "via": "EV / VO",
     "qty": "1 ampola / comprimido",
     "cls": "Protetor Gástrico (IBP)",
-    "poso": "40 mg EV ou VO 1x/dia (indicado em pacientes em DAPT com risco de sangramento digestivo)."
+    "poso": "40 mg EV ou VO 1x/dia"
   },
   {
     "id": "m_dipirona_1g",
@@ -141,7 +141,7 @@
     "via": "Inalatória",
     "qty": "1 frasco (200 doses)",
     "cls": "Broncodilatador (SABA)",
-    "poso": "Exacerbação: 4 a 10 puffs com espaçador a cada 20 min na 1ª hora; depois espaçar conforme resposta."
+    "poso": "4 a 10 puffs com espaçador a cada 20 min na 1ª hora"
   },
   {
     "id": "m_salbutamol_neb",
