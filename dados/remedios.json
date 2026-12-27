@@ -341,7 +341,7 @@
     "via": "EV",
     "qty": "25 mL + 100 mL SF 0,9% (10 mg/mL)",
     "cls": "Anticonvulsivante",
-    "poso": "Convulsão persistente apesar do 2º bólus (cerca de 20 min, ACOG): avaliar UTI e outras causas (AVC, neuroimagem); benzodiazepínico (midazolam 1–2 mg EV ou diazepam 5–10 mg EV lento) ou fenitoína: ataque 15–20 mg/kg EV (máx. 50 mg/min); manutenção 100 mg EV 8/8h."
+    "poso": "Convulsão persistente apesar do 2º bólus (cerca de 20 min, ACOG): avaliar UTI e outras causas (AVC, neuroimagem); benzodiazepínico (midazolam 1–2 mg EV ou diazepam 5–10 mg EV lento) ou fenitoína: ataque 15–20 mg/kg EV (máx. 50 mg/min); manutenção 100 mg EV 8/8h. TCE (profilaxia precoce por 7 dias, se levetiracetam indisponível, ou crise pós-traumática): 20 mg/kg e depois 100 mg 8/8h. O ATLS prefere levetiracetam e não recomenda ácido valproico."
   },
   {
     "id": "m_gluconato_calcio_10",
@@ -573,7 +573,7 @@
     "via": "EV",
     "qty": "1 g (4 ampolas) + 1 g em 8 h",
     "cls": "Antifibrinolítico",
-    "poso": "Trauma com hemorragia (ATLS 11): 1 g EV em 10 min (4 ampolas + 100 mL SF 0,9%) até 3 h da lesão, depois 1 g em 8 h (4 ampolas + 250 mL SF 0,9%, 31 mL/h); ou dose única de 2 g. Não iniciar após 3 h, salvo hiperfibrinólise. TCE moderado a grave: dentro de 3 h."
+    "poso": "Trauma com hemorragia (ATLS 11): 1 g EV em 10 min (4 ampolas + 100 mL SF 0,9%) até 3 h da lesão, depois 1 g em 8 h (4 ampolas + 250 mL SF 0,9%, 31 mL/h); ou dose única de 2 g. Não iniciar após 3 h, salvo hiperfibrinólise. TCE moderado a grave: dentro de 3 h. TCE moderado a grave (ATLS 11): mesma dose, até 3 h da lesão."
   },
   {
     "id": "m_rocuronio_10",
@@ -629,7 +629,7 @@
     "via": "EV",
     "qty": "1 g/kg (5 mL/kg)",
     "cls": "Hiperosmolar (osmótico)",
-    "poso": "Herniação ou hipertensão intracraniana (ATLS 11): bólus em 5–15 min; repetir a cada 4–6 h. Efeito em 1–5 min, pico em 20–60 min. Piora a hipotensão por diurese osmótica: ressuscitar antes."
+    "poso": "Herniação ou hipertensão intracraniana (ATLS 11): bólus em 5–15 min; repetir a cada 4–6 h. Efeito em 1–5 min, pico em 20–60 min. Piora a hipotensão por diurese osmótica: ressuscitar antes. TCE com sinais de herniação: 1 g/kg (faixa BTF 0,25–1 g/kg) em 5–15 min, ressuscitando antes."
   },
   {
     "id": "m_dtpa",
@@ -814,5 +814,45 @@
     "qty": "120 comprimidos (30 dias)",
     "cls": "Glicocorticoide",
     "poso": "Reposição na insuficiência adrenal e alta após crise: 40 mg/dia em 2 a 3 tomadas (primeira crise, até a endocrinologia). Sick day: dobrar a dose se febre > 38 °C e triplicar se > 39 °C, por 2 a 5 dias. Confirmar a disponibilidade da apresentação."
+  },
+  {
+    "id": "m_levetiracetam_500",
+    "name": "Levetiracetam 500 mg/5 mL",
+    "via": "EV",
+    "qty": "1.000 mg (10 mL) + 100 mL SF 0,9%",
+    "cls": "Anticonvulsivante",
+    "poso": "Profilaxia precoce por 7 dias no TCE grave ou com lesão na TC: 1.000 mg EV de 12/12h (dose habitual; o ATLS não especifica a dose). Não indicado em ECG 14–15, HSA isolada, hemorragia intraventricular isolada ou HSD isolado com ECG ≥ 13."
+  },
+  {
+    "id": "m_fitomenadiona_10",
+    "name": "Fitomenadiona (vitamina K) 10 mg/mL",
+    "via": "EV",
+    "qty": "5 a 10 mg + 50 mL SF 0,9%",
+    "cls": "Reversor de varfarina",
+    "poso": "Hemorragia intracraniana em uso de varfarina: 5–10 mg EV (manual: 10 mg + 50 mL SF em 30 min), com PCC de 4 fatores ou plasma 10–15 mL/kg. Meta INR ≤ 1,4."
+  },
+  {
+    "id": "m_pcc_500",
+    "name": "Concentrado de complexo protrombínico (PCC de 4 fatores)",
+    "via": "EV",
+    "qty": "10–50 UI/kg conforme o INR",
+    "cls": "Reversor de anticoagulante",
+    "poso": "Varfarina com hemorragia grave: INR 1,3–1,9: 10–20 UI/kg; INR ≥ 2: 25–50 UI/kg (manual). Opção nos anti-Xa (rivaroxabana, apixabana, edoxabana) quando não houver andexanet. Apresentações de 500 UI/20 mL ou 1.000 UI/40 mL."
+  },
+  {
+    "id": "m_protamina_50",
+    "name": "Sulfato de protamina 50 mg/5 mL",
+    "via": "EV lento",
+    "qty": "1 mg por 100 UI de heparina (máx. 50 mg)",
+    "cls": "Reversor de heparina",
+    "poso": "Heparina ou enoxaparina com hemorragia grave: 0,1 mL (1 mg) por 100 UI de heparina, em 100 mL de SF 0,9%, lento (5 mg/min). Dose máxima de 50 mg."
+  },
+  {
+    "id": "m_idarucizumabe_25",
+    "name": "Idarucizumabe 2,5 g/50 mL",
+    "via": "EV",
+    "qty": "5 g (2 frascos)",
+    "cls": "Reversor de dabigatrana",
+    "poso": "Hemorragia intracraniana em uso de dabigatrana (ATLS 11): 5 g EV. Confirmar a disponibilidade no serviço."
   }
 ]

@@ -3154,5 +3154,203 @@
         "poso": "Investigar a causa (autoimune, infecciosa, hipofisária, por corticoide) e confirmar o diagnóstico."
       }
     ]
+  },
+  {
+    "id": "tpl_tce_leve_observacao",
+    "name": "TCE leve - observação e internação",
+    "type": "internamento",
+    "obs": "Para ECG < 15 que persiste, TC alterada, uso de anticoagulante, convulsão, vômitos persistentes, intoxicação ou sem cuidador. Piora do ECG, déficit novo, vômitos repetidos ou convulsão: repetir a TC e chamar a neurocirurgia. Sem profilaxia anticonvulsivante em ECG 14–15 (ATLS).\nReferências: ATLS 11ª ed. (cap. 6 e 7), que prevalece nas divergências; Manual do Plantão Laranja/Vermelha, págs. 137–140; ACEP 2023 (TCE leve, conforme o ATLS) e Brain Trauma Foundation 4ª ed. (TCE grave).",
+    "items": [
+      {
+        "name": "Dieta leve",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Dieta leve conforme aceitação. Dieta zero se ECG < 15 ou vômitos persistentes até nova avaliação."
+      },
+      {
+        "name": "Cabeceira a 30° e acesso venoso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Cabeceira a 30°. Acesso venoso periférico. Manter a restrição da coluna cervical se não afastada lesão."
+      },
+      {
+        "name": "Avaliação neurológica seriada",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG e pupilas de 1/1 h nas primeiras horas, depois conforme o serviço (rotina habitual). Avisar se queda de 1 ponto no ECG, anisocoria, déficit novo, vômitos repetidos ou convulsão."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) 6/6h",
+        "poso": "Se dor ou febre. Paracetamol 500–750 mg VO é alternativa. Evitar AINEs e AAS."
+      },
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "Se náusea ou vômitos: 4 mg EV, máx. 8 mg por dose. Vômitos que persistem ou pioram devem levar a nova TC."
+      },
+      {
+        "name": "Suspender antiagregantes e anticoagulantes",
+        "via": "-",
+        "qty": "-",
+        "poso": "Suspender enquanto não houver TC estável e avaliação da neurocirurgia. Se hemorragia: reversão (ver TCE moderado e grave)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tce_leve_alta",
+    "name": "TCE leve - alta com orientações",
+    "type": "comum",
+    "obs": "Alta só se TC sem indicação ou normal, ECG 15, sem vômitos persistentes, sem uso de anticoagulante sem observação prolongada e com acompanhante. Entregar as orientações por escrito.\nReferências: ATLS 11ª ed. (cap. 6 e 7), que prevalece nas divergências; Manual do Plantão Laranja/Vermelha, págs. 137–140; ACEP 2023 (TCE leve, conforme o ATLS) e Brain Trauma Foundation 4ª ed. (TCE grave).",
+    "items": [
+      {
+        "name": "Dipirona 500 mg",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "1 a 2 comprimidos de 6/6h se dor de cabeça. Paracetamol 500–750 mg VO é alternativa. Não usar AINEs nem AAS."
+      },
+      {
+        "name": "Acompanhante por 24 horas",
+        "via": "-",
+        "qty": "-",
+        "poso": "Deve ficar com um adulto responsável por 24 h, que o acorde se houver dúvida."
+      },
+      {
+        "name": "Sinais para voltar ao pronto-socorro",
+        "via": "-",
+        "qty": "-",
+        "poso": "Voltar na hora se cefaleia que piora, vômitos repetidos, sonolência ou confusão, convulsão, fraqueza ou formigamento, alteração da fala ou da visão, saída de sangue ou líquido pelo nariz ou ouvido."
+      },
+      {
+        "name": "Repouso e atividades",
+        "via": "-",
+        "qty": "-",
+        "poso": "Sem álcool e sem esportes de contato até liberação. Retorno gradual às atividades. Se cefaleia, tontura ou cansaço persistirem por semanas, reavaliar."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tce_mod_grave_internamento",
+    "name": "TCE moderado e grave - sala de emergência e UTI",
+    "type": "internamento",
+    "obs": "Metas: PAS ≥ 100 mmHg, SpO2 ≥ 94%, ETCO2 35–40 mmHg, INR ≤ 1,4, glicemia 140–180 mg/dL e normotermia. Os itens com 'se' dependem do quadro: manitol só com sinais de herniação, levetiracetam só com TCE grave ou lesão na TC, reversão só com antitrombótico.\n• Divergências com o manual: PAS ≥ 100 em adultos a partir de 15 anos (o manual usa 100 aos 50–69 anos e 110 acima de 70); ácido tranexâmico no moderado a grave (o manual só no moderado); levetiracetam preferido à fenitoína na profilaxia.\n• Idarucizumabe 5 g EV se dabigatrana; andexanet alfa (se disponível) ou PCC de 4 fatores se rivaroxabana, apixabana ou edoxabana. Salina hipertônica 5% 2,5–5 mL/kg como alternativa ao manitol.\n• Se IOT: sedoanalgesia titulada ao menor efeito que permita o exame neurológico e PAS ≥ 100 (fentanil e propofol, ver biblioteca).\nReferências: ATLS 11ª ed. (cap. 6 e 7), que prevalece nas divergências; Manual do Plantão Laranja/Vermelha, págs. 137–140; ACEP 2023 (TCE leve, conforme o ATLS) e Brain Trauma Foundation 4ª ed. (TCE grave).",
+    "items": [
+      {
+        "name": "Dieta oral zero",
+        "via": "Oral",
+        "qty": "-",
+        "poso": "Manter dieta zero até avaliação neurológica e da neurocirurgia."
+      },
+      {
+        "name": "Cabeceira a 30–45° e coluna alinhada",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Cabeceira a 30–45° com cabeça alinhada. Manter a restrição da coluna cervical até afastar lesão."
+      },
+      {
+        "name": "Monitorização contínua e PAM invasiva",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG, SpO2, ETCO2 se IOT, PAM invasiva. 2 acessos calibrosos. Avisar se PAS < 100 mmHg, SpO2 < 94% ou ETCO2 fora de 35–40."
+      },
+      {
+        "name": "Avaliação neurológica seriada",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG e pupilas de 1/1 h (de 15/15 min se instável). Avisar se queda ≥ 2 pontos no ECG, anisocoria ou déficit novo: repetir a TC e chamar a neurocirurgia."
+      },
+      {
+        "name": "SF 0,9%",
+        "via": "EV",
+        "qty": "500 a 1.000 mL de 12/12h",
+        "poso": "Manutenção, titulando pela volemia. Evitar hipovolemia e hipervolemia. Nunca soluções hipotônicas. Hemorragia associada: sangue e hemocomponentes."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (ataque)",
+        "via": "EV",
+        "qty": "1 g (4 ampolas) + 100 mL SF 0,9%",
+        "poso": "TCE moderado a grave, até 3 h da lesão: correr em 10 min. Não iniciar após 3 h."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (manutenção)",
+        "via": "EV (BIC)",
+        "qty": "1 g (4 ampolas) + 250 mL SF 0,9%",
+        "poso": "Correr em 8 h (31 mL/h) logo após o ataque."
+      },
+      {
+        "name": "Manitol 20%",
+        "via": "EV",
+        "qty": "1 g/kg (5 mL/kg)",
+        "poso": "Só se sinais de herniação ou hipertensão intracraniana (anisocoria, pupila fixa dilatada, hemiparesia, queda do ECG ≥ 2 pontos): bólus em 5–15 min (BTF: 0,25–1 g/kg), repetível a cada 4–6 h. Ressuscitar antes (diurese osmótica piora a hipotensão). Alternativa: salina hipertônica 5% 2,5–5 mL/kg ou 7,5% 1,5–2,5 mL/kg em 5–20 min."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL",
+        "via": "EV",
+        "qty": "1.000 mg (10 mL) + 100 mL SF 0,9%",
+        "poso": "Profilaxia precoce por 7 dias, só se TCE grave ou lesão na TC: 1.000 mg EV de 12/12h (dose habitual; o ATLS não especifica a dose). Não indicada em ECG 14–15, HSA isolada, hemorragia intraventricular isolada ou HSD isolado com ECG ≥ 13."
+      },
+      {
+        "name": "Fenitoína 250 mg/5 mL",
+        "via": "EV",
+        "qty": "20 mg/kg (ataque)",
+        "poso": "Alternativa ao levetiracetam ou crise pós-traumática: 20 mg/kg em 250 mL de SF 0,9%, em 30–50 min (máx. 50 mg/min), depois 100 mg EV de 8/8h. Monitorar o ECG. Ácido valproico não é recomendado."
+      },
+      {
+        "name": "Fitomenadiona (vitamina K) 10 mg/mL",
+        "via": "EV",
+        "qty": "5 a 10 mg + 50 mL SF 0,9%",
+        "poso": "Só se uso de varfarina: 5–10 mg (manual: 10 mg + 50 mL SF em 30 min). Associar PCC de 4 fatores (ou plasma 10–15 mL/kg). Meta INR ≤ 1,4."
+      },
+      {
+        "name": "Concentrado de complexo protrombínico (PCC de 4 fatores)",
+        "via": "EV",
+        "qty": "10–50 UI/kg conforme o INR",
+        "poso": "Só se varfarina (e como opção nos anti-Xa): INR 1,3–1,9: 10–20 UI/kg; INR ≥ 2: 25–50 UI/kg (manual). Apresentações de 500 UI/20 mL ou 1.000 UI/40 mL. Alternativa: plasma fresco 10–15 mL/kg."
+      },
+      {
+        "name": "Sulfato de protamina 50 mg/5 mL",
+        "via": "EV lento",
+        "qty": "1 mg por 100 UI de heparina (máx. 50 mg)",
+        "poso": "Só se heparina ou enoxaparina: 0,1 mL (1 mg) para cada 100 UI de heparina, diluído em 100 mL de SF 0,9%, lento (5 mg/min). Dose máxima de 50 mg."
+      },
+      {
+        "name": "Glicose hipertônica 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "20 a 40 mL",
+        "poso": "Se HGT < 70 mg/dL: bólus lento e repetir o HGT em 15 min. Evitar hipoglicemia no TCE."
+      },
+      {
+        "name": "Insulina regular 100 UI/mL (escala SC)",
+        "via": "SC",
+        "qty": "conforme HGT",
+        "poso": "Alvo de glicemia 140–180 mg/dL (manual). HGT 181–200: 2 UI; 201–250: 4 UI; 251–300: 6 UI; 301–350: 8 UI; 351–400: 10 UI; > 400: 12 UI."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) 6/6h",
+        "poso": "Se febre (meta < 37,5 °C, evitar hipertermia) ou dor. Evitar AINEs e AAS."
+      },
+      {
+        "name": "Profilaxia de TEV mecânica",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Compressão pneumática intermitente. Química só depois de TC estável, com a neurocirurgia."
+      },
+      {
+        "name": "Sonda vesical e balanço hídrico",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Diurese horária. Evitar hiponatremia."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma, plaquetas, TP/INR, TTPa, fibrinogênio, gasometria arterial, lactato, Na, K, glicemia, tipagem. TC de controle conforme a neurocirurgia ou se piora."
+      }
+    ]
   }
 ]

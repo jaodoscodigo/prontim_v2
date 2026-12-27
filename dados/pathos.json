@@ -1512,5 +1512,97 @@
         "poso": "Só na insuficiência adrenal PRIMÁRIA e quando a hidrocortisona cair abaixo de 50 mg/dia: 0,05 a 0,2 mg 1x/dia. Não precisa na secundária nem na induzida por corticoide."
       }
     ]
+  },
+  {
+    "id": "d_tce_leve",
+    "name": "TCE leve - ECG 13 a 15 (adulto)",
+    "cid": "S06.0",
+    "templateId": "tpl_tce_leve_alta",
+    "templateIds": {
+      "comum": "tpl_tce_leve_alta",
+      "especial": "",
+      "internamento": "tpl_tce_leve_observacao"
+    },
+    "hda": "Trauma de crânio há __ h por (queda de altura __ / acidente automobilístico / moto / atropelamento / agressão / outro). Perda de consciência ( ) não ( ) sim por __ min; amnésia pós-traumática ( ) / retrógrada __ min; convulsão ( ); vômitos __ episódios; cefaleia ( ); sonolência ( ); sangramento por nariz ou ouvido ( ). Uso de anticoagulante ou antiagregante __; álcool ou drogas __; mecanismo de alto impacto (ejeção, atropelamento, queda > 1 m ou 5 degraus) ( ). Quem acompanha em casa? __.",
+    "ef": "Geral: BEG/REG, vigil, orientado.\nSinais vitais: FC __, PA __, FR __, SpO2 __%, HGT __ mg/dL.\nNeuro: ECG __ (O __ V __ M __), pupilas __, déficit focal ( ), marcha __.\nCabeça: escoriação/hematoma/laceração em couro cabeludo __; afundamento, fratura exposta ( ).\nSinais de fratura de base: Battle ( ), olhos de guaxinim ( ), hemotímpano ( ), rinorreia/otorreia ( ).\nPescoço: dor à palpação cervical ( ); coluna: __.\nOutras lesões (exame secundário): __.",
+    "conduta": "1) PRIMEIRO: xABCDE (ver Politraumatizado) e restrição do movimento da coluna cervical se o mecanismo justificar. ECG pós-reanimação, pupilas, déficit focal e glicemia capilar. ECG 13–14 não é \"leve\" no risco: a TC é indicada (ATLS: ECG ≤ 12 tem lesão em mais de 80%; ECG < 15 é indicação de TC).\n2) INDICAÇÕES DE TC DE CRÂNIO SEM CONTRASTE (ATLS 11, tab. 7-7, ACEP 2023):\n   • Idade > 16 anos COM perda de consciência ou amnésia pós-traumática: ECG < 15, idade > 60, coagulopatia ou anticoagulante, déficit focal, cefaleia, vômitos, intoxicação por álcool/drogas, déficit de memória recente, convulsão pós-traumática ou sinais de fratura de base de crânio.\n   • SEM perda de consciência nem amnésia: considerar TC se ECG < 15, idade > 65, coagulopatia, déficit focal, cefaleia intensa, vômitos, sinais de fratura de base, ejeção de veículo, pedestre atropelado ou queda de mais de 5 degraus ou 1 m.\n   • O manual acrescenta: fratura exposta ou com afundamento, 2 ou mais vômitos, amnésia retrógrada ≥ 30 min e trauma de alto impacto.\n3) SEM INDICAÇÃO DE TC: observar por 2 h e dar alta com orientações de retorno e acompanhante.\n4) TC COM LESÃO (efeito de massa, hematoma extradural ou subdural, contusão > 1 cm ou em mais de um local, HSA, hemorragia de fossa posterior ou intraventricular, fratura com afundamento, pneumoencéfalo, edema): avaliação da neurocirurgia e internação. Tratar como moderado/grave se piora do ECG.\n5) INTERNAR (observação) se: TC alterada, ECG < 15 que persiste, distúrbio de coagulação ou uso de anticoagulante, convulsão, vômitos persistentes, intoxicação ou sem cuidador no domicílio. Anticoagulado com TC normal: observar por mais tempo e orientar retorno. Anticoagulado com hemorragia: reversão (ver TCE moderado e grave).\n6) MEDICAÇÃO: dipirona ou paracetamol para dor; ondansetrona se náusea. Evitar AINEs e AAS. Anticonvulsivante profilático não é indicado em ECG 14–15, com ou sem sangramento (ATLS).\n7) EXAME COMPLETO: tratar o TCE leve como possível parte de um politrauma. Avaliar a coluna cervical, face e outras lesões antes da alta.\n8) ALTA: acompanhante responsável por 24 h. Voltar se cefaleia que piora, vômitos repetidos, sonolência ou confusão, convulsão, fraqueza, alteração da fala ou da visão, saída de sangue ou líquido pelo nariz ou ouvido. Evitar álcool e esportes de contato até liberação. Retorno gradual às atividades. Sintomas pós-concussão (cefaleia, tontura, fadiga) podem durar semanas: se persistirem, reavaliar.",
+    "meds": [
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) 6/6h",
+        "poso": "Se febre (meta < 37,5 °C, evitar hipertermia) ou dor. Evitar AINEs e AAS."
+      }
+    ]
+  },
+  {
+    "id": "d_tce_moderado_grave",
+    "name": "TCE moderado e grave - ECG 12 ou menos (adulto)",
+    "cid": "S06.9",
+    "templateId": "tpl_tce_mod_grave_internamento",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_tce_mod_grave_internamento"
+    },
+    "hda": "Trauma de crânio há __ h por (acidente automobilístico / moto / atropelamento / queda de altura __ m / agressão / arma de fogo / outro). ECG no local __; intervalo lúcido ( ); convulsão ( ); vômitos ( ); intubado no pré-hospitalar ( ); hipotensão ou hipoxemia no pré-hospitalar ( ); ácido tranexâmico às __ h ( ). Anticoagulante ou antiagregante __; álcool ou drogas __; outras lesões __.",
+    "ef": "Geral: REG/MEG, via aérea (pérvia / protegida / IOT), colar cervical.\nSinais vitais: FC __, PA __ (PAS ≥ 100?), FR __, SpO2 __%, ETCO2 __, temperatura __ °C, HGT __ mg/dL.\nNeuro: ECG __ (O __ V __ M __) pós-ressuscitação e sem sedação; pupilas D __ mm / E __ mm, reação __; assimetria motora ( ); postura de decorticação/descerebração ( ).\nSinais de fratura de base, afundamento, ferida penetrante, rinorreia/otorreia: __.\nPescoço, tórax, abdome, pelve, membros: __.",
+    "conduta": "1) PRINCÍPIO (ATLS 11): evitar a lesão cerebral secundária. Hipotensão e hipóxia duplicam o risco de morte. Seguir o xABCDE (ver Politraumatizado) com restrição de movimento da coluna. ECG medido após a ressuscitação, sem sedação nem bloqueio. Moderado: ECG 9–12. Grave: ECG ≤ 8.\n2) VIA AÉREA E VENTILAÇÃO: IOT se ECG ≤ 8, agitação, piora neurológica, lesão medular acima de C5 ou hipoxemia refratária. Manter a restrição manual da coluna cervical (pode afrouxar a parte anterior do colar). RSI com dose reduzida no choque, evitando hipotensão e hipóxia. Confirmar com ETCO2; se falhar, via aérea cirúrgica. Metas: SpO2 ≥ 94% e ETCO2 35–40 mmHg. Hiperventilar só como ponte curta em herniação.\n3) CIRCULAÇÃO: PAS ≥ 100 mmHg (ATLS 11, idade ≥ 15 anos; o manual usa 100 aos 50–69 anos e 110 acima de 70). Evitar hipovolemia, com SF 0,9% (nunca solução hipotônica). Se houver hemorragia associada: sangue e hemocomponentes, usando PAS ≥ 110 na ressuscitação com hipotensão permissiva. Procurar outra causa de choque: hipotensão não costuma vir do TCE isolado.\n4) EXAME E IMAGEM: ECG (olho, verbal, motor), pupilas e assimetria motora, glicemia capilar. TC de crânio sem contraste urgente (disponível em até 1 h) e da coluna cervical conforme o caso. Sem neurocirurgia no serviço: transferir cedo, sem atrasar por exames. Reexaminar com frequência; queda do ECG ≥ 2 pontos: repetir a TC e chamar a neurocirurgia.\n5) ÁCIDO TRANEXÂMICO: TCE moderado a grave com até 3 h da lesão: 1 g em 10 min e 1 g em 8 h. O manual restringe ao moderado.\n6) HERNIAÇÃO / HIPERTENSÃO INTRACRANIANA (anisocoria, pupila fixa dilatada, hemiparesia, queda do ECG ≥ 2): cabeceira a 30° (manual), PAS ≥ 100, manitol 20% 1 g/kg (0,25–1 g/kg) em 5–15 min ou salina hipertônica 5% (2,5–5 mL/kg) ou 7,5% (1,5–2,5 mL/kg), hiperventilação breve e neurocirurgia imediata. Craniectomia descompressiva é terapia de resgate. Se ECG 3–8 com TC anormal: monitor de PIC, tratar PIC > 22 mmHg e manter PPC entre 60 e 70 mmHg (BTF 4ª ed.).\n7) ANTICONVULSIVANTE: profilaxia precoce por 7 dias no TCE grave ou com lesão na TC (contusão, hematoma, fratura com afundamento, lesão penetrante), com levetiracetam ou fenitoína (ácido valproico não). NÃO usar em ECG 14–15, HSA isolada, hemorragia intraventricular isolada ou HSD isolado com ECG ≥ 13. Se crise: protocolo de crise convulsiva.\n8) COAGULOPATIA E ANTITROMBÓTICOS: suspender antiagregantes e anticoagulantes e reverter rápido, com meta de INR ≤ 1,4. Varfarina: vitamina K 5–10 mg EV + PCC de 4 fatores (ou plasma 10–15 mL/kg; PCC pelo INR: 1,3–1,9: 10–20 UI/kg; ≥ 2: 25–50 UI/kg). Dabigatrana: idarucizumabe 5 g EV. Rivaroxabana, apixabana, edoxabana: andexanet alfa ou PCC de 4 fatores. Heparina ou enoxaparina: protamina 1 mg por 100 UI de heparina (máx. 50 mg). Corrigir plaquetas e fibrinogênio.\n9) CONTROLE: glicemia sem hipo nem hiperglicemia (manual: 140–180 mg/dL; HGT < 70: glicose 50%). Temperatura: evitar hipertermia (manual: < 37,5 °C na 1ª hora) e hipotermia. Na sem hiponatremia. Dieta zero. Sonda vesical e balanço hídrico.\n10) CIRURGIA E DESTINO: neurocirurgia imediata se hematoma com efeito de massa, desvio de linha média, ECG ≤ 8 com TC alterada ou deterioração. Fratura exposta ou com afundamento: irrigação, fechamento e antibiótico por 1 dose ou no máximo 24 h. UTI para todo ECG ≤ 8; moderado, UTI ou unidade semi-intensiva. Profilaxia de TEV: mecânica de início; química depois de TC estável, com a neurocirurgia.",
+    "meds": [
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (ataque)",
+        "via": "EV",
+        "qty": "1 g (4 ampolas) + 100 mL SF 0,9%",
+        "poso": "TCE moderado a grave, até 3 h da lesão: correr em 10 min. Não iniciar após 3 h."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (manutenção)",
+        "via": "EV (BIC)",
+        "qty": "1 g (4 ampolas) + 250 mL SF 0,9%",
+        "poso": "Correr em 8 h (31 mL/h) logo após o ataque."
+      },
+      {
+        "name": "Manitol 20%",
+        "via": "EV",
+        "qty": "1 g/kg (5 mL/kg)",
+        "poso": "Só se sinais de herniação ou hipertensão intracraniana (anisocoria, pupila fixa dilatada, hemiparesia, queda do ECG ≥ 2 pontos): bólus em 5–15 min (BTF: 0,25–1 g/kg), repetível a cada 4–6 h. Ressuscitar antes (diurese osmótica piora a hipotensão). Alternativa: salina hipertônica 5% 2,5–5 mL/kg ou 7,5% 1,5–2,5 mL/kg em 5–20 min."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL",
+        "via": "EV",
+        "qty": "1.000 mg (10 mL) + 100 mL SF 0,9%",
+        "poso": "Profilaxia precoce por 7 dias, só se TCE grave ou lesão na TC: 1.000 mg EV de 12/12h (dose habitual; o ATLS não especifica a dose). Não indicada em ECG 14–15, HSA isolada, hemorragia intraventricular isolada ou HSD isolado com ECG ≥ 13."
+      },
+      {
+        "name": "Fenitoína 250 mg/5 mL",
+        "via": "EV",
+        "qty": "20 mg/kg (ataque)",
+        "poso": "Alternativa ao levetiracetam ou crise pós-traumática: 20 mg/kg em 250 mL de SF 0,9%, em 30–50 min (máx. 50 mg/min), depois 100 mg EV de 8/8h. Monitorar o ECG. Ácido valproico não é recomendado."
+      },
+      {
+        "name": "Fitomenadiona (vitamina K) 10 mg/mL",
+        "via": "EV",
+        "qty": "5 a 10 mg + 50 mL SF 0,9%",
+        "poso": "Só se uso de varfarina: 5–10 mg (manual: 10 mg + 50 mL SF em 30 min). Associar PCC de 4 fatores (ou plasma 10–15 mL/kg). Meta INR ≤ 1,4."
+      },
+      {
+        "name": "Concentrado de complexo protrombínico (PCC de 4 fatores)",
+        "via": "EV",
+        "qty": "10–50 UI/kg conforme o INR",
+        "poso": "Só se varfarina (e como opção nos anti-Xa): INR 1,3–1,9: 10–20 UI/kg; INR ≥ 2: 25–50 UI/kg (manual). Apresentações de 500 UI/20 mL ou 1.000 UI/40 mL. Alternativa: plasma fresco 10–15 mL/kg."
+      },
+      {
+        "name": "Sulfato de protamina 50 mg/5 mL",
+        "via": "EV lento",
+        "qty": "1 mg por 100 UI de heparina (máx. 50 mg)",
+        "poso": "Só se heparina ou enoxaparina: 0,1 mL (1 mg) para cada 100 UI de heparina, diluído em 100 mL de SF 0,9%, lento (5 mg/min). Dose máxima de 50 mg."
+      },
+      {
+        "name": "Glicose hipertônica 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "20 a 40 mL",
+        "poso": "Se HGT < 70 mg/dL: bólus lento e repetir o HGT em 15 min. Evitar hipoglicemia no TCE."
+      }
+    ]
   }
 ]
