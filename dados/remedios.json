@@ -293,7 +293,7 @@
     "via": "VO",
     "qty": "1 comprimido",
     "cls": "Ansiolítico (benzodiazepínico)",
-    "poso": "Pseudocrise hipertensiva / ansiedade: 5 mg VO e reavaliar."
+    "poso": "Pseudocrise hipertensiva / ansiedade: 5 mg VO e reavaliar. Síndrome adrenérgica leve e colaborativa: 5 mg VO."
   },
   {
     "id": "m_alprazolam_05",
@@ -501,7 +501,7 @@
     "via": "EV",
     "qty": "1 a 2 mg/kg",
     "cls": "Anestésico dissociativo (CVES)",
-    "poso": "Sedoanalgesia CVES: 50 kg: 1,0–2,0 mL | 60 kg: 1,2–2,4 mL | 70 kg: 1,4–2,8 mL | 80 kg: 1,6–3,2 mL | 90 kg: 1,8–3,6 mL. RSI no trauma (ATLS 11): 0,5–2 mg/kg (sedação 0,5 mg/kg); reduzir a dose no choque."
+    "poso": "Sedoanalgesia CVES: 50 kg: 1,0–2,0 mL | 60 kg: 1,2–2,4 mL | 70 kg: 1,4–2,8 mL | 80 kg: 1,6–3,2 mL | 90 kg: 1,8–3,6 mL. RSI no trauma (ATLS 11): 0,5–2 mg/kg (sedação 0,5 mg/kg); reduzir a dose no choque. Síndrome adrenérgica com agitação refratária ao benzodiazepínico: dose de sedação, monitorizado."
   },
   {
     "id": "m_atropina_05",
@@ -677,7 +677,7 @@
     "via": "EV",
     "qty": "150 mL + 850 mL de SG 5%",
     "cls": "Alcalinizante",
-    "poso": "Hipercalemia só com acidose metabólica significativa: solução isotônica (150 mEq/L) em 4 h. Benefício questionável, nunca isolado."
+    "poso": "Hipercalemia só com acidose metabólica significativa: solução isotônica (150 mEq/L) em 4 h. Benefício questionável, nunca isolado. Síndrome adrenérgica/cocaína com QRS > 100 ms ou arritmia ventricular: 1–2 mEq/kg (1–2 mL/kg) EV em bólus."
   },
   {
     "id": "m_zirconio_10",
@@ -725,7 +725,7 @@
     "via": "EV (BIC)",
     "qty": "10 mL + 240 mL SG 5% (200 mcg/mL)",
     "cls": "Vasodilatador (nitrato)",
-    "poso": "IC aguda congesta com PAS > 110 mmHg: 1 mL/h = 3,3 mcg/min. Iniciar 3–6 mL/h (10–20 mcg/min) e subir a cada 5–10 min até 60 mL/h (200 mcg/min). Preferir se SCA associada. Suspender ou reduzir se PAS < 100 mmHg."
+    "poso": "IC aguda congesta com PAS > 110 mmHg: 1 mL/h = 3,3 mcg/min. Iniciar 3–6 mL/h (10–20 mcg/min) e subir a cada 5–10 min até 60 mL/h (200 mcg/min). Preferir se SCA associada. Suspender ou reduzir se PAS < 100 mmHg. Síndrome adrenérgica com hipertensão persistente ou dor torácica: 3–6 mL/h (10–20 mcg/min), titular a cada 5 min."
   },
   {
     "id": "m_nitroprussiato_25",
@@ -733,7 +733,7 @@
     "via": "EV (BIC)",
     "qty": "2 mL + 248 mL SG 5% (200 mcg/mL)",
     "cls": "Vasodilatador",
-    "poso": "IC aguda congesta sem SCA e PAS > 110 mmHg: mL/h = mcg/kg/min × peso × 0,3. Iniciar 0,1–0,3 mcg/kg/min e subir a cada 5–10 min até 5 mcg/kg/min. Proteger a bolsa da luz, uso curto, vigiar a PA e o risco de cianeto."
+    "poso": "IC aguda congesta sem SCA e PAS > 110 mmHg: mL/h = mcg/kg/min × peso × 0,3. Iniciar 0,1–0,3 mcg/kg/min e subir a cada 5–10 min até 5 mcg/kg/min. Proteger a bolsa da luz, uso curto, vigiar a PA e o risco de cianeto. Síndrome adrenérgica com hipertensão refratária ao benzodiazepínico e ao nitrato: 0,1–0,3 mcg/kg/min, titular."
   },
   {
     "id": "m_noradrenalina_4",
@@ -1221,7 +1221,7 @@
     "via": "EV / IM",
     "qty": "1 a 2,5 mg (0,2 a 0,5 mL)",
     "cls": "Antiemético de resgate (antagonista D2)",
-    "poso": "Vômitos refratários / síndrome dos vômitos cíclicos no PS (ACEP/UpToDate): 1 a 2,5 mg EV lento ou IM, dose única. Risco de prolongamento de QT (checar ECG e eletrólitos K/Mg antes!) e sintomas extrapiramidais/sedação."
+    "poso": "Vômitos refratários / síndrome dos vômitos cíclicos no PS (ACEP/UpToDate): 1 a 2,5 mg EV lento ou IM, dose única. Risco de prolongamento de QT (checar ECG e eletrólitos K/Mg antes!) e sintomas extrapiramidais/sedação. Síndrome adrenérgica/simpaticomimética: evitar (manual, pág. 246): baixa o limiar convulsivo e piora a hipertermia."
   },
   {
     "id": "m_sro_sache",
@@ -1605,7 +1605,7 @@
     "via": "EV",
     "qty": "1 ampola",
     "cls": "Benzodiazepínico",
-    "poso": "Latrodectismo moderado/grave (espasmos, contraturas e rigidez muscular): 5 a 10 mg EV lento (titulado, sob monitorização de FR/SpO₂ e nível de consciência). Não diluir em soluções incompatíveis; atenção a sedação e depressão respiratória."
+    "poso": "Latrodectismo moderado/grave (espasmos, contraturas e rigidez muscular): 5 a 10 mg EV lento (titulado, sob monitorização de FR/SpO₂ e nível de consciência). Não diluir em soluções incompatíveis; atenção a sedação e depressão respiratória. Síndrome adrenérgica (cocaína, anfetaminas): 5–10 mg EV a cada 5–10 min, titulando até controlar agitação, PA e FC (1ª linha)."
   },
   {
     "id": "m_ciproeptadina_xarope",
@@ -1614,5 +1614,13 @@
     "qty": "1 frasco (uso hospitalar)",
     "cls": "Antagonista serotoninérgico (5-HT2A) / anti-histamínico",
     "poso": "Manual Laranja/Vermelha pág. 246 / UpToDate (casos moderados ou refratários a benzodiazepínicos): ATAQUE = 15 mL (12 mg) VO ou por SNE imediatamente; MANUTENÇÃO = 5 a 10 mL (4 a 8 mg) VO/SNE de 6/6h conforme persistência dos sintomas (máx. 32 mg/24 h). Nota: evidência limitada — NÃO substitui benzodiazepínico, resfriamento físico e suporte intensivo; disponível no Brasil apenas por via enteral."
+  },
+  {
+    "id": "m_carvao_ativado",
+    "name": "Carvão ativado",
+    "via": "VO / SNG",
+    "qty": "50 g (1 g/kg)",
+    "cls": "Descontaminante",
+    "poso": "Intoxicação oral há menos de 1 h, com via aérea protegida e paciente cooperativo. Não induzir vômito; evitar em cáusticos. Dose habitual de 1 g/kg (o manual, págs. 244–245, não especifica)."
   }
 ]

@@ -3628,5 +3628,87 @@
         "poso": "Alternativa titulável se HAS grave."
       }
     ]
+  },
+  {
+    "id": "d_sindrome_adrenergica",
+    "name": "Síndrome adrenérgica / simpaticomimética (adulto)",
+    "cid": "T43.6",
+    "templateId": "tpl_sindrome_adrenergica_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_sindrome_adrenergica_ps"
+    },
+    "hda": "Agitação, alucinações, sudorese, palpitações, dor torácica, cefaleia, tremor ou convulsão há __. Substância: ( ) cocaína/crack ( ) anfetamina/metanfetamina ( ) MDMA (ecstasy) ( ) catinonas ('sais de banho') ( ) cafeína ou termogênicos ( ) descongestionante (pseudoefedrina) ( ) levotiroxina ( ) alfa-agonista ( ) desconhecida. Via: inalada ( ) fumada ( ) EV ( ) oral ( ). Quantidade e horário __. Uso concomitante de outras drogas ou álcool __. Doença cardíaca, HAS, psiquiátrica __.",
+    "ef": "Geral: agitado, sudoreico, hipertérmico, desorientado ( ).\nSinais vitais: PA __, FC __, FR __, temperatura central __ °C, SpO2 __%, HGT __ mg/dL.\nPupilas: midriáticas e reagentes ( ). Pele: úmida e sudoreica (sem pele seca) ( ).\nNeuro: hiperreflexia, tremor, rigidez, clônus ( ); convulsão ( ); déficit focal ( ).\nCV: taquicardia, arritmia, sopro, pulsos assimétricos ( ). AR: dispneia, estertores ( ).\nAbdome: RHA presentes, retenção urinária ausente ( ).\nPele e membros: marcas de punção, lesões de queimadura (crack), dor muscular ( ).",
+    "conduta": "1) RECONHECER: agitação, alucinações, hipertermia, sudorese, hiperreflexia, hipertensão, taquicardia e pupilas midriáticas COM PELE ÚMIDA (manual, pág. 244). Agentes: cocaína e crack, anfetaminas e metanfetamina, MDMA, catinonas, agonistas alfa (pseudoefedrina), levotiroxina e cafeína.\n   • DIFERENCIAIS: anticolinérgica (pele seca, ruídos hidroaéreos diminuídos, retenção urinária, sem sudorese), serotoninérgica (clônus e hiperreflexia, ver o protocolo), abstinência alcoólica, sepse, tireotoxicose, hipoglicemia, AVC ou HSA, feocromocitoma.\n2) ESTABILIZAR: ABCDE, monitorização contínua, acesso venoso, glicemia capilar (hipoglicemia imita o quadro), temperatura central e ECG de 12 derivações. Tratar todo intoxicado como potencialmente grave (manual).\n3) BENZODIAZEPÍNICO É A 1ª LINHA (agitação, convulsão, hipertensão, taquicardia e dor torácica): diazepam 5–10 mg EV a cada 5–10 min, titulando até sedação leve e controle da PA e da FC. Podem ser necessárias doses altas. Alternativa: midazolam. Evitar contenção física prolongada, que piora a hipertermia e a rabdomiólise.\n4) HIPERTERMIA É EMERGÊNCIA: resfriamento externo imediato (gelo, imersão em água, nebulização com ventiladores, fluidos gelados), com meta < 39 °C em 30 min. Antitérmicos NÃO funcionam. Se T > 40–41 °C, rigidez, acidose ou convulsão refratária: IOT com sedação e bloqueador NÃO despolarizante (rocurônio). Nunca succinilcolina (hipercalemia).\n5) HIPERTENSÃO: benzodiazepínico primeiro. Se persistir: nitroglicerina EV (manual: nitratos EV) ou nitroprussiato. Alternativas (se disponíveis): fentolamina e nicardipino. NÃO usar betabloqueador puro (propranolol, metoprolol) nem haloperidol (manual, pág. 246). Pensar em dissecção de aorta e AVC hemorrágico se PA muito alta com dor irradiada ou déficit.\n6) DOR TORÁCICA: ECG e troponina seriados. Tratar como isquemia: benzodiazepínico, AAS 300 mg, nitroglicerina. Sem betabloqueador. SCA com supra de ST: reperfusão (ver o protocolo de SCA).\n7) ARRITMIAS: QRS > 100 ms, arritmia ventricular ou hipotensão grave: bicarbonato de sódio 1–2 mEq/kg EV em bólus (manual). Repetir o ECG.\n8) AGITAÇÃO REFRATÁRIA ao benzodiazepínico: cetamina em dose de sedação, monitorizado. Evitar haloperidol e outros antipsicóticos típicos (baixam o limiar convulsivo, pioram a hipertermia). Convulsão: benzodiazepínico; refratária: ver estado de mal epiléptico.\n9) EXAMES: CPK, K, Na, ureia, creatinina, gasometria com lactato, glicemia, hemograma, coagulograma, EAS (mioglobinúria), ECG e troponina. TC de crânio se cefaleia intensa, déficit ou rebaixamento sem causa. Rx de tórax se dor ou dispneia (pneumotórax, pneumomediastino por crack). Hidratação EV vigorosa se rabdomiólise, acompanhando CPK, K e diurese. O toxicológico de urina tem uso limitado e não muda a conduta.\n10) DESCONTAMINAÇÃO: se ingesta oral há menos de 1 h, via aérea protegida e paciente cooperativo: carvão ativado 1 g/kg (50 g). Não induzir vômito. Suspeita de body packer ou stuffer: avaliar com imagem e chamar a cirurgia e a toxicologia.\n11) DESTINO: observação monitorizada até assintomático e com sinais vitais normais. Internar se hipertermia, rabdomiólise, dor torácica com ECG ou troponina alterados, arritmia, convulsão, instabilidade ou necessidade de IOT; UTI se T > 40 °C, IOT, SCA ou choque. Avaliar risco psiquiátrico e de abuso de substância antes da alta. Acionar o CIATox da região e notificar a intoxicação (SINAN).",
+    "meds": [
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "5 a 10 mg por dose",
+        "poso": "1ª linha para agitação, convulsão, hipertensão, taquicardia e dor torácica: 5–10 mg EV lento, repetir a cada 5–10 min até sedação leve e controle da PA e da FC. Podem ser necessárias doses altas. Alternativa: midazolam."
+      },
+      {
+        "name": "Diazepam 5 mg",
+        "via": "VO",
+        "qty": "1 a 2 comprimidos",
+        "poso": "Casos leves e paciente colaborativo: 5 mg VO, repetir em 30–60 min se necessário."
+      },
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme volemia",
+        "poso": "Hidratação para hipertermia e prevenção de lesão renal por rabdomiólise. Preferir gelado se hipertermia. Monitorar diurese, CPK, K e creatinina."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5% (200 mcg/mL)",
+        "poso": "Hipertensão que persiste depois do benzodiazepínico ou dor torácica isquêmica. 1 mL/h = 3,3 mcg/min: iniciar 3–6 mL/h (10–20 mcg/min) e titular a cada 5 min pela PA e pela dor."
+      },
+      {
+        "name": "Nitroprussiato 25 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "2 mL + 248 mL SG 5% (200 mcg/mL)",
+        "poso": "Hipertensão refratária: mL/h = mcg/kg/min × peso × 0,3. Iniciar 0,1–0,3 mcg/kg/min e titular a cada 5 min. Proteger a bolsa da luz, uso curto, PA invasiva se possível."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "3 comprimidos (300 mg)",
+        "poso": "Se dor torácica sugestiva de isquemia: 300 mg mastigados. Tratar como SCA, sem betabloqueador."
+      },
+      {
+        "name": "Bicarbonato de sódio 8,4%",
+        "via": "EV",
+        "qty": "1 a 2 mEq/kg = 1 a 2 mL/kg",
+        "poso": "Só se QRS > 100 ms, arritmia ventricular ou hipotensão grave (bloqueio de canal de sódio, típico da cocaína): bólus de 1–2 mEq/kg (70 kg: 70–140 mL) e repetir o ECG."
+      },
+      {
+        "name": "Cetamina (Ketamina) 50 mg/mL",
+        "via": "EV",
+        "qty": "0,5 a 2 mg/kg",
+        "poso": "Só se agitação refratária ao benzodiazepínico, em ambiente monitorizado e com via aérea preparada. Evitar haloperidol e antipsicóticos típicos (baixam o limiar convulsivo e pioram a hipertermia)."
+      },
+      {
+        "name": "Propofol 10 mg/mL",
+        "via": "EV",
+        "qty": "Conforme CTI",
+        "poso": "Se IOT ou convulsão refratária: indução e infusão conforme a hemodinâmica."
+      },
+      {
+        "name": "Rocurônio 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mg/kg",
+        "poso": "Se IOT (T > 40–41 °C, rigidez ou acidose). NUNCA succinilcolina: risco de hipercalemia na rabdomiólise."
+      },
+      {
+        "name": "Carvão ativado",
+        "via": "VO / SNG",
+        "qty": "50 g (1 g/kg)",
+        "poso": "Só se ingesta oral há menos de 1 h, via aérea protegida e paciente cooperativo. Não induzir vômito. A dose é a habitual; o manual não a especifica."
+      }
+    ]
   }
 ]

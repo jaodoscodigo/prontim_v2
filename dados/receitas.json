@@ -5498,5 +5498,109 @@
         "poso": "Medidas físicas imediatas para hipertermia (compressas frias/packs de gelo em axilas e virilhas, nebulização + ventiladores, manta térmica fria). ANTITÉRMICOS NÃO FUNCIONAM. Monitorização contínua (ECG, PA invasiva se grave, temperatura central, SpO₂, débito urinário, CPK, K+ e gasometria). Evitar contenção física prolongada."
       }
     ]
+  },
+  {
+    "id": "tpl_sindrome_adrenergica_ps",
+    "name": "Síndrome adrenérgica - sala de emergência e observação",
+    "type": "internamento",
+    "obs": "Benzodiazepínico e resfriamento vêm primeiro. NÃO usar betabloqueador puro, haloperidol, succinilcolina nem antitérmicos (não funcionam na hipertermia desta síndrome). Os itens com 'se' dependem do quadro: nitratos só se a hipertensão persistir, bicarbonato só com QRS > 100 ms, carvão só se ingesta oral < 1 h.\n• Divergência com o manual: o manual indica só o nitrato para a hipertensão. As diretrizes acrescentam nitroprussiato, fentolamina e nicardipino na refratária, meta de temperatura < 39 °C em 30 min, bicarbonato no QRS largo e a cetamina na agitação refratária.\n• Fentolamina e nicardipino não estão na biblioteca (fentolamina costuma ser indisponível no Brasil).\nReferências: Manual Laranja/Vermelha págs. 244–246; StatPearls (sympathomimetic toxicity), AHA (dor torácica por cocaína) e resumos de toxicologia de emergência. Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Monitorização contínua e acesso venoso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG, SpO2, PA e temperatura central contínuos. Acesso venoso calibroso. HGT na chegada."
+      },
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "5 a 10 mg por dose",
+        "poso": "1ª linha para agitação, convulsão, hipertensão, taquicardia e dor torácica: 5–10 mg EV lento, repetir a cada 5–10 min até sedação leve e controle da PA e da FC. Podem ser necessárias doses altas. Alternativa: midazolam."
+      },
+      {
+        "name": "Diazepam 5 mg",
+        "via": "VO",
+        "qty": "1 a 2 comprimidos",
+        "poso": "Casos leves e paciente colaborativo: 5 mg VO, repetir em 30–60 min se necessário."
+      },
+      {
+        "name": "Resfriamento físico imediato",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Gelo nas axilas e virilhas, nebulização com ventiladores, imersão em água, fluidos gelados. Meta de temperatura < 39 °C em 30 min. Não dar antitérmico."
+      },
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme volemia",
+        "poso": "Hidratação para hipertermia e prevenção de lesão renal por rabdomiólise. Preferir gelado se hipertermia. Monitorar diurese, CPK, K e creatinina."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5% (200 mcg/mL)",
+        "poso": "Hipertensão que persiste depois do benzodiazepínico ou dor torácica isquêmica. 1 mL/h = 3,3 mcg/min: iniciar 3–6 mL/h (10–20 mcg/min) e titular a cada 5 min pela PA e pela dor."
+      },
+      {
+        "name": "Nitroprussiato 25 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "2 mL + 248 mL SG 5% (200 mcg/mL)",
+        "poso": "Hipertensão refratária: mL/h = mcg/kg/min × peso × 0,3. Iniciar 0,1–0,3 mcg/kg/min e titular a cada 5 min. Proteger a bolsa da luz, uso curto, PA invasiva se possível."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "3 comprimidos (300 mg)",
+        "poso": "Se dor torácica sugestiva de isquemia: 300 mg mastigados. Tratar como SCA, sem betabloqueador."
+      },
+      {
+        "name": "Bicarbonato de sódio 8,4%",
+        "via": "EV",
+        "qty": "1 a 2 mEq/kg = 1 a 2 mL/kg",
+        "poso": "Só se QRS > 100 ms, arritmia ventricular ou hipotensão grave (bloqueio de canal de sódio, típico da cocaína): bólus de 1–2 mEq/kg (70 kg: 70–140 mL) e repetir o ECG."
+      },
+      {
+        "name": "Cetamina (Ketamina) 50 mg/mL",
+        "via": "EV",
+        "qty": "0,5 a 2 mg/kg",
+        "poso": "Só se agitação refratária ao benzodiazepínico, em ambiente monitorizado e com via aérea preparada. Evitar haloperidol e antipsicóticos típicos (baixam o limiar convulsivo e pioram a hipertermia)."
+      },
+      {
+        "name": "Propofol 10 mg/mL",
+        "via": "EV",
+        "qty": "Conforme CTI",
+        "poso": "Se IOT ou convulsão refratária: indução e infusão conforme a hemodinâmica."
+      },
+      {
+        "name": "Rocurônio 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mg/kg",
+        "poso": "Se IOT (T > 40–41 °C, rigidez ou acidose). NUNCA succinilcolina: risco de hipercalemia na rabdomiólise."
+      },
+      {
+        "name": "Carvão ativado",
+        "via": "VO / SNG",
+        "qty": "50 g (1 g/kg)",
+        "poso": "Só se ingesta oral há menos de 1 h, via aérea protegida e paciente cooperativo. Não induzir vômito. A dose é a habitual; o manual não a especifica."
+      },
+      {
+        "name": "Medicamentos a evitar",
+        "via": "-",
+        "qty": "-",
+        "poso": "Evitar betabloqueador puro (propranolol, metoprolol), haloperidol e antipsicóticos típicos, succinilcolina e antitérmicos. Evitar contenção física prolongada."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "CPK, K, Na, ureia, creatinina, gasometria com lactato, glicemia, hemograma, coagulograma, EAS, ECG e troponina seriados. TC de crânio se cefaleia intensa ou déficit."
+      },
+      {
+        "name": "Notificação e CIATox",
+        "via": "-",
+        "qty": "-",
+        "poso": "Acionar o CIATox da região. Notificar a intoxicação exógena (SINAN)."
+      }
+    ]
   }
 ]
