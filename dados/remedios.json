@@ -509,7 +509,7 @@
     "via": "EV",
     "qty": "2 mL (1 mg)",
     "cls": "Anticolinérgico (cronotrópico)",
-    "poso": "Bradiarritmia instável (1ª linha): 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). Maior eficácia nas suprahissianas. Conferir a ampola: se 0,25 mg/mL, 1 mg = 4 mL."
+    "poso": "Bradiarritmia instável (1ª linha): 1 mg EV em bólus a cada 3–5 min (máx. 3 mg). Maior eficácia nas suprahissianas. Conferir a ampola: se 0,25 mg/mL, 1 mg = 4 mL. Intoxicação colinérgica (organofosforado/carbamato): 1–2 mg EV e dobrar a cada 5 min até atropinizar (pulmões sem secreção, FC > 80, PAS > 80); depois infusão de 10–20% da dose de ataque por hora (máx. 2 mg/h). Sem o teto de 3 mg da bradicardia."
   },
   {
     "id": "m_adrenalina_1",
@@ -677,7 +677,7 @@
     "via": "EV",
     "qty": "150 mL + 850 mL de SG 5%",
     "cls": "Alcalinizante",
-    "poso": "Hipercalemia só com acidose metabólica significativa: solução isotônica (150 mEq/L) em 4 h. Benefício questionável, nunca isolado. Síndrome adrenérgica/cocaína com QRS > 100 ms ou arritmia ventricular: 1–2 mEq/kg (1–2 mL/kg) EV em bólus."
+    "poso": "Hipercalemia só com acidose metabólica significativa: solução isotônica (150 mEq/L) em 4 h. Benefício questionável, nunca isolado. Síndrome adrenérgica/cocaína com QRS > 100 ms ou arritmia ventricular: 1–2 mEq/kg (1–2 mL/kg) EV em bólus. Síndrome anticolinérgica (tricíclico): QRS > 100 ms, arritmia ou hipotensão grave: 1–2 mEq/kg EV em bólus."
   },
   {
     "id": "m_zirconio_10",
@@ -1605,7 +1605,7 @@
     "via": "EV",
     "qty": "1 ampola",
     "cls": "Benzodiazepínico",
-    "poso": "Latrodectismo moderado/grave (espasmos, contraturas e rigidez muscular): 5 a 10 mg EV lento (titulado, sob monitorização de FR/SpO₂ e nível de consciência). Não diluir em soluções incompatíveis; atenção a sedação e depressão respiratória. Síndrome adrenérgica (cocaína, anfetaminas): 5–10 mg EV a cada 5–10 min, titulando até controlar agitação, PA e FC (1ª linha)."
+    "poso": "Latrodectismo moderado/grave (espasmos, contraturas e rigidez muscular): 5 a 10 mg EV lento (titulado, sob monitorização de FR/SpO₂ e nível de consciência). Não diluir em soluções incompatíveis; atenção a sedação e depressão respiratória. Síndrome adrenérgica (cocaína, anfetaminas): 5–10 mg EV a cada 5–10 min, titulando até controlar agitação, PA e FC (1ª linha). Síndromes colinérgica e anticolinérgica: 5–10 mg EV para convulsão e agitação. Não usar fenitoína na intoxicação colinérgica."
   },
   {
     "id": "m_ciproeptadina_xarope",
@@ -1662,5 +1662,21 @@
     "qty": "10 sachês",
     "cls": "Reidratação",
     "poso": "1 sachê em 1 L de água, tomar aos poucos repondo 1,5 a 2 vezes o volume perdido nas fezes em 24 h, sem suspender a alimentação. Soro caseiro: 1 L de água + 20 g de açúcar + 3,5 g de sal."
+  },
+  {
+    "id": "m_pralidoxima_200",
+    "name": "Pralidoxima 200 mg/10 mL",
+    "via": "EV",
+    "qty": "1 a 2 g (5 a 10 ampolas) + 250 mL SF 0,9%",
+    "cls": "Antídoto (reativador da colinesterase)",
+    "poso": "Intoxicação por organofosforado, depois da atropina: 1–2 g EV em 15–30 min (manual e Merck). Em fontes secundárias, manutenção de 400–600 mg/h e repetir se recidiva. Costuma ser dispensável no carbamato puro. Disponibilidade limitada: confirmar com o CIATox."
+  },
+  {
+    "id": "m_fisostigmina_1",
+    "name": "Fisostigmina 1 mg/mL",
+    "via": "EV lento",
+    "qty": "0,5 a 2 mg",
+    "cls": "Antídoto (anticolinesterásico)",
+    "poso": "Síndrome anticolinérgica grave de agente puro, ECG normal, sob supervisão: 0,5–2 mg EV lento (manual: EV ou IM), repetir após 20 min. Contraindicada em tricíclico, QRS > 100 ms, bradicardia, bloqueio AV, convulsão, broncoespasmo e obstrução. Costuma estar indisponível: confirmar."
   }
 ]

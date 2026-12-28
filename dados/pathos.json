@@ -3820,5 +3820,109 @@
         "poso": "1 a 2 comprimidos de 6/6h se dor ou febre. Evitar AINEs se desidratado (risco renal)."
       }
     ]
+  },
+  {
+    "id": "d_sindrome_colinergica",
+    "name": "Síndrome colinérgica - organofosforados e carbamatos (adulto)",
+    "cid": "T60.0",
+    "templateId": "tpl_sindrome_colinergica_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_sindrome_colinergica_ps"
+    },
+    "hda": "Exposição há __ h a: ( ) inseticida/agrotóxico (organofosforado, carbamato) ( ) 'chumbinho' ( ) nicotina ( ) pilocarpina ( ) cogumelo ( ) desconhecida. Via: oral ( ) cutânea ( ) inalatória ( ). Intencional ( ) acidental ( ) ocupacional ( ). Quantidade __. Sintomas: salivação, lacrimejamento, vômitos, diarreia, incontinência urinária, falta de ar e chiado, secreção brônquica, fraqueza ou fasciculações, confusão, convulsão. Medicação em uso __.",
+    "ef": "Geral: REG/MEG, sudoreico, sialorreia, odor de inseticida ( ).\nSinais vitais: FC __ (bradicardia?), PA __, FR __, SpO2 __%, temperatura __ °C, HGT __ mg/dL.\nPupilas: mióticas ( ). Olhos: lacrimejamento ( ).\nAR: broncorreia, sibilos, estertores, uso de musculatura acessória ( ).\nNeuro: Glasgow __, fasciculações ( ), fraqueza ( ), convulsão ( ).\nAbdome: hiperperistalse, diarreia ( ). Urina: incontinência ( ).\nPele: sudorese, contaminação da pele e das roupas ( ).",
+    "conduta": "1) RECONHECER (manual, pág. 244): miose, sialorreia, lacrimejamento, broncorreia e broncoespasmo, bradicardia, vômitos, diarreia, incontinência urinária, fasciculações e fraqueza, confusão, convulsão e coma. Agentes: organofosforados e carbamatos (inseticidas; 'chumbinho' é rodenticida ilegal, em geral carbamato), nicotina, pilocarpina e cogumelos com muscarina. A morte vem da insuficiência respiratória (broncorreia, broncoespasmo e fraqueza).\n2) SEGURANÇA E DESCONTAMINAÇÃO: equipe com EPI (luvas e avental impermeável). Despir o paciente e descartar a roupa. Lavar pele e cabelos com água e sabão em abundância e os olhos com SF 0,9%. Se ingesta oral há menos de 1 h e via aérea protegida: carvão ativado 1 g/kg. Não induzir vômito. Lavagem gástrica é excepcional.\n3) VIA AÉREA E VENTILAÇÃO: aspirar secreções, oxigênio e IOT precoce se insuficiência respiratória. Evitar succinilcolina (bloqueio prolongado); usar rocurônio.\n4) ATROPINA IMEDIATA, sem esperar exames: 1–2 mg EV (manual: 1–2 mg no leve e 2–5 mg no grave) e DOBRAR a dose a cada 5 min até atropinizar: pulmões sem secreção, FC > 80 bpm e PAS > 80 mmHg. Pupilas e pele seca NÃO são a meta. Taquicardia e febre não são motivo para parar. Não vale o teto de 3 mg da bradicardia: podem ser necessárias dezenas de miligramas.\n   • MANUTENÇÃO: infusão de 10–20% da dose total de ataque por hora (máx. 2 mg/h), com ausculta a cada 15–30 min por 24 h. Reduzir ou suspender se delírio, hipertermia, íleo ou retenção urinária (toxicidade atropínica).\n5) PRALIDOXIMA (se disponível): 1–2 g EV diluídos em 250 mL de SF em 15–30 min, depois da atropina, para fasciculações e fraqueza (manual e Merck). Fontes secundárias citam manutenção de 400–600 mg/h e repetir se recidiva. No carbamato puro costuma ser dispensável, mas não retardar se o agente for desconhecido.\n6) CONVULSÃO E AGITAÇÃO: benzodiazepínico (diazepam 5–10 mg EV). Não usar fenitoína.\n7) EXAMES: colinesterase (confirma, não esperar), gasometria, glicemia, K, Mg, ureia, creatinina, CPK, amilase e lipase, ECG (bradicardia, bloqueio AV, QT longo) e Rx de tórax (edema pulmonar, aspiração).\n8) SÍNDROME INTERMEDIÁRIA (24–96 h): fraqueza de pescoço, musculatura proximal e respiratória depois da melhora colinérgica. Monitorizar a força respiratória e intubar se preciso.\n9) DESTINO: todos ficam em observação monitorizada por pelo menos 24 h, mesmo os oligossintomáticos. UTI se broncorreia, IOT, convulsão, bradicardia ou doses altas de atropina. Intencional: avaliação psiquiátrica. Acionar o CIATox e notificar a intoxicação (SINAN); agrotóxico tem notificação compulsória.",
+    "meds": [
+      {
+        "name": "Atropina 0,5 mg/mL (ataque)",
+        "via": "EV",
+        "qty": "1 a 2 mg (2 a 4 mL) e dobrar a cada 5 min",
+        "poso": "Sem esperar exames. Começar com 1–2 mg EV (manual: 1–2 mg no leve, 2–5 mg no grave) e DOBRAR a dose a cada 5 min até atropinizar: pulmões sem secreção, FC > 80 bpm e PAS > 80 mmHg. Taquicardia e febre não são motivo para parar. Não vale o teto de 3 mg da bradicardia: podem ser necessárias dezenas de miligramas. Conferir a ampola: se 0,25 mg/mL, dobrar o volume."
+      },
+      {
+        "name": "Atropina em infusão contínua",
+        "via": "EV (BIC)",
+        "qty": "20 ampolas de 0,5 mg (10 mg) + 80 mL SF 0,9% (0,1 mg/mL)",
+        "poso": "Depois de atropinizar: 10–20% da dose total de ataque por hora, no máximo 2 mg/h (0,5–2 mg/h = 5–20 mL/h). Ausculta a cada 15–30 min. Reduzir ou parar se delírio, hipertermia, íleo ou retenção urinária. A diluição é a habitual, não vem do manual."
+      },
+      {
+        "name": "Pralidoxima 200 mg/10 mL",
+        "via": "EV",
+        "qty": "1 a 2 g (5 a 10 ampolas) + 250 mL SF 0,9%",
+        "poso": "Depois da atropina, para fasciculações e fraqueza: 1–2 g EV em 15–30 min. Em fontes secundárias, manutenção de 400–600 mg/h e repetir se recidiva. Costuma ser dispensável no carbamato puro, mas não retardar se o agente for desconhecido. Disponibilidade limitada: confirmar com o CIATox."
+      },
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "5 a 10 mg por dose",
+        "poso": "Convulsão ou agitação: 5–10 mg EV lento, repetir conforme necessário. Não usar fenitoína."
+      },
+      {
+        "name": "Carvão ativado",
+        "via": "VO / SNG",
+        "qty": "50 g (1 g/kg)",
+        "poso": "Só se ingesta oral há menos de 1 h, via aérea protegida e paciente cooperativo. Não induzir vômito. Evitar se cáustico ou rebaixamento sem via aérea."
+      },
+      {
+        "name": "Rocurônio 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mg/kg",
+        "poso": "Se IOT. Evitar succinilcolina na intoxicação por organofosforado e carbamato (bloqueio prolongado)."
+      },
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme volemia",
+        "poso": "Reposição de volume conforme perdas (vômitos, diarreia, broncorreia) e perfusão."
+      }
+    ]
+  },
+  {
+    "id": "d_sindrome_anticolinergica",
+    "name": "Síndrome anticolinérgica (adulto)",
+    "cid": "T44.3",
+    "templateId": "tpl_sindrome_anticolinergica_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_sindrome_anticolinergica_ps"
+    },
+    "hda": "Agitação, delirium, alucinações, sonolência ou convulsão há __. Substância: ( ) antidepressivo tricíclico ( ) anti-histamínico (difenidramina, prometazina, hidroxizina) ( ) antiespasmódico (hioscina/escopolamina) ( ) atropina ( ) ciclobenzaprina ( ) antiparkinsoniano (biperideno) ( ) planta (Datura, beladona) ( ) desconhecida. Quantidade e horário __. Uso concomitante de outras drogas ou álcool __. Intencional ( ) acidental ( ).",
+    "ef": "Geral: agitado, desorientado, alucinando ( ).\nSinais vitais: FC __, PA __, FR __, temperatura central __ °C, SpO2 __%, HGT __ mg/dL.\nPupilas: midriáticas e pouco reativas ( ). Pele: seca, quente e ruborizada, sem sudorese ( ).\nNeuro: mioclonias, coreoatetose, convulsão ( ).\nAbdome: ruídos hidroaéreos diminuídos, bexigoma ( ).\nECG: taquicardia sinusal ( ), QRS __ ms, QT __ ms.",
+    "conduta": "1) RECONHECER (manual, pág. 244): agitação, alucinações, coma, hipertermia, rubor facial, PELE SECA, retenção urinária, mioclonias, hipertensão e taquicardia, com pupilas midriáticas. Agentes: tricíclicos, anti-histamínicos, antiespasmódicos, atropina, ciclobenzaprina e antiparkinsonianos; plantas como Datura e beladona.\n   • DIFERENCIAL: a adrenérgica tem pele úmida e ruídos hidroaéreos normais; a serotoninérgica tem clônus e hiperreflexia; ver também sepse, meningite, abstinência alcoólica, tireotoxicose e hipoglicemia.\n2) ESTABILIZAR: ABCDE, monitorização, acesso venoso, glicemia capilar, temperatura central e ECG de 12 derivações (QRS e QT). Pensar em tricíclico e em coingestão quando houver QRS > 100 ms, hipotensão ou convulsão.\n3) BENZODIAZEPÍNICO para agitação e convulsão: diazepam 5–10 mg EV, repetindo e titulando. Evitar contenção física prolongada. NÃO dar antipsicótico nem anti-histamínico (somam efeito anticolinérgico e baixam o limiar convulsivo).\n4) HIPERTERMIA: resfriamento externo (gelo, imersão em água, nebulização com ventiladores). Antitérmico não funciona (o paciente não sua). T > 40 °C, rigidez ou rabdomiólise: UTI e IOT com rocurônio.\n5) QRS > 100 ms, ARRITMIA OU HIPOTENSÃO GRAVE: bicarbonato de sódio 1–2 mEq/kg EV em bólus (manual) e repetir o ECG.\n6) RETENÇÃO URINÁRIA: sonda vesical de alívio se bexigoma (manual).\n7) FISOSTIGMINA (antídoto), só em casos selecionados: delirium ou agitação grave por anticolinérgico puro, sem controle com benzodiazepínico, ECG normal e sob supervisão da toxicologia ou da UTI. 0,5–2 mg EV lento (manual: EV ou IM), repetir após 20 min se necessário. CONTRAINDICADA se tricíclico, QRS alargado, bradicardia, bloqueio AV, convulsão, broncoespasmo ou obstrução intestinal ou urinária. Atropina à beira do leito. Costuma estar indisponível no Brasil.\n8) DESCONTAMINAÇÃO: carvão ativado 1 g/kg se ingesta oral há menos de 1 h, via aérea protegida e sem rebaixamento. Não induzir vômito.\n9) EXAMES: glicemia, eletrólitos, ureia, creatinina, CPK (rabdomiólise), gasometria, ECG seriado. Dosar paracetamol e salicilato se ingestão intencional ou desconhecida.\n10) DESTINO: observação monitorizada até resolver os sintomas e normalizar o ECG. Internar se hipertermia, QRS largo, convulsão, arritmia, rebaixamento ou retenção que não resolve. UTI se T > 40 °C, QRS > 100 ms ou IOT. Avaliar tentativa de suicídio. Acionar o CIATox e notificar a intoxicação (SINAN).",
+    "meds": [
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "5 a 10 mg por dose",
+        "poso": "Convulsão ou agitação: 5–10 mg EV lento, repetir conforme necessário. Não usar fenitoína."
+      },
+      {
+        "name": "Bicarbonato de sódio 8,4%",
+        "via": "EV",
+        "qty": "1 a 2 mEq/kg = 1 a 2 mL/kg",
+        "poso": "Só se QRS > 100 ms, arritmia ventricular ou hipotensão grave (tricíclico e outros bloqueadores de canal de sódio): bólus de 1–2 mEq/kg e repetir o ECG."
+      },
+      {
+        "name": "Fisostigmina 1 mg/mL",
+        "via": "EV lento",
+        "qty": "0,5 a 2 mg",
+        "poso": "Só no delirium ou na agitação grave por anticolinérgico puro, que não controlou com benzodiazepínico, depois de ECG normal e sob supervisão (toxicologia/UTI): 0,5–2 mg EV lento em cerca de 5 min (manual: EV ou IM); repetir após 20 min se necessário. CONTRAINDICADA se tricíclico, QRS > 100 ms, bradicardia, bloqueio AV, convulsão, broncoespasmo ou obstrução. Ter atropina à beira do leito. Costuma estar indisponível: confirmar."
+      },
+      {
+        "name": "Carvão ativado",
+        "via": "VO / SNG",
+        "qty": "50 g (1 g/kg)",
+        "poso": "Só se ingesta oral há menos de 1 h, via aérea protegida e paciente cooperativo. Não induzir vômito. Evitar se cáustico ou rebaixamento sem via aérea."
+      },
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme volemia",
+        "poso": "Reposição de volume conforme perdas (vômitos, diarreia, broncorreia) e perfusão."
+      }
+    ]
   }
 ]

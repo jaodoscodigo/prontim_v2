@@ -5814,5 +5814,171 @@
         "poso": "Precauções de contato e higiene das mãos até o resultado."
       }
     ]
+  },
+  {
+    "id": "tpl_sindrome_colinergica_ps",
+    "name": "Síndrome colinérgica - sala de emergência e UTI",
+    "type": "internamento",
+    "obs": "A atropina vem primeiro, sem esperar exames, e é dobrada a cada 5 min até atropinizar (pulmões sem secreção, FC > 80, PAS > 80). Não vale o teto de 3 mg da bradicardia. Pralidoxima depois da atropina, se disponível. Sem fenitoína nas convulsões.\n• Divergência com o manual: o manual dá doses fixas de atropina (1–2 mg no leve, 2–5 mg no grave, repetir de 5/5 min). As diretrizes mandam dobrar a dose a cada 5 min até atropinizar e manter em infusão, e foi o que usei. A infusão e a diluição são as habituais, não vêm do manual.\nReferências: Manual Laranja/Vermelha págs. 244–246; AHA 2025 (circunstâncias especiais, conforme resumo), Merck Manual e protocolos de toxicologia. Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Monitorização contínua e 2 acessos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG, SpO2, PA e FR contínuos. 2 acessos calibrosos. Material de via aérea à beira do leito."
+      },
+      {
+        "name": "Descontaminação da pele",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "EPI para a equipe. Despir e descartar a roupa. Lavar pele e cabelos com água e sabão em abundância; olhos com SF 0,9%."
+      },
+      {
+        "name": "Aspiração e oxigênio",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Aspirar secreções. Oxigênio conforme SpO2. IOT precoce se insuficiência respiratória."
+      },
+      {
+        "name": "Atropina 0,5 mg/mL (ataque)",
+        "via": "EV",
+        "qty": "1 a 2 mg (2 a 4 mL) e dobrar a cada 5 min",
+        "poso": "Sem esperar exames. Começar com 1–2 mg EV (manual: 1–2 mg no leve, 2–5 mg no grave) e DOBRAR a dose a cada 5 min até atropinizar: pulmões sem secreção, FC > 80 bpm e PAS > 80 mmHg. Taquicardia e febre não são motivo para parar. Não vale o teto de 3 mg da bradicardia: podem ser necessárias dezenas de miligramas. Conferir a ampola: se 0,25 mg/mL, dobrar o volume."
+      },
+      {
+        "name": "Atropina em infusão contínua",
+        "via": "EV (BIC)",
+        "qty": "20 ampolas de 0,5 mg (10 mg) + 80 mL SF 0,9% (0,1 mg/mL)",
+        "poso": "Depois de atropinizar: 10–20% da dose total de ataque por hora, no máximo 2 mg/h (0,5–2 mg/h = 5–20 mL/h). Ausculta a cada 15–30 min. Reduzir ou parar se delírio, hipertermia, íleo ou retenção urinária. A diluição é a habitual, não vem do manual."
+      },
+      {
+        "name": "Pralidoxima 200 mg/10 mL",
+        "via": "EV",
+        "qty": "1 a 2 g (5 a 10 ampolas) + 250 mL SF 0,9%",
+        "poso": "Depois da atropina, para fasciculações e fraqueza: 1–2 g EV em 15–30 min. Em fontes secundárias, manutenção de 400–600 mg/h e repetir se recidiva. Costuma ser dispensável no carbamato puro, mas não retardar se o agente for desconhecido. Disponibilidade limitada: confirmar com o CIATox."
+      },
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "5 a 10 mg por dose",
+        "poso": "Convulsão ou agitação: 5–10 mg EV lento, repetir conforme necessário. Não usar fenitoína."
+      },
+      {
+        "name": "Carvão ativado",
+        "via": "VO / SNG",
+        "qty": "50 g (1 g/kg)",
+        "poso": "Só se ingesta oral há menos de 1 h, via aérea protegida e paciente cooperativo. Não induzir vômito. Evitar se cáustico ou rebaixamento sem via aérea."
+      },
+      {
+        "name": "Rocurônio 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mg/kg",
+        "poso": "Se IOT. Evitar succinilcolina na intoxicação por organofosforado e carbamato (bloqueio prolongado)."
+      },
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme volemia",
+        "poso": "Reposição de volume conforme perdas (vômitos, diarreia, broncorreia) e perfusão."
+      },
+      {
+        "name": "Ausculta e sinais de atropinização",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Ausculta a cada 15–30 min por 24 h. Metas: pulmões sem secreção, FC > 80, PAS > 80. Avisar se delírio, hipertermia, íleo ou retenção urinária (excesso de atropina)."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Colinesterase, gasometria, glicemia, K, Mg, ureia, creatinina, CPK, amilase e lipase, ECG, Rx de tórax. Vigiar fraqueza respiratória entre 24 e 96 h (síndrome intermediária)."
+      },
+      {
+        "name": "Observação por 24 h ou mais",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Monitorização por pelo menos 24 h, mesmo se oligossintomático. Avaliação psiquiátrica se intencional."
+      },
+      {
+        "name": "Notificação e CIATox",
+        "via": "-",
+        "qty": "-",
+        "poso": "Acionar o CIATox da região. Notificar a intoxicação exógena (SINAN); agrotóxico tem notificação compulsória."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sindrome_anticolinergica_ps",
+    "name": "Síndrome anticolinérgica - sala de emergência e observação",
+    "type": "internamento",
+    "obs": "Benzodiazepínico, resfriamento e ECG vêm primeiro. NÃO dar antipsicótico (haloperidol) nem anti-histamínico, e antitérmico não funciona. A fisostigmina é só para casos selecionados e é contraindicada em tricíclico (QRS > 100 ms).\n• Divergência com o manual: o manual indica a fisostigmina de forma direta. As fontes atuais a reservam para o delirium grave de anticolinérgico puro, com ECG normal e sob supervisão da toxicologia, e foi o que usei. Ela costuma estar indisponível no Brasil.\nReferências: Manual Laranja/Vermelha págs. 244–246; resumos de toxicologia de emergência e AHA 2025 (conforme resumo). Nas divergências, prevaleceram as diretrizes.",
+    "items": [
+      {
+        "name": "Monitorização contínua e acesso venoso",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "ECG, SpO2, PA e temperatura central contínuos. Acesso venoso. HGT na chegada. ECG de 12 derivações com medida do QRS."
+      },
+      {
+        "name": "Diazepam 10 mg/2 mL",
+        "via": "EV",
+        "qty": "5 a 10 mg por dose",
+        "poso": "Convulsão ou agitação: 5–10 mg EV lento, repetir conforme necessário. Não usar fenitoína."
+      },
+      {
+        "name": "Resfriamento físico",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Gelo nas axilas e virilhas, nebulização com ventiladores, imersão em água. Meta de temperatura < 39 °C. Não dar antitérmico."
+      },
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "Conforme volemia",
+        "poso": "Reposição de volume conforme perdas (vômitos, diarreia, broncorreia) e perfusão."
+      },
+      {
+        "name": "Sonda vesical de alívio",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Se bexigoma (retenção urinária), cateterismo de alívio (manual, pág. 246)."
+      },
+      {
+        "name": "Bicarbonato de sódio 8,4%",
+        "via": "EV",
+        "qty": "1 a 2 mEq/kg = 1 a 2 mL/kg",
+        "poso": "Só se QRS > 100 ms, arritmia ventricular ou hipotensão grave (tricíclico e outros bloqueadores de canal de sódio): bólus de 1–2 mEq/kg e repetir o ECG."
+      },
+      {
+        "name": "Fisostigmina 1 mg/mL",
+        "via": "EV lento",
+        "qty": "0,5 a 2 mg",
+        "poso": "Só no delirium ou na agitação grave por anticolinérgico puro, que não controlou com benzodiazepínico, depois de ECG normal e sob supervisão (toxicologia/UTI): 0,5–2 mg EV lento em cerca de 5 min (manual: EV ou IM); repetir após 20 min se necessário. CONTRAINDICADA se tricíclico, QRS > 100 ms, bradicardia, bloqueio AV, convulsão, broncoespasmo ou obstrução. Ter atropina à beira do leito. Costuma estar indisponível: confirmar."
+      },
+      {
+        "name": "Carvão ativado",
+        "via": "VO / SNG",
+        "qty": "50 g (1 g/kg)",
+        "poso": "Só se ingesta oral há menos de 1 h, via aérea protegida e paciente cooperativo. Não induzir vômito. Evitar se cáustico ou rebaixamento sem via aérea."
+      },
+      {
+        "name": "Medicamentos a evitar",
+        "via": "-",
+        "qty": "-",
+        "poso": "Evitar antipsicóticos (haloperidol), anti-histamínicos e outros anticolinérgicos. Evitar contenção física prolongada."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Glicemia, eletrólitos, ureia, creatinina, CPK, gasometria, ECG seriado. Paracetamol e salicilato se ingestão intencional ou desconhecida."
+      },
+      {
+        "name": "Notificação e CIATox",
+        "via": "-",
+        "qty": "-",
+        "poso": "Acionar o CIATox da região. Notificar a intoxicação exógena (SINAN)."
+      }
+    ]
   }
 ]
