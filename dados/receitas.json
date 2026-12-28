@@ -934,12 +934,6 @@
         "via": "VO",
         "qty": "10 comprimidos",
         "poso": "Tomar 2 comprimidos (40 mg) por via oral 1x ao dia, pela manhã, por 5 dias (faixa do manual: 40–80 mg/dia)."
-      },
-      {
-        "name": "Amoxicilina + Clavulanato 875/125 mg",
-        "via": "VO",
-        "qty": "10 a 14 comprimidos",
-        "poso": "Tomar 1 comprimido por via oral de 12/12 horas por 5 a 7 dias (prescrever somente se houve indicação de antibiótico na exacerbação)."
       }
     ]
   },
@@ -3502,12 +3496,6 @@
     "obs": "Indicado para Escore de Centor Modificado (McIsaac) ≥ 4 pontos (ou 2–3 pontos com sinais sugestivos / teste rápido positivo) em paciente estável e sem complicações supurativas.\n• Divergência interna do manual: pág. 19 (fluxograma) cita Amoxicilina 500 mg VO 8/8h por 10 dias; pág. 21 (receita) cita Amoxicilina 500 mg VO 12/12h por 10 dias (20 cp) — esquema adotado aqui por coincidir com a 1ª linha da IDSA para adultos (alternativa: 1.000 mg 1x/dia por 10 dias).\n• Outras opções de 1ª linha: Penicilina G benzatina 1.200.000 UI IM profunda (glúteo) dose única (preferir se baixa adesão) ou Penicilina V 500 mg VO 12/12h (IDSA) ou 8/8h (manual) por 10 dias.\n• Alergia à penicilina NÃO anafilática (leve): Cefalexina 500 mg VO 12/12h por 10 dias (20 cp) ou Cefuroxima 500 mg VO 12/12h por 10 dias (20 cp).\n• Alergia à penicilina ANAFILÁTICA/grave: evitar cefalosporinas; usar Azitromicina 500 mg VO 1x/dia por 5 dias (manual pág. 21) — pela IDSA, 500 mg no D1 + 250 mg/dia de D2 a D5 (atenção à resistência a macrolídeos) — ou Clindamicina 300 mg VO 8/8h por 10 dias (IDSA).\n• Coadjuvante: considerar Dexametasona 6–10 mg VO/IM/EV dose única no PS se odinofagia intensa (nunca substitui antibiótico).\n• Manter apenas um analgésico/antitérmico e, se necessário, um antiemético.\nReferências: Manual do Plantão Pronto Socorro - Ficha Verde/Amarela, 2ª ed., págs. 19 e 21; IDSA.",
     "items": [
       {
-        "name": "Amoxicilina 500 mg",
-        "via": "VO",
-        "qty": "20 comprimidos",
-        "poso": "Tomar 1 comprimido VO de 12/12h por 10 dias (1ª linha IDSA e manual pág. 21; pág. 19 cita 8/8h). Alternativa dose única: Penicilina G benzatina 1.200.000 UI IM no glúteo. Não interromper antes de completar os 10 dias."
-      },
-      {
         "name": "Flurbiprofeno 8,75 mg (pastilha)",
         "via": "Oral (uso tópico)",
         "qty": "1 caixa",
@@ -3684,12 +3672,6 @@
         "poso": "No caso de dor ou febre: tomar 1 comprimido VO de 6/6h se necessário. (Alternativa se alergia à dipirona: Paracetamol 500 mg VO de 6/6h.)"
       },
       {
-        "name": "Tramadol 50 mg",
-        "via": "VO",
-        "qty": "1 caixa",
-        "poso": "SOMENTE se dor intensa refratária às medicações acima: tomar 1 comprimido VO de 8/8h por até 3 dias. (Receita de controle especial em 2 vias; pode causar sonolência e constipação.)"
-      },
-      {
         "name": "Bromoprida 10 mg",
         "via": "VO",
         "qty": "1 caixa",
@@ -3786,12 +3768,6 @@
     "obs": "Para ITU baixa (cistite) SEM sinais sistêmicos/febre/dor lombar (se houver suspeita de pielonefrite, NÃO usar fosfomicina ou nitrofurantoína!).\n• Bacteriúria assintomática NÃO deve ser tratada, exceto em gestantes, transplantados, neutropênicos e pré/pós-cirurgia urológica.\n• Outras opções de antibiótico (manual págs. 58 e 60 / IDSA / EAU): Nitrofurantoína 100 mg VO 6/6h por 5 dias (1ª linha; evitar se ClCr < 30 mL/min ou termo da gestação); Cefuroxima 250 mg VO 12/12h por 5 dias (2ª linha); Sulfametoxazol-trimetoprim 800/160 mg VO 12/12h por 3 dias (altas taxas de resistência no Brasil — usar apenas se sensibilidade conhecida ou resistência < 20%).\n• Fluoroquinolonas (ciprofloxacino/levofloxacino) devem ser EVITADAS na cistite não complicada.\n• Em homens, gestantes, recorrência ou falha terapêutica: solicitar urocultura com TSA.\n• Em caso de alergia à dipirona, substituir por Paracetamol 500 mg VO de 6/6h.\nReferências: Manual do Plantão Pronto Socorro - Ficha Verde/Amarela, 2ª ed., págs. 58 e 60; IDSA/EAU.",
     "items": [
       {
-        "name": "Fosfomicina trometamol 3 g (5,631 g)",
-        "via": "VO",
-        "qty": "1 envelope",
-        "poso": "Dissolver o conteúdo do envelope em 200 mL de água e tomar em DOSE ÚNICA VO (preferencialmente à noite, após esvaziar a bexiga). Não é necessário repetir. (Alternativa de 1ª linha: Nitrofurantoína 100 mg VO de 6/6h por 5 dias.)"
-      },
-      {
         "name": "Fenazopiridina 200 mg",
         "via": "VO",
         "qty": "1 caixa",
@@ -3817,12 +3793,6 @@
     "type": "comum",
     "obs": "Somente para paciente estável, tolerando VO, SEM sepse, SEM obstrução urinária, SEM gestação e SEM critérios de internação (Tabela 2, pág. 59). Coletar UROCULTURA com TSA antes de iniciar o antibiótico e REAVALIAR em 48 h!\n• NUNCA usar nitrofurantoína ou fosfomicina oral na pielonefrite (baixa penetração renal).\n• Divergência PDF × IDSA/EAU: a receita do manual (pág. 61) traz Amoxicilina-Clavulanato 875/125 mg VO 12/12h por 7 dias como 1º item. Pela IDSA/EAU, betalactâmicos orais têm menor eficácia empírica: quando escolhidos na alta, recomenda-se dose inicial de Ceftriaxona 1 g EV/IM no PS e duração habitual de 10–14 dias (ajustar conforme TSA).\n• Outras opções de alta eficácia (se resistência local a quinolonas < 10%): Ciprofloxacino 500 mg VO 12/12h por 7 dias ou Levofloxacino 750 mg VO 1x/dia por 5 dias (alertar sobre efeitos adversos musculoesqueléticos/tendão/QT; evitar em gestantes).\n• Em caso de alergia à dipirona, substituir por Paracetamol 500 mg VO de 6/6h.\nReferências: Manual do Plantão Pronto Socorro - Ficha Verde/Amarela, 2ª ed., págs. 58–59 e 61; IDSA/EAU.",
     "items": [
-      {
-        "name": "Amoxicilina + Clavulanato 875/125 mg",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "Tomar 1 comprimido VO de 12/12h por 7 dias (manual pág. 61; IDSA/EAU recomendam dose inicial de Ceftriaxona 1 g EV/IM no PS e 10–14 dias para betalactâmicos orais). Ajustar após urocultura/TSA. Alternativas: Ciprofloxacino 500 mg VO 12/12h por 7 dias ou Levofloxacino 750 mg VO 1x/dia por 5 dias."
-      },
       {
         "name": "Fenazopiridina 200 mg",
         "via": "VO",
@@ -3964,12 +3934,6 @@
     "obs": "Indicado para Eron I (sem toxicidade sistêmica, sem comorbidades relevantes) e SEM fatores de risco para MRSA nem alergia a betalactâmicos.\n• Outras opções VO: Cefadroxila 500 mg VO 12/12h ou Amoxicilina-Clavulanato 875/125 mg VO 12/12h. Se alergia a betalactâmicos: Clindamicina 300 mg — 2 cáps (600 mg) VO 8/8h por 7 dias (42 cáps, Guia da UPA 2026 pág. 78) ou 300 mg 6/6h–8/8h (manual/IDSA).\n• Duração: celulite 5–10 dias (Guia da UPA pág. 78; manter ≥ 3 dias após redução da inflamação); manual prescreve 7 dias (28 cp); IDSA aceita 5 dias em casos leves com boa resposta. Sem melhora em 24–36 h: culturas/antibiograma e considerar MRSA.\n• Analgesia: PREFERIR Dipirona 1 g ou Paracetamol 500 mg VO 6/6h! O Guia da UPA 2026 (pág. 78) orienta EVITAR AINEs pois podem mascarar sinais de infecções necrotizantes profundas (manual pág. 42 cita Naproxeno 500 mg VO 1x/dia por 5 dias).\n• Delimitar a borda da vermelhidão com caneta para acompanhar evolução e acionar comissão de curativos se extensa.\nReferências: Manual do Plantão Pronto Socorro - Ficha Verde/Amarela, 2ª ed., págs. 40–42; Guia da UPA 2026 pág. 78; IDSA SSTI.",
     "items": [
       {
-        "name": "Cefalexina 500 mg",
-        "via": "VO",
-        "qty": "28 a 40 comprimidos",
-        "poso": "Tomar 1 comprimido VO de 6/6h, por 7 dias (Guia da UPA: 5–10 dias, mantendo ≥ 3 dias após melhora inflamatória; IDSA: 5 dias se boa resposta). Não interromper antes do término orientado. (Alternativa: Cefadroxila 500 mg VO de 12/12h.)"
-      },
-      {
         "name": "Dipirona 1 g (analgesia preferencial)",
         "via": "VO",
         "qty": "20 comprimidos",
@@ -4002,12 +3966,6 @@
     "obs": "Indicado para Eron I COM fatores de risco para MRSA (dispositivos intravasculares, esportes de contato, drogas EV, ATB/internação recente, infecções cutâneas recorrentes, colonização/MRSA prévio, DM, dermatoses crônicas como eczema, superlotação/asilos/presídios).\n• ALERTA CRÍTICO IDSA: Sulfametoxazol-Trimetoprim (SMX-TMP) cobre bem MRSA, mas tem cobertura incerta para ESTREPTOCOCO beta-hemolítico! Em celulite NÃO purulenta com risco de MRSA, associar um betalactâmico (ex.: Cefalexina 500 mg VO 6/6h) OU optar por Clindamicina 300 mg — 2 cáps (600 mg) VO 8/8h por 7 dias (42 cáps, Guia da UPA pág. 78) ou 300 mg 6/6h–8/8h.\n• Duração: manual prescreve 7 dias (14 cp); IDSA: 5–7 dias conforme evolução (Guia da UPA: manter ≥ 3 dias após redução inflamatória). Sem melhora em 24–36 h: culturas/antibiograma!\n• Evitar SMX-TMP no 3º trimestre da gestação e se DRC grave/hipercalemia. O Guia da UPA 2026 (pág. 78) orienta EVITAR AINEs — preferir Dipirona 1 g ou Paracetamol 500 mg VO 6/6h!\nReferências: Manual do Plantão Pronto Socorro - Ficha Verde/Amarela, 2ª ed., págs. 41 e 43; Guia da UPA 2026 pág. 78; IDSA SSTI.",
     "items": [
       {
-        "name": "Sulfametoxazol + Trimetoprim 800/160 mg",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "Tomar 1 comprimido VO de 12/12h, por 7 dias. (ATENÇÃO IDSA: se celulite NÃO purulenta, associar Cefalexina 500 mg VO 6/6h para cobertura estreptocócica — ou usar Clindamicina 600 mg VO 8/8h como monoterapia.)"
-      },
-      {
         "name": "Dipirona 1 g (analgesia preferencial)",
         "via": "VO",
         "qty": "20 comprimidos",
@@ -4039,12 +3997,6 @@
     "type": "comum",
     "obs": "Indicado para erisipela leve (Eron I), sem acometimento facial grave nem toxicidade sistêmica (Guia da UPA pág. 79: considerar internação se < 2 anos ou imunocomprometidos). Em caso de dúvida clínica entre erisipela e celulite, tratar como celulite (manual pág. 44).\n• É esperado que a lesão apresente discreta piora do eritema nas primeiras 24–48 h pela resposta inflamatória à destruição bacteriana — orientar o paciente e delimitar a borda com caneta.\n• Outras opções VO: Cefadroxila 500 mg VO 12/12h; Amoxicilina-Clavulanato 875/125 mg VO 12/12h; se alergia a betalactâmicos: Clindamicina 300 mg — 2 cáps (600 mg) VO 8/8h por 7 dias (42 cáps, Guia da UPA pág. 78) ou 300 mg 6/6h–8/8h.\n• Duração: Guia da UPA 2026 (pág. 78) recomenda 10–14 dias na erisipela (40–56 cp; manter ≥ 3 dias após redução inflamatória); manual pág. 44 usa 7 dias e IDSA aceita 5–7 dias se boa resposta.\n• Analgesia: PREFERIR Dipirona 1 g ou Paracetamol 500 mg VO 6/6h! O Guia da UPA 2026 (pág. 78) orienta EVITAR AINEs por risco de mascarar infecções necrotizantes profundas.\nReferências: Manual do Plantão Pronto Socorro - Ficha Verde/Amarela, 2ª ed., págs. 40–41 e 44; Guia da UPA 2026 págs. 78–79; IDSA SSTI.",
     "items": [
-      {
-        "name": "Cefalexina 500 mg",
-        "via": "VO",
-        "qty": "40 a 56 comprimidos (ou 28 cp / 7 dias)",
-        "poso": "Tomar 1 comprimido VO de 6/6h, por 10 a 14 dias (Guia da UPA pág. 78; manter ≥ 3 dias após melhora inflamatória). Manual pág. 44 usa 7 dias e IDSA aceita 5–7 dias em casos leves com boa resposta."
-      },
       {
         "name": "Dipirona 1 g (analgesia preferencial)",
         "via": "VO",
@@ -4248,36 +4200,6 @@
     "obs": "Manual Ficha Verde/Amarela págs. 31 e 33 (CID J01.9). Indicação de antibiótico: sintomas > 10 dias sem melhora, piora após o 5º dia ('double sickening') ou quadro grave (febre ≥ 39 °C / ≥ 37,8 °C com dor facial unilateral intensa ou rinorreia posterior purulenta).\n• ESCOLHER APENAS UM ANTIBIÓTICO (duração atual: 5 a 7 dias — manual pág. 33 prescreve 7 dias; fluxograma pág. 31 e diretrizes AAO-HNS recomendam 5 a 7 dias).\n  – 1ª escolha (manual pág. 33): Amoxicilina + Clavulanato 875/125 mg VO 12/12h por 7 dias.\n  – Opção sem fatores de risco para resistência (pág. 31 / AAO-HNS): Amoxicilina 500 mg VO 8/8h por 5 a 7 dias.\n  – Alergia não anafilática à penicilina: Cefuroxima 500 mg VO 12/12h por 5 a 7 dias.\n  – Alergia à penicilina (não gestante): Doxiciclina 100 mg VO 12/12h por 5 a 7 dias.\n  – Reserva (alergia grave sem alternativa ou falha): Levofloxacino 750 mg VO 1x/dia por 5 a 7 dias (alerta FDA: risco de tendinopatia, neuropatia, QT longo e delirium).\n• CRITÉRIOS DE INTERNAÇÃO HOSPITALAR (manual pág. 33): diplopia, redução da acuidade visual ou mobilidade ocular, proptose ocular, sinais meníngeos, alteração do estado mental, indícios de sepse ou cefaleia/dor facial intensa refratária à medicação oral.\n• Anti-histamínicos não têm papel na rinossinusite bacteriana aguda. Oximetazolina por no máximo 5 dias.\nReferências: Manual Ficha Verde/Amarela págs. 31 e 33; USP Antimicrobianos 2024; AAO-HNS / IDSA.",
     "items": [
       {
-        "name": "Amoxicilina + Clavulanato 875/125 mg",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "1ª escolha (manual pág. 33): tomar 1 comprimido VO de 12/12 horas, durante 7 dias (fluxograma pág. 31 / AAO-HNS: 5 a 7 dias). Preferir junto às refeições."
-      },
-      {
-        "name": "Amoxicilina 500 mg (opção sem fatores de risco)",
-        "via": "VO",
-        "qty": "15 a 21 comprimidos",
-        "poso": "Alternativa de 1ª linha sem fatores de risco para resistência (fluxograma pág. 31): tomar 1 comprimido (500 mg) VO de 8/8 horas por 5 a 7 dias."
-      },
-      {
-        "name": "Cefuroxima 500 mg (alternativa — alergia não grave)",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "Alternativa em alergia não anafilática à penicilina (págs. 31 e 33): tomar 1 comprimido (500 mg) VO de 12/12 horas por 5 a 7 dias (manual pág. 33: 7 dias)."
-      },
-      {
-        "name": "Doxiciclina 100 mg (alternativa — alergia à penicilina)",
-        "via": "VO",
-        "qty": "10 a 14 comprimidos",
-        "poso": "Alternativa em alergia à penicilina (fluxograma pág. 31 / IDSA): tomar 1 comprimido (100 mg) VO de 12/12 horas por 5 a 7 dias. Tomar com água e não deitar por 30 min; evitar em gestantes."
-      },
-      {
-        "name": "Levofloxacino 750 mg (RESERVA — alergia grave/falha)",
-        "via": "VO",
-        "qty": "7 comprimidos",
-        "poso": "Reservar para alergia grave a betalactâmicos sem alternativa ou falha terapêutica (pág. 33): tomar 1 comprimido (750 mg) VO 1x/dia por 5 a 7 dias. Atenção: risco de tendinite/rotura, QT longo e neuropatia."
-      },
-      {
         "name": "Dipirona 1 g",
         "via": "VO",
         "qty": "20 comprimidos",
@@ -4440,36 +4362,6 @@
     "obs": "Manual Ficha Verde/Amarela págs. 25–27 e 29 (CID J18.9). Para pacientes previamente hígidos, SEM comorbidades, SEM uso de ATB nos últimos 3 meses, CURB-65 0–1 (ou PSI I–II), sem hipoxemia e com via oral/suporte social seguros.\n• ESCOLHER APENAS UM ANTIBIÓTICO:\n  – 1ª escolha da receita (pág. 29): Amoxicilina + Clavulanato 875/125 mg VO 12/12h por 5–7 dias.\n  – Opção de espectro mais estreito (pág. 27 / ATS): Amoxicilina 1 g (2 comp de 500 mg) VO 8/8h por 5–7 dias.\n  – Alternativas (alergia à penicilina ou atípico): Azitromicina 500 mg VO 1x/dia por 5 dias OU Claritromicina 500 mg VO 12/12h por 5–7 dias OU Doxiciclina 100 mg VO 12/12h por 5–7 dias (não gestante).\n• Duração (ATS 2025): cursos curtos (3–5 dias) em PAC não grave após estabilidade clínica; os manuais trazem 5–7 dias.\n• Sintomáticos: escolher apenas UM analgésico (dipirona OU paracetamol) e UM antiemético se necessário (ondansetrona OU bromoprida). Acetilcisteína é opcional (evidência limitada).\nReferências: Manual Ficha Verde/Amarela págs. 25–29; Guia da UPA 2026 págs. 18–19; ATS 2025 / SBPT.",
     "items": [
       {
-        "name": "Amoxicilina + Clavulanato 875/125 mg",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "1ª escolha (manual pág. 29): tomar 1 comprimido VO de 12/12 horas por 5 a 7 dias (preferir junto às refeições)."
-      },
-      {
-        "name": "Amoxicilina 500 mg (opção — espectro mais estreito)",
-        "via": "VO",
-        "qty": "30 a 42 comprimidos",
-        "poso": "Alternativa de 1ª linha para hígidos (manual pág. 27 / ATS): tomar 2 comprimidos (1 g) VO de 8/8 horas por 5 a 7 dias."
-      },
-      {
-        "name": "Azitromicina 500 mg (alternativa — alergia/atípico)",
-        "via": "VO",
-        "qty": "5 comprimidos",
-        "poso": "Alternativa (manual págs. 27 e 29): tomar 1 comprimido (500 mg) VO 1x/dia por 5 dias. Atenção a QT longo."
-      },
-      {
-        "name": "Claritromicina 500 mg (alternativa macrolídeo)",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "Alternativa (manual págs. 27 e 29): tomar 1 comprimido (500 mg) VO de 12/12 horas por 5 a 7 dias."
-      },
-      {
-        "name": "Doxiciclina 100 mg (alternativa ATS — alergia)",
-        "via": "VO",
-        "qty": "10 a 14 comprimidos",
-        "poso": "Alternativa ATS/IDSA em alergia à penicilina (não gestante): 1 comprimido (100 mg) VO de 12/12 horas por 5 a 7 dias. Tomar com água e não deitar por 30 min."
-      },
-      {
         "name": "Dipirona 1 g",
         "via": "VO",
         "qty": "20 comprimidos",
@@ -4513,36 +4405,6 @@
     "type": "comum",
     "obs": "Manual Ficha Verde/Amarela págs. 27 e 30 (CID J18.9). Para pacientes estáveis (CURB-65 0–1 / PSI I–II), com comorbidades (pneumopatia crônica, IC, hepatopatia, DRC, etilismo, neoplasia, asplenia, imunossupressão) e/ou uso de ATB nos últimos 3 meses.\n• ESCOLHER UM ESQUEMA:\n  – Associação preferencial (manual pág. 30): Amoxicilina + Clavulanato 875/125 mg VO 12/12h (5–7 dias) + Azitromicina 500 mg VO 1x/dia (5 dias) [ou Claritromicina 500 mg VO 12/12h].\n  – Associação alternativa (manual pág. 30): Cefuroxima 500 mg VO 12/12h (5–7 dias) + Azitromicina 500 mg VO 1x/dia (5 dias).\n  – Monoterapia se alergia grave a betalactâmicos: Levofloxacino 750 mg VO 1x/dia (5–7 dias) OU Moxifloxacino 400 mg VO 1x/dia (5–7 dias) — alerta FDA: tendinopatia, QT longo, neuropatia, delirium e risco de mascarar TB!\n• Sintomáticos: escolher apenas UM analgésico e UM antiemético se necessário. Reavaliar em 48–72 h.\nReferências: Manual Ficha Verde/Amarela págs. 27 e 30; Guia da UPA 2026 pág. 19; ATS 2025 / SBPT.",
     "items": [
-      {
-        "name": "Amoxicilina + Clavulanato 875/125 mg",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "1ª escolha associada ao macrolídeo (manual pág. 30): tomar 1 comprimido VO de 12/12 horas por 5 a 7 dias."
-      },
-      {
-        "name": "Azitromicina 500 mg (associar ao betalactâmico!)",
-        "via": "VO",
-        "qty": "5 comprimidos",
-        "poso": "Associar à amoxicilina + clavulanato ou cefuroxima (manual pág. 30): tomar 1 comprimido (500 mg) VO 1x/dia por 5 dias."
-      },
-      {
-        "name": "Cefuroxima 500 mg (alternativa betalactâmico)",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "Alternativa à amoxicilina + clavulanato (associar com azitromicina — pág. 30): 1 comprimido (500 mg) VO de 12/12 horas por 5 a 7 dias."
-      },
-      {
-        "name": "Levofloxacino 750 mg (monoterapia — alergia grave)",
-        "via": "VO",
-        "qty": "7 comprimidos",
-        "poso": "Monoterapia se alergia grave a betalactâmicos (págs. 27 e 30): 1 comprimido (750 mg) VO 1x/dia por 5 a 7 dias. Atenção: tendinopatia, QT longo, neuropatia e TB."
-      },
-      {
-        "name": "Moxifloxacino 400 mg (monoterapia — alergia grave)",
-        "via": "VO",
-        "qty": "7 comprimidos",
-        "poso": "Alternativa em monoterapia (pág. 30; Guia da UPA pág. 19): 1 comprimido (400 mg) VO 1x/dia por 5 a 7 dias. Não cobre Pseudomonas; alerta FDA."
-      },
       {
         "name": "Dipirona 1 g",
         "via": "VO",
@@ -4668,36 +4530,6 @@
     "obs": "Manual Ficha Verde/Amarela págs. 155–156 (CID H66.9) e Guia da UPA 2026 pág. 68.\n• ESCOLHER APENAS UM ANTIBIÓTICO:\n  – 1ª escolha (Manual pág. 156 / Guia da UPA pág. 68): Amoxicilina + Clavulanato 875/125 mg VO 12/12h (preferencial se risco de beta-lactamase, uso recente de amoxicilina nos últimos 30 dias ou quadro moderado/grave).\n  – Opção de 1ª linha sem fatores de risco para resistência (Guia da UPA pág. 68 / UpToDate): Amoxicilina 500 mg VO 8/8h.\n  – Alergia não anafilática à penicilina (Manual pág. 156): Cefuroxima 500 mg VO 12/12h.\n  – Alergia grave/anafilática à penicilina (Manual pág. 156): Claritromicina 500 mg VO 12/12h (atenção à maior taxa de resistência pneumocócica).\n  – Reserva (alergia grave sem alternativa ou falha terapêutica — Manual pág. 156): Levofloxacino 750 mg VO 1x/dia por 5 dias (alerta FDA: tendinopatia, neuropatia, QT longo e delirium).\n• DURAÇÃO: manuais trazem 10 dias para betalactâmicos/claritromicina; em adultos com OMA não complicada leve a moderada, diretrizes atuais (UpToDate) aceitam 5 a 7 dias (manter 7–10 dias se grave, perfuração ou imunossuprimido).\n• PERFURAÇÃO TIMPÂNICA COM SUPURAÇÃO: geralmente evolui com cicatrização espontânea; proteger ouvido da água e evitar gotas ototóxicas.\n• CRITÉRIOS DE INTERNAÇÃO (Manual pág. 155): suspeita de mastoidite aguda (edema/hiperemia retroauricular, deslocamento anterior do pavilhão), sepse, otalgia refratária após início do antibiótico ou sinais de complicação neurológica/intracraniana (rigidez de nuca, déficit focal, alteração do nível de consciência).\n• REAVALIAÇÃO: retorno imediato se sinais de alarme, febre persistente > 48 h ou piora/ausência de melhora após 72 h de antibiótico.\nReferências: Manual Ficha Verde/Amarela págs. 155–156 e 158; Guia da UPA 2026 pág. 68; UpToDate.",
     "items": [
       {
-        "name": "Amoxicilina + Clavulanato 875/125 mg",
-        "via": "VO",
-        "qty": "14 a 20 comprimidos",
-        "poso": "1ª escolha (Manual pág. 156 / Guia da UPA pág. 68): tomar 1 comprimido VO de 12/12 horas por 10 dias (em adultos leve/moderada: 5 a 7 dias). Preferir junto às refeições."
-      },
-      {
-        "name": "Amoxicilina 500 mg (opção sem fatores de risco)",
-        "via": "VO",
-        "qty": "15 a 30 comprimidos",
-        "poso": "Opção de 1ª linha em adulto sem uso recente de betalactâmico/risco de resistência (Guia da UPA pág. 68 / UpToDate): tomar 1 comprimido (500 mg) VO de 8/8 horas por 5 a 7 dias (até 10 dias se grave)."
-      },
-      {
-        "name": "Cefuroxima 500 mg (alternativa — alergia não grave)",
-        "via": "VO",
-        "qty": "14 a 20 comprimidos",
-        "poso": "Alternativa em alergia não anafilática à penicilina (Manual pág. 156): tomar 1 comprimido (500 mg) VO de 12/12 horas por 10 dias (leve/moderada: 5 a 7 dias)."
-      },
-      {
-        "name": "Claritromicina 500 mg (alternativa — alergia grave à penicilina)",
-        "via": "VO",
-        "qty": "14 a 20 comprimidos",
-        "poso": "Alternativa em alergia anafilática à penicilina (Manual pág. 156): tomar 1 comprimido (500 mg) VO de 12/12 horas por 10 dias (leve/moderada: 5 a 7 dias)."
-      },
-      {
-        "name": "Levofloxacino 750 mg (RESERVA — alergia grave/falha)",
-        "via": "VO",
-        "qty": "5 comprimidos",
-        "poso": "Reserva para alergia grave sem alternativa ou falha terapêutica (Manual pág. 156): tomar 1 comprimido (750 mg) VO 1x/dia por 5 dias. Atenção: risco de tendinite/rotura, QT longo e neuropatia."
-      },
-      {
         "name": "Cetoprofeno 150 mg (AINE — opcional)",
         "via": "VO",
         "qty": "10 comprimidos",
@@ -4747,30 +4579,6 @@
     "type": "comum",
     "obs": "Manual Ficha Verde/Amarela págs. 155 e 157 (CID H60.9) e Guia da UPA 2026 pág. 67.\n• TRATAMENTO TÓPICO É A BASE DA OEA NÃO COMPLICADA (ESCOLHER APENAS UMA SOLUÇÃO OTOLÓGICA):\n  – Se membrana timpânica (MT) PERFURADA, suspeita de perfuração, tubo de ventilação ou MT NÃO VISUALIZADA por edema (AAO-HNS): preferir fluoroquinolona otológica NÃO ototóxica — Ciprofloxacino 0,3% + Dexametasona 0,1% (Guia da UPA pág. 67: 4 gotas 12/12h por 7–10 dias).\n  – Se MT comprovadamente íntegra (Manual pág. 157): Ciprofloxacino + Hidrocortisona (3 gotas 12/12h por 7 dias; nota: bula contraindica se perfuração/suspeita).\n  – Alternativa SOMENTE se MT comprovadamente íntegra (Guia da UPA pág. 67): Neomicina + Polimixina B + Hidrocortisona (Otosporin: 4 gotas 6/6h por 7–10 dias). ATENÇÃO: guia contém erro gráfico \"11%\" (concentração real: neomicina 5 mg/mL + polimixina B 10.000 UI/mL + hidrocortisona 10 mg/mL = 1%). CONTRAINDICADA se perfuração ou suspeita (risco de ototoxicidade).\n• ANTIBIÓTICO SISTÊMICO NÃO É ROTINA na OEA localizada/não complicada. Considerar Ciprofloxacino 500 mg VO 12/12h apenas se celulite periauricular leve, edema que impeça penetração das gotas ou falha inicial (em imunossuprimidos/diabéticos descompensados, suspeitar de otite externa necrosante/maligna e internar).\n• CRITÉRIOS DE INTERNAÇÃO / AVALIAÇÃO ORL (Manual pág. 155 / AAO-HNS): suspeita de otite externa necrosante/maligna (idoso, diabético descompensado, imunossuprimido, dor desproporcional, tecido de granulação ou paralisia facial), celulite extensa de face/orelha, abscesso ou refratariedade.\n• Nota: se secreção fúngica/prurido refratário às gotas antibacterianas, reavaliar para otomicose.\nReferências: Manual Ficha Verde/Amarela págs. 155, 157 e 158; Guia da UPA 2026 pág. 67; AAO-HNS.",
     "items": [
-      {
-        "name": "Ciprofloxacino 0,3% + Dexametasona 0,1% (suspensão otológica)",
-        "via": "Otológico",
-        "qty": "1 frasco",
-        "poso": "1ª escolha se MT perfurada ou não visualizada (Guia da UPA pág. 67 / AAO-HNS): agitar o frasco e pingar 4 gotas no ouvido acometido de 12/12 horas por 7 dias (até 10 dias). Deitar de lado com a orelha afetada para cima por 3–5 min após instilar."
-      },
-      {
-        "name": "Ciprofloxacino + Hidrocortisona (suspensão otológica)",
-        "via": "Otológico",
-        "qty": "1 frasco",
-        "poso": "Opção se MT comprovadamente íntegra (Manual pág. 157): agitar o frasco e pingar 3 gotas na orelha acometida de 12/12 horas por 7 dias (até 10 dias). Contraindicada em perfuração/suspeita de perfuração timpânica conforme bula."
-      },
-      {
-        "name": "Neomicina + Polimixina B + Hidrocortisona (Otosporin)",
-        "via": "Otológico",
-        "qty": "1 frasco",
-        "poso": "Alternativa SOMENTE se MT comprovadamente íntegra (Guia da UPA pág. 67): pingar 4 gotas no ouvido acometido de 6/6 horas por 7 a 10 dias. CONTRAINDICADA em caso de perfuração ou suspeita de perfuração timpânica (risco de ototoxicidade)."
-      },
-      {
-        "name": "Ciprofloxacino 500 mg (APENAS casos selecionados)",
-        "via": "VO",
-        "qty": "14 comprimidos",
-        "poso": "NÃO usar de rotina em OEA não complicada. Reservar para edema intenso que impeça entrada das gotas, celulite periauricular leve ou falha tópica: 1 comprimido (500 mg) VO de 12/12 horas por 7 dias (evitar em gestantes; alerta FDA para fluoroquinolonas). Se suspeita de otite externa necrosante, internar."
-      },
       {
         "name": "Cetoprofeno 150 mg (AINE — opcional)",
         "via": "VO",
@@ -4982,12 +4790,6 @@
         "poso": "Se sintomas nasais/gotejamento pós-nasal: realizar lavagem nasal 2 a 4x/dia com cabeça inclinada e boca aberta."
       },
       {
-        "name": "Codeína 30 mg (EXCEÇÃO — receita controlada)",
-        "via": "VO",
-        "qty": "1 caixa (uso restrito)",
-        "poso": "NÃO recomendada na tosse aguda viral (Manual pág. 34). Reservar apenas para tosse seca intratável sem resposta a outras medidas: 15 a 30 mg VO até 8/8h por poucos dias. Risco de sedação, constipação, depressão respiratória e dependência."
-      },
-      {
         "name": "Medidas não farmacológicas e sinais de alarme",
         "via": "Cuidados",
         "qty": "-",
@@ -4998,8 +4800,8 @@
   {
     "id": "tpl_vaginose_bacteriana_alta",
     "name": "Vaginose bacteriana - alta para casa",
-    "type": "comum",
-    "obs": "Manual Ficha Verde/Amarela págs. 133–134 (CID N76.0), Guia da UPA 2026 pág. 103 e PCDT-IST/MS.\n• ESCOLHER APENAS UM ESQUEMA (oral OU vaginal):\n  – 1ª escolha: Metronidazol 250 mg — 2 cp (500 mg) VO de 12/12h por 7 dias (= 28 cp) OU Metronidazol gel vaginal 100 mg/g — 1 aplicador (5 g) ao deitar por 7 noites (nota: Guia da UPA pág. 103 cita 14 noites; PCDT/CDC recomendam 5–7 noites).\n  – Alternativa (ou 1º trimestre gestacional — PCDT/MS): Clindamicina 300 mg VO 12/12h por 7 dias OU Clindamicina creme vaginal 2% por 7 noites.\n• GESTANTES: Manual pág. 134 orienta somente via vaginal; porém o PCDT-IST/MS (2022) recomenda Clindamicina 300 mg VO 12/12h no 1º trimestre e Metronidazol VO (ou creme vaginal) após o 1º trimestre.\n• NÃO é IST clássica: não é necessário tratar parceiro masculino assintomático (parceiras femininas devem ser orientadas quanto aos sintomas).\n• Efeitos adversos dos imidazólicos: gosto metálico, náuseas, vômitos, cefaleia, tontura e boca seca; evitar bebidas alcoólicas durante o tratamento e por 24–72 h após.\nReferências: Manual Ficha Verde/Amarela págs. 133–134; Guia da UPA 2026 pág. 103; PCDT-IST/MS 2022.",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).\nManual Ficha Verde/Amarela págs. 133–134 (CID N76.0), Guia da UPA 2026 pág. 103 e PCDT-IST/MS.\n• ESCOLHER APENAS UM ESQUEMA (oral OU vaginal):\n  – 1ª escolha: Metronidazol 250 mg — 2 cp (500 mg) VO de 12/12h por 7 dias (= 28 cp) OU Metronidazol gel vaginal 100 mg/g — 1 aplicador (5 g) ao deitar por 7 noites (nota: Guia da UPA pág. 103 cita 14 noites; PCDT/CDC recomendam 5–7 noites).\n  – Alternativa (ou 1º trimestre gestacional — PCDT/MS): Clindamicina 300 mg VO 12/12h por 7 dias OU Clindamicina creme vaginal 2% por 7 noites.\n• GESTANTES: Manual pág. 134 orienta somente via vaginal; porém o PCDT-IST/MS (2022) recomenda Clindamicina 300 mg VO 12/12h no 1º trimestre e Metronidazol VO (ou creme vaginal) após o 1º trimestre.\n• NÃO é IST clássica: não é necessário tratar parceiro masculino assintomático (parceiras femininas devem ser orientadas quanto aos sintomas).\n• Efeitos adversos dos imidazólicos: gosto metálico, náuseas, vômitos, cefaleia, tontura e boca seca; evitar bebidas alcoólicas durante o tratamento e por 24–72 h após.\nReferências: Manual Ficha Verde/Amarela págs. 133–134; Guia da UPA 2026 pág. 103; PCDT-IST/MS 2022.",
     "items": [
       {
         "name": "Metronidazol 250 mg (opção oral — 1ª escolha)",
@@ -5068,8 +4870,8 @@
   {
     "id": "tpl_tricomoniase_alta",
     "name": "Tricomoníase - alta para casa",
-    "type": "comum",
-    "obs": "Manual Ficha Verde/Amarela págs. 133 e 136 (CID A59.0), Guia da UPA 2026 pág. 104 e PCDT-IST/MS.\n• TRATAMENTO PREFERENCIAL EM MULHERES: Metronidazol 250 mg — 2 cp (500 mg) VO de 12/12h por 7 dias (= 28 COMPRIMIDOS; corrige erro gráfico \"14 comprimidos\" do Manual pág. 136!).\n• Dose única de 2 g (8 cp de 250 mg) tem menor eficácia em mulheres (opção secundária para baixa adesão ou parceiro masculino conforme PCDT-MS).\n• CORREÇÃO SOBRE O GUIA DA UPA (pág. 104): o guia associa metronidazol geleia vaginal ao oral; porém o tratamento da tricomoníase é SISTÊMICO ORAL (gel vaginal NÃO é eficaz nem necessário de rotina).\n• IST OBRIGATÓRIA: SEMPRE tratar todas as parcerias sexuais simultaneamente (mesmo assintomáticas) + abstinência sexual até cura de ambos + rastreio de outras ISTs (Teste Rápido HIV, HBsAg/Anti-HBs/Anti-HBc, Anti-HCV e VDRL/sífilis — Guia da UPA pág. 104).\n• GESTANTES: cautela com dose única alta no 1º trimestre (avaliar esquema fracionado/risco-benefício conforme PCDT-MS).\nReferências: Manual Ficha Verde/Amarela págs. 133 e 136; Guia da UPA 2026 pág. 104; PCDT-IST/MS 2022.",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).\nManual Ficha Verde/Amarela págs. 133 e 136 (CID A59.0), Guia da UPA 2026 pág. 104 e PCDT-IST/MS.\n• TRATAMENTO PREFERENCIAL EM MULHERES: Metronidazol 250 mg — 2 cp (500 mg) VO de 12/12h por 7 dias (= 28 COMPRIMIDOS; corrige erro gráfico \"14 comprimidos\" do Manual pág. 136!).\n• Dose única de 2 g (8 cp de 250 mg) tem menor eficácia em mulheres (opção secundária para baixa adesão ou parceiro masculino conforme PCDT-MS).\n• CORREÇÃO SOBRE O GUIA DA UPA (pág. 104): o guia associa metronidazol geleia vaginal ao oral; porém o tratamento da tricomoníase é SISTÊMICO ORAL (gel vaginal NÃO é eficaz nem necessário de rotina).\n• IST OBRIGATÓRIA: SEMPRE tratar todas as parcerias sexuais simultaneamente (mesmo assintomáticas) + abstinência sexual até cura de ambos + rastreio de outras ISTs (Teste Rápido HIV, HBsAg/Anti-HBs/Anti-HBc, Anti-HCV e VDRL/sífilis — Guia da UPA pág. 104).\n• GESTANTES: cautela com dose única alta no 1º trimestre (avaliar esquema fracionado/risco-benefício conforme PCDT-MS).\nReferências: Manual Ficha Verde/Amarela págs. 133 e 136; Guia da UPA 2026 pág. 104; PCDT-IST/MS 2022.",
     "items": [
       {
         "name": "Metronidazol 250 mg (esquema preferencial — 7 dias)",
@@ -5097,30 +4899,6 @@
     "type": "comum",
     "obs": "Manual Ficha Verde/Amarela págs. 146–147 (CID H10.0 / H10.3) e Guia da UPA 2026 pág. 25.\n• ESCOLHER APENAS UM COLÍRIO ANTIBIÓTICO:\n  – 1ª escolha (Manual pág. 147 / obrigatório se usuário de lente de contato): Ciprofloxacino 0,3% colírio — 1 gota 6/6h por 7 dias.\n  – Opção leve (NÃO usuário de lente — Guia da UPA pág. 25): Tobramicina 0,3% (3 mg/mL) — 1 gota 6/6h por 7 dias.\n  – Alternativas (Manual pág. 147): Moxifloxacino 0,5% (bula: 8/8h; manual: 6/6h) por 7 dias OU Gatifloxacino 0,3% 6/6h por 7–10 dias.\n• NOTA DE SEGURANÇA (Manual pág. 146): evitar colírios com CORTICOIDE no pronto-socorro geral (risco de agravar ceratite herpética, úlcera de córnea e glaucoma). A restrição a \"glaucoma\" citada no Guia da UPA pág. 25 aplica-se a corticoides tópicos — não à tobramicina isolada.\n• INTERNAÇÃO / OFTALMOLOGIA URGENTE (Manual pág. 146): conjuntivite hiperaguda (suspeita gonocócica), comprometimento corneano/úlcera, redução da acuidade visual, dor ocular intensa, fotofobia ou celulite orbitária.\nReferências: Manual Ficha Verde/Amarela págs. 146–147; Guia da UPA 2026 pág. 25; AAO.",
     "items": [
-      {
-        "name": "Ciprofloxacino 0,3% (solução oftálmica)",
-        "via": "Oftálmico",
-        "qty": "1 frasco",
-        "poso": "1ª escolha (Manual pág. 147 / usuários de lente de contato): pingar 1 gota no(s) olho(s) afetado(s) de 6/6 horas por 7 dias. Não encostar a ponta do frasco nos cílios/olho."
-      },
-      {
-        "name": "Tobramicina 0,3% (3 mg/mL — alternativa para casos leves)",
-        "via": "Oftálmico",
-        "qty": "1 frasco",
-        "poso": "Opção (Guia da UPA pág. 25 — não usuários de lente): pingar 1 gota no(s) olho(s) afetado(s) de 6/6 horas por 7 dias."
-      },
-      {
-        "name": "Moxifloxacino 0,5% (alternativa)",
-        "via": "Oftálmico",
-        "qty": "1 frasco",
-        "poso": "Alternativa (Manual pág. 147): 1 gota de 6/6h por 7 dias (bula/AAO padrão: 1 gota de 8/8h por 7 dias)."
-      },
-      {
-        "name": "Gatifloxacino 0,3% (alternativa)",
-        "via": "Oftálmico",
-        "qty": "1 frasco",
-        "poso": "Alternativa (Manual pág. 147): pingar 1 gota no olho acometido de 6/6 horas por 7 a 10 dias."
-      },
       {
         "name": "Carmelose sódica 0,5% (colírio lubrificante)",
         "via": "Oftálmico",
@@ -5211,18 +4989,6 @@
     "type": "comum",
     "obs": "Manual Ficha Verde/Amarela pág. 154 (CID H00.0 / H00.1) e Guia da UPA 2026 pág. 84.\n• BASE DO TRATAMENTO (HORDÉOLO E CALÁZIO): compressas MORNAS por 10 minutos, 4x/dia + massagem suave em direção à borda palpebral. NUNCA espremer ou furar a lesão!\n• ESCOLHER APENAS UMA POMADA (indicada se hordéolo/componente infeccioso ou blefarite associada; calázio isolado indolor costuma responder apenas a compressas mornas):\n  – Opção segura sem corticoide (preferencial no PS geral — Manual pág. 146 alerta contra corticoides por generalistas): Tobramicina 0,3% pomada oftálmica 8/8h por 7 dias.\n  – Opção com corticoide (Manual pág. 154): Ciprofloxacino 3,5 mg/g + Dexametasona 1 mg/g pomada oftálmica até 3x/dia por até 7 dias (evitar se suspeita de ceratite herpética, úlcera ou glaucoma!).\n• CORREÇÕES SOBRE O GUIA DA UPA (pág. 84): (1) o guia inverteu a concentração para \"ciprofloxacino 1 mg/mL + dexametasona 3 mg/mL\" — a correta é ciprofloxacino 3,5 mg/g + dexametasona 1 mg/g; (2) preferir até 7 dias (não 15 dias de corticoide ocular sem oftalmologista).\n• Se calázio persistente (> 2–4 semanas) ou sem melhora: encaminhar ao oftalmologista para avaliação/drenagem.\nReferências: Manual Ficha Verde/Amarela págs. 146 e 154; Guia da UPA 2026 pág. 84.",
     "items": [
-      {
-        "name": "Tobramicina 0,3% (pomada oftálmica — sem corticoide)",
-        "via": "Oftálmico",
-        "qty": "1 bisnaga",
-        "poso": "Opção preferencial no PS geral (sem risco de corticoide ocular): aplicar fina camada (~1 cm) dentro da pálpebra inferior e/ou na margem palpebral afetada de 8/8 horas por 7 dias."
-      },
-      {
-        "name": "Ciprofloxacino 3,5 mg/g + Dexametasona 1 mg/g (pomada oftálmica)",
-        "via": "Oftálmico",
-        "qty": "1 bisnaga",
-        "poso": "Manual pág. 154 (corrige inversão do Guia da UPA pág. 84): aplicar fina camada na pálpebra acometida até 3x/dia por até 7 dias. Evitar se glaucoma, ceratite ou lesão corneana."
-      },
       {
         "name": "Compressas mornas e cuidados locais",
         "via": "Cuidados",
@@ -5660,12 +5426,6 @@
     "obs": "Só se tolera via oral e sem sinal de gravidade. Antibiótico empírico para febre com sangue ou muco, imunossuprimido ou quadro grave; sem antibiótico se diarreia sanguinolenta sem febre (risco de STEC). Sem antidiarreico. Coletar as fezes antes do antibiótico.\n• Divergências com o manual: azitromicina como 1ª escolha (o manual lista ciprofloxacino primeiro) e sem cefuroxima oral, que não é recomendada; sem probiótico.\nReferências: Manual do Plantão Pronto Socorro Adulto (Ficha Verde e Amarela), págs. 109–111; ACG 2016, IDSA 2017 e diretriz filipina de diarreia infecciosa (conforme resumos). Nas divergências, prevaleceram as diretrizes.",
     "items": [
       {
-        "name": "Azitromicina 500 mg",
-        "via": "VO",
-        "qty": "3 comprimidos",
-        "poso": "1 comprimido 1x/dia por 3 dias. Alternativa: 1 g em dose única. 1ª escolha (ACG 2016)."
-      },
-      {
         "name": "Sais de reidratação oral (SRO)",
         "via": "VO",
         "qty": "10 sachês",
@@ -5978,6 +5738,1112 @@
         "via": "-",
         "qty": "-",
         "poso": "Acionar o CIATox da região. Notificar a intoxicação exógena (SINAN)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hsa_ps",
+    "name": "Hemorragia subaracnóidea (HSA) - conduta no PS / CTI",
+    "type": "internamento",
+    "obs": "Manual Laranja/Vermelha págs. 157–158 e Diretriz AHA/ASA 2023 (CID I60.9).\n• DIAGNÓSTICO E TRIAGEM: cefaleia em trovoada (pico em segundos; até 97% dos casos). Aplicar Ottawa SAH Rule se suspeita clínica. Realizar TC de crânio sem contraste imediatamente (< 6 h do início com boa sensibilidade); se TC negativa com ≥ 6 h ou dúvida diagnóstica, realizar Punção Lombar (xantocromia / hemácias persistentes). Confirmada HSA: solicitar neuroimagem vascular (Angio-TC arterial de crânio, Angio-RM ou arteriografia diagnóstica/terapêutica) e acionar neurocirurgia/neurorradiologia intervencionista para obliteração precoce do aneurisma (idealmente < 24 h).\n• ESCALAS OBRIGATÓRIAS: registrar Hunt-Hess e WFNS (gravidade clínica) e Fisher Modificada (predição de vasoespasmo/DCI), além de Glasgow e pupilas seriadas.\n• ESTABILIZAÇÃO (ABCD): IOT + ventilação mecânica se ECG ≤ 8, sinais de HIC, hipoxemia ou instabilidade hemodinâmica. Cabeceira elevada 30°–45°. Dieta zero e avaliação fonoaudiológica em < 24 h (avaliar disfagia/espessante para medicações VO).\n• CONTROLE PRESSÓRICO (AHA/ASA 2023): antes de assegurar o aneurisma, reduzir gradualmente a PA se elevada (meta usual PAs < 160 mmHg ou PAM < 110 mmHg), MINIMIZANDO variabilidade pressórica e evitando hipotensão abrupta. Nicardipino e labetalol são 1ª escolha; no Brasil, esmolol ou nitroprussiato em BIC (atenção: nitroprussiato pode elevar PIC por vasodilatação cerebral).\n• ANTICOAGULAÇÃO E ANTIAGREGAÇÃO: suspender imediatamente todos os antiplaquetários e anticoagulantes; reverter rapidamente varfarina (fitomenadiona + CCP 4 fatores) ou heparinas (protamina). Para DOACs, seguir protocolo específico (idaciruzumabe/andexanet alfa/CCP conforme disponibilidade).\n• ANTICONVULSIVANTES — DIVERGÊNCIA (Manual pág. 158 vs. AHA/ASA 2023): profilaxia primária de rotina NÃO é recomendada. Considerar apenas em alto risco (aneurisma de ACM, hematoma intraparenquimatoso, HSA de alto grau, hidrocefalia aguda, infarto cortical). Se crise confirmada, tratar por 7 dias. AHA/ASA 2023 recomenda EVITAR FENITOÍNA (maior morbidade neurocognitiva), preferindo levetiracetam; o Manual pág. 158 ainda descreve fenitoína.\n• ANTIFIBRINOLÍTICOS (ácido tranexâmico) — AHA/ASA 2023: uso rotineiro NÃO é recomendado (sem melhora de desfecho funcional e maior risco tromboembólico/isquêmico).\n• VOLEMIA, GLICEMIA E TEMPERATURA: manter euvolemia (NÃO realizar hipervolemia/terapia triplo-H profilática). Normoglicemia (manual: 110–140 mg/dL não diabéticos; 140–180 mg/dL diabéticos) evitando estritamente hipoglicemia (< 70 mg/dL). Normotermia (< 37,5 °C na 1ª hora; tratar febre e evitar hipotermia).\n• PROFILAXIA TEV E OUTROS: profilaxia mecânica (compressão pneumática intermitente) desde a admissão; anticoagulação profilática somente após exclusão/tratamento seguro do aneurisma. Corticoides NÃO são recomendados rotineiramente. Prevenção de úlceras por pressão. Considerar DVE se hidrocefalia sintomática.\n• EXAMES: hemograma, coagulograma, eletrólitos (Na+, K+, Mg2+), função renal, troponina, gasometria, tipagem sanguínea/reserva, ECG (alterações de ST/T/QT prolongado neurogênicas) e radiografia de tórax (edema pulmonar neurogênico).\nReferências: Manual Laranja/Vermelha págs. 157–158; AHA/ASA 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage.",
+    "items": [
+      {
+        "name": "Nimodipino 30 mg",
+        "via": "VO / SNE",
+        "qty": "2 comprimidos (60 mg) 4/4h × 21 dias",
+        "poso": "60 mg (2 cp) VO ou SNE de 4/4h por 21 dias (se hipotensão, fracionar 30 mg de 2/2h)."
+      },
+      {
+        "name": "Nicardipino 2,5 mg/mL (se disponível — 1ª escolha)",
+        "via": "EV (BIC)",
+        "qty": "25 mg + 240 mL SF 0,9%",
+        "poso": "Iniciar 5 mg/h EV em BIC; titular +2,5 mg/h a cada 5–15 min (máx. 15 mg/h)."
+      },
+      {
+        "name": "Labetalol 5 mg/mL (se disponível — 1ª escolha)",
+        "via": "EV",
+        "qty": "4 mL (20 mg)",
+        "poso": "20 mg EV em 2 min; se necessário após 10 min, 40 mg e depois 80 mg a cada 10 min (máx. 300 mg)."
+      },
+      {
+        "name": "Esmolol 2500 mg/10 mL (alternativa no Brasil)",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Ataque: 500 mcg/kg EV em 1 min. Manutenção: 50–200 mcg/kg/min EV em BIC."
+      },
+      {
+        "name": "Nitroprussiato de sódio 50 mg/2 mL (alternativa no Brasil)",
+        "via": "EV (BIC)",
+        "qty": "2 mL + 248 mL SG 5%",
+        "poso": "0,25–0,5 mcg/kg/min EV em BIC; titular conforme PA (proteger da luz)."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (manutenção de euvolemia)",
+        "via": "EV",
+        "qty": "500 a 1.000 mL",
+        "poso": "500 a 1.000 mL EV de 12/12h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) até 6/6h",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Morfina 10 mg/mL (se cefaleia intensa refratária)",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9% (1 mg/mL)",
+        "poso": "2 a 4 mg EV lento ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola 8/8h ACM",
+        "poso": "8 mg EV de 8/8h ACM."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL (se crise ou alto risco)",
+        "via": "EV",
+        "qty": "1.000 mg (10 mL) + 100 mL SF 0,9%",
+        "poso": "500 a 1.000 mg EV de 12/12h (ataque 20–60 mg/kg se crise)."
+      },
+      {
+        "name": "Fenitoína 250 mg/5 mL (EVITAR — citada no manual pág. 158)",
+        "via": "EV",
+        "qty": "20 mg/kg + 250 mL SF 0,9%",
+        "poso": "Ataque: 20 mg/kg + 250 mL SF 0,9% EV em 30–50 min. Manutenção: 100 mg EV de 8/8h."
+      },
+      {
+        "name": "Fitomenadiona (vitamina K) 10 mg/mL (se uso de varfarina)",
+        "via": "EV",
+        "qty": "10 mg + 50 mL SF 0,9%",
+        "poso": "10 mg + 50 mL SF 0,9% EV em 30 min."
+      },
+      {
+        "name": "Concentrado de complexo protrombínico (PCC 4 fatores — se varfarina)",
+        "via": "EV",
+        "qty": "Conforme INR",
+        "poso": "INR 1,3–1,9: 10–20 UI/kg EV; INR > 2,0: 25–50 UI/kg EV."
+      },
+      {
+        "name": "Sulfato de protamina 50 mg/5 mL (se uso de heparina)",
+        "via": "EV lento",
+        "qty": "Máx. 50 mg",
+        "poso": "1 mg (0,1 mL) por 100 UI de HNF em 100 mL SF 0,9% EV lento (máx. 5 mg/min; máx. 50 mg)."
+      },
+      {
+        "name": "Insulina regular 100 UI/mL (se HGT > 180 mg/dL)",
+        "via": "SC",
+        "qty": "Conforme glicemia capilar",
+        "poso": "HGT 181–200: 2 UI | 201–250: 4 UI | 251–300: 6 UI | 301–350: 8 UI | 351–400: 10 UI | > 400: 12 UI SC."
+      },
+      {
+        "name": "Glicose hipertônica 50% (se HGT < 70 mg/dL)",
+        "via": "EV",
+        "qty": "20 mL",
+        "poso": "20 mL EV (repetir HGT após 15 min)."
+      },
+      {
+        "name": "Manitol 20% (se HIC aguda / ponte neurocirúrgica)",
+        "via": "EV",
+        "qty": "0,5 a 1 g/kg",
+        "poso": "0,5 a 1 g/kg EV em 15–20 min."
+      },
+      {
+        "name": "Pantoprazol 40 mg (profilaxia de úlcera de estresse se indicada)",
+        "via": "EV",
+        "qty": "1 frasco/dia",
+        "poso": "40 mg EV 1x/dia."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (NÃO usar de rotina)",
+        "via": "EV",
+        "qty": "Uso não recomendado",
+        "poso": "Uso rotineiro não recomendado."
+      },
+      {
+        "name": "Cuidados gerais, monitorização e profilaxia TEV",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Dieta zero + fonoaudiologia < 24 h; cabeceira 30°–45°; monitorização multiparamétrica contínua (PA invasiva se grave, ECG, SpO₂, temperatura central, glicemia capilar, balanço hídrico rigoroso); exame neurológico/pupilar horário; compressão pneumática intermitente desde a admissão (sem heparina profilática até aneurisma assegurado); medidas de prevenção de lesão por pressão; acionamento imediato de CTI e neurocirurgia/neurorradiologia intervencionista."
+      }
+    ]
+  },
+  {
+    "id": "tpl_dpoc_alta_especial",
+    "name": "DPOC exacerbado - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "10 a 14 comprimidos",
+        "poso": "Tomar 1 comprimido por via oral de 12/12 horas por 5 a 7 dias (prescrever somente se houve indicação de antibiótico na exacerbação)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_faringoamigdalite_bacteriana_especial",
+    "name": "Faringoamigdalite bacteriana - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Amoxicilina 500 mg",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 12/12h por 10 dias (1ª linha IDSA e manual pág. 21; pág. 19 cita 8/8h). Alternativa dose única: Penicilina G benzatina 1.200.000 UI IM no glúteo. Não interromper antes de completar os 10 dias."
+      }
+    ]
+  },
+  {
+    "id": "tpl_ureterolitiase_alta_especial",
+    "name": "Ureterolitíase - opioide / controle especial (2 vias)",
+    "type": "especial",
+    "obs": "Receita de Controle Especial em 2 vias brancas (retenção da 1ª via; validade: 30 dias — Portaria SVS/MS nº 344/1998).",
+    "items": [
+      {
+        "name": "Tramadol 50 mg",
+        "via": "VO",
+        "qty": "1 caixa",
+        "poso": "SOMENTE se dor intensa refratária às medicações acima: tomar 1 comprimido VO de 8/8h por até 3 dias. (Receita de controle especial em 2 vias; pode causar sonolência e constipação.)"
+      }
+    ]
+  },
+  {
+    "id": "tpl_cistite_alta_especial",
+    "name": "Cistite aguda - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Fosfomicina trometamol 3 g (5,631 g)",
+        "via": "VO",
+        "qty": "1 envelope",
+        "poso": "Dissolver o conteúdo do envelope em 200 mL de água e tomar em DOSE ÚNICA VO (preferencialmente à noite, após esvaziar a bexiga). Não é necessário repetir. (Alternativa de 1ª linha: Nitrofurantoína 100 mg VO de 6/6h por 5 dias.)"
+      }
+    ]
+  },
+  {
+    "id": "tpl_pielonefrite_alta_especial",
+    "name": "Pielonefrite aguda - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 12/12h por 7 dias (manual pág. 61; IDSA/EAU recomendam dose inicial de Ceftriaxona 1 g EV/IM no PS e 10–14 dias para betalactâmicos orais). Ajustar após urocultura/TSA. Alternativas: Ciprofloxacino 500 mg VO 12/12h por 7 dias ou Levofloxacino 750 mg VO 1x/dia por 5 dias."
+      }
+    ]
+  },
+  {
+    "id": "tpl_celulite_sem_mrsa_alta_especial",
+    "name": "Celulite sem risco de MRSA - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Cefalexina 500 mg",
+        "via": "VO",
+        "qty": "28 a 40 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 6/6h, por 7 dias (Guia da UPA: 5–10 dias, mantendo ≥ 3 dias após melhora inflamatória; IDSA: 5 dias se boa resposta). Não interromper antes do término orientado. (Alternativa: Cefadroxila 500 mg VO de 12/12h.)"
+      }
+    ]
+  },
+  {
+    "id": "tpl_celulite_com_mrsa_alta_especial",
+    "name": "Celulite com risco de MRSA - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Sulfametoxazol + Trimetoprim 800/160 mg",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 12/12h, por 7 dias. (ATENÇÃO IDSA: se celulite NÃO purulenta, associar Cefalexina 500 mg VO 6/6h para cobertura estreptocócica — ou usar Clindamicina 600 mg VO 8/8h como monoterapia.)"
+      }
+    ]
+  },
+  {
+    "id": "tpl_erisipela_alta_especial",
+    "name": "Erisipela leve - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Cefalexina 500 mg",
+        "via": "VO",
+        "qty": "40 a 56 comprimidos (ou 28 cp / 7 dias)",
+        "poso": "Tomar 1 comprimido VO de 6/6h, por 10 a 14 dias (Guia da UPA pág. 78; manter ≥ 3 dias após melhora inflamatória). Manual pág. 44 usa 7 dias e IDSA aceita 5–7 dias em casos leves com boa resposta."
+      }
+    ]
+  },
+  {
+    "id": "tpl_rinossinusite_bacteriana_especial",
+    "name": "Rinossinusite bacteriana - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "1ª escolha (manual pág. 33): tomar 1 comprimido VO de 12/12 horas, durante 7 dias (fluxograma pág. 31 / AAO-HNS: 5 a 7 dias). Preferir junto às refeições."
+      },
+      {
+        "name": "Amoxicilina 500 mg (opção sem fatores de risco)",
+        "via": "VO",
+        "qty": "15 a 21 comprimidos",
+        "poso": "Alternativa de 1ª linha sem fatores de risco para resistência (fluxograma pág. 31): tomar 1 comprimido (500 mg) VO de 8/8 horas por 5 a 7 dias."
+      },
+      {
+        "name": "Cefuroxima 500 mg (alternativa — alergia não grave)",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "Alternativa em alergia não anafilática à penicilina (págs. 31 e 33): tomar 1 comprimido (500 mg) VO de 12/12 horas por 5 a 7 dias (manual pág. 33: 7 dias)."
+      },
+      {
+        "name": "Doxiciclina 100 mg (alternativa — alergia à penicilina)",
+        "via": "VO",
+        "qty": "10 a 14 comprimidos",
+        "poso": "Alternativa em alergia à penicilina (fluxograma pág. 31 / IDSA): tomar 1 comprimido (100 mg) VO de 12/12 horas por 5 a 7 dias. Tomar com água e não deitar por 30 min; evitar em gestantes."
+      },
+      {
+        "name": "Levofloxacino 750 mg (RESERVA — alergia grave/falha)",
+        "via": "VO",
+        "qty": "7 comprimidos",
+        "poso": "Reservar para alergia grave a betalactâmicos sem alternativa ou falha terapêutica (pág. 33): tomar 1 comprimido (750 mg) VO 1x/dia por 5 a 7 dias. Atenção: risco de tendinite/rotura, QT longo e neuropatia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_pac_alta_sem_comorbidades_especial",
+    "name": "PAC sem comorbidades - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "1ª escolha (manual pág. 29): tomar 1 comprimido VO de 12/12 horas por 5 a 7 dias (preferir junto às refeições)."
+      },
+      {
+        "name": "Amoxicilina 500 mg (opção — espectro mais estreito)",
+        "via": "VO",
+        "qty": "30 a 42 comprimidos",
+        "poso": "Alternativa de 1ª linha para hígidos (manual pág. 27 / ATS): tomar 2 comprimidos (1 g) VO de 8/8 horas por 5 a 7 dias."
+      },
+      {
+        "name": "Azitromicina 500 mg (alternativa — alergia/atípico)",
+        "via": "VO",
+        "qty": "5 comprimidos",
+        "poso": "Alternativa (manual págs. 27 e 29): tomar 1 comprimido (500 mg) VO 1x/dia por 5 dias. Atenção a QT longo."
+      },
+      {
+        "name": "Claritromicina 500 mg (alternativa macrolídeo)",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "Alternativa (manual págs. 27 e 29): tomar 1 comprimido (500 mg) VO de 12/12 horas por 5 a 7 dias."
+      },
+      {
+        "name": "Doxiciclina 100 mg (alternativa ATS — alergia)",
+        "via": "VO",
+        "qty": "10 a 14 comprimidos",
+        "poso": "Alternativa ATS/IDSA em alergia à penicilina (não gestante): 1 comprimido (100 mg) VO de 12/12 horas por 5 a 7 dias. Tomar com água e não deitar por 30 min."
+      }
+    ]
+  },
+  {
+    "id": "tpl_pac_alta_com_comorbidades_especial",
+    "name": "PAC com comorbidades - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "1ª escolha associada ao macrolídeo (manual pág. 30): tomar 1 comprimido VO de 12/12 horas por 5 a 7 dias."
+      },
+      {
+        "name": "Azitromicina 500 mg (associar ao betalactâmico!)",
+        "via": "VO",
+        "qty": "5 comprimidos",
+        "poso": "Associar à amoxicilina + clavulanato ou cefuroxima (manual pág. 30): tomar 1 comprimido (500 mg) VO 1x/dia por 5 dias."
+      },
+      {
+        "name": "Cefuroxima 500 mg (alternativa betalactâmico)",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "Alternativa à amoxicilina + clavulanato (associar com azitromicina — pág. 30): 1 comprimido (500 mg) VO de 12/12 horas por 5 a 7 dias."
+      },
+      {
+        "name": "Levofloxacino 750 mg (monoterapia — alergia grave)",
+        "via": "VO",
+        "qty": "7 comprimidos",
+        "poso": "Monoterapia se alergia grave a betalactâmicos (págs. 27 e 30): 1 comprimido (750 mg) VO 1x/dia por 5 a 7 dias. Atenção: tendinopatia, QT longo, neuropatia e TB."
+      },
+      {
+        "name": "Moxifloxacino 400 mg (monoterapia — alergia grave)",
+        "via": "VO",
+        "qty": "7 comprimidos",
+        "poso": "Alternativa em monoterapia (pág. 30; Guia da UPA pág. 19): 1 comprimido (400 mg) VO 1x/dia por 5 a 7 dias. Não cobre Pseudomonas; alerta FDA."
+      }
+    ]
+  },
+  {
+    "id": "tpl_otite_media_aguda_alta_especial",
+    "name": "Otite média aguda (OMA) - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "14 a 20 comprimidos",
+        "poso": "1ª escolha (Manual pág. 156 / Guia da UPA pág. 68): tomar 1 comprimido VO de 12/12 horas por 10 dias (em adultos leve/moderada: 5 a 7 dias). Preferir junto às refeições."
+      },
+      {
+        "name": "Amoxicilina 500 mg (opção sem fatores de risco)",
+        "via": "VO",
+        "qty": "15 a 30 comprimidos",
+        "poso": "Opção de 1ª linha em adulto sem uso recente de betalactâmico/risco de resistência (Guia da UPA pág. 68 / UpToDate): tomar 1 comprimido (500 mg) VO de 8/8 horas por 5 a 7 dias (até 10 dias se grave)."
+      },
+      {
+        "name": "Cefuroxima 500 mg (alternativa — alergia não grave)",
+        "via": "VO",
+        "qty": "14 a 20 comprimidos",
+        "poso": "Alternativa em alergia não anafilática à penicilina (Manual pág. 156): tomar 1 comprimido (500 mg) VO de 12/12 horas por 10 dias (leve/moderada: 5 a 7 dias)."
+      },
+      {
+        "name": "Claritromicina 500 mg (alternativa — alergia grave à penicilina)",
+        "via": "VO",
+        "qty": "14 a 20 comprimidos",
+        "poso": "Alternativa em alergia anafilática à penicilina (Manual pág. 156): tomar 1 comprimido (500 mg) VO de 12/12 horas por 10 dias (leve/moderada: 5 a 7 dias)."
+      },
+      {
+        "name": "Levofloxacino 750 mg (RESERVA — alergia grave/falha)",
+        "via": "VO",
+        "qty": "5 comprimidos",
+        "poso": "Reserva para alergia grave sem alternativa ou falha terapêutica (Manual pág. 156): tomar 1 comprimido (750 mg) VO 1x/dia por 5 dias. Atenção: risco de tendinite/rotura, QT longo e neuropatia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_otite_externa_aguda_alta_especial",
+    "name": "Otite externa aguda (OEA) - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Ciprofloxacino 0,3% + Dexametasona 0,1% (suspensão otológica)",
+        "via": "Otológico",
+        "qty": "1 frasco",
+        "poso": "1ª escolha se MT perfurada ou não visualizada (Guia da UPA pág. 67 / AAO-HNS): agitar o frasco e pingar 4 gotas no ouvido acometido de 12/12 horas por 7 dias (até 10 dias). Deitar de lado com a orelha afetada para cima por 3–5 min após instilar."
+      },
+      {
+        "name": "Ciprofloxacino + Hidrocortisona (suspensão otológica)",
+        "via": "Otológico",
+        "qty": "1 frasco",
+        "poso": "Opção se MT comprovadamente íntegra (Manual pág. 157): agitar o frasco e pingar 3 gotas na orelha acometida de 12/12 horas por 7 dias (até 10 dias). Contraindicada em perfuração/suspeita de perfuração timpânica conforme bula."
+      },
+      {
+        "name": "Neomicina + Polimixina B + Hidrocortisona (Otosporin)",
+        "via": "Otológico",
+        "qty": "1 frasco",
+        "poso": "Alternativa SOMENTE se MT comprovadamente íntegra (Guia da UPA pág. 67): pingar 4 gotas no ouvido acometido de 6/6 horas por 7 a 10 dias. CONTRAINDICADA em caso de perfuração ou suspeita de perfuração timpânica (risco de ototoxicidade)."
+      },
+      {
+        "name": "Ciprofloxacino 500 mg (APENAS casos selecionados)",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "NÃO usar de rotina em OEA não complicada. Reservar para edema intenso que impeça entrada das gotas, celulite periauricular leve ou falha tópica: 1 comprimido (500 mg) VO de 12/12 horas por 7 dias (evitar em gestantes; alerta FDA para fluoroquinolonas). Se suspeita de otite externa necrosante, internar."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tosse_seca_alta_especial",
+    "name": "Tosse seca aguda - opioide / controle especial (2 vias)",
+    "type": "especial",
+    "obs": "Receita de Controle Especial em 2 vias brancas (retenção da 1ª via; validade: 30 dias — Portaria SVS/MS nº 344/1998).",
+    "items": [
+      {
+        "name": "Codeína 30 mg (EXCEÇÃO — receita controlada)",
+        "via": "VO",
+        "qty": "1 caixa (uso restrito)",
+        "poso": "NÃO recomendada na tosse aguda viral (Manual pág. 34). Reservar apenas para tosse seca intratável sem resposta a outras medidas: 15 a 30 mg VO até 8/8h por poucos dias. Risco de sedação, constipação, depressão respiratória e dependência."
+      }
+    ]
+  },
+  {
+    "id": "tpl_conjuntivite_bacteriana_alta_especial",
+    "name": "Conjuntivite bacteriana - antibiótico oftálmico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Ciprofloxacino 0,3% (solução oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "1ª escolha (Manual pág. 147 / usuários de lente de contato): pingar 1 gota no(s) olho(s) afetado(s) de 6/6 horas por 7 dias. Não encostar a ponta do frasco nos cílios/olho."
+      },
+      {
+        "name": "Tobramicina 0,3% (3 mg/mL — alternativa para casos leves)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "Opção (Guia da UPA pág. 25 — não usuários de lente): pingar 1 gota no(s) olho(s) afetado(s) de 6/6 horas por 7 dias."
+      },
+      {
+        "name": "Moxifloxacino 0,5% (alternativa)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "Alternativa (Manual pág. 147): 1 gota de 6/6h por 7 dias (bula/AAO padrão: 1 gota de 8/8h por 7 dias)."
+      },
+      {
+        "name": "Gatifloxacino 0,3% (alternativa)",
+        "via": "Oftálmico",
+        "qty": "1 frasco",
+        "poso": "Alternativa (Manual pág. 147): pingar 1 gota no olho acometido de 6/6 horas por 7 a 10 dias."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hordeolo_calazio_alta_especial",
+    "name": "Hordéolo e calázio - antibiótico oftálmico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Tobramicina 0,3% (pomada oftálmica — sem corticoide)",
+        "via": "Oftálmico",
+        "qty": "1 bisnaga",
+        "poso": "Opção preferencial no PS geral (sem risco de corticoide ocular): aplicar fina camada (~1 cm) dentro da pálpebra inferior e/ou na margem palpebral afetada de 8/8 horas por 7 dias."
+      },
+      {
+        "name": "Ciprofloxacino 3,5 mg/g + Dexametasona 1 mg/g (pomada oftálmica)",
+        "via": "Oftálmico",
+        "qty": "1 bisnaga",
+        "poso": "Manual pág. 154 (corrige inversão do Guia da UPA pág. 84): aplicar fina camada na pálpebra acometida até 3x/dia por até 7 dias. Evitar se glaucoma, ceratite ou lesão corneana."
+      }
+    ]
+  },
+  {
+    "id": "tpl_disenteria_alta_especial",
+    "name": "Diarreia aguda inflamatória - antibiótico (2 vias)",
+    "type": "especial",
+    "obs": "Receituário de antimicrobiano em 2 vias (retenção da 1ª via; validade: 10 dias — ANVISA RDC nº 471/2021).",
+    "items": [
+      {
+        "name": "Azitromicina 500 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "1 comprimido 1x/dia por 3 dias. Alternativa: 1 g em dose única. 1ª escolha (ACG 2016)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_meningite_ps",
+    "name": "Meningite bacteriana aguda — internamento/PS",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA MÉDICA — NÃO ATRASAR ANTIBIÓTICO para realizar TC de crânio ou punção lombar (coletar hemoculturas antes do ATB e iniciar imediatamente).\n• ISOLAMENTO: precaução para GOTÍCULAS nas primeiras 24 h de antibioticoterapia eficaz (quarto privativo ou coorte; máscara cirúrgica a < 1 m). Notificação compulsória imediata (SINAN).\n• DEXAMETASONA: administrar 10–20 min antes ou simultaneamente à 1ª dose do ATB (reduz mortalidade/sequelas em S. pneumoniae). Manter por 4 dias se pneumococo confirmado/provável; suspender se agente diferente ou se não iniciada junto ao ATB.\n• COBERTURA EMPÍRICA (doses meníngeas):\n  - Comunitária (18–50 anos, imunocompetente): Ceftriaxona 2 g EV 12/12h + Vancomicina.\n  - > 50 anos, gestante, etilista ou imunossuprimido: ADICIONAR Ampicilina 2 g EV 4/4h (cobre Listeria monocytogenes).\n  - Neurocirurgia recente, TCE penetrante, DVE ou imunossupressão grave: trocar Ceftriaxona por Cefepima 2 g EV 8/8h ou Meropenem 2 g EV 8/8h (+ Vancomicina).\n  - Alergia grave (anafilática) a betalactâmicos: consultar CCIH/infectologia (vancomicina + moxifloxacino ou aztreonam; SMX-TMP para Listeria).\n• ENCEFALITE HERPÉTICA: associar Aciclovir 10 mg/kg EV 8/8h se alteração comportamental, crises focais, acometimento temporal na neuroimagem ou líquor linfocítico.\n• QUANDO FAZER TC ANTES DA PUNÇÃO LOMBAR: imunossupressão grave, doença prévia do SNC (lesão de massa/AVC/infecção focal), crise convulsiva recente (< 1 semana), papiledema, rebaixamento do nível de consciência (ECG < 15 / letargia) ou déficit neurológico focal novo.\n• EXAMES: 2 pares de hemoculturas, líquor (celularidade/diferencial, glicose + glicemia sérica concomitante, proteínas, Gram, cultura, látex/PCR painel meníngeo se disponível; considerar tinta da china/cripto se HIV+), hemograma, coagulograma, Na+/K+, função renal, PCR/procalcitonina, lactato e gasometria.\n• DURAÇÃO HABITUAL DO ATB: N. meningitidis / H. influenzae: 7 dias | S. pneumoniae: 10–14 dias | Listeria: ≥ 21 dias | Gram − entérico: 21 dias.\n• Referências: IDSA Bacterial Meningitis Guidelines; ESCMID Guideline; Guia de Vigilância em Saúde / Ministério da Saúde (Brasil).",
+    "items": [
+      {
+        "name": "Dexametasona 10 mg (4 mg/mL)",
+        "via": "EV",
+        "qty": "1 frasco (2,5 mL)",
+        "poso": "0,15 mg/kg (10 mg) EV de 6/6h por 4 dias (1ª dose 10–20 min antes ou junto ao 1º antibiótico)."
+      },
+      {
+        "name": "Ceftriaxona 1 g (dose meníngea)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV de 12/12h."
+      },
+      {
+        "name": "Vancomicina 500 mg (dose meníngea)",
+        "via": "EV",
+        "qty": "15 a 20 mg/kg/dose",
+        "poso": "Ataque: 25–30 mg/kg EV. Manutenção: 15–20 mg/kg EV de 8/8h a 12/12h (infusão ≥ 60 min; alvo vale 15–20 mcg/mL)."
+      },
+      {
+        "name": "Ampicilina 2 g (se > 50 anos, gestante, etilista ou imunossuprimido)",
+        "via": "EV",
+        "qty": "1 frasco (2 g) por dose",
+        "poso": "2 g EV de 4/4h."
+      },
+      {
+        "name": "Cefepime 1 g (opção nosocomial/neurocirurgia/DVE — substituir Ceftriaxona)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Meropeném 1 g (opção ESBL/abscesso/Listeria — substituir Ceftriaxona + Ampicilina)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Aciclovir 250 mg (se suspeita de encefalite herpética)",
+        "via": "EV",
+        "qty": "10 mg/kg/dose",
+        "poso": "10 mg/kg EV de 8/8h em infusão de 1 h (diluir em 100 mL SF 0,9%)."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (solução isotônica)",
+        "via": "EV",
+        "qty": "500 a 1.000 mL",
+        "poso": "500 a 1.000 mL EV de 12/12h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "8 mg EV até de 8/8h ACM."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL (se crise convulsiva)",
+        "via": "EV",
+        "qty": "1.000 mg + 100 mL SF 0,9%",
+        "poso": "Ataque: 20–60 mg/kg EV. Manutenção: 500 a 1.000 mg EV de 12/12h."
+      },
+      {
+        "name": "Cuidados gerais, isolamento e monitorização",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Precaução para gotículas por 24 h após início do ATB eficaz; notificação compulsória imediata; cabeceira 30°; monitorização multiparamétrica (ECG, SpO₂, PA, temperatura, glicemia capilar); exame neurológico/pupilar seriado; balanço hídrico; profilaxia mecânica/farmacológica de TEV conforme plaquetas e punção lombar."
+      }
+    ]
+  },
+  {
+    "id": "tpl_meningite_quimio_especial",
+    "name": "Quimioprofilaxia de contactantes — meningite (2 vias)",
+    "type": "especial",
+    "obs": "PRESCRIÇÃO INDIVIDUAL PARA CADA CONTACTANTE ÍNTIMO (moradores do mesmo domicílio, creche/escola, exposição direta a secreções orais) de casos de doença meningocócica ou H. influenzae tipo b — iniciar idealmente em < 24 h (válida até 10–14 dias). Escolher APENAS UMA das opções abaixo:\n• 1ª escolha (adultos e crianças): Rifampicina VO.\n• Alternativa em adultos não gestantes: Ciprofloxacino dose única VO (mais prático).\n• Gestantes: Ceftriaxona 250 mg IM dose única (aplicação em unidade de saúde).\nOrientar que rifampicina deixa urina/lágrimas alaranjadas e reduz a eficácia de anticoncepcionais hormonais. Não dispensa vacinação ou vigilância de febre/cefaleia/petéquias.",
+    "items": [
+      {
+        "name": "Rifampicina 300 mg (1ª escolha — contactante adulto)",
+        "via": "VO",
+        "qty": "8 cápsulas",
+        "poso": "600 mg (2 cápsulas) VO de 12/12h por 2 dias (total: 4 doses)."
+      },
+      {
+        "name": "Ciprofloxacino 500 mg (alternativa em adulto não gestante)",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "500 mg VO em dose única."
+      }
+    ]
+  },
+  {
+    "id": "tpl_pah_pav_ps",
+    "name": "Pneumonia hospitalar / PAV — internamento",
+    "type": "internamento",
+    "obs": "SELECIONAR UM ÚNICO ESQUEMA EMPÍRICO conforme risco de MDR, Pseudomonas e MRSA (ajustar pela epidemiologia local/CCIH e descalonar em 48–72 h após culturas).\n• Precoce (< 5 dias de internação) sem fatores de risco para MDR: Ceftriaxona 2 g EV 1x/dia OU Levofloxacino 750 mg EV 1x/dia.\n• Risco de Pseudomonas (tardia ≥ 5 dias, ATB EV nos últimos 90 dias, choque séptico, SDRA, TRS aguda): Cefepima 2 g EV 8/8h OU Piperacilina + tazobactam 4,5 g EV 6/6h.\n• Risco de MRSA (ATB EV nos últimos 90 dias, prevalência na unidade > 10–20%, choque ou colonização prévia): ADICIONAR Vancomicina OU Linezolida (NUNCA usar daptomicina em pneumonia — inativada pelo surfactante).\n• Risco de ESBL / choque séptico / falha terapêutica: Meropenem 1 g EV 8/8h (+ anti-MRSA se indicado).\n• Isolamento/alto risco de Pseudomonas MDR ou carbapenemase (KPC/OXA-48): Ceftolozana + tazobactam 3 g EV 8/8h (Pseudomonas MDR) OU Ceftazidima + avibactam 2,5 g EV 8/8h (KPC/OXA-48); se MBL (NDM), associar Aztreonam.\n• EXAMES OBRIGATÓRIOS ANTES DO ATB (sem atrasar início se grave): 2 pares de hemoculturas, cultura de secreção respiratória (escarro, aspirado traqueal quantitativo ou LBA), imagem torácica, hemograma, função renal, eletrólitos, PCR/procalcitonina, lactato e gasometria.\n• DURAÇÃO HABITUAL: 7 dias (estender somente se evolução lenta, empiema, abscesso ou necrose).\n• Referências: IDSA/ATS 2016 HAP/VAP Guidelines.",
+    "items": [
+      {
+        "name": "Ceftriaxona 1 g (opção precoce sem risco MDR)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV 1x/dia."
+      },
+      {
+        "name": "Cefepime 1 g (antipseudomonas)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g (alternativa antipseudomonas + anaeróbios)",
+        "via": "EV",
+        "qty": "1 frasco por dose",
+        "poso": "4,5 g EV de 6/6h."
+      },
+      {
+        "name": "Meropeném 1 g (se risco ESBL / choque séptico)",
+        "via": "EV",
+        "qty": "1 frasco (1 g) por dose",
+        "poso": "1 g EV de 8/8h (choque/CIM elevada: 2 g EV de 8/8h em infusão estendida)."
+      },
+      {
+        "name": "Vancomicina 500 mg (se risco MRSA)",
+        "via": "EV",
+        "qty": "15 a 20 mg/kg/dose",
+        "poso": "Ataque: 20–25 mg/kg EV. Manutenção: 15–20 mg/kg EV de 8/8h a 12/12h (infusão ≥ 60 min)."
+      },
+      {
+        "name": "Linezolida 600 mg (alternativa anti-MRSA / lesão renal)",
+        "via": "EV / VO",
+        "qty": "1 bolsa ou comprimido",
+        "poso": "600 mg EV ou VO de 12/12h."
+      },
+      {
+        "name": "Ceftolozana + Tazobactam 1,5 g (resgate Pseudomonas MDR)",
+        "via": "EV",
+        "qty": "2 frascos (3 g) por dose",
+        "poso": "3 g EV de 8/8h em infusão de 1 h."
+      },
+      {
+        "name": "Ceftazidima + Avibactam 2,5 g (resgate KPC/OXA-48)",
+        "via": "EV",
+        "qty": "1 frasco (2,5 g) por dose",
+        "poso": "2,5 g EV de 8/8h em infusão de 2 h."
+      },
+      {
+        "name": "Aztreonam 2 g (associar à Ceftazidima + Avibactam se MBL)",
+        "via": "EV",
+        "qty": "1 frasco (2 g) por dose",
+        "poso": "2 g EV de 8/8h em infusão estendida."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (solução isotônica)",
+        "via": "EV",
+        "qty": "500 a 1.000 mL",
+        "poso": "500 a 1.000 mL EV de 12/12h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "8 mg EV até de 8/8h ACM."
+      },
+      {
+        "name": "Cuidados gerais e suporte respiratório",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Cabeceira 30°–45°; higiene oral com clorexidina; oxigenoterapia titular para SpO₂ 92–96% (88–92% se DPOC/hipercapnia); monitorização multiparamétrica contínua; balanço hídrico; fisioterapia respiratória; reavaliar culturas e procalcitonina em 48–72 h para descalonamento; profilaxia de TEV e úlcera de estresse conforme indicação."
+      }
+    ]
+  },
+  {
+    "id": "tpl_fasceite_necrotizante_ps",
+    "name": "Fasceíte necrotizante — internamento/CTI",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA CIRÚRGICA — NÃO ATRASAR DESBRIDAMENTO CIRÚRGICO (idealmente < 6–12 h) para exames de imagem se suspeita clínica forte (dor desproporcional, crepitação, bolhas hemorrágicas, necrose cutânea, rápida progressão, choque).\n• ESQUEMA EMPÍRICO INICIAL OBRIGATÓRIO (polimicrobiano + MRSA + antitoxina):\n  - Piperacilina + tazobactam 4,5 g EV 6/6h (OU Meropenem 1 g EV 8/8h se internação prévia, choque grave ou risco de ESBL)\n  - + Vancomicina OU Linezolida\n  - + Clindamicina 900 mg EV 8/8h (ação antitoxina contra Streptococcus pyogenes e Clostridium).\n• RESGATE MDR (KPC/OXA-48/MBL e VRE): Ceftazidima + avibactam (+ Aztreonam se MBL) + Linezolida ou Daptomicina.\n• CHOQUE TÓXICO ESTREPTOCÓCICO: considerar imunoglobulina humana IV (IVIG) adjuvante conforme protocolo/CTI.\n• RESSUSCITAÇÃO: cristaloides balanceados/SF 0,9% (30 mL/kg se hipoperfusão), noradrenalina se PAM < 65 mmHg refratária, analgesia otimizada.\n• EXAMES: 2 pares de hemoculturas, cultura/Gram do tecido profundo intraoperatório, hemograma, PCR, sódio, creatinina, glicemia (escore LRINEC como adjuvante — escore baixo não exclui), lactato, gasometria, CPK, coagulograma e tipagem sanguínea/reserva.\n• DURAÇÃO: manter até controle cirúrgico completo + estabilidade clínica/ausência de febre por 48–72 h (geralmente 7–14 dias). Reabordagem cirúrgica programada em 24 h.\n• Referências: IDSA 2014 SSTI Guidelines; WSES 2018 SSTI Consensus.",
+    "items": [
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g (1ª escolha polimicrobiana)",
+        "via": "EV",
+        "qty": "1 frasco por dose",
+        "poso": "4,5 g EV de 6/6h."
+      },
+      {
+        "name": "Meropeném 1 g (substituir Pipe+Tazo se risco ESBL / choque)",
+        "via": "EV",
+        "qty": "1 frasco (1 g) por dose",
+        "poso": "1 g EV de 8/8h."
+      },
+      {
+        "name": "Vancomicina 500 mg (cobertura MRSA)",
+        "via": "EV",
+        "qty": "15 a 20 mg/kg/dose",
+        "poso": "Ataque: 20–25 mg/kg EV. Manutenção: 15–20 mg/kg EV de 8/8h a 12/12h (infusão ≥ 60 min)."
+      },
+      {
+        "name": "Linezolida 600 mg (alternativa anti-MRSA / antitoxina / LRA)",
+        "via": "EV / VO",
+        "qty": "1 bolsa ou comprimido",
+        "poso": "600 mg EV ou VO de 12/12h."
+      },
+      {
+        "name": "Clindamicina 600 mg/4 mL (supressão de toxinas)",
+        "via": "EV",
+        "qty": "900 mg (6 mL) por dose",
+        "poso": "900 mg EV de 8/8h."
+      },
+      {
+        "name": "Ceftazidima + Avibactam 2,5 g (resgate KPC/OXA-48)",
+        "via": "EV",
+        "qty": "1 frasco (2,5 g) por dose",
+        "poso": "2,5 g EV de 8/8h em infusão de 2 h."
+      },
+      {
+        "name": "Aztreonam 2 g (associar se MBL)",
+        "via": "EV",
+        "qty": "1 frasco (2 g) por dose",
+        "poso": "2 g EV de 8/8h em infusão estendida."
+      },
+      {
+        "name": "Daptomicina 500 mg (resgate MRSA/VRE)",
+        "via": "EV",
+        "qty": "6 a 10 mg/kg/dose",
+        "poso": "6 a 10 mg/kg EV 1x/dia em infusão de 30 min."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (ressuscitação volêmica)",
+        "via": "EV",
+        "qty": "500 a 1.000 mL",
+        "poso": "30 mL/kg EV nas primeiras 3 h se hipoperfusão; titular conforme resposta."
+      },
+      {
+        "name": "Noradrenalina 4 mg/4 mL (se choque séptico)",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5% (64 mcg/mL)",
+        "poso": "0,01 a 1,5 mcg/kg/min EV em BIC (titular para PAM ≥ 65 mmHg)."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Morfina 10 mg/mL (se dor intensa)",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9% (1 mg/mL)",
+        "poso": "2 a 4 mg EV lento ACM."
+      },
+      {
+        "name": "Cuidados gerais e preparo cirúrgico",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Acionamento imediato de cirurgia geral/plástica/ortopedia e CTI; dieta zero; demarcação da borda do eritema com caneta a cada 1–2 h; reserva de hemocomponentes; precaução de contato; monitorização hemodinâmica contínua, SVD para débito urinário (≥ 0,5 mL/kg/h) e controle glicêmico."
+      }
+    ]
+  },
+  {
+    "id": "tpl_intra_abdominal_ps",
+    "name": "Infecção intra-abdominal / peritonite / colangite — internamento",
+    "type": "internamento",
+    "obs": "CONTROLE DO FOCO É ESSENCIAL (cirurgia, drenagem percutânea ou CPRE na colangite obstrutiva).\n• ESCOLHER UM ÚNICO ESQUEMA EMPÍRICO:\n  - Comunitária leve/moderada (sem risco de Pseudomonas/ESBL): Ceftriaxona 2 g EV 1x/dia + Metronidazol 500 mg EV 8/8h.\n  - Grave, hospitalar, imunossuprimido ou ATB recente: Piperacilina + tazobactam 4,5 g EV 6/6h (cobre Enterococo) OU Cefepima 2 g EV 8/8h + Metronidazol 500 mg EV 8/8h.\n  - Risco de ESBL em paciente estável sem Pseudomonas: Ertapenem 1 g EV 1x/dia.\n  - Choque séptico, necrose pancreática infectada ou falha à 2ª linha: Meropenem 1 g EV 8/8h (± Vancomicina se MRSA/Enterococo).\n  - Gram − produtor de carbapenemase (KPC/OXA-48/MBL): Ceftazidima + avibactam 2,5 g EV 8/8h + Metronidazol 500 mg EV 8/8h (associar Aztreonam se MBL).\n• COLANGITE AGUDA (Tokyo 2018): Grau I (leve), Grau II (moderada — drenagem precoce), Grau III (grave / disfunção orgânica — drenagem biliar de urgência por CPRE).\n• EXAMES: 2 pares de hemoculturas (e líquido ascítico/biliar/peritoneal quando puncionado), hemograma, bilirrubinas, FA/GGT, TGO/TGP, amilase/lipase, PCR, lactato, função renal, eletrólitos, coagulograma, gasometria. Imagem: USG abdome (biliar) ou TC abdome com contraste.\n• DURAÇÃO: 4 dias após controle adequado do foco (peritonite/colangite resolvida); 5–7 dias se controle incompleto ou bacteremia associada.\n• Referências: SIS/IDSA Intra-Abdominal Infection Guidelines; WSES 2020; Tokyo Guidelines 2018.",
+    "items": [
+      {
+        "name": "Ceftriaxona 1 g (1ª escolha comunitária)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV 1x/dia."
+      },
+      {
+        "name": "Metronidazol 500 mg/100 mL (anaeróbios)",
+        "via": "EV",
+        "qty": "1 frasco por dose",
+        "poso": "500 mg EV de 8/8h."
+      },
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g (grave / hospitalar)",
+        "via": "EV",
+        "qty": "1 frasco por dose",
+        "poso": "4,5 g EV de 6/6h."
+      },
+      {
+        "name": "Cefepime 1 g (alternativa grave — associar Metronidazol)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Ertapenem 1 g (ESBL estável sem Pseudomonas)",
+        "via": "EV",
+        "qty": "1 frasco (1 g) por dose",
+        "poso": "1 g EV 1x/dia em infusão de 30 min."
+      },
+      {
+        "name": "Meropeném 1 g (choque séptico / ESBL + Pseudomonas)",
+        "via": "EV",
+        "qty": "1 frasco (1 g) por dose",
+        "poso": "1 g EV de 8/8h."
+      },
+      {
+        "name": "Vancomicina 500 mg (se risco MRSA / Enterococo)",
+        "via": "EV",
+        "qty": "15 a 20 mg/kg/dose",
+        "poso": "Ataque: 20–25 mg/kg EV. Manutenção: 15–20 mg/kg EV de 8/8h a 12/12h (infusão ≥ 60 min)."
+      },
+      {
+        "name": "Ceftazidima + Avibactam 2,5 g (resgate KPC/OXA-48 — associar Metronidazol)",
+        "via": "EV",
+        "qty": "1 frasco (2,5 g) por dose",
+        "poso": "2,5 g EV de 8/8h em infusão de 2 h."
+      },
+      {
+        "name": "Aztreonam 2 g (associar se MBL)",
+        "via": "EV",
+        "qty": "1 frasco (2 g) por dose",
+        "poso": "2 g EV de 8/8h em infusão estendida."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (solução isotônica)",
+        "via": "EV",
+        "qty": "500 a 1.000 mL",
+        "poso": "500 a 1.000 mL EV de 12/12h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "8 mg EV até de 8/8h ACM."
+      },
+      {
+        "name": "Cuidados gerais e controle de foco",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Dieta zero até avaliação cirúrgica/endoscópica; acionar cirurgia geral (ou endoscopia para CPRE se colangite obstrutiva); monitorização multiparamétrica e balanço hídrico; sonda nasogástrica se vômitos/íleo/distensão importante; profilaxia de TEV e úlcera de estresse conforme risco."
+      }
+    ]
+  },
+  {
+    "id": "tpl_eap_ps",
+    "name": "Edema agudo de pulmão (EAP) — internamento/PS",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA CARDIOVASCULAR — PRIORIDADE: VNI PRECOCE + VASODILATADOR (se PAS ≥ 110 mmHg) + DIURÉTICO EV + IDENTIFICAR FATOR PRECIPITANTE (\"CHAMPIT\": SCA, emergência hipertensiva, arritmia, causa mecânica aguda, TEP, infecção, tamponamento).\n• POSICIONAMENTO E OXIGENAÇÃO: cabeceira 90° (pernas pendentes se possível); O₂ suplementar se SpO₂ < 90% (alvo 92–96%; DPOC: 88–92%); iniciar VNI imediatamente (CPAP 5–10 cmH₂O ou BiPAP EPAP 5–8 / IPAP 12–15 cmH₂O) se desconforto respiratório ou hipoxemia (salvo contraindicações: parada respiratória, rebaixamento/ECG ≤ 8, vômitos incoercíveis, instabilidade hemodinâmica grave).\n• EAP HIPERTENSIVO / SCAPE (PAS ≥ 160 mmHg): vasodilatador é a pedra angular — nitroglicerina EV em BIC em titulação rápida (doses altas se necessário) ou nitroprussiato EV se refratário / insuficiência mitral ou aórtica aguda grave. Dinitrato de isossorbida SL enquanto prepara BIC.\n• DIURÉTICO: Furosemida EV (20–40 mg se virgem; 1–2,5× dose oral diária se uso crônico). Avaliar resposta diurética em 2 h (meta > 100–150 mL/h ou sódio urinário > 50–70 mEq/L).\n• SE PAS < 90–100 mmHg: NÃO usar vasodilatador nem morfina; conduzir como choque cardiogênico.\n• MORFINA: NÃO recomendada de rotina (maior taxa de IOT e mortalidade); reservar para ansiedade/dispneia intensa refratária.\n• EXAMES: ECG imediato (< 10 min), RX tórax / ultrassom pulmonar (linhas B bilaterais), troponina seriada, BNP/NT-proBNP, gasometria arterial + lactato, função renal, eletrólitos (Na+, K+, Mg2+), hemograma, glicemia e ecocardiograma à beira-leito.\n• CONTRAINDICAÇÃO ABSOLUTA A NITRATOS: uso recente de sildenafila/vardenafila (< 24 h) ou tadalafila (< 48 h), estenose aórtica grave (cautela extrema) ou infarto de VD.\n• Referências: ESC 2021 Heart Failure Guidelines; Diretriz SBC de Insuficiência Cardíaca; AHA/ACC/HFSA 2022.",
+    "items": [
+      {
+        "name": "Dinitrato de Isossorbida 5 mg (enquanto prepara BIC; se PAS ≥ 110 mmHg)",
+        "via": "SL",
+        "qty": "1 comprimido SL (até 3 doses)",
+        "poso": "5 mg SL ACM; repetir até mais 2 doses de 5/5 min."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL (1ª escolha — EAP hipertensivo / isquêmico)",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5% (200 mcg/mL)",
+        "poso": "Iniciar 3–6 mL/h (10–20 mcg/min) EV em BIC; titular a cada 5–10 min até 60 mL/h (200 mcg/min)."
+      },
+      {
+        "name": "Nitroprussiato 25 mg/mL (se EAP hipertensivo refratário / IM ou IAo aguda)",
+        "via": "EV (BIC)",
+        "qty": "2 mL + 248 mL SG 5% (200 mcg/mL)",
+        "poso": "Iniciar 0,1–0,3 mcg/kg/min EV em BIC; titular a cada 5–10 min até 5 mcg/kg/min (proteger da luz)."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (4 mL)",
+        "poso": "40 mg EV em bólus (20–40 mg se virgem; 1–2,5x dose oral diária se uso crônico; máx. 600 mg/dia)."
+      },
+      {
+        "name": "Morfina 10 mg/mL (NÃO usar de rotina — apenas dispneia/ansiedade refratária)",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9% (1 mg/mL)",
+        "poso": "2 a 4 mg EV lento ACM."
+      },
+      {
+        "name": "Enoxaparina (profilaxia TEV se indicada)",
+        "via": "SC",
+        "qty": "40 mg (1 seringa/dia)",
+        "poso": "40 mg SC 1x/dia (ClCr < 30: 20–30 mg SC 1x/dia)."
+      },
+      {
+        "name": "Cuidados gerais, VNI e monitorização",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Cabeceira 90° (posição sentada); dieta zero; 2 acessos venosos calibrosos; VNI imediata (CPAP 5–10 cmH₂O ou BiPAP EPAP 5–8 / IPAP 12–15 cmH₂O); monitorização multiparamétrica contínua (ECG, PA a cada 5 min na titulação, SpO₂, FR); SVD se necessário para balanço hídrico rigoroso (meta diurese > 100–150 mL/h); preparar IOT caso falha da VNI em 30–60 min."
+      }
+    ]
+  },
+  {
+    "id": "tpl_choque_cardiogenico_ps",
+    "name": "Choque cardiogênico — internamento/CTI",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA HEMODINÂMICA — INTERNAÇÃO EM CTI / UNIDADE CORONARIANA E ACIONAMENTO DE \"SHOCK TEAM\" / HEMODINÂMICA.\n• CAUSA MAIS FREQUENTE (IAM/SCA): acionar CATE/angioplastia primária DE EMERGÊNCIA (tratar apenas a artéria culpada — CULPRIT-SHOCK). Se associado a SCA: AAS + inibidor P2Y12 (atenção se cirurgia cardíaca de emergência suspeita) + anticoagulação.\n• CLASSIFICAÇÃO SCAI: A (risco), B (início — hipotensão sem hipoperfusão), C (clássico — hipoperfusão exigindo suporte), D (deterioração), E (extremo / PCR refratária).\n• VASOPRESSOR DE 1ª ESCOLHA: Noradrenalina EV em BIC (meta PAM ≥ 65 mmHg). Evitar dopamina de rotina (maior risco de arritmia e mortalidade — SOAP II). Vasopressina pode ser associada em choque refratário.\n• INOTRÓPICO (corrigir baixo débito cardíaco): Dobutamina EV em BIC (1ª escolha). Milrinona ou Levosimendana como alternativas se betabloqueio crônico ou hipertensão pulmonar grave (cautela com vasodilatação/hipotensão e função renal).\n• VOLUME: EVITAR bólus agressivo (apenas prova volêmica cautelosa de 250 mL se ausência de congestão pulmonar / sinais de pré-carga baixa).\n• O QUE EVITAR NA FASE AGUDA: betabloqueadores, IECA/BRA, vasodilatadores enquanto hipotenso, bloqueadores de canal de cálcio não di-hidropiridínicos e BIA de rotina no IAM sem complicação mecânica.\n• SUPORTE MECÂNICO CIRCULATÓRIO: considerar precocemente (ECMO-VA, Impella ou BIA em complicação mecânica aguda como CIV/IM aguda) se choque refratário (SCAI C–E).\n• EXAMES: ECG imediato (< 10 min), ecocardiograma transtorácico à beira-leito imediato (FE, VD, complicações mecânicas, tamponamento), troponina, BNP/NT-proBNP, lactato seriado (2/2–4/4 h), gasometria arterial e venosa central (SvO₂), função renal, eletrólitos, transaminases/bilirrubinas, coagulograma, hemograma e RX tórax.\n• Referências: ESC 2021 Heart Failure Guidelines; AHA Scientific Statement on Cardiogenic Shock; SCAI Shock Classification.",
+    "items": [
+      {
+        "name": "Noradrenalina 4 mg/4 mL (vasopressor de 1ª escolha)",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas (16 mL) + 234 mL SG 5% (64 mcg/mL)",
+        "poso": "0,01 a 1,5 mcg/kg/min EV em BIC (titular para PAM ≥ 65 mmHg)."
+      },
+      {
+        "name": "Dobutamina 250 mg/20 mL (inotrópico de 1ª escolha)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 mL) + 230 mL SF 0,9% ou SG 5% (1.000 mcg/mL)",
+        "poso": "2,5 a 20 mcg/kg/min EV em BIC."
+      },
+      {
+        "name": "Vasopressina 20 UI/mL (adjuvante em choque refratário)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 UI) + 99 mL SF 0,9% (0,2 UI/mL)",
+        "poso": "0,01 a 0,04 UI/min EV em BIC (dose fixa habitual: 0,03 UI/min)."
+      },
+      {
+        "name": "Milrinona 20 mg/20 mL (alternativa inotrópica — cautela com hipotensão)",
+        "via": "EV (BIC)",
+        "qty": "1 ampola (20 mL) + 80 mL SF 0,9% ou SG 5% (200 mcg/mL)",
+        "poso": "0,375 a 0,750 mcg/kg/min EV em BIC (ajustar se ClCr < 50 mL/min)."
+      },
+      {
+        "name": "Levosimendana 2,5 mg/mL (alternativa em uso crônico de betabloqueador)",
+        "via": "EV (BIC)",
+        "qty": "5 mL (12,5 mg) + 495 mL SG 5% (25 mcg/mL)",
+        "poso": "0,05 a 0,2 mcg/kg/min EV em BIC por 24 h."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL (após estabilização pressórica, se congestão)",
+        "via": "EV",
+        "qty": "40 mg (4 mL)",
+        "poso": "20 a 40 mg EV em bólus ACM."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (apenas prova volêmica cautelosa se sem congestão)",
+        "via": "EV",
+        "qty": "250 mL",
+        "poso": "250 mL EV em 15–30 min se ausência de congestão pulmonar; reavaliar."
+      },
+      {
+        "name": "AAS 100 mg (se etiologia coronariana / SCA)",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "Ataque: 300 mg VO mastigado imediatamente. Manutenção: 100 mg VO 1x/dia."
+      },
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL — se SCA / pré-CATE)",
+        "via": "EV (BIC)",
+        "qty": "5 mL (25.000 UI) + 245 mL SF 0,9%",
+        "poso": "Ataque: 60–80 UI/kg EV (máx. 5.000 UI). Manutenção: 12–18 UI/kg/h EV em BIC, ajustando pelo PTTa."
+      },
+      {
+        "name": "Cuidados gerais e monitorização invasiva",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Acionar CTI/UCO e hemodinâmica imediatamente; dieta zero; acesso venoso central (para DVA + SvO₂) e pressão arterial invasiva (PAI); monitorização multiparamétrica contínua; SVD para débito urinário horário (meta ≥ 0,5 mL/kg/h); lactato arterial e gasometria seriados; balanço hídrico rigoroso; controle glicêmico; considerar IOT + VM precoce se acidose grave, fadiga respiratória ou hipoxemia refratária (cuidado na indução com agentes hipotensores)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tvp_alta",
+    "name": "TVP proximal/distal estável — alta ambulatorial (DOAC)",
+    "type": "comum",
+    "obs": "ESCOLHER APENAS UM ANTICOAGULANTE ORAL (DOACs são 1ª escolha pela ESC/ASH/SBACV em relação à varfarina na maioria dos adultos não gestantes).\n• Rivaroxabana: 15 mg VO 12/12h × 21 dias (com refeição) → seguida por 20 mg VO 1x/dia.\n• Apixabana: 10 mg (2 cp de 5 mg) VO 12/12h × 7 dias → seguida por 5 mg VO 12/12h.\n• CONTRAINDICAÇÕES AOS DOACs: gestação/lactação (preferir enoxaparina SC), síndrome antifosfolípide (SAF) tripla-positiva (preferir varfarina), válvula mecânica, ClCr < 15 mL/min (rivaroxabana/apixabana — avaliar caso a caso com hemato/nefro) e hepatopatia Child C.\n• DEAMBULAÇÃO E MEIA ELÁSTICA: incentivar deambulação precoce conforme tolerância (NÃO exigir repouso absoluto no leito); meia de compressão elástica (20–30 ou 30–40 mmHg) é útil para alívio de edema/dor, sem indicação rotineira isolada para prevenção de síndrome pós-trombótica.\n• SINAIS DE ALARME (retornar imediatamente ao PS): dispneia súbita, dor torácica pleurítica, síncope, hemoptise (suspeita de TEP), piora acentuada do edema/cianose ou sangramento ativo.\n• DURAÇÃO: 3 meses (fator de risco transitório maior); ≥ 3–6 meses ou indefinida (não provocada, recorrente ou câncer ativo — reavaliar risco × benefício em 3 meses).\n• Referências: ASH 2020 VTE Guidelines; CHEST 2021; Diretriz SBACV de TVP.",
+    "items": [
+      {
+        "name": "Rivaroxabana 15 mg (fase inicial — dias 1 a 21)",
+        "via": "VO",
+        "qty": "42 comprimidos",
+        "poso": "15 mg (1 comprimido) VO de 12/12h com refeição por 21 dias."
+      },
+      {
+        "name": "Rivaroxabana 20 mg (manutenção — a partir do dia 22)",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "20 mg (1 comprimido) VO 1x/dia com refeição."
+      },
+      {
+        "name": "Apixabana 5 mg (alternativa à Rivaroxabana)",
+        "via": "VO",
+        "qty": "88 comprimidos (1º mês)",
+        "poso": "10 mg (2 cp) VO de 12/12h por 7 dias; depois 5 mg (1 cp) VO de 12/12h."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "1 g (1 comprimido) VO até de 6/6h ACM."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tvp_internamento",
+    "name": "TVP extensa / alto risco — internamento",
+    "type": "internamento",
+    "obs": "CRITÉRIOS DE INTERNAMENTO NA TVP: flegmasia cerúlea/alba dolens (ameaça de membro), TVP iliofemoral extensa muito sintomática, suspeita de TEP associado, alto risco de sangramento / necessidade de reversibilidade rápida, insuficiência renal grave (ClCr < 30 mL/min), gestação de risco ou ausência de suporte domiciliar/acesso à medicação.\n• ANTICOAGULAÇÃO PARENTERAL (selecionar apenas uma opção):\n  - Enoxaparina SC: 1 mg/kg SC 12/12h (ClCr < 30 mL/min: 1 mg/kg SC 1x/dia). Preferida em gestantes e como ponte para varfarina.\n  - HNF EV em BIC: se ClCr < 15–30 mL/min, alto risco hemorrágico ou possível intervenção/trombólise (fácil reversão com protamina).\n• PONTE PARA VARFARINA (quando indicada — ex.: SAF, válvula mecânica, DRC grave): iniciar junto com HBPM/HNF e manter sobreposição por ≥ 5 dias E até INR 2,0–3,0 por 24 h.\n• FLEGMASIA CERÚLEA DOLENS (edema maciço, cianose, dor intensa, isquemia venosa): emergência vascular — acionar cirurgia vascular para trombectomia / trombólise dirigida por cateter.\n• FILTRO DE VEIA CAVA INFERIOR: reservar apenas para contraindicação absoluta à anticoagulação ou recorrência de TEP apesar de anticoagulação terapêutica adequada.\n• EXAMES: hemograma (plaquetas basais), coagulograma (INR/TTPa), função renal (ClCr), eletrólitos, hepatograma, beta-HCG em mulheres em idade fértil e D-dímero (se diagnóstico pendente).\n• Referências: ASH 2020 VTE Guidelines; CHEST 2021; Diretriz SBACV de TVP.",
+    "items": [
+      {
+        "name": "Enoxaparina (1ª escolha se ClCr ≥ 30 mL/min / gestante)",
+        "via": "SC",
+        "qty": "1 mg/kg/dose",
+        "poso": "1 mg/kg SC de 12/12h (ClCr < 30 mL/min: 1 mg/kg SC 1x/dia)."
+      },
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL — ClCr < 30 / risco hemorrágico / intervenção)",
+        "via": "EV (BIC)",
+        "qty": "5 mL (25.000 UI) + 245 mL SF 0,9%",
+        "poso": "Ataque: 80 UI/kg EV em bólus (máx. 5.000 UI). Manutenção: 18 UI/kg/h EV em BIC, ajustando pelo PTTa a cada 6 h."
+      },
+      {
+        "name": "Varfarina 5 mg (somente se indicada transição para AVK)",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "5 mg VO 1x/dia inicialmente; ajustar pelo INR (alvo 2,0–3,0)."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Morfina 10 mg/mL (se dor intensa / flegmasia)",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9% (1 mg/mL)",
+        "poso": "2 a 4 mg EV lento ACM."
+      },
+      {
+        "name": "Cuidados gerais e vigilância vascular",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Monitorização de sinais vitais e SpO₂ (atentar para TEP); exame vascular seriado (pulsos, enchimento capilar, cor, temperatura e circunferência do membro); vigiar sangramentos e queda de plaquetas (plaquetopenia induzida por heparina — HIT); deambulação conforme tolerância após exclusão de instabilidade/TEP; acionar cirurgia vascular se flegmasia ou TVP iliofemoral extensa."
+      }
+    ]
+  },
+  {
+    "id": "tpl_oaa_ps",
+    "name": "Oclusão arterial aguda — internamento/emergência vascular",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA VASCULAR (RISCO DE PERDA DE MEMBRO E ÓBITO) — ACIONAMENTO IMEDIATO DA CIRURGIA VASCULAR.\n• ANTICOAGULAÇÃO PLENA IMEDIATA (salvo contraindicação absoluta como sangramento ativo grave): HNF EV em BIC é a 1ª escolha pela reversibilidade imediata antes de embolectomia/trombólise/bypass.\n• CLASSIFICAÇÃO DE RUTHERFORD (define conduta e urgência):\n  - Grau I (viável): sem perda sensorial/motora, Doppler arterial e venoso audíveis → anticoagulação + imagem (Angio-TC) + revascularização sem urgência extrema.\n  - Grau IIa (ameaçado marginalmente): déficit sensitivo mínimo (artelhos), sem déficit motor, arterial inaudível / venoso audível → anticoagulação + imagem rápida + revascularização urgente.\n  - Grau IIb (ameaçado imediatamente): dor em repouso, déficit sensitivo além dos artelhos, déficit motor leve/moderado → Revascularização DE EMERGÊNCIA (NÃO atrasar por Angio-TC!).\n  - Grau III (irreversível): anestesia profunda, paralisia rígida, arterial e venoso inaudíveis → amputação primária (tentar revascularizar pode causar síndrome de reperfusão fatal!).\n• PROTEÇÃO DO MEMBRO: manter em posição neutra ou levemente pendente (NÃO elevar acima do coração!); proteger contra trauma/pressão (NÃO aplicar calor local nem bolsa quente!).\n• PÓS-REVASCULARIZAÇÃO: vigiar síndrome compartimental (dor desproporcional ao estiramento passivo, tensão muscular → fasciotomia precoce) e rabdomiólise/reperfusão (hipercalemia, acidose metabólica, mioglobinúria, LRA → hidratação vigorosa e monitorização de K+ e CK).\n• INVESTIGAR ETIOLOGIA: embolia (FA, trombo intracavitário, aneurisma, endocardite) vs. trombose in situ (DAOP prévia, hipercoagulabilidade, dissecção, trauma).\n• EXAMES: ECG imediato (pesquisar FA/IAM!), hemograma, coagulograma, função renal, eletrólitos (K+!), CK/CPK, lactato, gasometria venosa/arterial, troponina e tipagem sanguínea/reserva.\n• Referências: ESVS 2020 Acute Limb Ischaemia Guidelines; SVS/AHA Guidelines; SBACV.",
+    "items": [
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL — anticoagulação imediata)",
+        "via": "EV (BIC)",
+        "qty": "5 mL (25.000 UI) + 245 mL SF 0,9%",
+        "poso": "Ataque: 80 UI/kg EV em bólus (máx. 5.000 UI). Manutenção: 18 UI/kg/h EV em BIC, ajustando pelo PTTa a cada 6 h."
+      },
+      {
+        "name": "Morfina 10 mg/mL (analgesia potente)",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9% (1 mg/mL)",
+        "poso": "2 a 4 mg EV lento ACM."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "8 mg EV até de 8/8h ACM."
+      },
+      {
+        "name": "Soro fisiológico 0,9% (hidratação / proteção renal)",
+        "via": "EV",
+        "qty": "1.000 mL",
+        "poso": "500 a 1.000 mL EV de 8/8h a 12/12h (ajustar para débito urinário ≥ 1 mL/kg/h se rabdomiólise)."
+      },
+      {
+        "name": "AAS 100 mg (após definição com equipe vascular se aterotrombótica)",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "Ataque: 300 mg VO mastigado. Manutenção: 100 mg VO 1x/dia."
+      },
+      {
+        "name": "Cuidados gerais e proteção do membro",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Acionar cirurgia vascular imediatamente; dieta zero; manter membro em posição neutra/levemente pendente (NÃO elevar); proteger proeminências ósseas com algodão ortopédico (NÃO aquecer o membro); monitorização multiparamétrica contínua (ECG para FA, PA, SpO₂); SVD para controle de diurese e aspecto urinário; avaliação horária de sensibilidade, motricidade, perfusão e compartimentos musculares."
       }
     ]
   }

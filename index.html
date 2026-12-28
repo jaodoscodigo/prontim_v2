@@ -209,6 +209,36 @@
       background-color: #ffffff !important;
       color: #0f172a !important;
     }
+    html.dark #atestado-live-preview {
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+      border-color: #cbd5e1 !important;
+    }
+    html.dark #atestado-live-preview .text-slate-900 { color: #0f172a !important; }
+    html.dark #atestado-live-preview .text-slate-800 { color: #1e293b !important; }
+    html.dark #atestado-live-preview .text-slate-700 { color: #334155 !important; }
+    html.dark #atestado-live-preview .text-slate-600 { color: #475569 !important; }
+    html.dark #atestado-live-preview .text-slate-500 { color: #64748b !important; }
+    html.dark #atestado-live-preview .border-slate-900 { border-color: #0f172a !important; }
+    html.dark #atestado-live-preview .border-slate-800 { border-color: #1e293b !important; }
+    html.dark #atestado-live-preview .border-slate-300 { border-color: #cbd5e1 !important; }
+    html.dark #atestado-live-preview .border-slate-200 { border-color: #e2e8f0 !important; }
+    html.dark #atestado-live-preview .bg-slate-50 { background-color: #f8fafc !important; }
+    html.dark #exame-live-preview {
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+      border-color: #cbd5e1 !important;
+    }
+    html.dark #exame-live-preview .text-slate-900 { color: #0f172a !important; }
+    html.dark #exame-live-preview .text-slate-800 { color: #1e293b !important; }
+    html.dark #exame-live-preview .text-slate-700 { color: #334155 !important; }
+    html.dark #exame-live-preview .text-slate-600 { color: #475569 !important; }
+    html.dark #exame-live-preview .text-slate-500 { color: #64748b !important; }
+    html.dark #exame-live-preview .border-slate-900 { border-color: #0f172a !important; }
+    html.dark #exame-live-preview .border-slate-800 { border-color: #1e293b !important; }
+    html.dark #exame-live-preview .border-slate-300 { border-color: #cbd5e1 !important; }
+    html.dark #exame-live-preview .border-slate-200 { border-color: #e2e8f0 !important; }
+    html.dark #exame-live-preview .bg-slate-50 { background-color: #f8fafc !important; }
     html.dark footer {
       background-color: #0c1322 !important;
       border-color: #2b3c55 !important;
@@ -315,6 +345,12 @@
         <button id="tab-atendimento" onclick="switchTab('atendimento')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white whitespace-nowrap transition">
           Atendimento & Prescrição
         </button>
+        <button id="tab-atestados" onclick="switchTab('atestados')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+          Atestados
+        </button>
+        <button id="tab-exames" onclick="switchTab('exames')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+          Exames
+        </button>
         <button id="tab-templates" onclick="switchTab('templates')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
           Receituários Padrões
         </button>
@@ -325,7 +361,7 @@
           Doenças & Protocolos
         </button>
         <button id="tab-atb" onclick="switchTab('atb')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
-          Espectro ATB
+          Antibioticoterapia
         </button>
       </div>
       <button type="button" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Alternar modo noturno" title="Alternar modo noturno" class="shrink-0 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold flex items-center gap-1.5 whitespace-nowrap transition">
@@ -578,24 +614,396 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-3">
         <div>
           <h2 class="text-sm font-extrabold text-slate-900">Espectro de ação dos antibióticos</h2>
-          <p class="text-xs text-slate-500 mt-0.5">Cobertura habitual por grupo de microrganismos e contra bactérias resistentes.</p>
+          <p class="text-xs text-slate-500 mt-0.5">Cobertura habitual por grupo de microrganismos, bactérias resistentes e guia rápido de escalonamento.</p>
         </div>
-        <input id="atb-search" type="text" oninput="renderAtbSpectrum()" placeholder="Buscar antibiótico..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 outline-none" />
-        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-600">
-          <span class="inline-flex items-center gap-1.5"><span class="atb-on atb-legend">●</span> Cobre</span>
-          <span class="inline-flex items-center gap-1.5"><span class="atb-part atb-legend">◐</span> Cobertura parcial ou limitada</span>
-          <span class="inline-flex items-center gap-1.5"><span class="atb-off atb-legend">—</span> Não cobre</span>
+        <input id="atb-search" type="text" oninput="renderAtbSpectrum()" placeholder="Buscar antibiótico, classe, bactéria ou cenário..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 outline-none" />
+        <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-600">
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <span class="inline-flex items-center gap-1.5"><span class="atb-on atb-legend">●</span> Cobre</span>
+            <span class="inline-flex items-center gap-1.5"><span class="atb-part atb-legend">◐</span> Cobertura parcial ou limitada</span>
+            <span class="inline-flex items-center gap-1.5"><span class="atb-off atb-legend">—</span> Não cobre</span>
+          </div>
+          <a href="#atb-escalation-section" class="font-bold text-teal-700 hover:underline">Ir para Escalonamento ↓</a>
         </div>
       </div>
       <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
-        <h3 class="text-xs font-extrabold text-slate-900 uppercase tracking-wide">Espectro habitual</h3>
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="text-xs font-extrabold text-slate-900 uppercase tracking-wide">Espectro habitual</h3>
+          <span id="atb-base-count" class="text-[11px] font-semibold text-slate-500"></span>
+        </div>
         <div class="atb-scroll"><table class="atb-table" id="atb-table-base"></table></div>
       </div>
       <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
-        <h3 class="text-xs font-extrabold text-slate-900 uppercase tracking-wide">Bactérias resistentes</h3>
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="text-xs font-extrabold text-slate-900 uppercase tracking-wide">Bactérias resistentes (MDR)</h3>
+          <span id="atb-res-count" class="text-[11px] font-semibold text-slate-500"></span>
+        </div>
         <div class="atb-scroll"><table class="atb-table" id="atb-table-res"></table></div>
       </div>
-      <p class="text-[11px] text-slate-500 px-1 leading-relaxed">Resumo didático, adaptado de um quadro de estudo da Medway (Curso de Antibióticos) com ajustes. O espectro real depende da flora local e do antibiograma: confirme com a CCIH. Esquemas e doses por foco de infecção estão nos receituários de sepse.</p>
+
+      <!-- Subtópico: Assistente Interativo de Escalonamento -->
+      <div id="atb-escalation-section" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 space-y-4">
+        <div class="space-y-1">
+          <h3 class="text-sm font-extrabold text-slate-900">Escalonamento de antibioticoterapia</h3>
+          <p class="text-xs text-slate-500 leading-relaxed">Escolha a doença/foco e o antibiótico em uso atual para ver as opções seguintes em ordem crescente de escalonamento e o que cada nova escolha passa a cobrir.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+          <div>
+            <label for="atb-esc-disease" class="block text-xs font-semibold text-slate-600 mb-1">1. Doença / foco infeccioso</label>
+            <select id="atb-esc-disease" onchange="onChangeAtbEscDisease()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></select>
+          </div>
+          <div>
+            <label for="atb-esc-current" class="block text-xs font-semibold text-slate-600 mb-1">2. Antibiótico em uso atualmente</label>
+            <select id="atb-esc-current" onchange="renderAtbEscalation()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></select>
+          </div>
+        </div>
+
+        <div id="atb-escalation-results" class="space-y-3"></div>
+
+        <p class="text-[11px] text-slate-500 border-t border-slate-100 pt-3 leading-relaxed">Antes de escalonar: colete culturas, revise foco não drenado (abscesso, cateter, empiema, obstrução), confira dose/infusão estendida e ajuste renal, e reavalie em 48–72 h para descalonamento.</p>
+      </div>
+
+      <p class="text-[11px] text-slate-500 px-1 leading-relaxed">Resumo didático baseado em IDSA 2024 (AMR Guidance), Sanford Guide e prática hospitalar. O espectro real varia conforme a flora local e o antibiograma: sempre confirme com a CCIH e ajuste pelas culturas.</p>
+    </section>
+
+    <!-- ABA: ATESTADOS -->
+    <section id="view-atestados" class="hidden space-y-5">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-extrabold text-slate-900">Gerador de Atestados e Declarações</h2>
+          <p class="text-xs text-slate-500">Preencha os dados ao lado e acompanhe a pré-visualização pronta para copiar ou imprimir.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="syncAtestadoFromAtendimento(true)" class="px-3.5 py-2 rounded-xl border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-700 text-xs font-bold flex items-center gap-1.5 transition">
+            <i data-lucide="user-check" class="w-4 h-4"></i>
+            Puxar do atendimento
+          </button>
+          <button type="button" onclick="clearAtestadoForm()" class="px-3.5 py-2 rounded-xl border border-red-100 bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold flex items-center gap-1.5 transition">
+            <i data-lucide="trash-2" class="w-4 h-4"></i>
+            Limpar
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
+        <!-- Coluna Esquerda: Formulário -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
+          <div class="space-y-2 border-b border-slate-100 pb-3">
+            <label class="block text-xs font-bold text-slate-700">Tipo de documento</label>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2" role="group" aria-label="Tipo de atestado">
+              <button type="button" id="atestado-type-afastamento" data-atestado-type="afastamento" onclick="setAtestadoType('afastamento')" class="atestado-type-btn px-3 py-2 rounded-xl text-xs font-extrabold border transition text-center leading-tight">
+                Afastamento
+              </button>
+              <button type="button" id="atestado-type-comparecimento" data-atestado-type="comparecimento" onclick="setAtestadoType('comparecimento')" class="atestado-type-btn px-3 py-2 rounded-xl text-xs font-extrabold border transition text-center leading-tight">
+                Comparecimento
+              </button>
+              <button type="button" id="atestado-type-acompanhante" data-atestado-type="acompanhante" onclick="setAtestadoType('acompanhante')" class="atestado-type-btn px-3 py-2 rounded-xl text-xs font-extrabold border transition text-center leading-tight">
+                Acompanhante
+              </button>
+              <button type="button" id="atestado-type-aptidao" data-atestado-type="aptidao" onclick="setAtestadoType('aptidao')" class="atestado-type-btn px-3 py-2 rounded-xl text-xs font-extrabold border transition text-center leading-tight">
+                Aptidão Física
+              </button>
+              <button type="button" id="atestado-type-livre" data-atestado-type="livre" onclick="setAtestadoType('livre')" class="atestado-type-btn px-3 py-2 rounded-xl text-xs font-extrabold border transition text-center leading-tight col-span-2 sm:col-span-2">
+                Texto Livre
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="sm:col-span-2">
+              <label for="atestado-pat-name" class="block text-xs font-semibold text-slate-600 mb-1">Nome do paciente</label>
+              <input id="atestado-pat-name" type="text" oninput="renderAtestadoPreview()" placeholder="Nome completo do paciente" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="atestado-pat-doc" class="block text-xs font-semibold text-slate-600 mb-1">CPF / RG (opcional)</label>
+              <input id="atestado-pat-doc" type="text" oninput="renderAtestadoPreview()" placeholder="000.000.000-00" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <!-- Campos exclusivos: Acompanhante -->
+          <div id="atestado-group-acompanhante" class="hidden grid grid-cols-1 sm:grid-cols-3 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+            <div class="sm:col-span-2">
+              <label for="atestado-comp-name" class="block text-xs font-semibold text-slate-600 mb-1">Nome do acompanhante</label>
+              <input id="atestado-comp-name" type="text" oninput="renderAtestadoPreview()" placeholder="Nome completo do acompanhante" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="atestado-comp-doc" class="block text-xs font-semibold text-slate-600 mb-1">CPF / RG (opcional)</label>
+              <input id="atestado-comp-doc" type="text" oninput="renderAtestadoPreview()" placeholder="000.000.000-00" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="atestado-comp-rel" class="block text-xs font-semibold text-slate-600 mb-1">Parentesco / vínculo (opcional)</label>
+              <input id="atestado-comp-rel" type="text" oninput="renderAtestadoPreview()" placeholder="Ex.: mãe, pai, cônjuge, filho(a)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="atestado-comp-days" class="block text-xs font-semibold text-slate-600 mb-1">Dias (opcional)</label>
+              <input id="atestado-comp-days" type="number" min="1" max="365" oninput="renderAtestadoPreview()" placeholder="Só horário" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <!-- Campos exclusivos: Afastamento -->
+          <div id="atestado-group-afastamento" class="space-y-2.5 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="atestado-days" class="block text-xs font-semibold text-slate-600 mb-1">Dias de afastamento</label>
+                <input id="atestado-days" type="number" min="1" max="365" value="1" oninput="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              </div>
+              <div>
+                <label for="atestado-start-date" class="block text-xs font-semibold text-slate-600 mb-1">A partir de</label>
+                <input id="atestado-start-date" type="date" oninput="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] font-semibold text-slate-500 mr-1">Atalhos:</span>
+              <button type="button" onclick="setAtestadoDays(1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border border-slate-200 bg-white hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 transition">1 dia</button>
+              <button type="button" onclick="setAtestadoDays(2)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border border-slate-200 bg-white hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 transition">2 dias</button>
+              <button type="button" onclick="setAtestadoDays(3)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border border-slate-200 bg-white hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 transition">3 dias</button>
+              <button type="button" onclick="setAtestadoDays(5)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border border-slate-200 bg-white hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 transition">5 dias</button>
+              <button type="button" onclick="setAtestadoDays(7)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border border-slate-200 bg-white hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 transition">7 dias</button>
+              <button type="button" onclick="setAtestadoDays(14)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border border-slate-200 bg-white hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 transition">14 dias</button>
+            </div>
+            <p id="atestado-period-helper" class="text-[11px] text-teal-700 font-semibold"></p>
+          </div>
+
+          <!-- Campos exclusivos: Comparecimento / Acompanhante (horário) -->
+          <div id="atestado-group-horario" class="hidden grid grid-cols-1 sm:grid-cols-3 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+            <div>
+              <label for="atestado-date" class="block text-xs font-semibold text-slate-600 mb-1">Data do atendimento</label>
+              <input id="atestado-date" type="date" oninput="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="atestado-time-start" class="block text-xs font-semibold text-slate-600 mb-1">Hora entrada</label>
+              <input id="atestado-time-start" type="time" oninput="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="atestado-time-end" class="block text-xs font-semibold text-slate-600 mb-1">Hora saída</label>
+              <input id="atestado-time-end" type="time" oninput="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <!-- Campos exclusivos: Aptidão Física -->
+          <div id="atestado-group-aptidao" class="hidden space-y-2 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+            <label for="atestado-aptidao-text" class="block text-xs font-semibold text-slate-600">Finalidade / atividade</label>
+            <input id="atestado-aptidao-text" type="text" value="prática de atividades físicas, exercícios esportivos e academia" oninput="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+          </div>
+
+          <!-- Campos exclusivos: Texto Livre -->
+          <div id="atestado-group-livre" class="hidden space-y-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+            <div>
+              <label for="atestado-custom-title" class="block text-xs font-semibold text-slate-600 mb-1">Título do documento</label>
+              <input id="atestado-custom-title" type="text" value="ATESTADO MÉDICO" oninput="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="atestado-custom-body" class="block text-xs font-semibold text-slate-600 mb-1">Texto do atestado</label>
+              <textarea id="atestado-custom-body" rows="5" oninput="renderAtestadoPreview()" placeholder="Digite o texto completo do atestado..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+            </div>
+          </div>
+
+          <!-- CID-10 (opcional - CFM) -->
+          <div class="rounded-xl border border-slate-200 p-3.5 space-y-2.5">
+            <label class="flex items-start gap-2.5 cursor-pointer select-none">
+              <input id="atestado-include-cid" type="checkbox" onchange="onToggleAtestadoCid()" class="mt-0.5 rounded border-slate-300 text-teal-600 focus:ring-teal-500" />
+              <span class="text-xs font-bold text-slate-700">Incluir CID-10 <span class="font-normal text-slate-500">(somente com autorização expressa do paciente — CFM)</span></span>
+            </label>
+            <div id="atestado-cid-fields" class="hidden space-y-2 pl-6">
+              <input id="atestado-cid" type="text" oninput="renderAtestadoPreview()" placeholder="Ex.: J03.9 ou J03.9 — Amigdalite aguda" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              <label class="flex items-center gap-2 cursor-pointer select-none">
+                <input id="atestado-cid-auth-line" type="checkbox" checked onchange="renderAtestadoPreview()" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500" />
+                <span class="text-[11px] text-slate-600">Exibir linha de assinatura de autorização do paciente para constar o CID</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Observações e opções de emissão -->
+          <div>
+            <label for="atestado-obs" class="block text-xs font-semibold text-slate-600 mb-1">Observações adicionais (opcional)</label>
+            <textarea id="atestado-obs" rows="2" oninput="renderAtestadoPreview()" placeholder="Recomendações, repouso relativo, retorno, restrições..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <div>
+              <label for="atestado-issue-date" class="block text-xs font-semibold text-slate-600 mb-1">Data de emissão</label>
+              <input id="atestado-issue-date" type="date" oninput="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="atestado-copies" class="block text-xs font-semibold text-slate-600 mb-1">Número de vias</label>
+              <select id="atestado-copies" onchange="renderAtestadoPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="1">1 via</option>
+                <option value="2">2 vias (em páginas separadas)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Pré-visualização ao vivo -->
+        <div class="space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold text-slate-700">Pré-visualização do Documento</span>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="copyAtestadoText()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold flex items-center gap-1.5 transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                Copiar texto
+              </button>
+              <button type="button" onclick="openAtestadoPreviewModal()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-extrabold shadow flex items-center gap-1.5 transition">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+                Pré-visualizar e Imprimir
+              </button>
+            </div>
+          </div>
+          <div id="atestado-live-preview" class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm text-slate-900 min-h-[420px]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA: SOLICITAÇÃO DE EXAMES -->
+    <section id="view-exames" class="hidden space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-lg font-extrabold text-slate-900">Solicitação de Exames</h2>
+          <p class="text-xs text-slate-500">Monte pedidos laboratoriais, de imagem e métodos gráficos com kits rápidos, busca e impressão em 1 ou 2 vias.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="syncExamesFromAtendimento(true)" class="px-3.5 py-2 rounded-xl border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-bold flex items-center gap-1.5 transition">
+            <i data-lucide="arrow-down-left" class="w-3.5 h-3.5"></i>
+            Puxar do atendimento
+          </button>
+          <button type="button" onclick="clearExamesForm()" class="px-3.5 py-2 rounded-xl border border-red-100 bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold flex items-center gap-1.5 transition">
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            Limpar
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
+        <!-- Coluna Esquerda: Formulário + Kits + Catálogo -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="sm:col-span-2">
+              <label for="exame-pat-name" class="block text-xs font-semibold text-slate-600 mb-1">Paciente</label>
+              <input id="exame-pat-name" type="text" oninput="renderExamesPreview()" placeholder="Nome completo do paciente" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="exame-pat-age" class="block text-xs font-semibold text-slate-600 mb-1">Idade / Sexo</label>
+              <input id="exame-pat-age" type="text" oninput="renderExamesPreview()" placeholder="Ex.: 45a, F" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="sm:col-span-2">
+              <label for="exame-indication" class="block text-xs font-semibold text-slate-600 mb-1">Indicação clínica / Hipótese diagnóstica</label>
+              <input id="exame-indication" type="text" oninput="renderExamesPreview()" placeholder="Ex.: Investigação de dor torácica aguda / sepse / rotina" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="exame-urgency" class="block text-xs font-semibold text-slate-600 mb-1">Caráter</label>
+              <select id="exame-urgency" onchange="renderExamesPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="Eletivo / Rotina">Eletivo / Rotina</option>
+                <option value="Urgência / PS">Urgência / PS</option>
+                <option value="Emergência">Emergência</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <label class="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer">
+              <input id="exame-include-cid" type="checkbox" onchange="onToggleExameCid()" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500" />
+              Incluir CID-10 na solicitação (opcional)
+            </label>
+            <div id="exame-cid-fields" class="hidden">
+              <input id="exame-cid" type="text" oninput="renderExamesPreview()" placeholder="Ex.: R07.4 — Dor torácica não especificada" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <!-- Kits Rápidos -->
+          <div class="space-y-2 border-t border-slate-100 pt-3">
+            <div class="flex items-center justify-between gap-2">
+              <label class="text-xs font-bold text-slate-700">Kits rápidos (clique para adicionar)</label>
+              <span class="text-[11px] text-slate-400">Não duplica exames já marcados</span>
+            </div>
+            <div id="exame-kits-list" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <!-- Exames Selecionados -->
+          <div class="space-y-2 border-t border-slate-100 pt-3">
+            <div class="flex items-center justify-between gap-2">
+              <label class="text-xs font-bold text-slate-700">Exames selecionados (<span id="exame-selected-count">0</span>)</label>
+              <button type="button" onclick="clearSelectedExames()" class="text-[11px] font-bold text-red-600 hover:underline">Limpar seleção</button>
+            </div>
+            <div id="exame-selected-box" class="flex flex-wrap gap-1.5 min-h-[36px] rounded-xl border border-dashed border-slate-200 bg-slate-50 p-2"></div>
+          </div>
+
+          <!-- Adicionar exame avulso -->
+          <div class="space-y-2 border-t border-slate-100 pt-3">
+            <label for="exame-custom-name" class="block text-xs font-bold text-slate-700">Adicionar exame avulso</label>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+              <input id="exame-custom-name" type="text" onkeydown="if(event.key==='Enter'){event.preventDefault();addCustomExame();}" placeholder="Ex.: Dosagem de procalcitonina, Angio-TC tórax..." class="sm:col-span-6 px-3 py-2 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+              <select id="exame-custom-cat" class="sm:col-span-4 px-2.5 py-2 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="Laboratório">Laboratório</option>
+                <option value="Imagem">Imagem</option>
+                <option value="Urina / Microbiologia">Urina / Microbiologia</option>
+                <option value="Métodos Gráficos / Outros">Métodos Gráficos / Outros</option>
+              </select>
+              <button type="button" onclick="addCustomExame()" class="sm:col-span-2 px-3 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-extrabold transition">
+                + Add
+              </button>
+            </div>
+          </div>
+
+          <!-- Busca e Catálogo por Categorias -->
+          <div class="space-y-2 border-t border-slate-100 pt-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <label for="exame-search" class="text-xs font-bold text-slate-700">Catálogo de exames</label>
+              <input id="exame-search" type="search" oninput="renderExameCatalog()" placeholder="Filtrar exame (ex.: troponina, TSH, TC...)" class="w-full sm:w-64 px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div id="exame-catalog-box" class="max-h-96 overflow-y-auto space-y-3 pr-1"></div>
+          </div>
+
+          <!-- Preparo / Orientações -->
+          <div class="space-y-1.5 border-t border-slate-100 pt-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <label for="exame-obs" class="text-xs font-semibold text-slate-600">Preparo / Orientações ao paciente ou laboratório</label>
+              <div class="flex flex-wrap gap-1">
+                <button type="button" onclick="appendExameObs('Jejum de 8 a 12 horas (permitido beber água).')" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-[10px] font-bold text-slate-700">+ Jejum 8–12 h</button>
+                <button type="button" onclick="appendExameObs('Coletar 1ª urina da manhã (jato médio) após higiene íntima.')" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-[10px] font-bold text-slate-700">+ Jato médio</button>
+                <button type="button" onclick="appendExameObs('Ingerir água e manter bexiga cheia para o ultrassom.')" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-[10px] font-bold text-slate-700">+ Bexiga cheia</button>
+                <button type="button" onclick="appendExameObs('Informar alergias e uso de metformina/anticoagulantes antes de contraste.')" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-[10px] font-bold text-slate-700">+ Contraste</button>
+              </div>
+            </div>
+            <textarea id="exame-obs" rows="2" oninput="renderExamesPreview()" placeholder="Jejum, preparo intestinal, coleta urgente, comparação com exame anterior..." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="exame-issue-date" class="block text-xs font-semibold text-slate-600 mb-1">Data de emissão</label>
+              <input id="exame-issue-date" type="date" oninput="renderExamesPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="exame-copies" class="block text-xs font-semibold text-slate-600 mb-1">Número de vias</label>
+              <select id="exame-copies" onchange="renderExamesPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="1">1 via</option>
+                <option value="2">2 vias</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Pré-visualização ao vivo -->
+        <div class="space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold text-slate-700">Pré-visualização do Pedido</span>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="copyExamesText()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold flex items-center gap-1.5 transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                Copiar texto
+              </button>
+              <button type="button" onclick="openExamesPreviewModal()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-extrabold shadow flex items-center gap-1.5 transition">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+                Pré-visualizar e Imprimir
+              </button>
+            </div>
+          </div>
+          <div id="exame-live-preview" class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm text-slate-900 min-h-[420px]"></div>
+        </div>
+      </div>
     </section>
 
   </main>
@@ -931,7 +1339,10 @@
       templateFilter: 'all',
       templateFormItems: [],
       diseaseFormMeds: [],
-      dragIndex: null
+      dragIndex: null,
+      editingRxIndex: null,
+      atestadoType: 'afastamento',
+      selectedExams: []
     };
 
     function getDiseaseTemplateIds(d) {
@@ -1184,6 +1595,8 @@
       renderTemplatesGrid();
       renderMedLibrary();
       renderDiseasesGrid();
+      initAtestadoForm();
+      initExamesForm();
       refreshIcons();
     }
 
@@ -1194,6 +1607,7 @@
         syncCurrentDraftFromUI();
       }
       state.rxType = normalized;
+      state.editingRxIndex = null;
       loadDraftIntoUI(normalized);
       const hiddenInput = document.getElementById('rx-type');
       if (hiddenInput) hiddenInput.value = normalized;
@@ -1294,7 +1708,7 @@
     }
 
     function switchTab(tab) {
-      const views = ['atendimento', 'templates', 'meds', 'diseases', 'atb'];
+      const views = ['atendimento', 'atestados', 'exames', 'templates', 'meds', 'diseases', 'atb'];
       views.forEach((v) => {
         const viewEl = document.getElementById(`view-${v}`);
         if (viewEl) viewEl.classList.toggle('hidden', v !== tab);
@@ -1307,72 +1721,523 @@
         }
       });
       if (tab === 'atb') renderAtbSpectrum();
+      if (tab === 'atestados') {
+        syncAtestadoFromAtendimento(false);
+        renderAtestadoPreview();
+        refreshIcons();
+      }
+      if (tab === 'exames') {
+        syncExamesFromAtendimento(false);
+        renderExamesPreview();
+        refreshIcons();
+      }
     }
 
     // Espectro de ação: 1 = cobre, 2 = cobertura parcial ou limitada, 0 = não cobre.
-    const ATB_COLS_BASE = ['Gram +', 'Gram −', 'Pseudomonas', 'Anaeróbios', 'Atípicos'];
-    const ATB_COLS_RES = ['ESBL', 'AmpC', 'KPC', 'MRSA', 'VRE'];
+    const ATB_COLS_BASE = ['Gram +', 'Enterococo', 'Gram −', 'Pseudomonas', 'Anaeróbios', 'Atípicos'];
+    const ATB_COLS_RES = ['ESBL', 'AmpC', 'KPC', 'OXA-48', 'MBL (NDM)', 'Pseudomonas MDR', 'Acinetobacter CRAB', 'MRSA', 'VRE'];
     const ATB_BASE = [
-      ['Penicilina', [1, 0, 0, 0, 0], ''],
-      ['Amoxicilina', [1, 0, 0, 0, 0], ''],
-      ['Amoxicilina + clavulanato', [1, 1, 0, 1, 0], ''],
-      ['Oxacilina', [1, 0, 0, 0, 0], 'Só MSSA'],
-      ['Piperacilina + tazobactam', [1, 1, 1, 1, 0], ''],
-      ['Cefalexina', [1, 0, 0, 0, 0], ''],
-      ['Ceftriaxona', [1, 1, 0, 0, 0], ''],
-      ['Ceftazidima', [2, 1, 1, 0, 0], 'Pouca atividade contra Gram +'],
-      ['Cefepima', [1, 1, 1, 0, 0], ''],
-      ['Ceftarolina', [1, 1, 0, 0, 0], 'Cobre MRSA'],
-      ['Carbapenêmicos', [1, 1, 1, 1, 0], 'Ertapenem não cobre Pseudomonas'],
-      ['Fluoroquinolonas', [1, 1, 1, 0, 1], 'Pseudomonas: ciprofloxacino e levofloxacino'],
-      ['Moxifloxacino', [1, 1, 0, 1, 1], 'Fluoroquinolona com ação em anaeróbios'],
-      ['Metronidazol', [0, 0, 0, 1, 0], ''],
-      ['Macrolídeos', [1, 2, 0, 0, 1], 'Gram −: cobertura limitada'],
-      ['Gentamicina', [0, 1, 1, 0, 0], ''],
-      ['Amicacina', [0, 1, 1, 0, 0], ''],
-      ['Doxiciclina', [1, 1, 0, 0, 1], ''],
-      ['Tigeciclina', [1, 1, 0, 1, 1], 'Não cobre Pseudomonas'],
-      ['Vancomicina', [1, 0, 0, 0, 0], ''],
-      ['Teicoplanina', [1, 0, 0, 0, 0], ''],
-      ['Clindamicina', [1, 0, 0, 1, 0], ''],
-      ['Sulfametoxazol + trimetoprima', [1, 1, 0, 0, 0], ''],
-      ['Linezolida', [1, 0, 0, 0, 0], ''],
-      ['Daptomicina', [1, 0, 0, 0, 0], 'Não usar em pneumonia'],
-      ['Polimixina B', [0, 1, 1, 0, 0], 'Reserva; nefro e neurotoxicidade']
+      ['Penicilina G / V', [1, 2, 0, 0, 2, 0], 'Estrepto e sífilis; Enterococo parcial'],
+      ['Ampicilina', [1, 1, 2, 0, 0, 0], 'E. faecalis; Gram − com alta resistência'],
+      ['Amoxicilina', [1, 1, 2, 0, 0, 0], 'VO; E. faecalis e estrepto'],
+      ['Oxacilina', [1, 0, 0, 0, 0, 0], '1ª escolha MSSA; não cobre MRSA'],
+      ['Ampicilina + sulbactam', [1, 1, 1, 0, 1, 0], 'Cobre Acinetobacter; sem Pseudomonas'],
+      ['Amoxicilina + clavulanato', [1, 1, 1, 0, 1, 0], 'Sem Pseudomonas nem MRSA'],
+      ['Piperacilina + tazobactam', [1, 1, 1, 1, 1, 0], 'E. faecalis; evitar em ESBL grave'],
+      ['Cefalexina (1ª ger.)', [1, 0, 2, 0, 0, 0], 'VO; pele/partes moles e ITU leve'],
+      ['Cefazolina (1ª ger.)', [1, 0, 2, 0, 0, 0], 'EV; excelente MSSA e profilaxia cirúrgica'],
+      ['Cefuroxima (2ª ger.)', [1, 0, 1, 0, 0, 0], 'Sem Pseudomonas nem anaeróbios'],
+      ['Cefoxitina (2ª ger.)', [2, 0, 1, 0, 1, 0], 'Cefamicina; anaeróbios abdominais'],
+      ['Ceftriaxona (3ª ger.)', [1, 0, 1, 0, 0, 0], 'Penetra SNC; sem Pseudomonas'],
+      ['Ceftazidima (3ª ger.)', [2, 0, 1, 1, 0, 0], 'Pouca ação Gram +; antipseudomonas'],
+      ['Cefepima (4ª ger.)', [1, 0, 1, 1, 0, 0], 'Penetra SNC; antipseudomonas'],
+      ['Ceftarolina (5ª ger.)', [1, 2, 1, 0, 0, 0], 'Anti-MRSA; sem Pseudomonas'],
+      ['Ceftolozana + tazobactam', [2, 0, 1, 1, 2, 0], 'Reserva Pseudomonas MDR'],
+      ['Ceftazidima + avibactam', [0, 0, 1, 1, 0, 0], 'Reserva KPC, OXA-48 e Pseudomonas MDR'],
+      ['Cefiderocol', [0, 0, 1, 1, 0, 0], 'Sideróforo; reserva Gram − MDR (MBL/CRAB)'],
+      ['Ertapenem', [1, 0, 1, 0, 1, 0], '1x/dia; não cobre Pseudomonas nem Enterococo'],
+      ['Meropenem', [1, 2, 1, 1, 1, 0], 'E. faecalis parcial; não cobre MRSA/E. faecium'],
+      ['Imipenem + cilastatina', [1, 1, 1, 1, 1, 0], 'E. faecalis; risco de convulsão em SNC'],
+      ['Meropenem + vaborbactam', [1, 2, 1, 1, 1, 0], 'Reserva KPC (não cobre OXA-48 nem MBL)'],
+      ['Aztreonam', [0, 0, 1, 1, 0, 0], 'Monobactâmico; seguro em alergia a betalactâmicos'],
+      ['Ciprofloxacino', [2, 0, 1, 1, 0, 1], 'Fraco pneumococo; ótimo Gram −/Pseudomonas'],
+      ['Levofloxacino', [1, 2, 1, 1, 0, 1], 'Respiratória; cobre pneumococo e Pseudomonas'],
+      ['Moxifloxacino', [1, 2, 1, 0, 1, 1], 'Cobre anaeróbios; não usar em ITU nem Pseudomonas'],
+      ['Azitromicina', [1, 0, 2, 0, 0, 1], 'Gram − limitado (H. influenzae, Campylobacter)'],
+      ['Claritromicina', [1, 0, 2, 0, 0, 1], 'Atenção a QT e interações CYP3A4'],
+      ['Clindamicina', [1, 0, 0, 0, 1, 0], 'Sem Gram −; resistência crescente em B. fragilis'],
+      ['Metronidazol', [0, 0, 0, 0, 1, 0], 'Anaeróbios estritos e protozoários (C. difficile)'],
+      ['Gentamicina', [2, 2, 1, 1, 0, 0], 'Sinergismo Gram +/Enterococo; nefro/ototoxicidade'],
+      ['Amicacina', [0, 0, 1, 1, 0, 0], 'Maior potência Gram − MDR; nefro/ototoxicidade'],
+      ['Doxiciclina', [1, 2, 1, 0, 0, 1], 'Atípicos, CA-MRSA, rickéttsias e ISTs'],
+      ['Tigeciclina', [1, 1, 1, 0, 1, 1], 'Não cobre Pseudomonas nem Proteus; evitar em bacteremia'],
+      ['Vancomicina', [1, 1, 0, 0, 2, 0], 'EV: MRSA/E. faecium; VO: C. difficile'],
+      ['Teicoplanina', [1, 1, 0, 0, 0, 0], 'Meia-vida longa; anti-MRSA'],
+      ['Linezolida', [1, 1, 0, 0, 0, 0], 'EV/VO; MRSA (pneumonia) e VRE'],
+      ['Daptomicina', [1, 1, 0, 0, 0, 0], 'Bacteremia/endocardite; não usar em pneumonia'],
+      ['Sulfametoxazol + trimetoprima', [1, 0, 1, 0, 0, 0], 'CA-MRSA, Stenotrophomonas e P. jirovecii'],
+      ['Nitrofurantoína', [2, 1, 1, 0, 0, 0], 'Apenas cistite não complicada'],
+      ['Fosfomicina', [1, 1, 1, 2, 0, 0], 'VO: cistite (inclusive ESBL); EV: adjuvante MDR'],
+      ['Polimixina B / Colistina', [0, 0, 1, 1, 0, 0], 'Reserva Gram − MDR; nefro e neurotoxicidade']
     ];
     const ATB_RES = [
-      ['Clindamicina', [0, 0, 0, 1, 0], 'Atenção à resistência induzível (D-test)'],
-      ['Ceftazidima + avibactam', [1, 1, 1, 0, 0], ''],
-      ['Cefepima', [0, 1, 0, 0, 0], ''],
-      ['Amicacina', [1, 0, 1, 0, 0], 'Conforme o antibiograma'],
-      ['Doxiciclina', [0, 0, 0, 1, 0], ''],
-      ['Tigeciclina', [1, 0, 1, 1, 1], ''],
-      ['Ceftarolina', [0, 0, 0, 1, 0], ''],
-      ['Carbapenêmicos', [1, 1, 0, 0, 0], 'KPC: só se CIM baixa; preferir ceftazidima + avibactam'],
-      ['Sulfametoxazol + trimetoprima', [0, 0, 0, 1, 0], ''],
-      ['Vancomicina', [0, 0, 0, 1, 0], ''],
-      ['Teicoplanina', [0, 0, 0, 1, 0], ''],
-      ['Linezolida', [0, 0, 0, 1, 1], ''],
-      ['Daptomicina', [0, 0, 0, 1, 1], 'Não usar em pneumonia'],
-      ['Polimixina B', [0, 0, 1, 0, 0], 'Reserva; nefro e neurotoxicidade']
+      ['Ertapenem', [1, 2, 0, 0, 0, 0, 0, 0, 0], 'ESBL sem choque/bacteremia grave'],
+      ['Meropenem / Imipenem', [1, 1, 2, 0, 0, 2, 0, 0, 0], 'ESBL/AmpC: 1ª escolha; KPC só se CIM baixa'],
+      ['Cefepima', [0, 1, 0, 0, 0, 2, 0, 0, 0], 'AmpC: boa opção se CIM ≤ 2 mcg/mL'],
+      ['Piperacilina + tazobactam', [2, 2, 0, 0, 0, 2, 0, 0, 0], 'Evitar em ESBL grave ou bacteremia'],
+      ['Ceftazidima + avibactam', [1, 1, 1, 1, 0, 1, 0, 0, 0], '1ª escolha KPC e OXA-48'],
+      ['Ceftazidima + avibactam + Aztreonam', [1, 1, 1, 1, 1, 1, 0, 0, 0], '1ª escolha para MBL (NDM/VIM/IMP)'],
+      ['Meropenem + vaborbactam', [1, 1, 1, 0, 0, 2, 0, 0, 0], 'KPC (não cobre OXA-48 nem MBL)'],
+      ['Ceftolozana + tazobactam', [2, 2, 0, 0, 0, 1, 0, 0, 0], '1ª escolha para Pseudomonas MDR'],
+      ['Cefiderocol', [1, 1, 1, 1, 1, 1, 1, 0, 0], 'Reserva ampla para Gram − MDR (MBL/CRAB)'],
+      ['Ampicilina + sulbactam (alta dose)', [0, 0, 0, 0, 0, 0, 1, 0, 0], 'Base no Acinetobacter CRAB (sulbactam 9 g/dia)'],
+      ['Amicacina', [1, 1, 2, 2, 2, 1, 2, 0, 0], 'Conforme antibiograma (preferir ITU/associação)'],
+      ['Polimixina B / Colistina', [1, 1, 1, 1, 1, 1, 1, 0, 0], 'Reserva em associação; nefro/neurotoxicidade'],
+      ['Tigeciclina', [1, 1, 2, 2, 2, 0, 2, 1, 1], 'Evitar em bacteremia e pneumonia isolada'],
+      ['Fosfomicina', [1, 0, 2, 0, 0, 2, 0, 2, 2], 'VO: cistite ESBL; EV: adjuvante conforme TSA'],
+      ['Nitrofurantoína', [1, 0, 0, 0, 0, 0, 0, 0, 2], 'Apenas cistite não complicada por ESBL'],
+      ['Vancomicina', [0, 0, 0, 0, 0, 0, 0, 1, 0], '1ª escolha hospitalar MRSA (monitorar AUC/vancocinemia)'],
+      ['Teicoplanina', [0, 0, 0, 0, 0, 0, 0, 1, 0], 'Alternativa à vancomicina para MRSA'],
+      ['Ceftarolina', [0, 0, 0, 0, 0, 0, 0, 1, 0], 'Cefalosporina com ação anti-MRSA'],
+      ['Linezolida', [0, 0, 0, 0, 0, 0, 0, 1, 1], 'MRSA (ótima em pneumonia) e VRE'],
+      ['Daptomicina', [0, 0, 0, 0, 0, 0, 0, 1, 1], 'Bacteremia/endocardite; não usar em pneumonia'],
+      ['Sulfametoxazol + trimetoprima', [2, 2, 0, 0, 0, 0, 0, 1, 0], 'CA-MRSA leve e Stenotrophomonas'],
+      ['Doxiciclina', [0, 0, 0, 0, 0, 0, 0, 1, 0], 'CA-MRSA (pele e partes moles)'],
+      ['Clindamicina', [0, 0, 0, 0, 0, 0, 0, 2, 0], 'Verificar resistência induzível (D-test)']
     ];
+    const ATB_ESC_SCENARIOS = [
+      {
+        id: 'pac',
+        name: 'Pneumonia adquirida na comunidade (PAC)',
+        steps: [
+          { tier: 1, name: 'Amoxicilina', via: 'VO', gain: 'Estreptococos e H. influenzae (base)', covers: 'S. pneumoniae e bactérias respiratórias comunitárias sem betalactamase.', when: 'PAC leve ambulatorial sem comorbidades.' },
+          { tier: 2, name: 'Amoxicilina + clavulanato + Azitromicina', via: 'VO', gain: 'Produtores de betalactamase e atípicos', covers: 'Pneumococo, H. influenzae/Moraxella produtores de betalactamase, MSSA e atípicos (Mycoplasma, Chlamydophila, Legionella).', when: 'PAC com comorbidades ou falha inicial à amoxicilina.' },
+          { tier: 2, name: 'Ceftriaxona + Azitromicina', via: 'EV', gain: 'Cobertura parenteral ampla Gram − comunitário e atípicos', covers: 'Pneumococo (inclusive resistente intermediário), enterobactérias comunitárias, H. influenzae e atípicos.', when: 'PAC internada em enfermaria sem risco de Pseudomonas/MRSA.' },
+          { tier: 2, name: 'Levofloxacino ou Moxifloxacino', via: 'VO / EV', gain: 'Atípicos em monoterapia (e Pseudomonas só com levofloxacino)', covers: 'Pneumococo, atípicos e Gram − respiratórios (moxifloxacino não cobre Pseudomonas).', when: 'Alergia grave a betalactâmicos.' },
+          { tier: 3, name: 'Cefepima ou Piperacilina + tazobactam + Azitromicina/Levofloxacino', via: 'EV', gain: 'Pseudomonas aeruginosa (e anaeróbios com pipe+tazo)', covers: 'Mantém Gram + respiratório e atípicos, adicionando Pseudomonas aeruginosa e bacilos Gram − hospitalares.', when: 'PAC grave/UTI, bronquiectasia, internação ou ATB EV nos últimos 90 dias.' },
+          { tier: 4, name: 'Meropenem + Vancomicina ou Linezolida', via: 'EV', gain: 'ESBL, AmpC e MRSA', covers: 'Amplia para enterobactérias produtoras de ESBL/AmpC, Pseudomonas e Staphylococcus aureus resistente à meticilina (MRSA).', when: 'Choque séptico, suspeita de MRSA ou falha ao esquema antipseudomonas (nunca usar daptomicina em pneumonia).' },
+          { tier: 5, name: 'Ceftolozana + tazobactam ou Ceftazidima + avibactam (+ anti-MRSA)', via: 'EV', gain: 'Pseudomonas MDR, KPC e OXA-48', covers: 'Pseudomonas aeruginosa multirresistente; ceftazidima + avibactam cobre também KPC e OXA-48.', when: 'Cultura positiva ou alto risco epidemiológico de Gram − MDR / carbapenemase.' }
+        ]
+      },
+      {
+        id: 'pah',
+        name: 'Pneumonia hospitalar / PAV',
+        steps: [
+          { tier: 1, name: 'Ceftriaxona ou Levofloxacino', via: 'EV', gain: 'Flora hospitalar precoce sem risco MDR', covers: 'Pneumococo, H. influenzae, MSSA (ceftriaxona parcial) e enterobactérias sensíveis.', when: 'Pneumonia nosocomial precoce (< 5 dias) sem fatores de risco para MDR.' },
+          { tier: 2, name: 'Cefepima ou Piperacilina + tazobactam', via: 'EV', gain: 'Pseudomonas aeruginosa (e anaeróbios com pipe+tazo)', covers: 'Cobertura antipseudomonas e bacilos Gram − nosocomiais, além de Gram + sensíveis.', when: 'Pneumonia hospitalar tardia (≥ 5 dias) ou risco de Pseudomonas.' },
+          { tier: 3, name: 'Cefepima/Pipe+tazo + Vancomicina ou Linezolida', via: 'EV', gain: 'MRSA', covers: 'Adiciona cobertura anti-MRSA ao esquema antipseudomonas.', when: 'Risco de MRSA (ATB EV recente, alta prevalência na unidade ou choque).' },
+          { tier: 4, name: 'Meropenem + Vancomicina ou Linezolida', via: 'EV', gain: 'ESBL e AmpC', covers: 'Adiciona cobertura para enterobactérias ESBL/AmpC mantendo Pseudomonas e MRSA.', when: 'Falha ao esquema anterior, choque séptico ou colonização por ESBL.' },
+          { tier: 5, name: 'Ceftolozana + tazobactam ou Ceftazidima + avibactam', via: 'EV', gain: 'Pseudomonas MDR, KPC e OXA-48', covers: 'Ceftolozana + tazobactam foca em Pseudomonas MDR; ceftazidima + avibactam cobre KPC, OXA-48 e Pseudomonas MDR.', when: 'Isolamento ou suspeita forte de carbapenemase ou Pseudomonas MDR.' },
+          { tier: 6, name: 'Ceftazidima + avibactam + Aztreonam ou Cefiderocol', via: 'EV', gain: 'MBL (NDM/VIM/IMP) e Acinetobacter CRAB (cefiderocol)', covers: 'Esquema de resgate para metalobetalactamases; cefiderocol amplia também para CRAB.', when: 'Infecção confirmada/refratária por NDM/MBL ou CRAB (guiar pela CCIH).' }
+        ]
+      },
+      {
+        id: 'dpoc',
+        name: 'DPOC exacerbado',
+        steps: [
+          { tier: 1, name: 'Amoxicilina ou Doxiciclina', via: 'VO', gain: 'Flora respiratória comunitária (e atípicos com doxiciclina)', covers: 'S. pneumoniae, H. influenzae e M. catarrhalis sensíveis.', when: 'Exacerbação leve com indicação de ATB (critérios de Anthonisen).' },
+          { tier: 2, name: 'Amoxicilina + clavulanato ou Azitromicina', via: 'VO', gain: 'Produtores de betalactamase / atípicos', covers: 'H. influenzae e Moraxella produtores de betalactamase, além de atípicos com macrolídeo.', when: 'Exacerbação moderada ambulatorial ou falha inicial.' },
+          { tier: 3, name: 'Ceftriaxona ou Amoxicilina + clavulanato', via: 'EV', gain: 'Ação parenteral mais confiável em Gram −', covers: 'Enterobactérias comunitárias, pneumococo e H. influenzae.', when: 'Internação sem risco de Pseudomonas.' },
+          { tier: 4, name: 'Piperacilina + tazobactam ou Cefepima', via: 'EV', gain: 'Pseudomonas aeruginosa', covers: 'Adiciona cobertura antipseudomonas e bacilos Gram − hospitalares.', when: 'FEV1 < 30%, bronquiectasia, uso prévio de ATB ou cultura prévia com Pseudomonas.' },
+          { tier: 5, name: 'Meropenem', via: 'EV', gain: 'ESBL e AmpC', covers: 'Enterobactérias produtoras de ESBL/AmpC mantendo cobertura para Pseudomonas e anaeróbios.', when: 'Falha clínica em 48–72 h, choque ou suspeita/confirmação de ESBL.' }
+        ]
+      },
+      {
+        id: 'faringite',
+        name: 'Faringoamigdalite bacteriana',
+        steps: [
+          { tier: 1, name: 'Penicilina G benzatina ou Amoxicilina / Penicilina V', via: 'IM / VO', gain: 'Estreptococo beta-hemolítico do grupo A (base)', covers: 'Streptococcus pyogenes (100% sensível às penicilinas).', when: '1ª linha habitual sem alergia à penicilina.' },
+          { tier: 2, name: 'Cefalexina ou Cefuroxima', via: 'VO', gain: 'Estafilococo sensível (MSSA) e betalactamases leves', covers: 'S. pyogenes e MSSA (evitar em alergia anafilática à penicilina).', when: 'Alergia não grave à penicilina ou recorrência.' },
+          { tier: 2, name: 'Azitromicina ou Clindamicina', via: 'VO', gain: 'Opção sem betalactâmico (e anaeróbios com clindamicina)', covers: 'S. pyogenes; clindamicina cobre também anaeróbios orofaríngeos.', when: 'Alergia anafilática à penicilina.' },
+          { tier: 3, name: 'Amoxicilina + clavulanato', via: 'VO', gain: 'Anaeróbios produtores de betalactamase e MSSA', covers: 'S. pyogenes, MSSA, H. influenzae e anaeróbios de orofaringe.', when: 'Recidiva precoce, falha à penicilina ou suspeita de abscesso inicial.' },
+          { tier: 4, name: 'Ampicilina + sulbactam ou Ceftriaxona + Clindamicina/Metronidazol', via: 'EV', gain: 'Cobertura parenteral ampla para infecção profunda cervical', covers: 'Polimicrobiana (estreptococos, MSSA, Gram − e anaeróbios de espaço cervical profundo).', when: 'Abscesso periamigdaliano, trismo, disfagia grave ou suspeita de Síndrome de Lemierre (avaliar drenagem).' }
+        ]
+      },
+      {
+        id: 'sinusite',
+        name: 'Rinossinusite bacteriana aguda',
+        steps: [
+          { tier: 1, name: 'Amoxicilina', via: 'VO', gain: 'Pneumococo e flora nasal habitual (base)', covers: 'S. pneumoniae e H. influenzae não produtor de betalactamase.', when: 'Caso não complicado sem fatores de risco para resistência.' },
+          { tier: 2, name: 'Amoxicilina + clavulanato', via: 'VO', gain: 'Produtores de betalactamase e anaeróbios orais', covers: 'H. influenzae, M. catarrhalis, pneumococo e anaeróbios.', when: '1ª linha na maioria dos adultos, ATB recente ou falha à amoxicilina.' },
+          { tier: 2, name: 'Doxiciclina ou Cefuroxima', via: 'VO', gain: 'Alternativa em alergia à penicilina (e atípicos com doxiciclina)', covers: 'Pneumococo, H. influenzae e Moraxella.', when: 'Alergia à penicilina (doxiciclina se anafilática).' },
+          { tier: 3, name: 'Levofloxacino ou Moxifloxacino', via: 'VO / EV', gain: 'Pneumococo resistente e maior potência em Gram −', covers: 'Ampla cobertura respiratória e Gram − (moxifloxacino cobre também anaeróbios).', when: 'Alergia grave sem opção ou falha após 72 h.' },
+          { tier: 4, name: 'Ceftriaxona + Metronidazol/Clindamicina (ou Cefepima)', via: 'EV', gain: 'Penetração no SNC e cobertura parenteral para complicações', covers: 'Gram +, Gram − e anaeróbios com boa penetração meníngea/orbitária.', when: 'Complicação orbitária ou intracraniana (celulite pós-septal, abscesso — acionar otorrino/neurocirurgia).' }
+        ]
+      },
+      {
+        id: 'oma',
+        name: 'Otite média aguda (OMA)',
+        steps: [
+          { tier: 1, name: 'Amoxicilina', via: 'VO', gain: 'Pneumococo e H. influenzae sensíveis (base)', covers: 'S. pneumoniae e H. influenzae não produtor de betalactamase.', when: 'OMA sem fatores de risco para resistência.' },
+          { tier: 2, name: 'Amoxicilina + clavulanato', via: 'VO', gain: 'Produtores de betalactamase', covers: 'Pneumococo, H. influenzae e M. catarrhalis produtores de betalactamase.', when: 'Uso de ATB nos últimos 30 dias, conjuntivite associada ou falha à amoxicilina.' },
+          { tier: 2, name: 'Cefuroxima ou Claritromicina', via: 'VO', gain: 'Opção para alergia à penicilina', covers: 'Patógenos típicos da OMA (claritromicina se alergia anafilática).', when: 'Alergia à penicilina.' },
+          { tier: 3, name: 'Ceftriaxona', via: 'IM / EV', gain: 'Alta potência parenteral contra pneumococo resistente', covers: 'Pneumococo resistente, H. influenzae e Moraxella.', when: 'Vômitos incoercíveis ou falha ao tratamento oral.' },
+          { tier: 4, name: 'Cefepima ou Meropenem (+ Vancomicina se SNC)', via: 'EV', gain: 'Pseudomonas, ESBL e cobertura de SNC/MRSA', covers: 'Polimicrobiano grave, Pseudomonas e MRSA conforme complicação.', when: 'Mastoidite aguda, meningite otogênica ou abscesso intracraniano.' }
+        ]
+      },
+      {
+        id: 'oea',
+        name: 'Otite externa aguda (OEA)',
+        steps: [
+          { tier: 1, name: 'Ciprofloxacino + corticoide otológico (ou Neomicina + Polimixina B)', via: 'Tópico otológico', gain: 'Cobertura local de alta concentração para Pseudomonas e S. aureus', covers: 'Pseudomonas aeruginosa e Staphylococcus aureus no conduto auditivo.', when: 'OEA não complicada (evitar aminoglicosídeo se perfuração timpânica).' },
+          { tier: 2, name: 'Ciprofloxacino', via: 'VO', gain: 'Cobertura sistêmica antipseudomonas', covers: 'Pseudomonas e Gram − em tecido profundo.', when: 'Extensão para pavilhão auricular/celulite, diabetes ou imunossupressão.' },
+          { tier: 3, name: 'Cefepima ou Piperacilina + tazobactam', via: 'EV', gain: 'Terapia parenteral antipseudomonas de alta potência', covers: 'Pseudomonas aeruginosa e flora polimicrobiana (com pipe+tazo).', when: 'Suspeita de otite externa necrotizante/maligna.' },
+          { tier: 4, name: 'Meropenem (ou Ceftazidima + avibactam se MDR)', via: 'EV', gain: 'ESBL, AmpC e Pseudomonas MDR', covers: 'Pseudomonas resistente a cefepima/pipe+tazo e enterobactérias ESBL.', when: 'Otite externa maligna refratária ou cultura com MDR.' }
+        ]
+      },
+      {
+        id: 'cistite',
+        name: 'Cistite aguda (ITU baixa)',
+        steps: [
+          { tier: 1, name: 'Nitrofurantoína ou Fosfomicina', via: 'VO', gain: 'Alta concentração urinária (inclusive cepas ESBL)', covers: 'E. coli (inclusive ESBL), Enterococcus e outros uropatógenos baixos.', when: '1ª linha na cistite não complicada.' },
+          { tier: 2, name: 'Cefuroxima ou Amoxicilina + clavulanato', via: 'VO', gain: 'Alternativa betalactâmica oral', covers: 'Enterobactérias comunitárias sensíveis.', when: 'Intolerância ou contraindicação à 1ª linha.' },
+          { tier: 3, name: 'Sulfametoxazol + trimetoprima ou Ciprofloxacino', via: 'VO', gain: 'Penetração tecidual sistêmica (e Pseudomonas com ciprofloxacino)', covers: 'Enterobactérias e, com ciprofloxacino, Pseudomonas.', when: 'Apenas se antibiograma sensível ou falha/prostatite.' },
+          { tier: 4, name: 'Ertapenem ou Amicacina (dose única)', via: 'EV / IM', gain: 'ESBL resistente a orais', covers: 'Enterobactérias produtoras de ESBL multirresistentes.', when: 'Cistite por ESBL refratária a nitrofurantoína/fosfomicina ou sem tolerância VO.' }
+        ]
+      },
+      {
+        id: 'pielonefrite',
+        name: 'Pielonefrite / ITU complicada',
+        steps: [
+          { tier: 1, name: 'Amoxicilina + clavulanato ou Ciprofloxacino', via: 'VO', gain: 'Cobertura oral para uropatógenos comunitários', covers: 'E. coli e enterobactérias sensíveis (ciprofloxacino cobre também Pseudomonas).', when: 'Pielonefrite leve ambulatorial (idealmente após guiamento local/cultura).' },
+          { tier: 2, name: 'Ceftriaxona', via: 'EV', gain: 'Cobertura parenteral confiável contra Gram − comunitário', covers: 'Enterobactérias comunitárias e estreptococos (não cobre Pseudomonas nem Enterococo).', when: 'Pielonefrite internada sem risco de Pseudomonas/ESBL.' },
+          { tier: 3, name: 'Cefepima ou Piperacilina + tazobactam', via: 'EV', gain: 'Pseudomonas aeruginosa e AmpC (e Enterococo com pipe+tazo)', covers: 'Adiciona Pseudomonas e enterobactérias produtoras de AmpC.', when: 'ITU complicada, cateter urinário, obstrução ou risco de Pseudomonas.' },
+          { tier: 3, name: 'Ertapenem', via: 'EV', gain: 'Enterobactérias produtoras de ESBL (sem Pseudomonas)', covers: 'ESBL em paciente estável e sem fator de risco para Pseudomonas.', when: 'Cultura ou alto risco de ESBL em paciente sem choque.' },
+          { tier: 4, name: 'Meropenem', via: 'EV', gain: 'ESBL + AmpC + Pseudomonas simultaneamente', covers: 'Cobre enterobactérias ESBL/AmpC e Pseudomonas aeruginosa.', when: 'Sepse urinária grave, choque séptico ou falha a cefepima/pipe+tazo.' },
+          { tier: 5, name: 'Ceftazidima + avibactam (ou + Aztreonam se MBL) / Cefiderocol', via: 'EV', gain: 'Carbapenemases (KPC, OXA-48 e MBL/NDM)', covers: 'Enterobactérias produtoras de carbapenemase e Pseudomonas MDR.', when: 'Infecção urinária confirmada ou suspeita por carbapenemase.' }
+        ]
+      },
+      {
+        id: 'pele',
+        name: 'Celulite / Erisipela (pele e partes moles)',
+        steps: [
+          { tier: 1, name: 'Cefalexina', via: 'VO', gain: 'Estreptococos e MSSA (base oral)', covers: 'S. pyogenes e Staphylococcus aureus sensível à meticilina (MSSA).', when: 'Erisipela/celulite leve sem sinais de MRSA ou gravidade.' },
+          { tier: 2, name: 'Oxacilina ou Cefazolina', via: 'EV', gain: 'Maior concentração parenteral anti-MSSA/estrepto', covers: 'Estreptococos e MSSA por via intravenosa.', when: 'Internação sem risco de MRSA.' },
+          { tier: 2, name: 'Sulfametoxazol + trimetoprima ou Doxiciclina', via: 'VO', gain: 'CA-MRSA (comunitário)', covers: 'Staphylococcus aureus resistente à meticilina comunitário (associar betalactâmico se celulite não purulenta).', when: 'Abscesso drenado ou suspeita de CA-MRSA leve.' },
+          { tier: 3, name: 'Vancomicina, Teicoplanina, Linezolida ou Daptomicina', via: 'EV (Linezolida VO/EV)', gain: 'MRSA hospitalar e Enterococo (VRE com linezolida/dapto)', covers: 'Ampla cobertura Gram + resistente, incluindo MRSA.', when: 'Infecção moderada/grave, falha à oxacilina/cefazolina ou risco de MRSA.' },
+          { tier: 4, name: 'Piperacilina + tazobactam ou Meropenem + Vancomicina/Linezolida + Clindamicina', via: 'EV', gain: 'Gram −, Pseudomonas, anaeróbios e efeito antitoxina', covers: 'Polimicrobiano completo (Gram +, MRSA, Gram −, Pseudomonas e anaeróbios) com bloqueio de toxinas.', when: 'Infecção necrotizante, pé diabético grave ou choque séptico.' }
+        ]
+      },
+      {
+        id: 'fasceite',
+        name: 'Fasceíte necrotizante / infecção necrotizante',
+        steps: [
+          { tier: 1, name: 'Piperacilina + tazobactam + Vancomicina/Linezolida + Clindamicina', via: 'EV', gain: 'Base empírica polimicrobiana + MRSA + antitoxina', covers: 'Gram +, MRSA, Gram −, Pseudomonas e anaeróbios; clindamicina suprime toxinas estreptocócicas.', when: 'Esquema inicial obrigatório junto com desbridamento cirúrgico imediato.' },
+          { tier: 2, name: 'Meropenem + Vancomicina/Linezolida + Clindamicina', via: 'EV', gain: 'ESBL e AmpC', covers: 'Adiciona enterobactérias ESBL/AmpC mantendo MRSA, Pseudomonas, anaeróbios e ação antitoxina.', when: 'Hospitalização prévia, choque séptico grave ou suspeita de ESBL.' },
+          { tier: 3, name: 'Ceftazidima + avibactam (+ Aztreonam se MBL) + Linezolida/Daptomicina', via: 'EV', gain: 'Carbapenemases (KPC, OXA-48, MBL) e VRE', covers: 'Gram − MDR produtores de carbapenemase mantendo cobertura anti-MRSA/VRE.', when: 'Colonização/cultura positiva para MDR em infecção refratária.' }
+        ]
+      },
+      {
+        id: 'abdominal',
+        name: 'Infecção intra-abdominal / peritonite / colangite',
+        steps: [
+          { tier: 1, name: 'Ceftriaxona + Metronidazol', via: 'EV', gain: 'Enterobactérias comunitárias + anaeróbios estritos (base)', covers: 'E. coli, Klebsiella e Bacteroides fragilis.', when: 'Infecção intra-abdominal comunitária leve/moderada.' },
+          { tier: 2, name: 'Piperacilina + tazobactam ou Cefepima + Metronidazol', via: 'EV', gain: 'Pseudomonas aeruginosa (e Enterococo com pipe+tazo)', covers: 'Adiciona Pseudomonas e Gram − nosocomiais mantendo cobertura anaeróbia.', when: 'Infecção grave, hospitalar, imunossuprimido ou ATB recente.' },
+          { tier: 3, name: 'Ertapenem', via: 'EV', gain: 'ESBL (em paciente estável sem Pseudomonas)', covers: 'Enterobactérias ESBL e anaeróbios (sem Pseudomonas nem Enterococo).', when: 'Infecção comunitária com ESBL sem choque séptico.' },
+          { tier: 4, name: 'Meropenem (± Vancomicina se MRSA/Enterococo)', via: 'EV', gain: 'ESBL + AmpC + Pseudomonas (+ MRSA/Enterococo)', covers: 'Gram − MDR não carbapenemase, Pseudomonas e anaeróbios.', when: 'Choque séptico, necrose pancreática infectada confirmada ou falha à 2ª linha.' },
+          { tier: 5, name: 'Ceftazidima + avibactam + Metronidazol (ou + Aztreonam se MBL)', via: 'EV', gain: 'KPC, OXA-48 e MBL (NDM)', covers: 'Enterobactérias produtoras de carbapenemase mantendo cobertura anaeróbia.', when: 'Infecção intra-abdominal por Gram − produtor de carbapenemase.' }
+        ]
+      },
+      {
+        id: 'disenteria',
+        name: 'Diarreia aguda inflamatória / disenteria',
+        steps: [
+          { tier: 1, name: 'Azitromicina', via: 'VO', gain: 'Campylobacter, Shigella e Salmonella (base)', covers: 'Patógenos invasivos intestinais com menor resistência que quinolonas.', when: '1ª linha na disenteria febril/grave (evitar se suspeita de STEC sem febre).' },
+          { tier: 2, name: 'Ciprofloxacino', via: 'VO', gain: 'Alternativa oral para enterobactérias sensíveis', covers: 'Shigella, Salmonella e E. coli invasiva (atenção à resistência de Campylobacter).', when: 'Alergia/intolerância à azitromicina ou cultura sensível.' },
+          { tier: 3, name: 'Ceftriaxona', via: 'EV', gain: 'Cobertura parenteral confiável', covers: 'Shigella, Salmonella e enterobactérias invasivas por via EV.', when: 'Vômitos incoercíveis, sepse ou incapacidade de via oral.' },
+          { tier: 4, name: 'Meropenem', via: 'EV', gain: 'ESBL e sepse grave entérica', covers: 'Enterobactérias ESBL, Pseudomonas e anaeróbios.', when: 'Bacteremia grave por Gram − resistente ou colite séptica hospitalar.' }
+        ]
+      },
+      {
+        id: 'meningite',
+        name: 'Meningite bacteriana aguda',
+        steps: [
+          { tier: 1, name: 'Ceftriaxona + Vancomicina (± Ampicilina)', via: 'EV', gain: 'Pneumococo resistente, meningococo e H. influenzae (+ Listeria com ampicilina)', covers: 'Esquema empírico padrão com ótima penetração no SNC (adicionar ampicilina se > 50 anos, gestante ou imunossuprimido).', when: '1ª linha imediata na meningite comunitária.' },
+          { tier: 2, name: 'Cefepima + Vancomicina (± Ampicilina)', via: 'EV', gain: 'Pseudomonas aeruginosa no SNC', covers: 'Mantém Gram + e Gram − meníngeos adicionando Pseudomonas.', when: 'Neurocirurgia recente, trauma craniano penetrante, DVE ou imunossupressão grave.' },
+          { tier: 3, name: 'Meropenem + Vancomicina', via: 'EV', gain: 'ESBL, AmpC, anaeróbios e Listeria', covers: 'Cobre Pseudomonas, ESBL/AmpC, anaeróbios e Listeria (dispensa ampicilina) + MRSA.', when: 'Falha clínica, abscesso cerebral/meningite nosocomial grave ou suspeita de ESBL.' },
+          { tier: 4, name: 'Ceftazidima + avibactam + Vancomicina (ou Linezolida)', via: 'EV', gain: 'Carbapenemases (KPC/OXA-48) e VRE/melhor penetração SNC', covers: 'Gram − MDR produtor de KPC/OXA-48; linezolida oferece boa penetração liquórica contra MRSA/VRE.', when: 'Meningite/ventriculite pós-neurocirúrgica confirmada por MDR (acompanhamento CCIH).' }
+        ]
+      },
+      {
+        id: 'sepse',
+        name: 'Sepse / choque séptico (foco indeterminado)',
+        steps: [
+          { tier: 1, name: 'Ceftriaxona + Metronidazol', via: 'EV', gain: 'Gram − comunitário, estreptococos e anaeróbios', covers: 'Flora comunitária habitual sem Pseudomonas nem MRSA.', when: 'Sepse comunitária leve/estável sem fator de risco para MDR.' },
+          { tier: 2, name: 'Piperacilina + tazobactam ou Cefepima (+ Metronidazol se abdominal)', via: 'EV', gain: 'Pseudomonas aeruginosa e AmpC (cefepima)', covers: 'Ampla cobertura Gram − incluindo Pseudomonas e Gram + sensíveis.', when: 'Sepse grave, choque séptico inicial ou internação prévia.' },
+          { tier: 3, name: 'Meropenem', via: 'EV', gain: 'ESBL, AmpC e anaeróbios', covers: 'Enterobactérias produtoras de ESBL/AmpC, Pseudomonas e anaeróbios.', when: 'Choque séptico, uso recente de ATB de amplo espectro ou risco de ESBL.' },
+          { tier: 4, name: 'Meropenem + Vancomicina ou Linezolida (± Amicacina)', via: 'EV', gain: 'MRSA (e duplo Gram − se choque refratário)', covers: 'Cobertura máxima para Gram − não carbapenemase + MRSA + Enterococo (amicacina como ponte para Gram − MDR).', when: 'Choque séptico refratário, cateter venoso central, pele/pulmão grave ou risco de MRSA.' },
+          { tier: 5, name: 'Ceftazidima + avibactam (+ Aztreonam se MBL) ou Cefiderocol (+ anti-MRSA/VRE)', via: 'EV', gain: 'Carbapenemases (KPC, OXA-48, MBL) e CRAB (cefiderocol)', covers: 'Resgate para bacilos Gram − extremamente resistentes (KPC, OXA-48, NDM, Pseudomonas MDR e CRAB).', when: 'Isolamento prévio, surto na UTI ou choque refratário ao meropenem.' }
+        ]
+      }
+    ];
+
+    function initAtbEscalation() {
+      const disSel = document.getElementById('atb-esc-disease');
+      if (!disSel) return;
+      if (!disSel.options.length) {
+        disSel.innerHTML = ATB_ESC_SCENARIOS.map((sc) => `<option value="${escapeHtml(sc.id)}">${escapeHtml(sc.name)}</option>`).join('');
+        onChangeAtbEscDisease();
+      } else {
+        renderAtbEscalation();
+      }
+    }
+
+    function onChangeAtbEscDisease() {
+      const disId = document.getElementById('atb-esc-disease')?.value;
+      const curSel = document.getElementById('atb-esc-current');
+      if (!curSel) return;
+      const sc = ATB_ESC_SCENARIOS.find((s) => s.id === disId) || ATB_ESC_SCENARIOS[0];
+      const opts = [
+        '<option value="__none__">Nenhum (início empírico — mostrar todos os degraus)</option>',
+        ...sc.steps.map((st, idx) => `<option value="${idx}">Degrau ${st.tier} — ${escapeHtml(st.name)} (${escapeHtml(st.via)})</option>`)
+      ];
+      curSel.innerHTML = opts.join('');
+      curSel.value = sc.steps.length ? '0' : '__none__';
+      renderAtbEscalation();
+    }
+
+    const ATB_RX_FALLBACKS = {
+      fb_ampisulbactam: { name: 'Ampicilina + Sulbactam 3 g', via: 'EV', qty: '28 frascos-ampola', poso: '3 g EV de 6/6h.' },
+      fb_ampicilina: { name: 'Ampicilina 2 g', via: 'EV', qty: '42 frascos-ampola', poso: '2 g EV de 4/4h.' },
+      fb_ertapenem: { name: 'Ertapenem 1 g', via: 'EV', qty: '7 frascos-ampola', poso: '1 g EV 1x/dia.' },
+      fb_ceftolozana_tazo: { name: 'Ceftolozana + Tazobactam 1,5 g', via: 'EV', qty: '21 frascos-ampola', poso: '1,5 g EV de 8/8h (pneumonia: 3 g EV de 8/8h).' },
+      fb_ceftaz_avi: { name: 'Ceftazidima + Avibactam 2,5 g', via: 'EV', qty: '21 frascos-ampola', poso: '2,5 g EV de 8/8h em infusão de 2 h.' },
+      fb_aztreonam: { name: 'Aztreonam 2 g', via: 'EV', qty: '21 frascos-ampola', poso: '2 g EV de 8/8h em infusão estendida.' },
+      fb_cefiderocol: { name: 'Cefiderocol 2 g', via: 'EV', qty: '21 frascos-ampola', poso: '2 g EV de 8/8h em infusão de 3 h.' },
+      fb_teicoplanina: { name: 'Teicoplanina 400 mg', via: 'EV', qty: '10 frascos-ampola', poso: 'Ataque: 6 a 12 mg/kg EV de 12/12h por 3 doses. Manutenção: 6 a 12 mg/kg EV 1x/dia.' },
+      fb_linezolida: { name: 'Linezolida 600 mg', via: 'EV / VO', qty: '14 bolsas ou comprimidos', poso: '600 mg EV ou VO de 12/12h.' },
+      fb_daptomicina: { name: 'Daptomicina 500 mg', via: 'EV', qty: '10 frascos-ampola', poso: '6 a 10 mg/kg EV 1x/dia.' },
+      fb_amicacina: { name: 'Amicacina 500 mg/2 mL', via: 'EV', qty: '7 ampolas', poso: '15 mg/kg EV 1x/dia.' }
+    };
+
+    const ATB_STEP_RX_IDS = {
+      'pac:0': ['m_amoxicilina_500'],
+      'pac:1': ['m_amoxiclav_vo_875', 'm_azitromicina_500'],
+      'pac:2': ['m_ceftriaxona_1g', 'm_azitromicina_ev_500'],
+      'pac:3': ['m_levofloxacino_vo_750'],
+      'pac:4': ['m_cefepime_1g', 'm_azitromicina_ev_500'],
+      'pac:5': ['m_meropenem_1g', 'm_vancomicina_500'],
+      'pac:6': ['fb_ceftolozana_tazo', 'm_vancomicina_500'],
+      'pah:0': ['m_ceftriaxona_1g'],
+      'pah:1': ['m_cefepime_1g'],
+      'pah:2': ['m_cefepime_1g', 'm_vancomicina_500'],
+      'pah:3': ['m_meropenem_1g', 'm_vancomicina_500'],
+      'pah:4': ['fb_ceftolozana_tazo'],
+      'pah:5': ['fb_ceftaz_avi', 'fb_aztreonam'],
+      'dpoc:0': ['m_amoxicilina_500'],
+      'dpoc:1': ['m_amoxiclav_vo_875'],
+      'dpoc:2': ['m_ceftriaxona_1g'],
+      'dpoc:3': ['m_pipetazo_4_5g'],
+      'dpoc:4': ['m_meropenem_1g'],
+      'faringite:0': ['m_penicilina_benzatina_12'],
+      'faringite:1': ['m_cefalexina_500'],
+      'faringite:2': ['m_azitromicina_500'],
+      'faringite:3': ['m_amoxiclav_vo_875'],
+      'faringite:4': ['fb_ampisulbactam'],
+      'sinusite:0': ['m_amoxicilina_500'],
+      'sinusite:1': ['m_amoxiclav_vo_875'],
+      'sinusite:2': ['m_doxiciclina_100'],
+      'sinusite:3': ['m_levofloxacino_vo_750'],
+      'sinusite:4': ['m_ceftriaxona_1g', 'm_metronidazol_500'],
+      'oma:0': ['m_amoxicilina_500'],
+      'oma:1': ['m_amoxiclav_vo_875'],
+      'oma:2': ['m_cefuroxima_500'],
+      'oma:3': ['m_ceftriaxona_1g'],
+      'oma:4': ['m_cefepime_1g'],
+      'oea:0': ['m_cipro_dexa_otol'],
+      'oea:1': ['m_ciprofloxacino_vo_500'],
+      'oea:2': ['m_cefepime_1g'],
+      'oea:3': ['m_meropenem_1g'],
+      'cistite:0': ['m_nitrofurantoina_100'],
+      'cistite:1': ['m_cefuroxima_250'],
+      'cistite:2': ['m_smx_tmp_800'],
+      'cistite:3': ['fb_ertapenem'],
+      'pielonefrite:0': ['m_amoxiclav_vo_875'],
+      'pielonefrite:1': ['m_ceftriaxona_1g'],
+      'pielonefrite:2': ['m_cefepime_1g'],
+      'pielonefrite:3': ['fb_ertapenem'],
+      'pielonefrite:4': ['m_meropenem_1g'],
+      'pielonefrite:5': ['fb_ceftaz_avi'],
+      'pele:0': ['m_cefalexina_500'],
+      'pele:1': ['m_oxacilina_500'],
+      'pele:2': ['m_smx_tmp_800'],
+      'pele:3': ['m_vancomicina_500'],
+      'pele:4': ['m_pipetazo_4_5g', 'm_vancomicina_500', 'm_clindamicina_600'],
+      'fasceite:0': ['m_pipetazo_4_5g', 'm_vancomicina_500', 'm_clindamicina_600'],
+      'fasceite:1': ['m_meropenem_1g', 'm_vancomicina_500', 'm_clindamicina_600'],
+      'fasceite:2': ['fb_ceftaz_avi', 'fb_linezolida'],
+      'abdominal:0': ['m_ceftriaxona_1g', 'm_metronidazol_500'],
+      'abdominal:1': ['m_pipetazo_4_5g'],
+      'abdominal:2': ['fb_ertapenem'],
+      'abdominal:3': ['m_meropenem_1g'],
+      'abdominal:4': ['fb_ceftaz_avi', 'm_metronidazol_500'],
+      'disenteria:0': ['m_azitromicina_500'],
+      'disenteria:1': ['m_ciprofloxacino_vo_500'],
+      'disenteria:2': ['m_ceftriaxona_1g'],
+      'disenteria:3': ['m_meropenem_1g'],
+      'meningite:0': ['m_ceftriaxona_1g', 'm_vancomicina_500'],
+      'meningite:1': ['m_cefepime_1g', 'm_vancomicina_500'],
+      'meningite:2': ['m_meropenem_1g', 'm_vancomicina_500'],
+      'meningite:3': ['fb_ceftaz_avi', 'm_vancomicina_500'],
+      'sepse:0': ['m_ceftriaxona_1g', 'm_metronidazol_500'],
+      'sepse:1': ['m_pipetazo_4_5g'],
+      'sepse:2': ['m_meropenem_1g'],
+      'sepse:3': ['m_meropenem_1g', 'm_vancomicina_500'],
+      'sepse:4': ['fb_ceftaz_avi', 'fb_linezolida']
+    };
+
+    function getAtbStepRxType(st) {
+      const via = String(st?.via || '').trim();
+      if (via.startsWith('VO') || via.startsWith('Tópico') || via.startsWith('IM / VO')) {
+        return 'especial';
+      }
+      return 'internamento';
+    }
+
+    function resolveAtbStepItems(sc, stepIndex) {
+      const key = `${sc.id}:${stepIndex}`;
+      const ids = ATB_STEP_RX_IDS[key] || [];
+      const meds = Array.isArray(state?.data?.medications) ? state.data.medications : [];
+      const items = [];
+      ids.forEach((id) => {
+        const found = meds.find((m) => m.id === id);
+        if (found) {
+          items.push({ name: found.name, via: found.via, qty: found.qty, poso: found.poso });
+        } else if (ATB_RX_FALLBACKS[id]) {
+          items.push({ ...ATB_RX_FALLBACKS[id] });
+        }
+      });
+      return items;
+    }
+
+    function generateRxFromAtbStep(scenarioId, stepIndex) {
+      const sc = ATB_ESC_SCENARIOS.find((s) => s.id === scenarioId);
+      if (!sc || !sc.steps[stepIndex]) return;
+      const st = sc.steps[stepIndex];
+      const items = resolveAtbStepItems(sc, stepIndex);
+      if (!items.length) {
+        showToast('Não foi possível carregar as medicações deste degrau.', 'error');
+        return;
+      }
+      const targetType = getAtbStepRxType(st);
+      syncCurrentDraftFromUI();
+      state.rxDrafts[targetType] = {
+        templateName: '',
+        obs: `Escalonamento ATB — ${sc.name} (Degrau ${st.tier}: ${st.name}). ${st.when}`,
+        items: items.map((it) => ({ ...it }))
+      };
+      switchTab('atendimento');
+      setRxType(targetType, { preserveCurrent: false });
+      const listEl = document.getElementById('rx-items-list');
+      if (listEl) {
+        setTimeout(() => listEl.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+      }
+      const modeLabel = targetType === 'especial' ? 'Receituário especial (2 vias)' : 'Internar';
+      showToast(`${items.length} item(ns) carregado(s) em ${modeLabel}. Ajuste dose/duração conforme função renal e foco.`, 'success');
+    }
+
+    function renderAtbEscalation() {
+      const box = document.getElementById('atb-escalation-results');
+      if (!box) return;
+      const disId = document.getElementById('atb-esc-disease')?.value;
+      const curVal = document.getElementById('atb-esc-current')?.value ?? '__none__';
+      const sc = ATB_ESC_SCENARIOS.find((s) => s.id === disId) || ATB_ESC_SCENARIOS[0];
+
+      const isNone = curVal === '__none__';
+      const curIdx = isNone ? -1 : parseInt(curVal, 10);
+      const curStep = curIdx >= 0 ? sc.steps[curIdx] : null;
+      const curTier = curStep ? curStep.tier : 0;
+
+      const sameTierAlts = curStep
+        ? sc.steps.filter((s, i) => s.tier === curTier && i !== curIdx)
+        : [];
+      const nextSteps = sc.steps.filter((s) => s.tier > curTier);
+
+      let html = '';
+      if (curStep) {
+        html += `
+          <div class="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 flex flex-wrap items-start justify-between gap-2 text-xs">
+            <div class="space-y-0.5">
+              <p class="font-bold text-slate-900">Em uso: <span class="text-teal-700">${escapeHtml(curStep.name)}</span> <span class="font-normal text-slate-500">(${escapeHtml(curStep.via)} • Degrau ${curStep.tier})</span></p>
+              <p class="text-slate-600"><strong>Cobre atualmente:</strong> ${escapeHtml(curStep.covers)}</p>
+              ${sameTierAlts.length ? `<p class="text-[11px] text-slate-500"><strong>Alternativas no mesmo degrau (sem escalonar):</strong> ${sameTierAlts.map((a) => escapeHtml(a.name)).join(' • ')}</p>` : ''}
+            </div>
+          </div>
+        `;
+      }
+
+      if (!nextSteps.length) {
+        html += `
+          <div class="rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs text-amber-800 space-y-1">
+            <p class="font-extrabold">Você já está no degrau máximo habitual para ${escapeHtml(sc.name)}.</p>
+            <p>Não há escalonamento empírico adicional de rotina. Solicite/revise culturas e antibiograma, avalie foco não drenado, considere cobertura antifúngica/viral ou terapia combinada guiada pela CCIH.</p>
+          </div>
+        `;
+        box.innerHTML = html;
+        refreshIcons();
+        return;
+      }
+
+      html += `<div class="space-y-2.5">`;
+      nextSteps.forEach((st, idx) => {
+        const stOrigIdx = sc.steps.indexOf(st);
+        const rxType = getAtbStepRxType(st);
+        const isEspecial = rxType === 'especial';
+        const btnLabel = isEspecial ? 'Gerar receituário (2 vias)' : 'Gerar prescrição (Internar)';
+        const btnCls = isEspecial
+          ? 'bg-teal-600 hover:bg-teal-500 text-white'
+          : 'bg-amber-600 hover:bg-amber-500 text-white';
+        const gainLabel = isNone ? 'Cobertura principal' : 'Passa a cobrir';
+        html += `
+          <div class="rounded-xl border border-slate-200 bg-white p-3.5 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="shrink-0 px-2 py-0.5 rounded-lg bg-teal-600 text-white text-[10px] font-extrabold uppercase">Opção ${idx + 1} • Degrau ${st.tier}</span>
+                <h4 class="text-xs sm:text-sm font-extrabold text-slate-900">${escapeHtml(st.name)}</h4>
+              </div>
+              <span class="shrink-0 text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-700">${escapeHtml(st.via)}</span>
+            </div>
+            <div class="inline-flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-teal-700 bg-teal-50 border border-teal-100 rounded-lg px-2.5 py-1">
+              <span>${isNone ? '●' : '+'} ${escapeHtml(gainLabel)}:</span>
+              <span>${escapeHtml(st.gain)}</span>
+            </div>
+            <p class="text-xs text-slate-700 leading-relaxed"><strong>Espectro coberto:</strong> ${escapeHtml(st.covers)}</p>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-slate-100">
+              <p class="text-[11px] text-slate-500 min-w-0 flex-1"><strong>Quando considerar:</strong> ${escapeHtml(st.when)}</p>
+              <button type="button" onclick="generateRxFromAtbStep('${escapeHtml(sc.id)}', ${stOrigIdx})" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-extrabold shadow-sm transition cursor-pointer ${btnCls}">
+                <i data-lucide="file-plus-2" class="w-3.5 h-3.5"></i>
+                <span>${escapeHtml(btnLabel)}</span>
+              </button>
+            </div>
+          </div>
+        `;
+      });
+      html += `</div>`;
+      box.innerHTML = html;
+      refreshIcons();
+    }
 
     function renderAtbSpectrum() {
       const q = (document.getElementById('atb-search')?.value || '').trim().toLowerCase();
+      const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const nq = norm(q);
       const cell = (v) => v === 1
         ? '<td class="atb-on" title="Cobre">●</td>'
         : v === 2 ? '<td class="atb-part" title="Cobertura parcial ou limitada">◐</td>'
         : '<td class="atb-off" title="Não cobre">—</td>';
-      const draw = (id, cols, rows) => {
-        const list = rows.filter((r) => r[0].toLowerCase().includes(q));
+      const draw = (id, countId, cols, rows) => {
+        const list = rows.filter((r) => !nq || norm(r[0]).includes(nq) || norm(r[2]).includes(nq));
         const head = '<thead><tr><th>Antibiótico</th>' + cols.map((c) => `<th>${escapeHtml(c)}</th>`).join('') + '</tr></thead>';
         const body = list.length
           ? list.map((r) => `<tr><td>${escapeHtml(r[0])}${r[2] ? `<small>${escapeHtml(r[2])}</small>` : ''}</td>${r[1].map(cell).join('')}</tr>`).join('')
           : `<tr><td colspan="${cols.length + 1}" style="text-align:center;color:#94a3b8">Nenhum antibiótico encontrado.</td></tr>`;
         document.getElementById(id).innerHTML = head + '<tbody>' + body + '</tbody>';
+        const countEl = document.getElementById(countId);
+        if (countEl) countEl.textContent = `${list.length} de ${rows.length} itens`;
       };
-      draw('atb-table-base', ATB_COLS_BASE, ATB_BASE);
-      draw('atb-table-res', ATB_COLS_RES, ATB_RES);
+      draw('atb-table-base', 'atb-base-count', ATB_COLS_BASE, ATB_BASE);
+      draw('atb-table-res', 'atb-res-count', ATB_COLS_RES, ATB_RES);
+      initAtbEscalation();
     }
 
     function openModal(id) {
@@ -1409,6 +2274,7 @@
       };
       saveData();
       updateDoctorHeader();
+      renderAtestadoPreview();
       closeModal('doctor-modal');
       showToast('Dados do médico salvos!');
     }
@@ -1459,6 +2325,7 @@
         state.rxDrafts[cat] = createEmptyDraft();
       });
       state.rxItems = [];
+      state.editingRxIndex = null;
       onSelectDiseaseInput._lastId = null;
       renderRxItems();
     }
@@ -1590,12 +2457,18 @@
 
     function removeRxItem(index) {
       state.rxItems.splice(index, 1);
+      if (state.editingRxIndex === index) {
+        state.editingRxIndex = null;
+      } else if (state.editingRxIndex !== null && state.editingRxIndex > index) {
+        state.editingRxIndex -= 1;
+      }
       syncCurrentDraftFromUI();
       renderRxItems();
     }
 
     function clearRxItems() {
       state.rxItems = [];
+      state.editingRxIndex = null;
       state.rxDrafts[state.rxType] = {
         ...state.rxDrafts[state.rxType],
         items: []
@@ -1603,33 +2476,134 @@
       renderRxItems();
     }
 
+    function startEditRxItem(index) {
+      if (index < 0 || index >= state.rxItems.length) return;
+      state.editingRxIndex = index;
+      renderRxItems();
+      const posoEl = document.getElementById('rx-edit-poso');
+      if (posoEl) {
+        posoEl.focus();
+        const len = posoEl.value.length;
+        try { posoEl.setSelectionRange(len, len); } catch (_) {}
+      }
+    }
+
+    function cancelEditRxItem() {
+      state.editingRxIndex = null;
+      renderRxItems();
+    }
+
+    function saveEditRxItem(index) {
+      const nameEl = document.getElementById('rx-edit-name');
+      const viaEl = document.getElementById('rx-edit-via');
+      const qtyEl = document.getElementById('rx-edit-qty');
+      const posoEl = document.getElementById('rx-edit-poso');
+      if (!nameEl || !state.rxItems[index]) return;
+
+      const name = nameEl.value.trim();
+      if (!name) {
+        showToast('Informe o nome da medicação.', 'error');
+        nameEl.focus();
+        return;
+      }
+
+      state.rxItems[index] = {
+        ...state.rxItems[index],
+        name,
+        via: viaEl ? viaEl.value.trim() : '',
+        qty: qtyEl ? qtyEl.value.trim() : '',
+        poso: posoEl ? posoEl.value.trim() : ''
+      };
+      state.editingRxIndex = null;
+      syncCurrentDraftFromUI();
+      renderRxItems();
+      showToast('Item atualizado!');
+    }
+
+    function onEditRxKeydown(e, index, isTextarea) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        cancelEditRxItem();
+      } else if (e.key === 'Enter' && (!isTextarea || e.ctrlKey || e.metaKey)) {
+        e.preventDefault();
+        saveEditRxItem(index);
+      }
+    }
+
     function renderRxItems() {
       const box = document.getElementById('rx-items-list');
       if (!state.rxItems.length) {
+        state.editingRxIndex = null;
         box.innerHTML = '<div class="text-xs text-slate-400 italic py-6 text-center border border-dashed border-slate-200 rounded-xl">Nenhum item adicionado.</div>';
         updateRxModeBadges();
         renderInternarPreview();
         return;
       }
-      box.innerHTML = state.rxItems.map((it, idx) => `
-        <div draggable="true"
-          ondragstart="onDragStartRx(${idx})"
-          ondragover="onDragOverRx(event, ${idx})"
-          ondragleave="onDragLeaveRx(event)"
-          ondragend="onDragEndRx()"
-          ondrop="onDropRx(event, ${idx})"
-          class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-white transition">
-          <span class="cursor-grab text-slate-400 hover:text-slate-700 pt-0.5"><i data-lucide="grip-vertical" class="w-4 h-4"></i></span>
-          <div class="flex-1 min-w-0">
-            <div class="flex items-center justify-between gap-2">
-              <p class="text-xs font-bold text-slate-900 truncate">${idx + 1}. ${escapeHtml(it.name)}</p>
-              <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded">${escapeHtml(it.via || 'VO')} • ${escapeHtml(it.qty || '')}</span>
+      if (state.editingRxIndex !== null && state.editingRxIndex >= state.rxItems.length) {
+        state.editingRxIndex = null;
+      }
+      box.innerHTML = state.rxItems.map((it, idx) => {
+        if (state.editingRxIndex === idx) {
+          return `
+            <div draggable="false" class="p-3.5 rounded-xl border border-teal-200 ring-2 ring-teal-500/20 bg-white space-y-2.5 transition">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-teal-700">Editando item ${idx + 1}</span>
+                <span class="hidden sm:inline text-[10px] text-slate-400">Esc cancela • Enter salva (Ctrl+Enter na posologia)</span>
+              </div>
+              <div class="space-y-2">
+                <div>
+                  <label for="rx-edit-name" class="block text-[11px] font-semibold text-slate-600 mb-0.5">Medicação / item</label>
+                  <input id="rx-edit-name" type="text" value="${escapeHtml(it.name || '')}" onkeydown="onEditRxKeydown(event, ${idx}, false)" placeholder="Nome da medicação / item" class="w-full px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs text-slate-900 focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <div>
+                    <label for="rx-edit-via" class="block text-[11px] font-semibold text-slate-600 mb-0.5">Via</label>
+                    <input id="rx-edit-via" type="text" value="${escapeHtml(it.via || '')}" onkeydown="onEditRxKeydown(event, ${idx}, false)" placeholder="VO, EV, IM..." class="w-full px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs text-slate-900 focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+                  </div>
+                  <div>
+                    <label for="rx-edit-qty" class="block text-[11px] font-semibold text-slate-600 mb-0.5">Quantidade</label>
+                    <input id="rx-edit-qty" type="text" value="${escapeHtml(it.qty || '')}" onkeydown="onEditRxKeydown(event, ${idx}, false)" placeholder="Ex.: 20 comprimidos" class="w-full px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs text-slate-900 focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+                  </div>
+                </div>
+                <div>
+                  <label for="rx-edit-poso" class="block text-[11px] font-semibold text-slate-600 mb-0.5">Posologia</label>
+                  <textarea id="rx-edit-poso" rows="3" onkeydown="onEditRxKeydown(event, ${idx}, true)" placeholder="Posologia e orientações..." class="w-full px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs text-slate-900 leading-relaxed focus:ring-2 focus:ring-teal-500 focus:outline-none">${escapeHtml(it.poso || '')}</textarea>
+                </div>
+              </div>
+              <div class="flex items-center justify-end gap-2 pt-1">
+                <button type="button" onclick="cancelEditRxItem()" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold transition">Cancelar</button>
+                <button type="button" onclick="saveEditRxItem(${idx})" class="px-3.5 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold flex items-center gap-1.5 transition">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  Salvar
+                </button>
+              </div>
             </div>
-            <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(it.poso || '')}</p>
+          `;
+        }
+        const badgeText = [it.via || 'VO', it.qty || ''].filter(Boolean).join(' • ');
+        return `
+          <div draggable="true"
+            ondragstart="onDragStartRx(${idx})"
+            ondragover="onDragOverRx(event, ${idx})"
+            ondragleave="onDragLeaveRx(event)"
+            ondragend="onDragEndRx()"
+            ondrop="onDropRx(event, ${idx})"
+            class="flex items-start gap-2.5 p-3 rounded-xl border border-slate-200 bg-white transition">
+            <span class="cursor-grab text-slate-400 hover:text-slate-700 pt-0.5 shrink-0" title="Arraste para reordenar"><i data-lucide="grip-vertical" class="w-4 h-4"></i></span>
+            <div class="flex-1 min-w-0 cursor-text" ondblclick="startEditRxItem(${idx})" title="Duplo clique ou clique no lápis para editar">
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-xs font-bold text-slate-900 truncate">${idx + 1}. ${escapeHtml(it.name)}</p>
+                <span class="shrink-0 text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded">${escapeHtml(badgeText)}</span>
+              </div>
+              <p class="text-xs text-slate-600 mt-0.5 whitespace-pre-line">${escapeHtml(it.poso || '')}</p>
+            </div>
+            <div class="flex items-center gap-0.5 shrink-0">
+              <button type="button" onclick="startEditRxItem(${idx})" aria-label="Editar item" title="Editar item" class="text-slate-400 hover:text-teal-600 p-1 rounded-lg hover:bg-teal-50 transition"><i data-lucide="pencil" class="w-4 h-4"></i></button>
+              <button type="button" onclick="removeRxItem(${idx})" aria-label="Remover item" title="Remover item" class="text-slate-400 hover:text-red-600 p-1 rounded-lg hover:bg-red-50 transition"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+            </div>
           </div>
-          <button onclick="removeRxItem(${idx})" class="text-slate-400 hover:text-red-600 p-1"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
-        </div>
-      `).join('');
+        `;
+      }).join('');
       updateRxModeBadges();
       renderInternarPreview();
       refreshIcons();
@@ -1661,6 +2635,7 @@
       if (fromIdx === null || fromIdx === undefined || fromIdx === targetIdx) return;
       const [moved] = state.rxItems.splice(fromIdx, 1);
       state.rxItems.splice(targetIdx, 0, moved);
+      state.editingRxIndex = null;
       syncCurrentDraftFromUI();
       renderRxItems();
     }
@@ -1724,6 +2699,1052 @@
         return;
       }
       const html = buildRxPreviewHtml();
+      document.getElementById('preview-content').innerHTML = html;
+      document.getElementById('print-area').innerHTML = html;
+      openModal('preview-modal');
+    }
+
+    // Gerador de Atestados
+    function getTodayIsoLocal() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function getCurrentTimeHHMM() {
+      const now = new Date();
+      return `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+    }
+
+    function parseIsoLocal(iso) {
+      if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return null;
+      const [y, m, d] = iso.split('-').map(Number);
+      return new Date(y, m - 1, d);
+    }
+
+    function formatDateShortPtBr(iso) {
+      const dt = parseIsoLocal(iso);
+      if (!dt) return '__/__/____';
+      return `${String(dt.getDate()).padStart(2, '0')}/${String(dt.getMonth() + 1).padStart(2, '0')}/${dt.getFullYear()}`;
+    }
+
+    function formatDateLongPtBr(iso) {
+      const meses = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+      const dt = parseIsoLocal(iso) || new Date();
+      return `${dt.getDate()} de ${meses[dt.getMonth()]} de ${dt.getFullYear()}`;
+    }
+
+    function addDaysIso(iso, deltaDays) {
+      const dt = parseIsoLocal(iso);
+      if (!dt) return '';
+      dt.setDate(dt.getDate() + deltaDays);
+      return `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, '0')}-${String(dt.getDate()).padStart(2, '0')}`;
+    }
+
+    function numeroPorExtensoPtBr(num) {
+      const n = Math.floor(Number(num));
+      if (!Number.isFinite(n) || n < 0 || n > 999) return String(num);
+      const u = ['zero', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze', 'quatorze', 'quinze', 'dezesseis', 'dezessete', 'dezoito', 'dezenove'];
+      const d = ['', '', 'vinte', 'trinta', 'quarenta', 'cinquenta', 'sessenta', 'setenta', 'oitenta', 'noventa'];
+      const c = ['', 'cento', 'duzentos', 'trezentos', 'quatrocentos', 'quinhentos', 'seiscentos', 'setecentos', 'oitocentos', 'novecentos'];
+      if (n < 20) return u[n];
+      if (n < 100) {
+        const dz = Math.floor(n / 10);
+        const un = n % 10;
+        return un ? `${d[dz]} e ${u[un]}` : d[dz];
+      }
+      if (n === 100) return 'cem';
+      const ct = Math.floor(n / 100);
+      const rest = n % 100;
+      return rest ? `${c[ct]} e ${numeroPorExtensoPtBr(rest)}` : c[ct];
+    }
+
+    function formatDiasLabel(nRaw) {
+      const n = Math.max(1, Math.min(365, parseInt(nRaw, 10) || 1));
+      const pad = String(n).padStart(2, '0');
+      const ext = numeroPorExtensoPtBr(n);
+      return `${pad} (${ext}) ${n === 1 ? 'dia' : 'dias'}`;
+    }
+
+    function initAtestadoForm() {
+      const today = getTodayIsoLocal();
+      const startEl = document.getElementById('atestado-start-date');
+      const dateEl = document.getElementById('atestado-date');
+      const issueEl = document.getElementById('atestado-issue-date');
+      const tEndEl = document.getElementById('atestado-time-end');
+      if (startEl && !startEl.value) startEl.value = today;
+      if (dateEl && !dateEl.value) dateEl.value = today;
+      if (issueEl && !issueEl.value) issueEl.value = today;
+      if (tEndEl && !tEndEl.value) tEndEl.value = getCurrentTimeHHMM();
+      setAtestadoType(state.atestadoType || 'afastamento');
+    }
+
+    function setAtestadoType(type) {
+      const allowed = ['afastamento', 'comparecimento', 'acompanhante', 'aptidao', 'livre'];
+      const active = allowed.includes(type) ? type : 'afastamento';
+      state.atestadoType = active;
+
+      document.querySelectorAll('.atestado-type-btn').forEach((btn) => {
+        const isActive = btn.dataset.atestadoType === active;
+        const spanClass = btn.dataset.atestadoType === 'livre' ? ' col-span-2 sm:col-span-2' : '';
+        btn.className = isActive
+          ? `atestado-type-btn px-3 py-2 rounded-xl text-xs font-extrabold border border-teal-600 bg-teal-600 text-white shadow-sm transition text-center leading-tight${spanClass}`
+          : `atestado-type-btn px-3 py-2 rounded-xl text-xs font-extrabold border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition text-center leading-tight${spanClass}`;
+        btn.setAttribute('aria-pressed', String(isActive));
+      });
+
+      const show = (id, cond) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('hidden', !cond);
+      };
+      show('atestado-group-afastamento', active === 'afastamento');
+      show('atestado-group-horario', active === 'comparecimento' || active === 'acompanhante');
+      show('atestado-group-acompanhante', active === 'acompanhante');
+      show('atestado-group-aptidao', active === 'aptidao');
+      show('atestado-group-livre', active === 'livre');
+
+      renderAtestadoPreview();
+    }
+
+    function setAtestadoDays(days) {
+      const el = document.getElementById('atestado-days');
+      if (el) el.value = String(days);
+      renderAtestadoPreview();
+    }
+
+    function onToggleAtestadoCid() {
+      const checked = !!document.getElementById('atestado-include-cid')?.checked;
+      const box = document.getElementById('atestado-cid-fields');
+      if (box) box.classList.toggle('hidden', !checked);
+      renderAtestadoPreview();
+    }
+
+    function syncAtestadoFromAtendimento(forceOverwrite = false) {
+      const patNameSrc = (document.getElementById('pat-name')?.value || '').trim();
+      const diseaseName = (document.getElementById('atend-disease-select')?.value || '').trim().toLowerCase();
+      const diseaseObj = diseaseName
+        ? (state.data.diseases || []).find((d) => (d.name || '').trim().toLowerCase() === diseaseName)
+        : null;
+      const cidSrc = diseaseObj && diseaseObj.cid ? diseaseObj.cid.trim() : '';
+
+      const patInput = document.getElementById('atestado-pat-name');
+      const cidInput = document.getElementById('atestado-cid');
+      let updated = false;
+
+      if (patInput && patNameSrc && (forceOverwrite || !patInput.value.trim())) {
+        patInput.value = patNameSrc;
+        updated = true;
+      }
+      if (cidInput && cidSrc && (forceOverwrite || !cidInput.value.trim())) {
+        cidInput.value = diseaseObj.name ? `${cidSrc}` : cidSrc;
+        updated = true;
+      }
+      if (forceOverwrite) {
+        if (updated) {
+          showToast('Dados puxados do atendimento!');
+        } else {
+          showToast('Preencha paciente ou doença na aba Atendimento primeiro.', 'error');
+        }
+        renderAtestadoPreview();
+      }
+    }
+
+    function clearAtestadoForm() {
+      const today = getTodayIsoLocal();
+      ['atestado-pat-name', 'atestado-pat-doc', 'atestado-comp-name', 'atestado-comp-doc', 'atestado-comp-rel', 'atestado-comp-days', 'atestado-time-start', 'atestado-cid', 'atestado-obs', 'atestado-custom-body'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      const daysEl = document.getElementById('atestado-days');
+      if (daysEl) daysEl.value = '1';
+      const startEl = document.getElementById('atestado-start-date');
+      if (startEl) startEl.value = today;
+      const dateEl = document.getElementById('atestado-date');
+      if (dateEl) dateEl.value = today;
+      const issueEl = document.getElementById('atestado-issue-date');
+      if (issueEl) issueEl.value = today;
+      const endTimeEl = document.getElementById('atestado-time-end');
+      if (endTimeEl) endTimeEl.value = getCurrentTimeHHMM();
+      const aptEl = document.getElementById('atestado-aptidao-text');
+      if (aptEl) aptEl.value = 'prática de atividades físicas, exercícios esportivos e academia';
+      const titleEl = document.getElementById('atestado-custom-title');
+      if (titleEl) titleEl.value = 'ATESTADO MÉDICO';
+      const incCid = document.getElementById('atestado-include-cid');
+      if (incCid) incCid.checked = false;
+      const authLine = document.getElementById('atestado-cid-auth-line');
+      if (authLine) authLine.checked = true;
+      onToggleAtestadoCid();
+      showToast('Campos do atestado limpos!');
+    }
+
+    function getAtestadoData() {
+      const val = (id) => (document.getElementById(id)?.value || '').trim();
+      const type = state.atestadoType || 'afastamento';
+      const patName = val('atestado-pat-name') || '____________________________________';
+      const patDoc = val('atestado-pat-doc');
+      const compName = val('atestado-comp-name') || '____________________________________';
+      const compDoc = val('atestado-comp-doc');
+      const compRel = val('atestado-comp-rel');
+      const compDaysRaw = val('atestado-comp-days');
+      const days = Math.max(1, Math.min(365, parseInt(val('atestado-days'), 10) || 1));
+      const startDate = val('atestado-start-date') || getTodayIsoLocal();
+      const attendDate = val('atestado-date') || getTodayIsoLocal();
+      const timeStart = val('atestado-time-start');
+      const timeEnd = val('atestado-time-end');
+      const aptidaoText = val('atestado-aptidao-text') || 'prática de atividades físicas, exercícios esportivos e academia';
+      const customTitle = val('atestado-custom-title') || 'ATESTADO MÉDICO';
+      const customBody = val('atestado-custom-body');
+      const includeCid = !!document.getElementById('atestado-include-cid')?.checked;
+      const cid = includeCid ? val('atestado-cid') : '';
+      const showCidAuthLine = includeCid && !!cid && !!document.getElementById('atestado-cid-auth-line')?.checked;
+      const obs = val('atestado-obs');
+      const issueDate = val('atestado-issue-date') || getTodayIsoLocal();
+      const copies = parseInt(val('atestado-copies'), 10) === 2 ? 2 : 1;
+
+      const helperEl = document.getElementById('atestado-period-helper');
+      if (helperEl) {
+        const endIso = addDaysIso(startDate, days - 1);
+        const returnIso = addDaysIso(startDate, days);
+        helperEl.textContent = days === 1
+          ? `Afastamento em ${formatDateShortPtBr(startDate)} (retorno previsto em ${formatDateShortPtBr(returnIso)}).`
+          : `Período: ${formatDateShortPtBr(startDate)} a ${formatDateShortPtBr(endIso)} (retorno previsto em ${formatDateShortPtBr(returnIso)}).`;
+      }
+
+      const patDocPart = patDoc ? `, portador(a) do documento ${patDoc},` : '';
+      const compDocPart = compDoc ? `, portador(a) do documento ${compDoc},` : '';
+      const relPart = compRel ? ` (${compRel})` : '';
+      const timePart = (timeStart && timeEnd)
+        ? `no período das ${timeStart} às ${timeEnd}`
+        : (timeStart ? `a partir das ${timeStart}` : (timeEnd ? `até as ${timeEnd}` : 'nesta data'));
+
+      let title = 'ATESTADO MÉDICO';
+      let body = '';
+
+      if (type === 'afastamento') {
+        title = 'ATESTADO MÉDICO';
+        body = `Atesto, para os devidos fins, que o(a) Sr.(a) ${patName}${patDocPart} foi atendido(a) nesta unidade de saúde na data de ${formatDateShortPtBr(startDate)}, necessitando de afastamento de suas atividades habituais pelo período de ${formatDiasLabel(days)}, a partir de ${formatDateShortPtBr(startDate)}, por motivo de saúde.`;
+      } else if (type === 'comparecimento') {
+        title = 'ATESTADO DE COMPARECIMENTO';
+        body = `Atesto, para os devidos fins, que o(a) Sr.(a) ${patName}${patDocPart} compareceu a esta unidade de saúde para atendimento médico no dia ${formatDateShortPtBr(attendDate)}, ${timePart}.`;
+      } else if (type === 'acompanhante') {
+        title = 'DECLARAÇÃO DE ACOMPANHANTE';
+        const compDays = parseInt(compDaysRaw, 10);
+        if (compDays && compDays >= 1) {
+          body = `Atesto, para os devidos fins, que o(a) Sr.(a) ${compName}${compDocPart} compareceu a esta unidade de saúde na qualidade de acompanhante${relPart} do(a) paciente ${patName}${patDocPart}, necessitando acompanhá-lo(a) pelo período de ${formatDiasLabel(compDays)}, a partir de ${formatDateShortPtBr(attendDate)}.`;
+        } else {
+          body = `Atesto, para os devidos fins, que o(a) Sr.(a) ${compName}${compDocPart} esteve presente nesta unidade de saúde na data de ${formatDateShortPtBr(attendDate)}, ${timePart}, na qualidade de acompanhante${relPart} do(a) paciente ${patName}${patDocPart}.`;
+        }
+      } else if (type === 'aptidao') {
+        title = 'ATESTADO DE APTIDÃO FÍSICA';
+        body = `Atesto, para os devidos fins, que após avaliação clínica realizada nesta data, o(a) Sr.(a) ${patName}${patDocPart} encontra-se apto(a) para ${aptidaoText}, não apresentando, no momento do exame, sinais clínicos que contraindiquem sua realização.`;
+      } else {
+        title = customTitle.toUpperCase();
+        body = customBody || 'Digite no campo "Texto do atestado" o conteúdo desejado para o documento.';
+      }
+
+      return { title, body, cid, showCidAuthLine, obs, issueDate, copies, type };
+    }
+
+    function buildAtestadoSheetHtml() {
+      const doc = state.data.doctor || {};
+      const data = getAtestadoData();
+      const city = doc.city ? `${doc.city}, ` : '';
+      const dateLong = `${city}${formatDateLongPtBr(data.issueDate)}.`;
+
+      return `
+        <div class="space-y-6">
+          <div class="border-b-2 border-slate-900 pb-3 flex justify-between items-start gap-3">
+            <div>
+              <h4 class="text-sm font-extrabold uppercase text-slate-900">${escapeHtml(doc.clinic || 'Unidade de Saúde')}</h4>
+              <p class="text-xs text-slate-600">${escapeHtml(doc.city || '')}</p>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-1 border border-slate-300 rounded text-slate-600 shrink-0">${escapeHtml(formatDateShortPtBr(data.issueDate))}</span>
+          </div>
+
+          <h3 class="text-center text-base font-extrabold uppercase tracking-wider text-slate-900 pt-2">${escapeHtml(data.title)}</h3>
+
+          <p class="text-sm text-slate-800 leading-7 text-justify whitespace-pre-line">${escapeHtml(data.body)}</p>
+
+          ${data.cid ? `
+            <div class="text-xs bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-800 space-y-2">
+              <p><strong>CID-10:</strong> ${escapeHtml(data.cid)}</p>
+              ${data.showCidAuthLine ? `
+                <div class="pt-4">
+                  <div class="w-72 border-t border-slate-700 pt-1 text-[11px] text-slate-600">Autorizo a inclusão do CID-10 neste atestado (Assinatura do paciente / responsável)</div>
+                </div>
+              ` : ''}
+            </div>
+          ` : ''}
+
+          ${data.obs ? `<div class="text-xs bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-800 whitespace-pre-line"><strong>Observações:</strong> ${escapeHtml(data.obs)}</div>` : ''}
+
+          <p class="text-sm text-slate-800 text-right pt-2">${escapeHtml(dateLong)}</p>
+
+          <div class="pt-10 text-center text-xs">
+            <div class="w-64 mx-auto border-t border-slate-800 pt-1 font-bold text-slate-900">${escapeHtml(doc.name || 'Assinatura do Médico')}</div>
+            <div class="text-slate-600">${escapeHtml(doc.crm || '')}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildAtestadoPrintHtml() {
+      const data = getAtestadoData();
+      const single = buildAtestadoSheetHtml();
+      if (data.copies === 2) {
+        return single
+          + '<div class="print-page-break border-t-2 border-dashed border-slate-300 mt-8 pt-8">'
+          + single
+          + '</div>';
+      }
+      return single;
+    }
+
+    function renderAtestadoPreview() {
+      const el = document.getElementById('atestado-live-preview');
+      if (!el) return;
+      el.innerHTML = buildAtestadoSheetHtml();
+    }
+
+    function copyAtestadoText() {
+      const doc = state.data.doctor || {};
+      const data = getAtestadoData();
+      const city = doc.city ? `${doc.city}, ` : '';
+      const lines = [
+        doc.clinic ? doc.clinic.toUpperCase() : '',
+        '',
+        data.title,
+        '',
+        data.body
+      ];
+      if (data.cid) lines.push('', `CID-10: ${data.cid}`);
+      if (data.obs) lines.push('', `Observações: ${data.obs}`);
+      lines.push('', `${city}${formatDateLongPtBr(data.issueDate)}.`);
+      if (doc.name || doc.crm) {
+        lines.push('', [doc.name, doc.crm].filter(Boolean).join(' — '));
+      }
+      copyText(lines.join('\n').replace(/^\n+/, ''), 'Atestado copiado!');
+    }
+
+    function openAtestadoPreviewModal() {
+      const html = buildAtestadoPrintHtml();
+      document.getElementById('preview-content').innerHTML = html;
+      document.getElementById('print-area').innerHTML = html;
+      openModal('preview-modal');
+    }
+
+    // --- SOLICITAÇÃO DE EXAMES ---
+    const EXAME_CATALOG = [
+      {
+        category: 'Hematologia',
+        items: [
+          'Hemograma completo',
+          'Reticulócitos',
+          'VHS',
+          'Tipagem sanguínea (ABO / Rh)',
+          'Coombs indireto',
+          'Eletroforese de hemoglobina'
+        ]
+      },
+      {
+        category: 'Bioquímica / Renal / Eletrólitos',
+        items: [
+          'Glicemia de jejum',
+          'Hemoglobina glicada (HbA1c)',
+          'Ureia',
+          'Creatinina (com TFG estimada)',
+          'Sódio (Na+)',
+          'Potássio (K+)',
+          'Magnésio (Mg2+)',
+          'Cálcio iônico',
+          'Fósforo',
+          'Ácido úrico',
+          'Colesterol total e frações (HDL, LDL, VLDL)',
+          'Triglicerídeos',
+          'Proteínas totais e frações (albumina)',
+          'CPK / CK total',
+          'LDH (desidrogenase lática)'
+        ]
+      },
+      {
+        category: 'Cardíacos / Inflamatórios / Gasometria',
+        items: [
+          'Troponina ultrassensível',
+          'Troponina ultrassensível (0h / 1h ou 0h / 3h)',
+          'BNP ou NT-proBNP',
+          'PCR (proteína C reativa)',
+          'Procalcitonina',
+          'Lactato arterial',
+          'Gasometria arterial',
+          'Gasometria venosa'
+        ]
+      },
+      {
+        category: 'Hepático / Pancreático',
+        items: [
+          'TGO (AST)',
+          'TGP (ALT)',
+          'Fosfatase alcalina (FA)',
+          'Gama-GT (GGT)',
+          'Bilirrubinas totais e frações',
+          'Amilase',
+          'Lipase'
+        ]
+      },
+      {
+        category: 'Coagulação',
+        items: [
+          'Coagulograma (TAP/INR + TTPa)',
+          'TAP / INR',
+          'TTPa',
+          'Fibrinogênio',
+          'D-dímero'
+        ]
+      },
+      {
+        category: 'Endócrino / Vitaminas / Anemias',
+        items: [
+          'TSH',
+          'T4 livre',
+          'Beta-HCG sérico (quantitativo)',
+          'Ferritina',
+          'Ferro sérico',
+          'Transferrina / Índice de saturação',
+          'Vitamina B12',
+          'Ácido fólico',
+          '25-OH Vitamina D',
+          'Cortisol basal'
+        ]
+      },
+      {
+        category: 'Sorologias / ISTs',
+        items: [
+          'Anti-HIV 1 e 2',
+          'VDRL (sífilis)',
+          'FTA-Abs IgG/IgM',
+          'HBsAg',
+          'Anti-HBs',
+          'Anti-HBc total',
+          'Anti-HCV',
+          'Toxoplasmose IgG e IgM',
+          'Rubéola IgG e IgM',
+          'Sorologia Dengue (NS1 / IgM / IgG)'
+        ]
+      },
+      {
+        category: 'Urina / Microbiologia / Fezes',
+        items: [
+          'EAS (Urina tipo I)',
+          'Urocultura com antibiograma',
+          'Relação albumina/creatinina urinária',
+          'Hemoculturas (2 pares — sítios distintos)',
+          'Cultura de escarro / aspirado traqueal',
+          'Líquor (celularidade, glicose, proteínas, Gram, cultura)',
+          'Parasitológico de fezes (EPF)',
+          'Pesquisa de sangue oculto nas fezes',
+          'Teste rápido / PCR para SARS-CoV-2 e Influenza'
+        ]
+      },
+      {
+        category: 'Imagem',
+        items: [
+          'Radiografia de tórax (PA e perfil)',
+          'Radiografia de abdome (ortostático e decúbito)',
+          'Ultrassonografia de abdome total',
+          'Ultrassonografia de abdome superior / vias biliares',
+          'Ultrassonografia de rins e vias urinárias',
+          'Ultrassonografia pélvica / transvaginal',
+          'Ultrassonografia obstétrica',
+          'Ultrassonografia de tireoide',
+          'Ultrassonografia Doppler venoso de MMII',
+          'Ultrassonografia Doppler arterial de MMII',
+          'Ecocardiograma transtorácico (ETT)',
+          'Tomografia computadorizada de crânio sem contraste',
+          'Angio-TC arterial de crânio e pescoço',
+          'Tomografia computadorizada de tórax sem contraste',
+          'Angio-TC de tórax (protocolo TEP)',
+          'Tomografia computadorizada de abdome e pelve com contraste',
+          'Ressonância magnética de encéfalo'
+        ]
+      },
+      {
+        category: 'Métodos Gráficos / Outros',
+        items: [
+          'Eletrocardiograma (ECG) de 12 derivações',
+          'Teste ergométrico',
+          'MAPA 24 horas',
+          'Holter 24 horas',
+          'Espirometria (prova de função pulmonar)',
+          'Endoscopia digestiva alta (EDA)',
+          'Colonoscopia',
+          'Colpocitologia oncótica (Papanicolau)',
+          'Mamografia bilateral'
+        ]
+      }
+    ];
+
+    const EXAME_KITS = [
+      {
+        id: 'rotina',
+        label: 'Rotina / Check-up',
+        items: [
+          ['Hemograma completo', 'Hematologia'],
+          ['Glicemia de jejum', 'Bioquímica / Renal / Eletrólitos'],
+          ['Hemoglobina glicada (HbA1c)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Colesterol total e frações (HDL, LDL, VLDL)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Triglicerídeos', 'Bioquímica / Renal / Eletrólitos'],
+          ['Creatinina (com TFG estimada)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Ureia', 'Bioquímica / Renal / Eletrólitos'],
+          ['TGO (AST)', 'Hepático / Pancreático'],
+          ['TGP (ALT)', 'Hepático / Pancreático'],
+          ['TSH', 'Endócrino / Vitaminas / Anemias'],
+          ['EAS (Urina tipo I)', 'Urina / Microbiologia / Fezes']
+        ]
+      },
+      {
+        id: 'sepse',
+        label: 'Sepse / Infecção PS',
+        items: [
+          ['Hemograma completo', 'Hematologia'],
+          ['PCR (proteína C reativa)', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['Procalcitonina', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['Lactato arterial', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['Gasometria arterial', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['Hemoculturas (2 pares — sítios distintos)', 'Urina / Microbiologia / Fezes'],
+          ['Ureia', 'Bioquímica / Renal / Eletrólitos'],
+          ['Creatinina (com TFG estimada)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Sódio (Na+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Potássio (K+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Bilirrubinas totais e frações', 'Hepático / Pancreático'],
+          ['TGO (AST)', 'Hepático / Pancreático'],
+          ['TGP (ALT)', 'Hepático / Pancreático'],
+          ['Coagulograma (TAP/INR + TTPa)', 'Coagulação'],
+          ['EAS (Urina tipo I)', 'Urina / Microbiologia / Fezes'],
+          ['Urocultura com antibiograma', 'Urina / Microbiologia / Fezes'],
+          ['Radiografia de tórax (PA e perfil)', 'Imagem']
+        ]
+      },
+      {
+        id: 'sca',
+        label: 'Dor Torácica / SCA',
+        items: [
+          ['Eletrocardiograma (ECG) de 12 derivações', 'Métodos Gráficos / Outros'],
+          ['Troponina ultrassensível (0h / 1h ou 0h / 3h)', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['Hemograma completo', 'Hematologia'],
+          ['Ureia', 'Bioquímica / Renal / Eletrólitos'],
+          ['Creatinina (com TFG estimada)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Sódio (Na+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Potássio (K+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Magnésio (Mg2+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Coagulograma (TAP/INR + TTPa)', 'Coagulação'],
+          ['Radiografia de tórax (PA e perfil)', 'Imagem']
+        ]
+      },
+      {
+        id: 'tep_tvp',
+        label: 'TEP / TVP',
+        items: [
+          ['D-dímero', 'Coagulação'],
+          ['Hemograma completo', 'Hematologia'],
+          ['Coagulograma (TAP/INR + TTPa)', 'Coagulação'],
+          ['Ureia', 'Bioquímica / Renal / Eletrólitos'],
+          ['Creatinina (com TFG estimada)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Troponina ultrassensível', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['BNP ou NT-proBNP', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['Gasometria arterial', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['Eletrocardiograma (ECG) de 12 derivações', 'Métodos Gráficos / Outros'],
+          ['Radiografia de tórax (PA e perfil)', 'Imagem'],
+          ['Ultrassonografia Doppler venoso de MMII', 'Imagem'],
+          ['Angio-TC de tórax (protocolo TEP)', 'Imagem']
+        ]
+      },
+      {
+        id: 'renal',
+        label: 'Renal / Eletrólitos',
+        items: [
+          ['Ureia', 'Bioquímica / Renal / Eletrólitos'],
+          ['Creatinina (com TFG estimada)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Sódio (Na+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Potássio (K+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Magnésio (Mg2+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Cálcio iônico', 'Bioquímica / Renal / Eletrólitos'],
+          ['Fósforo', 'Bioquímica / Renal / Eletrólitos'],
+          ['Gasometria venosa', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['EAS (Urina tipo I)', 'Urina / Microbiologia / Fezes'],
+          ['Relação albumina/creatinina urinária', 'Urina / Microbiologia / Fezes']
+        ]
+      },
+      {
+        id: 'hepatico',
+        label: 'Hepático / Abdome',
+        items: [
+          ['Hemograma completo', 'Hematologia'],
+          ['TGO (AST)', 'Hepático / Pancreático'],
+          ['TGP (ALT)', 'Hepático / Pancreático'],
+          ['Fosfatase alcalina (FA)', 'Hepático / Pancreático'],
+          ['Gama-GT (GGT)', 'Hepático / Pancreático'],
+          ['Bilirrubinas totais e frações', 'Hepático / Pancreático'],
+          ['Amilase', 'Hepático / Pancreático'],
+          ['Lipase', 'Hepático / Pancreático'],
+          ['Proteínas totais e frações (albumina)', 'Bioquímica / Renal / Eletrólitos'],
+          ['TAP / INR', 'Coagulação'],
+          ['Ultrassonografia de abdome total', 'Imagem']
+        ]
+      },
+      {
+        id: 'anemia_tireoide',
+        label: 'Anemia / Tireoide',
+        items: [
+          ['Hemograma completo', 'Hematologia'],
+          ['Reticulócitos', 'Hematologia'],
+          ['Ferritina', 'Endócrino / Vitaminas / Anemias'],
+          ['Ferro sérico', 'Endócrino / Vitaminas / Anemias'],
+          ['Transferrina / Índice de saturação', 'Endócrino / Vitaminas / Anemias'],
+          ['Vitamina B12', 'Endócrino / Vitaminas / Anemias'],
+          ['Ácido fólico', 'Endócrino / Vitaminas / Anemias'],
+          ['TSH', 'Endócrino / Vitaminas / Anemias'],
+          ['T4 livre', 'Endócrino / Vitaminas / Anemias']
+        ]
+      },
+      {
+        id: 'pre_op',
+        label: 'Pré-operatório',
+        items: [
+          ['Hemograma completo', 'Hematologia'],
+          ['Coagulograma (TAP/INR + TTPa)', 'Coagulação'],
+          ['Ureia', 'Bioquímica / Renal / Eletrólitos'],
+          ['Creatinina (com TFG estimada)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Glicemia de jejum', 'Bioquímica / Renal / Eletrólitos'],
+          ['Sódio (Na+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Potássio (K+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Tipagem sanguínea (ABO / Rh)', 'Hematologia'],
+          ['Eletrocardiograma (ECG) de 12 derivações', 'Métodos Gráficos / Outros'],
+          ['Radiografia de tórax (PA e perfil)', 'Imagem']
+        ]
+      },
+      {
+        id: 'prenatal',
+        label: 'Pré-natal (1º tri)',
+        items: [
+          ['Hemograma completo', 'Hematologia'],
+          ['Tipagem sanguínea (ABO / Rh)', 'Hematologia'],
+          ['Coombs indireto', 'Hematologia'],
+          ['Glicemia de jejum', 'Bioquímica / Renal / Eletrólitos'],
+          ['VDRL (sífilis)', 'Sorologias / ISTs'],
+          ['Anti-HIV 1 e 2', 'Sorologias / ISTs'],
+          ['HBsAg', 'Sorologias / ISTs'],
+          ['Anti-HCV', 'Sorologias / ISTs'],
+          ['Toxoplasmose IgG e IgM', 'Sorologias / ISTs'],
+          ['Rubéola IgG e IgM', 'Sorologias / ISTs'],
+          ['TSH', 'Endócrino / Vitaminas / Anemias'],
+          ['EAS (Urina tipo I)', 'Urina / Microbiologia / Fezes'],
+          ['Urocultura com antibiograma', 'Urina / Microbiologia / Fezes'],
+          ['Ultrassonografia obstétrica', 'Imagem']
+        ]
+      },
+      {
+        id: 'neuro',
+        label: 'AVC / Neurologia',
+        items: [
+          ['Hemograma completo', 'Hematologia'],
+          ['Coagulograma (TAP/INR + TTPa)', 'Coagulação'],
+          ['Glicemia de jejum', 'Bioquímica / Renal / Eletrólitos'],
+          ['Ureia', 'Bioquímica / Renal / Eletrólitos'],
+          ['Creatinina (com TFG estimada)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Sódio (Na+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Potássio (K+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Magnésio (Mg2+)', 'Bioquímica / Renal / Eletrólitos'],
+          ['Troponina ultrassensível', 'Cardíacos / Inflamatórios / Gasometria'],
+          ['Eletrocardiograma (ECG) de 12 derivações', 'Métodos Gráficos / Outros'],
+          ['Tomografia computadorizada de crânio sem contraste', 'Imagem']
+        ]
+      },
+      {
+        id: 'ists',
+        label: 'ISTs / Sorologias',
+        items: [
+          ['Anti-HIV 1 e 2', 'Sorologias / ISTs'],
+          ['VDRL (sífilis)', 'Sorologias / ISTs'],
+          ['FTA-Abs IgG/IgM', 'Sorologias / ISTs'],
+          ['HBsAg', 'Sorologias / ISTs'],
+          ['Anti-HBs', 'Sorologias / ISTs'],
+          ['Anti-HBc total', 'Sorologias / ISTs'],
+          ['Anti-HCV', 'Sorologias / ISTs']
+        ]
+      }
+    ];
+
+    function initExamesForm() {
+      const issueEl = document.getElementById('exame-issue-date');
+      if (issueEl && !issueEl.value) issueEl.value = getTodayIsoLocal();
+      if (!Array.isArray(state.selectedExams)) state.selectedExams = [];
+      renderExameKits();
+      renderExameCatalog();
+      renderSelectedExames();
+      renderExamesPreview();
+    }
+
+    function renderExameKits() {
+      const box = document.getElementById('exame-kits-list');
+      if (!box) return;
+      box.innerHTML = EXAME_KITS.map((k) => `
+        <button type="button" onclick="applyExameKit('${escapeHtml(k.id)}')" class="px-2.5 py-1.5 rounded-lg border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-[11px] font-bold transition cursor-pointer">
+          + ${escapeHtml(k.label)}
+        </button>
+      `).join('');
+    }
+
+    function applyExameKit(kitId) {
+      const kit = EXAME_KITS.find((k) => k.id === kitId);
+      if (!kit) return;
+      if (!Array.isArray(state.selectedExams)) state.selectedExams = [];
+      let added = 0;
+      kit.items.forEach(([name, category]) => {
+        if (!state.selectedExams.some((e) => e.name.toLowerCase() === name.toLowerCase())) {
+          state.selectedExams.push({ name, category });
+          added++;
+        }
+      });
+      renderExameCatalog();
+      renderSelectedExames();
+      renderExamesPreview();
+      if (added > 0) {
+        showToast(`${added} exame(s) do kit "${kit.label}" adicionado(s)!`, 'success');
+      } else {
+        showToast(`Todos os exames de "${kit.label}" já estão selecionados.`);
+      }
+    }
+
+    function toggleExame(name, category) {
+      if (!Array.isArray(state.selectedExams)) state.selectedExams = [];
+      const idx = state.selectedExams.findIndex((e) => e.name.toLowerCase() === name.toLowerCase());
+      if (idx >= 0) {
+        state.selectedExams.splice(idx, 1);
+      } else {
+        state.selectedExams.push({ name, category });
+      }
+      renderSelectedExames();
+      renderExameCatalog();
+      renderExamesPreview();
+    }
+
+    function addCustomExame() {
+      const input = document.getElementById('exame-custom-name');
+      const catEl = document.getElementById('exame-custom-cat');
+      const name = (input?.value || '').trim();
+      const category = catEl ? catEl.value : 'Laboratório';
+      if (!name) {
+        showToast('Digite o nome do exame antes de adicionar.', 'error');
+        input?.focus();
+        return;
+      }
+      if (!Array.isArray(state.selectedExams)) state.selectedExams = [];
+      if (state.selectedExams.some((e) => e.name.toLowerCase() === name.toLowerCase())) {
+        showToast('Esse exame já está na lista.');
+        return;
+      }
+      state.selectedExams.push({ name, category });
+      input.value = '';
+      renderSelectedExames();
+      renderExameCatalog();
+      renderExamesPreview();
+      input.focus();
+    }
+
+    function removeSelectedExame(idx) {
+      if (!Array.isArray(state.selectedExams)) return;
+      state.selectedExams.splice(idx, 1);
+      renderSelectedExames();
+      renderExameCatalog();
+      renderExamesPreview();
+    }
+
+    function clearSelectedExames() {
+      state.selectedExams = [];
+      renderSelectedExames();
+      renderExameCatalog();
+      renderExamesPreview();
+    }
+
+    function renderSelectedExames() {
+      const box = document.getElementById('exame-selected-box');
+      const countEl = document.getElementById('exame-selected-count');
+      const list = Array.isArray(state.selectedExams) ? state.selectedExams : [];
+      if (countEl) countEl.textContent = String(list.length);
+      if (!box) return;
+      if (!list.length) {
+        box.innerHTML = '<span class="text-[11px] text-slate-400 px-1 py-0.5">Nenhum exame selecionado ainda. Escolha um kit acima ou marque no catálogo.</span>';
+        return;
+      }
+      box.innerHTML = list.map((ex, idx) => `
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-teal-50 border border-teal-200 text-teal-800 text-[11px] font-bold">
+          <span>${escapeHtml(ex.name)}</span>
+          <button type="button" onclick="removeSelectedExame(${idx})" aria-label="Remover ${escapeHtml(ex.name)}" class="text-teal-700 hover:text-red-600 font-extrabold leading-none ml-0.5 cursor-pointer">×</button>
+        </span>
+      `).join('');
+    }
+
+    function renderExameCatalog() {
+      const box = document.getElementById('exame-catalog-box');
+      if (!box) return;
+      const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const q = norm((document.getElementById('exame-search')?.value || '').trim());
+      const selectedSet = new Set((state.selectedExams || []).map((e) => e.name.toLowerCase()));
+
+      let html = '';
+      EXAME_CATALOG.forEach((group) => {
+        const filtered = group.items.filter((it) => !q || norm(it).includes(q) || norm(group.category).includes(q));
+        if (!filtered.length) return;
+        html += `
+          <div class="space-y-1.5">
+            <h4 class="text-[11px] font-extrabold uppercase tracking-wide text-slate-500 border-b border-slate-100 pb-0.5">${escapeHtml(group.category)}</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1">
+              ${filtered.map((it) => {
+                const checked = selectedSet.has(it.toLowerCase());
+                const safeName = it.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+                const safeCat = group.category.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+                return `
+                  <label class="flex items-start gap-2 px-2 py-1.5 rounded-lg border text-xs cursor-pointer transition ${checked ? 'border-teal-300 bg-teal-50 text-teal-900 font-semibold' : 'border-slate-100 hover:bg-slate-50 text-slate-700'}">
+                    <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleExame('${safeName}', '${safeCat}')" class="mt-0.5 rounded border-slate-300 text-teal-600 focus:ring-teal-500 shrink-0" />
+                    <span class="leading-snug">${escapeHtml(it)}</span>
+                  </label>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      });
+
+      box.innerHTML = html || '<p class="text-xs text-slate-400 text-center py-4">Nenhum exame encontrado no catálogo. Use o campo "Adicionar exame avulso" acima.</p>';
+    }
+
+    function onToggleExameCid() {
+      const checked = !!document.getElementById('exame-include-cid')?.checked;
+      const box = document.getElementById('exame-cid-fields');
+      if (box) box.classList.toggle('hidden', !checked);
+      renderExamesPreview();
+    }
+
+    function appendExameObs(text) {
+      const el = document.getElementById('exame-obs');
+      if (!el) return;
+      const cur = el.value.trim();
+      if (cur.includes(text)) return;
+      el.value = cur ? `${cur}\n${text}` : text;
+      renderExamesPreview();
+    }
+
+    function syncExamesFromAtendimento(forceOverwrite = false) {
+      const patNameSrc = (document.getElementById('pat-name')?.value || '').trim();
+      const patAgeSrc = (document.getElementById('pat-age')?.value || '').trim();
+      const patSexSrc = (document.getElementById('pat-sex')?.value || '').trim();
+      const ageSex = [patAgeSrc, patSexSrc].filter(Boolean).join(', ');
+      const diseaseName = (document.getElementById('atend-disease-select')?.value || '').trim();
+      const diseaseObj = diseaseName
+        ? (state.data.diseases || []).find((d) => (d.name || '').trim().toLowerCase() === diseaseName.toLowerCase())
+        : null;
+      const cidSrc = diseaseObj && diseaseObj.cid ? diseaseObj.cid.trim() : '';
+
+      const nameEl = document.getElementById('exame-pat-name');
+      const ageEl = document.getElementById('exame-pat-age');
+      const indEl = document.getElementById('exame-indication');
+      const cidEl = document.getElementById('exame-cid');
+      let updated = false;
+
+      if (nameEl && patNameSrc && (forceOverwrite || !nameEl.value.trim())) {
+        nameEl.value = patNameSrc;
+        updated = true;
+      }
+      if (ageEl && ageSex && (forceOverwrite || !ageEl.value.trim())) {
+        ageEl.value = ageSex;
+        updated = true;
+      }
+      if (indEl && diseaseName && (forceOverwrite || !indEl.value.trim())) {
+        indEl.value = diseaseName;
+        updated = true;
+      }
+      if (cidEl && cidSrc && (forceOverwrite || !cidEl.value.trim())) {
+        cidEl.value = `${cidSrc} — ${diseaseName}`;
+        updated = true;
+      }
+      if (forceOverwrite) {
+        showToast(updated ? 'Dados puxados do atendimento!' : 'Preencha paciente ou doença na aba Atendimento primeiro.', updated ? 'success' : 'error');
+        renderExamesPreview();
+      }
+    }
+
+    function clearExamesForm() {
+      ['exame-pat-name', 'exame-pat-age', 'exame-indication', 'exame-cid', 'exame-obs', 'exame-search', 'exame-custom-name'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      const urgEl = document.getElementById('exame-urgency');
+      if (urgEl) urgEl.value = 'Eletivo / Rotina';
+      const incCid = document.getElementById('exame-include-cid');
+      if (incCid) incCid.checked = false;
+      const cidBox = document.getElementById('exame-cid-fields');
+      if (cidBox) cidBox.classList.add('hidden');
+      const issueEl = document.getElementById('exame-issue-date');
+      if (issueEl) issueEl.value = getTodayIsoLocal();
+      const copiesEl = document.getElementById('exame-copies');
+      if (copiesEl) copiesEl.value = '1';
+      state.selectedExams = [];
+      renderSelectedExames();
+      renderExameCatalog();
+      renderExamesPreview();
+    }
+
+    function getExamesGrouped() {
+      const list = Array.isArray(state.selectedExams) ? state.selectedExams : [];
+      const groups = [];
+      list.forEach((ex) => {
+        const cat = ex.category || 'Outros';
+        let g = groups.find((x) => x.category === cat);
+        if (!g) {
+          g = { category: cat, items: [] };
+          groups.push(g);
+        }
+        g.items.push(ex.name);
+      });
+      return groups;
+    }
+
+    function getExamesFormData() {
+      const includeCid = !!document.getElementById('exame-include-cid')?.checked;
+      return {
+        patName: (document.getElementById('exame-pat-name')?.value || '').trim(),
+        patAge: (document.getElementById('exame-pat-age')?.value || '').trim(),
+        indication: (document.getElementById('exame-indication')?.value || '').trim(),
+        urgency: document.getElementById('exame-urgency')?.value || 'Eletivo / Rotina',
+        cid: includeCid ? (document.getElementById('exame-cid')?.value || '').trim() : '',
+        obs: (document.getElementById('exame-obs')?.value || '').trim(),
+        issueDate: document.getElementById('exame-issue-date')?.value || getTodayIsoLocal(),
+        copies: document.getElementById('exame-copies')?.value === '2' ? 2 : 1,
+        groups: getExamesGrouped(),
+        total: (state.selectedExams || []).length
+      };
+    }
+
+    function buildExamesSheetHtml(viaLabel = '') {
+      const doc = state.data.doctor || {};
+      const d = getExamesFormData();
+      const cityPrefix = doc.city ? `${escapeHtml(doc.city)}, ` : '';
+      const isUrgent = d.urgency !== 'Eletivo / Rotina';
+      const badgeTitle = isUrgent ? `SOLICITAÇÃO DE EXAMES — ${escapeHtml(d.urgency.toUpperCase())}` : 'SOLICITAÇÃO DE EXAMES';
+
+      let counter = 0;
+      const bodyHtml = d.total > 0
+        ? d.groups.map((g) => `
+            <div class="space-y-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-wider text-slate-600 border-b border-slate-200 pb-0.5">${escapeHtml(g.category)}</p>
+              <ul class="space-y-0.5 text-xs text-slate-900">
+                ${g.items.map((name) => {
+                  counter++;
+                  return `<li class="flex gap-2"><span class="font-bold text-slate-700 w-5 shrink-0">${counter}.</span><span>${escapeHtml(name)}</span></li>`;
+                }).join('')}
+              </ul>
+            </div>
+          `).join('')
+        : '<p class="text-xs text-slate-500 italic py-4 text-center">Nenhum exame selecionado ainda.</p>';
+
+      return `
+        <div class="space-y-4">
+          <div class="border-b-2 border-slate-900 pb-3 flex justify-between items-start gap-3">
+            <div>
+              <h4 class="text-sm font-extrabold uppercase text-slate-900">${escapeHtml(doc.clinic || 'Unidade de Saúde')}</h4>
+              ${doc.city ? `<p class="text-[11px] text-slate-600">${escapeHtml(doc.city)}</p>` : ''}
+            </div>
+            <div class="text-right space-y-1 shrink-0">
+              <span class="inline-block text-[10px] font-extrabold px-2.5 py-1 border border-slate-900 rounded text-slate-900">${badgeTitle}</span>
+              ${viaLabel ? `<div class="text-[10px] font-semibold text-slate-500">${escapeHtml(viaLabel)}</div>` : ''}
+            </div>
+          </div>
+
+          <div class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-800 space-y-1">
+            <div class="flex flex-wrap justify-between gap-2">
+              <span><strong>Paciente:</strong> ${escapeHtml(d.patName || '____________________________________')}</span>
+              ${d.patAge ? `<span><strong>Idade/Sexo:</strong> ${escapeHtml(d.patAge)}</span>` : ''}
+            </div>
+            ${d.indication ? `<p><strong>Indicação clínica:</strong> ${escapeHtml(d.indication)}</p>` : ''}
+            ${d.cid ? `<p><strong>CID-10:</strong> ${escapeHtml(d.cid)}</p>` : ''}
+          </div>
+
+          <div class="space-y-3 py-1">
+            <p class="text-xs font-bold text-slate-900">Solicito os seguintes exames complementares:</p>
+            ${bodyHtml}
+          </div>
+
+          ${d.obs ? `
+            <div class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-[11px] text-slate-700 whitespace-pre-line">
+              <strong>Observações / Preparo:</strong> ${escapeHtml(d.obs)}
+            </div>
+          ` : ''}
+
+          <div class="pt-4 text-xs text-slate-700 text-right">
+            ${cityPrefix}${escapeHtml(formatDateLongPtBr(d.issueDate))}.
+          </div>
+
+          <div class="pt-8 text-center text-xs text-slate-900">
+            <div class="w-64 mx-auto border-t border-slate-800 pt-1 font-bold">${escapeHtml(doc.name || 'Assinatura e Carimbo do Médico')}</div>
+            <div class="text-slate-600">${escapeHtml(doc.crm || '')}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildExamesPrintHtml() {
+      const d = getExamesFormData();
+      if (d.copies === 2) {
+        return `
+          <div class="space-y-6">
+            ${buildExamesSheetHtml('1ª VIA — LABORATÓRIO / IMAGEM')}
+            <div class="border-t-2 border-dashed border-slate-300 pt-6">
+              ${buildExamesSheetHtml('2ª VIA — PACIENTE / PRONTUÁRIO')}
+            </div>
+          </div>
+        `;
+      }
+      return buildExamesSheetHtml();
+    }
+
+    function renderExamesPreview() {
+      const el = document.getElementById('exame-live-preview');
+      if (!el) return;
+      el.innerHTML = buildExamesSheetHtml();
+    }
+
+    function copyExamesText() {
+      const doc = state.data.doctor || {};
+      const d = getExamesFormData();
+      const city = doc.city ? `${doc.city}, ` : '';
+      const lines = [
+        doc.clinic ? doc.clinic.toUpperCase() : '',
+        '',
+        d.urgency !== 'Eletivo / Rotina' ? `SOLICITAÇÃO DE EXAMES — ${d.urgency.toUpperCase()}` : 'SOLICITAÇÃO DE EXAMES',
+        `Paciente: ${d.patName || '—'}${d.patAge ? ` (${d.patAge})` : ''}`
+      ];
+      if (d.indication) lines.push(`Indicação clínica: ${d.indication}`);
+      if (d.cid) lines.push(`CID-10: ${d.cid}`);
+      lines.push('', 'Exames solicitados:');
+      let n = 0;
+      d.groups.forEach((g) => {
+        lines.push(`\n[${g.category}]`);
+        g.items.forEach((name) => {
+          n++;
+          lines.push(`${n}. ${name}`);
+        });
+      });
+      if (!n) lines.push('(Nenhum exame selecionado)');
+      if (d.obs) lines.push('', `Observações / Preparo:\n${d.obs}`);
+      lines.push('', `${city}${formatDateLongPtBr(d.issueDate)}.`);
+      if (doc.name || doc.crm) lines.push('', [doc.name, doc.crm].filter(Boolean).join(' — '));
+      copyText(lines.join('\n').replace(/^\n+/, ''), 'Solicitação de exames copiada!');
+    }
+
+    function openExamesPreviewModal() {
+      const html = buildExamesPrintHtml();
       document.getElementById('preview-content').innerHTML = html;
       document.getElementById('print-area').innerHTML = html;
       openModal('preview-modal');

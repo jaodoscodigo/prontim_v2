@@ -539,7 +539,7 @@
     "templateId": "tpl_dpoc_internamento",
     "templateIds": {
       "comum": "tpl_dpoc_alta",
-      "especial": "",
+      "especial": "tpl_dpoc_alta_especial",
       "internamento": "tpl_dpoc_internamento"
     },
     "hda": "Piora aguda dos sintomas respiratórios habituais há __ dias/horas. Sinais cardinais: ( ) aumento da dispneia; ( ) maior volume de secreção; ( ) mudança na coloração da secreção (purulência). Desencadeante provável: pneumonia / outra infecção / exposição a tabaco ou ocupacional / irritantes ambientais. História prévia: número de exacerbações no último ano (__), uso de corticoide sistêmico, hospitalizações prévias, necessidade prévia de VNI/VM e O2 domiciliar. Comorbidades, medicações de manutenção/adesão e alergias: __.",
@@ -1746,7 +1746,7 @@
     "templateId": "tpl_faringoamigdalite_bacteriana",
     "templateIds": {
       "comum": "tpl_faringoamigdalite_bacteriana",
-      "especial": "",
+      "especial": "tpl_faringoamigdalite_bacteriana_especial",
       "internamento": ""
     },
     "hda": "Dor de garganta (odinofagia/faringalgia) iniciada há __ dias, febre > 38 °C ( ) (máx. __ °C), queda do estado geral/prostração ( ), inapetência ( ), otalgia reflexa ( ), adenopatia cervical dolorosa ( ). Ausência de tosse ( ), coriza ( ), conjuntivite ( ). Nega disfagia grave, sialorreia, trismo ou dispneia ( ). Alergia a penicilina/betalactâmicos: ( ) não ( ) leve/não anafilática ( ) anafilática/grave. Gestante: ( ) não ( ) sim.",
@@ -1886,7 +1886,7 @@
     "templateId": "tpl_ureterolitiase_alta",
     "templateIds": {
       "comum": "tpl_ureterolitiase_alta",
-      "especial": "",
+      "especial": "tpl_ureterolitiase_alta_especial",
       "internamento": "tpl_ureterolitiase_ps"
     },
     "hda": "Dor lombar e/ou em flanco ( ) direito ( ) esquerdo, início súbito há __ h, em cólica, com irradiação para região inguinal/genitália ( ). Náuseas/vômitos ( ). Hematúria visível ( ). Sintomas urinários: disúria ( ), polaciúria ( ), redução do volume urinário/anúria ( ). Febre/calafrios ( ). Antecedente de litíase prévia ( ), rim único ( ), DRC ( ), úlcera péptica/sangramento ( ), uso de anticoagulante ( ). Gestação: ( ) não ( ) sim ( ) investigar.",
@@ -2044,7 +2044,7 @@
     "templateId": "tpl_cistite_alta",
     "templateIds": {
       "comum": "tpl_cistite_alta",
-      "especial": "",
+      "especial": "tpl_cistite_alta_especial",
       "internamento": ""
     },
     "hda": "Disúria ( ), polaciúria ( ), urgência urinária ( ), dor suprapúbica/desconforto em hipogástrio ( ), iniciados há __ dias. Nega febre/calafrios ( ), dor lombar/flanco ( ), náuseas/vômitos ( ) e corrimento vaginal/uretral ( ). Gestação: ( ) não ( ) sim ( ) investigar. Homem ( ) / Mulher ( ). Episódios prévios/ITU recorrente: __. Uso recente de antibiótico: __. Doença renal: __. Alergias: __.",
@@ -2096,7 +2096,7 @@
     "templateId": "tpl_pielonefrite_alta",
     "templateIds": {
       "comum": "tpl_pielonefrite_alta",
-      "especial": "",
+      "especial": "tpl_pielonefrite_alta_especial",
       "internamento": "tpl_pielonefrite_internamento"
     },
     "hda": "Sintomas de cistite (disúria, polaciúria, urgência) associados a febre/calafrios ( ) (máx. __ °C), dor lombar/em flanco ( ) D ( ) E, náuseas/vômitos ( ), iniciados há __ dias. Queda do estado geral ( ), confusão mental ( ), redução do volume urinário ( ). Gestação: ( ) não ( ) sim ( ) investigar. Comorbidades: DM ( ), neoplasia ( ), imunossupressão ( ), transplante ( ), anemia falciforme ( ), litíase/obstrução urinária ( ), uso recente de antibiótico/internação (risco de MDR) ( ). Alergias: __.",
@@ -2234,7 +2234,7 @@
     "templateId": "tpl_celulite_sem_mrsa_alta",
     "templateIds": {
       "comum": "tpl_celulite_sem_mrsa_alta",
-      "especial": "",
+      "especial": "tpl_celulite_sem_mrsa_alta_especial",
       "internamento": "tpl_celulite_erisipela_internamento"
     },
     "hda": "Vermelhidão, calor, edema e dor em __ há __ dias, de bordas mal definidas ( ), evolução subaguda ( ). Porta de entrada: ferimento/picada/micose interdigital/úlcera ( ). Febre/calafrios ( ). Nega dor desproporcional, bolhas escuras, crepitação ou instabilidade ( ). Fatores de risco para MRSA — NEGAR TODOS: dispositivo intravascular ( ), esportes de contato ( ), drogas EV ( ), ATB/internação recente ( ), infecções cutâneas recorrentes ( ), MRSA prévio ( ), DM ( ), eczema/dermatose crônica ( ), asilo/presídio ( ). Alergias: __.",
@@ -2286,7 +2286,7 @@
     "templateId": "tpl_celulite_com_mrsa_alta",
     "templateIds": {
       "comum": "tpl_celulite_com_mrsa_alta",
-      "especial": "",
+      "especial": "tpl_celulite_com_mrsa_alta_especial",
       "internamento": "tpl_celulite_erisipela_internamento"
     },
     "hda": "Vermelhidão, calor, edema e dor em __ há __ dias, presença de secreção purulenta/abscesso ( ) ou não purulenta ( ). Fatores de risco para MRSA: dispositivo intravascular ( ), esportes de contato ( ), drogas EV ( ), ATB/internação recente ( ), infecções cutâneas recorrentes ( ), colonização/infecção prévia por MRSA ( ), DM ( ), dermatose crônica/eczema ( ), asilo/presídio/superlotação ( ). Febre/calafrios ( ). Alergias: __.",
@@ -2338,7 +2338,7 @@
     "templateId": "tpl_erisipela_alta",
     "templateIds": {
       "comum": "tpl_erisipela_alta",
-      "especial": "",
+      "especial": "tpl_erisipela_alta_especial",
       "internamento": "tpl_celulite_erisipela_internamento"
     },
     "hda": "Placa avermelhada, quente, elevada e dolorosa de início agudo há __ dias em __, acompanhada de febre/calafrios ( ), mal-estar ( ). Porta de entrada: micose interdigital/ferimento/edema crônico ( ). Comorbidades: insuficiência venosa ( ), linfedema ( ), DM ( ), imunossupressão ( ). Episódios prévios: __. Alergias: __.",
@@ -2518,7 +2518,7 @@
     "templateId": "tpl_rinossinusite_bacteriana",
     "templateIds": {
       "comum": "tpl_rinossinusite_bacteriana",
-      "especial": "",
+      "especial": "tpl_rinossinusite_bacteriana_especial",
       "internamento": ""
     },
     "hda": "Sintomas nasossinusais iniciados há __ dias. Critério bacteriano: duração > 10 dias sem melhora ( ), piora após melhora inicial / D5 ('double sickening') ( ), rinorreia predominantemente unilateral ou posterior purulenta ( ), dor facial unilateral intensa ( ), febre ≥ 37,8 °C (manual) / ≥ 39 °C grave ( ). Alergia a betalactâmicos: ( ) não ( ) não grave ( ) anafilaxia. ATB nos últimos 3 meses / comorbidades / imunossuprimido: __.",
@@ -2664,7 +2664,7 @@
     "templateId": "tpl_pac_alta_sem_comorbidades",
     "templateIds": {
       "comum": "tpl_pac_alta_sem_comorbidades",
-      "especial": "",
+      "especial": "tpl_pac_alta_sem_comorbidades_especial",
       "internamento": ""
     },
     "hda": "Tosse ( ) seca/produtiva (expectoração: __), febre ( ), dispneia ( ), dor torácica pleurítica ( ), mialgia/sudorese noturna ( ) há __ dias. Paciente previamente hígido, SEM comorbidades (sem DPOC/IC/hepatopatia/DRC/etilismo/neoplasia/asplenia/imunossupressão) e SEM uso de antibióticos nos últimos 3 meses. Aceitando VO adequadamente e bom suporte social. Alergia medicamentosa: __.",
@@ -2734,7 +2734,7 @@
     "templateId": "tpl_pac_alta_com_comorbidades",
     "templateIds": {
       "comum": "tpl_pac_alta_com_comorbidades",
-      "especial": "",
+      "especial": "tpl_pac_alta_com_comorbidades_especial",
       "internamento": ""
     },
     "hda": "Tosse ( ) seca/produtiva, febre ( ), dispneia ( ), dor pleurítica ( ) há __ dias. Comorbidades presentes (pág. 27): doença pulmonar crônica ( ), IC ( ), hepatopatia crônica ( ), DRC ( ), etilismo ( ), neoplasia maligna ( ), asplenia ( ), imunossupressão ( ). Uso de antibiótico nos últimos 3 meses: ( ) não ( ) sim (qual: __). Alergia a betalactâmicos: __.",
@@ -2862,7 +2862,7 @@
     "templateId": "tpl_otite_media_aguda_alta",
     "templateIds": {
       "comum": "tpl_otite_media_aguda_alta",
-      "especial": "",
+      "especial": "tpl_otite_media_aguda_alta_especial",
       "internamento": ""
     },
     "hda": "Adulto com quadro de otalgia aguda intensa, geralmente unilateral, de início súbito, frequentemente precedida por sintomas de via aérea superior (coriza, tosse ou congestão nasal). Pode cursar com febre, hipoacusia, plenitude auricular, náuseas/vômitos, tontura ou otorreia súbita (sugerindo perfuração timpânica).",
@@ -2944,7 +2944,7 @@
     "templateId": "tpl_otite_externa_aguda_alta",
     "templateIds": {
       "comum": "tpl_otite_externa_aguda_alta",
-      "especial": "",
+      "especial": "tpl_otite_externa_aguda_alta_especial",
       "internamento": ""
     },
     "hda": "Adulto com otalgia de evolução rápida (horas a poucos dias), prurido auricular, plenitude aural e hipoacusia, frequentemente após exposição à água (piscina/mar) ou manipulação do conduto auditivo (cotonetes/objetos). Principal agente: Pseudomonas aeruginosa (além de S. aureus). Pesquisar diabetes mellitus descompensado, idade avançada ou imunossupressão.",
@@ -3154,7 +3154,7 @@
     "templateId": "tpl_tosse_seca_alta",
     "templateIds": {
       "comum": "tpl_tosse_seca_alta",
-      "especial": "",
+      "especial": "tpl_tosse_seca_alta_especial",
       "internamento": ""
     },
     "hda": "Adulto com queixa de tosse seca há __ dias/semanas (classificar: aguda < 3 sem, subaguda 3–8 sem ou crônica > 8 sem). Pesquisar pródromos virais, coriza/gotejamento pós-nasal, pirose/refluxo, sibilância, tabagismo, uso de IECA e sinais de alarme (dispneia, febre persistente, hemoptise, dor torácica, perda ponderal, sudorese noturna ou contato com tuberculose).",
@@ -3205,8 +3205,8 @@
     "cid": "N76.0",
     "templateId": "tpl_vaginose_bacteriana_alta",
     "templateIds": {
-      "comum": "tpl_vaginose_bacteriana_alta",
-      "especial": "",
+      "comum": "",
+      "especial": "tpl_vaginose_bacteriana_alta",
       "internamento": ""
     },
     "hda": "Mulher com corrimento vaginal branco-acinzentado, fino e homogêneo há __ dias, associado a odor fétido característico (\"odor de peixe\"), com piora após relação sexual desprotegida ou período menstrual. Pesquisar ausência de febre, dor pélvica intensa ou sangramento anormal (descartar DIP). Checar gestação/lactação, alergias e episódios recorrentes.",
@@ -3279,8 +3279,8 @@
     "cid": "A59.0",
     "templateId": "tpl_tricomoniase_alta",
     "templateIds": {
-      "comum": "tpl_tricomoniase_alta",
-      "especial": "",
+      "comum": "",
+      "especial": "tpl_tricomoniase_alta",
       "internamento": ""
     },
     "hda": "Mulher com corrimento vaginal abundante amarelo-esverdeado, eventualmente bolhoso e de odor fétido há __ dias, associado a queimação vulvovaginal, dispareunia e disúria. Considerada IST (Trichomonas vaginalis). Pesquisar histórico de parceiros, uso de preservativo, gestação/lactação e sinais de alerta para DIP (febre, dor pélvica intensa, sangramento intermenstrual).",
@@ -3302,7 +3302,7 @@
     "templateId": "tpl_conjuntivite_bacteriana_alta",
     "templateIds": {
       "comum": "tpl_conjuntivite_bacteriana_alta",
-      "especial": "",
+      "especial": "tpl_conjuntivite_bacteriana_alta_especial",
       "internamento": ""
     },
     "hda": "Adulto com hiperemia ocular e secreção purulenta espessa (que se refaz rapidamente e costuma \"colar\" os cílios ao acordar) há __ dias, uni ou bilateral. Pesquisar uso de lentes de contato (risco de Pseudomonas e ceratite!), trauma ocular, baixa acuidade visual, dor ocular intensa, fotofobia, secreção hiperaguda (suspeita gonocócica) e IVAS concomitante.",
@@ -3404,7 +3404,7 @@
     "templateId": "tpl_hordeolo_calazio_alta",
     "templateIds": {
       "comum": "tpl_hordeolo_calazio_alta",
-      "especial": "",
+      "especial": "tpl_hordeolo_calazio_alta_especial",
       "internamento": ""
     },
     "hda": "Adulto com nódulo localizado na pálpebra superior ou inferior há __ dias/semanas. Diferenciar: hordéolo (terçol) é agudo, doloroso e hiperemiado (infecção de Zeiss/Moll ou Meibômio); calázio é geralmente subagudo/crônico, firme e indolor (obstrução inflamatória não infecciosa de Meibômio). Pesquisar blefarite/rosácea prévia, uso de maquiagem/lentes e sinais de celulite pré-septal ou orbitária (edema difuso, febre, dor à movimentação ocular, proptose, baixa visual).",
@@ -3770,7 +3770,7 @@
     "templateId": "tpl_disenteria_alta",
     "templateIds": {
       "comum": "tpl_disenteria_alta",
-      "especial": "",
+      "especial": "tpl_disenteria_alta_especial",
       "internamento": "tpl_disenteria_internamento"
     },
     "hda": "Diarreia com sangue ou muco ( ) há __ dias, pequeno volume, tenesmo ( ), dor abdominal __, febre __ °C. Início, alimento suspeito, contato com doentes ou viagem (local) __. Antibiótico ou internação recente ( ). Imunossupressão ( ), comorbidades __. Urina __; sinais de síndrome hemolítico-urêmica (palidez, urina escura, oligúria) ( ).",
@@ -3922,6 +3922,660 @@
         "via": "EV",
         "qty": "Conforme volemia",
         "poso": "Reposição de volume conforme perdas (vômitos, diarreia, broncorreia) e perfusão."
+      }
+    ]
+  },
+  {
+    "id": "d_hsa",
+    "name": "Hemorragia subaracnóidea (HSA) (adulto)",
+    "cid": "I60.9",
+    "templateId": "tpl_hsa_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_hsa_ps"
+    },
+    "hda": "Paciente adulto admitido com cefaleia de início súbito e máxima intensidade em poucos segundos (\"em trovoada\" / thunderclap headache — presente em até 97% dos casos), frequentemente descrita como a pior cefaleia da vida, associada ou não a náuseas/vômitos, fotofobia, perda transitória da consciência, crise convulsiva ou déficit neurológico focal. Rastrear fatores de risco (HAS, tabagismo, história familiar de aneurisma intracraniano, uso de simpaticomiméticos/cocaína, doença renal policística) e uso atual de antiplaquetários ou anticoagulantes.",
+    "ef": "Avaliação ABCDE imediata (via aérea, ventilação, estabilidade hemodinâmica). Estado neurológico: escala de coma de Glasgow (ECG), pupilas, déficits focais (ex.: paralisia do III par craniano em aneurisma de comunicante posterior), sinais meníngeos (rigidez de nuca, Kernig/Brudzinski — podem estar ausentes nas primeiras horas). Graduar gravidade com Hunt-Hess e WFNS. Avaliar pressão arterial, frequência cardíaca, temperatura central, glicemia capilar e sinais de hipertensão intracraniana ou edema pulmonar neurogênico.",
+    "conduta": "Emergência neurocirúrgica — internamento em CTI e acionamento imediato de neurocirurgia/neurorradiologia intervencionista para obliteração precoce do aneurisma (clipagem ou embolização, idealmente < 24 h).\n• Estabilização (ABCD): IOT + VM se ECG ≤ 8, HIC, hipoxemia ou instabilidade hemodinâmica. Cabeceira 30°–45°, dieta zero + fonoaudiologia < 24 h.\n• Diagnóstico: aplicar Ottawa SAH Rule. TC de crânio sem contraste imediata (< 6 h do início tem alta sensibilidade); se TC negativa com ≥ 6 h ou dúvida clínica, realizar Punção Lombar (xantocromia / hemácias persistentes). Confirmada HSA: registrar Fisher Modificada e solicitar neuroimagem vascular (Angio-TC arterial, Angio-RM ou arteriografia).\n• Controle pressórico (AHA/ASA 2023): PAs < 160 mmHg ou PAM < 110 mmHg antes da obliteração, minimizando variabilidade pressórica e evitando hipotensão. Preferir nicardipino/labetalol (no Brasil: esmolol ou nitroprussiato com cautela pelo risco de elevar PIC).\n• Neuroproteção e suporte: nimodipino 60 mg VO/SNE 4/4h × 21 dias desde o 1º dia; euvolemia (SF 0,9%, sem terapia triplo-H profilática); normoglicemia (evitar HGT < 70 mg/dL); normotermia (< 37,5 °C na 1ª h).\n• Anticoagulantes/antiplaquetários: suspender imediatamente e reverter (varfarina: vitamina K + CCP 4 fatores; heparina: protamina). Profilaxia TEV mecânica desde a admissão (sem heparina antes do aneurisma tratado).\n• Divergências (Manual págs. 157–158 vs. AHA/ASA 2023): profilaxia anticonvulsivante de rotina NÃO recomendada (usar apenas se crise ou alto risco, por 7 dias, evitando fenitoína e preferindo levetiracetam); ácido tranexâmico de rotina NÃO recomendado; corticoides sem indicação rotineira.\n• Exames: hemograma, coagulograma, Na+/K+/Mg2+, função renal, troponina, gasometria, tipagem/reserva, ECG e RX tórax. Considerar DVE se hidrocefalia sintomática e manitol 20% se HIC aguda como ponte.",
+    "meds": [
+      {
+        "name": "Nimodipino 30 mg",
+        "via": "VO / SNE",
+        "qty": "60 mg (2 cp) 4/4h × 21 dias",
+        "poso": "60 mg (2 cp) VO ou SNE de 4/4h por 21 dias."
+      },
+      {
+        "name": "Nicardipino 2,5 mg/mL (se disponível)",
+        "via": "EV (BIC)",
+        "qty": "25 mg + 240 mL SF 0,9%",
+        "poso": "Iniciar 5 mg/h EV em BIC; titular conforme PA (máx. 15 mg/h)."
+      },
+      {
+        "name": "Labetalol 5 mg/mL (se disponível)",
+        "via": "EV",
+        "qty": "4 mL (20 mg)",
+        "poso": "20 mg EV em 2 min (escalonando 40–80 mg a cada 10 min; máx. 300 mg)."
+      },
+      {
+        "name": "Esmolol 2500 mg/10 mL (alternativa no Brasil)",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Ataque: 500 mcg/kg EV em 1 min. Manutenção: 50–200 mcg/kg/min EV em BIC."
+      },
+      {
+        "name": "Nitroprussiato de sódio 50 mg/2 mL (alternativa no Brasil)",
+        "via": "EV (BIC)",
+        "qty": "2 mL + 248 mL SG 5%",
+        "poso": "0,25–0,5 mcg/kg/min EV em BIC (proteger da luz)."
+      },
+      {
+        "name": "Soro fisiológico 0,9%",
+        "via": "EV",
+        "qty": "500 a 1.000 mL",
+        "poso": "500 a 1.000 mL EV de 12/12h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola até 6/6h",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9%",
+        "poso": "2 a 4 mg EV lento ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola 8/8h ACM",
+        "poso": "8 mg EV de 8/8h ACM."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL",
+        "via": "EV",
+        "qty": "1.000 mg + 100 mL SF 0,9%",
+        "poso": "500 a 1.000 mg EV de 12/12h."
+      },
+      {
+        "name": "Fitomenadiona (vitamina K) 10 mg/mL",
+        "via": "EV",
+        "qty": "10 mg + 50 mL SF 0,9%",
+        "poso": "10 mg + 50 mL SF 0,9% EV em 30 min."
+      },
+      {
+        "name": "Concentrado de complexo protrombínico (PCC 4 fatores)",
+        "via": "EV",
+        "qty": "Conforme INR",
+        "poso": "INR 1,3–1,9: 10–20 UI/kg EV; INR > 2,0: 25–50 UI/kg EV."
+      },
+      {
+        "name": "Sulfato de protamina 50 mg/5 mL",
+        "via": "EV lento",
+        "qty": "Máx. 50 mg",
+        "poso": "1 mg por 100 UI de HNF em 100 mL SF 0,9% EV lento (máx. 5 mg/min; máx. 50 mg)."
+      },
+      {
+        "name": "Insulina regular 100 UI/mL",
+        "via": "SC",
+        "qty": "Conforme HGT",
+        "poso": "2 a 12 UI SC conforme HGT."
+      },
+      {
+        "name": "Glicose hipertônica 50%",
+        "via": "EV",
+        "qty": "20 mL",
+        "poso": "20 mL EV (repetir HGT em 15 min)."
+      },
+      {
+        "name": "Manitol 20%",
+        "via": "EV",
+        "qty": "0,5 a 1 g/kg",
+        "poso": "0,5 a 1 g/kg EV em 15–20 min."
+      }
+    ]
+  },
+  {
+    "id": "d_meningite_bacteriana",
+    "name": "Meningite bacteriana aguda (adulto)",
+    "cid": "G00.9",
+    "templateId": "tpl_meningite_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "tpl_meningite_quimio_especial",
+      "internamento": "tpl_meningite_ps"
+    },
+    "hda": "Paciente adulto admitido com febre, cefaleia intensa progressiva, rigidez de nuca e/ou alteração do estado mental (tríade clássica presente em ~40–50% dos casos; dois dos quatro achados ocorrem em ~95%), podendo associar náuseas/vômitos, fotofobia, crises convulsivas, déficits focais ou lesões cutâneas petequiais/purpúricas (meningococcemia). Investigar idade (> 50 anos), gestação, etilismo, imunossupressão/HIV, neurocirurgia/DVE, trauma craniano penetrante, fístula liquórica, sinusite/otite recente, uso prévio de antibióticos e contactantes íntimos.",
+    "ef": "Avaliação ABCDE imediata. Sinais vitais (febre, taquicardia, hipotensão/choque séptico). Exame neurológico: escala de coma de Glasgow (ECG), pupilas, déficits motores/cranianos, fundo de olho (papiledema). Sinais de irritação meníngea (rigidez de nuca, Kernig, Brudzinski, jolt accentuation — ausência não exclui diagnóstico). Inspecionar pele em busca de petéquias/púrpura e examinar focos otorrinolaringológicos (otite, mastoidite, sinusite).",
+    "conduta": "Emergência médica — cada hora de atraso na antibioticoterapia aumenta mortalidade e sequelas neurológicas.\n• Isolamento imediato: precaução para GOTÍCULAS até completar 24 h de ATB eficaz + notificação compulsória imediata (SINAN).\n• Sequência inicial (< 30–60 min): acesso venoso, 2 pares de hemoculturas → dexametasona 10 mg EV (10–20 min antes ou junto ao ATB) → 1ª dose de antibioticoterapia empírica EV (NÃO atrasar por TC ou punção lombar).\n• TC de crânio antes da PL se: imunossupressão grave, lesão/doença prévia do SNC, crise convulsiva recente (< 1 semana), papiledema, rebaixamento do nível de consciência (ECG < 15) ou déficit neurológico focal novo.\n• Punção lombar (com TC normal ou sem critérios acima): celularidade/diferencial, glicose (+ glicemia sérica concomitante), proteínas, Gram, cultura, látex/PCR painel meníngeo (tinta da china/antigenemia criptocócica se HIV+). Perfil bacteriano típico: predomínio neutrofílico (> 1.000 cél/mm³), hipoglicorraquia (< 40% da glicemia sérica), hiperproteinorraquia (> 200 mg/dL).\n• Antibioticoterapia empírica (doses meníngeas):\n  - Comunitária (18–50 anos, imunocompetente): Ceftriaxona 2 g EV 12/12h + Vancomicina.\n  - > 50 anos, gestante, etilista ou imunossuprimido: adicionar Ampicilina 2 g EV 4/4h (Listeria).\n  - Neurocirurgia, TCE penetrante, DVE ou imunossupressão grave: Cefepima 2 g EV 8/8h ou Meropenem 2 g EV 8/8h + Vancomicina.\n  - Suspeita de encefalite herpética: associar Aciclovir 10 mg/kg EV 8/8h.\n• Suporte: euvolemia (SF 0,9%), antitérmicos/analgésicos, antieméticos, anticonvulsivante apenas se crise (levetiracetam), cabeceira 30° e avaliação de CTI.\n• Duração habitual após identificação: meningococo/H. influenzae 7 dias; pneumococo 10–14 dias; Listeria ≥ 21 dias; Gram − entérico 21 dias.\n• Quimioprofilaxia de contactantes íntimos (meningococo/Hib): rifampicina 600 mg VO 12/12h × 2 dias (1ª escolha), ciprofloxacino 500 mg VO dose única (adulto não gestante) ou ceftriaxona 250 mg IM dose única (gestante).",
+    "meds": [
+      {
+        "name": "Dexametasona 10 mg (4 mg/mL)",
+        "via": "EV",
+        "qty": "1 frasco (2,5 mL)",
+        "poso": "0,15 mg/kg (10 mg) EV de 6/6h por 4 dias."
+      },
+      {
+        "name": "Ceftriaxona 1 g (dose meníngea)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV de 12/12h."
+      },
+      {
+        "name": "Vancomicina 500 mg (dose meníngea)",
+        "via": "EV",
+        "qty": "15 a 20 mg/kg/dose",
+        "poso": "Ataque: 25–30 mg/kg EV. Manutenção: 15–20 mg/kg EV de 8/8h a 12/12h (infusão ≥ 60 min)."
+      },
+      {
+        "name": "Ampicilina 2 g",
+        "via": "EV",
+        "qty": "1 frasco (2 g) por dose",
+        "poso": "2 g EV de 4/4h."
+      },
+      {
+        "name": "Cefepime 1 g (opção nosocomial/DVE)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Meropeném 1 g (opção ESBL/abscesso/Listeria)",
+        "via": "EV",
+        "qty": "2 frascos (2 g) por dose",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Aciclovir 250 mg (se suspeita viral/herpética)",
+        "via": "EV",
+        "qty": "10 mg/kg/dose",
+        "poso": "10 mg/kg EV de 8/8h em infusão de 1 h (diluir em 100 mL SF 0,9%)."
+      },
+      {
+        "name": "Soro fisiológico 0,9%",
+        "via": "EV",
+        "qty": "500 a 1.000 mL",
+        "poso": "500 a 1.000 mL EV de 12/12h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "8 mg EV até de 8/8h ACM."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL (se crise convulsiva)",
+        "via": "EV",
+        "qty": "1.000 mg + 100 mL SF 0,9%",
+        "poso": "Ataque: 20–60 mg/kg EV. Manutenção: 500 a 1.000 mg EV de 12/12h."
+      },
+      {
+        "name": "Rifampicina 300 mg (quimioprofilaxia contactante)",
+        "via": "VO",
+        "qty": "8 cápsulas",
+        "poso": "600 mg VO de 12/12h por 2 dias."
+      },
+      {
+        "name": "Ciprofloxacino 500 mg (quimioprofilaxia alternativa)",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "500 mg VO em dose única."
+      }
+    ]
+  },
+  {
+    "id": "d_pah_pav",
+    "name": "Pneumonia hospitalar / PAV (adulto)",
+    "cid": "J15.9",
+    "templateId": "tpl_pah_pav_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_pah_pav_ps"
+    },
+    "hda": "Paciente adulto internado há ≥ 48 h (PAH) ou em ventilação mecânica há ≥ 48 h (PAV — CID J95.851) evoluindo com novo infiltrado pulmonar ou progressão de infiltrado prévio associado a febre (> 38 °C) ou hipotermia, leucocitose/leucopenia, secreção traqueal purulenta e/ou piora da oxigenação (queda de PaO₂/FiO₂, aumento de FiO₂ ou PEEP). Investigar tempo de internação (< 5 vs ≥ 5 dias), uso de ATB EV nos últimos 90 dias, colonizações prévias por MDR, choque séptico, SDRA e terapia renal substitutiva.",
+    "ef": "Avaliação ABCDE. Sinais vitais completos (temperatura, FC, PA, FR, SpO₂). Ausculta pulmonar (estertores, sopro tubário, redução localizada do murmúrio). Sinais de desconforto respiratório ou hipoperfusão periférica (enchimento capilar, mottling, estado mental). Em pacientes intubados, verificar aspecto/volume da secreção traqueal, parâmetros ventilatórios e pressão de platô/driving pressure.",
+    "conduta": "Infecção hospitalar potencialmente grave — iniciar antibiótico empírico imediatamente após coleta de culturas (não atrasar em sepse/choque).\n• Diagnóstico: radiografia ou TC de tórax + 2 pares de hemoculturas + cultura de secreção respiratória (escarro, aspirado traqueal quantitativo ou LBA). Laboratório: hemograma, função renal, eletrólitos, PCR/procalcitonina, lactato e gasometria arterial.\n• Estratificação empírica (IDSA/ATS 2016):\n  - Precoce (< 5 dias) sem risco MDR: Ceftriaxona 2 g EV 1x/dia ou Levofloxacino 750 mg EV 1x/dia.\n  - Risco de Pseudomonas (≥ 5 dias, ATB EV < 90 dias, choque, SDRA, TRS): Cefepima 2 g EV 8/8h ou Piperacilina + tazobactam 4,5 g EV 6/6h.\n  - Risco de MRSA (ATB EV < 90 dias, prevalência > 10–20%, choque ou colonização): adicionar Vancomicina ou Linezolida (não usar daptomicina em pneumonia).\n  - Risco de ESBL / falha / choque séptico: Meropenem 1 g EV 8/8h (+ anti-MRSA).\n  - Pseudomonas MDR ou carbapenemase (KPC/OXA-48/MBL): Ceftolozana + tazobactam 3 g EV 8/8h ou Ceftazidima + avibactam 2,5 g EV 8/8h (+ Aztreonam se MBL).\n• Reavaliação em 48–72 h: descalonar conforme culturas/antibiograma e resposta clínica. Duração habitual: 7 dias.\n• Suporte: cabeceira elevada 30°–45°, higiene oral com clorexidina, oxigenoterapia/VM protetora, prevenção de TEV e úlcera de estresse.",
+    "meds": [
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "2 frascos (2 g)",
+        "poso": "2 g EV 1x/dia."
+      },
+      {
+        "name": "Cefepime 1 g",
+        "via": "EV",
+        "qty": "2 frascos (2 g)",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "4,5 g EV de 6/6h."
+      },
+      {
+        "name": "Meropeném 1 g",
+        "via": "EV",
+        "qty": "1 frasco (1 g)",
+        "poso": "1 g EV de 8/8h."
+      },
+      {
+        "name": "Vancomicina 500 mg",
+        "via": "EV",
+        "qty": "15 a 20 mg/kg/dose",
+        "poso": "Ataque: 20–25 mg/kg EV. Manutenção: 15–20 mg/kg EV de 8/8h a 12/12h (infusão ≥ 60 min)."
+      },
+      {
+        "name": "Linezolida 600 mg",
+        "via": "EV / VO",
+        "qty": "1 bolsa ou comprimido",
+        "poso": "600 mg EV ou VO de 12/12h."
+      },
+      {
+        "name": "Ceftolozana + Tazobactam 1,5 g",
+        "via": "EV",
+        "qty": "2 frascos (3 g)",
+        "poso": "3 g EV de 8/8h em infusão de 1 h."
+      },
+      {
+        "name": "Ceftazidima + Avibactam 2,5 g",
+        "via": "EV",
+        "qty": "1 frasco (2,5 g)",
+        "poso": "2,5 g EV de 8/8h em infusão de 2 h."
+      },
+      {
+        "name": "Aztreonam 2 g",
+        "via": "EV",
+        "qty": "1 frasco (2 g)",
+        "poso": "2 g EV de 8/8h em infusão estendida."
+      }
+    ]
+  },
+  {
+    "id": "d_fasceite_necrotizante",
+    "name": "Fasceíte necrotizante / infecções necrotizantes (adulto)",
+    "cid": "M72.6",
+    "templateId": "tpl_fasceite_necrotizante_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_fasceite_necrotizante_ps"
+    },
+    "hda": "Paciente adulto admitido com dor intensa desproporcional aos achados cutâneos iniciais, edema tenso, eritema rapidamente progressivo (minutos a horas), sinais sistêmicos graves (febre, taquicardia, hipotensão, confusão mental) ou fatores de risco (diabetes mellitus, trauma penetrante/ferida cirúrgica, imunossupressão, uso de AINEs, hepatopatia, uso de drogas injetáveis, infecção perineal/Fournier).",
+    "ef": "Avaliação ABCDE imediata. Sinais vitais e perfusão periférica (hipotensão, taquicardia, oligúria, alteração do sensório). Exame dermatológico/partes moles: eritema de limites mal definidos que progride rapidamente (demarcar com caneta!), edema endurecido além do eritema, calor local, crepitação subcutânea, bolhas hemorrágicas, áreas de necrose/equimose violácea, anestesia cutânea tardia ou drenagem fétida em \"água de lavar carne\".",
+    "conduta": "EMERGÊNCIA CIRÚRGICA — o principal determinante de sobrevida é o desbridamento cirúrgico imediato (idealmente < 6–12 h), sem atrasar por exames de imagem quando a suspeita clínica é alta.\n• Acionamento imediato de cirurgia geral/plástica/ortopedia (ou urologia se síndrome de Fournier) e CTI.\n• Coleta rápida: 2 pares de hemoculturas (cultura de tecido profundo no centro cirúrgico), hemograma, PCR, sódio, creatinina, glicemia (escore LRINEC auxilia, mas valor baixo NÃO exclui), lactato, gasometria, CPK, coagulograma e tipagem/reserva sanguínea.\n• Antibioticoterapia empírica imediata EV (polimicrobiana + MRSA + antitoxina):\n  - Piperacilina + tazobactam 4,5 g EV 6/6h (ou Meropenem 1 g EV 8/8h se risco de ESBL/choque grave)\n  - + Vancomicina ou Linezolida\n  - + Clindamicina 900 mg EV 8/8h (bloqueio de toxinas estreptocócicas/clostridiais).\n  - Resgate MDR (KPC/OXA-48/MBL e VRE): Ceftazidima + avibactam (+ Aztreonam se MBL) + Linezolida ou Daptomicina.\n• Choque séptico: cristaloides (30 mL/kg se hipoperfusão), noradrenalina para PAM ≥ 65 mmHg; considerar IVIG adjuvante em síndrome do choque tóxico estreptocócico.\n• Seguimento: reabordagem cirúrgica programada em 24 h; manter ATB até controle cirúrgico completo e 48–72 h sem febre/sinais inflamatórios (habitual 7–14 dias).",
+    "meds": [
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "4,5 g EV de 6/6h."
+      },
+      {
+        "name": "Meropeném 1 g",
+        "via": "EV",
+        "qty": "1 frasco (1 g)",
+        "poso": "1 g EV de 8/8h."
+      },
+      {
+        "name": "Vancomicina 500 mg",
+        "via": "EV",
+        "qty": "15 a 20 mg/kg/dose",
+        "poso": "Ataque: 20–25 mg/kg EV. Manutenção: 15–20 mg/kg EV de 8/8h a 12/12h (infusão ≥ 60 min)."
+      },
+      {
+        "name": "Linezolida 600 mg",
+        "via": "EV / VO",
+        "qty": "1 bolsa ou comprimido",
+        "poso": "600 mg EV ou VO de 12/12h."
+      },
+      {
+        "name": "Clindamicina 600 mg/4 mL",
+        "via": "EV",
+        "qty": "900 mg (6 mL)",
+        "poso": "900 mg EV de 8/8h."
+      },
+      {
+        "name": "Ceftazidima + Avibactam 2,5 g",
+        "via": "EV",
+        "qty": "1 frasco (2,5 g)",
+        "poso": "2,5 g EV de 8/8h em infusão de 2 h."
+      },
+      {
+        "name": "Aztreonam 2 g",
+        "via": "EV",
+        "qty": "1 frasco (2 g)",
+        "poso": "2 g EV de 8/8h em infusão estendida."
+      },
+      {
+        "name": "Daptomicina 500 mg",
+        "via": "EV",
+        "qty": "6 a 10 mg/kg/dose",
+        "poso": "6 a 10 mg/kg EV 1x/dia em infusão de 30 min."
+      },
+      {
+        "name": "Noradrenalina 4 mg/4 mL",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas + 234 mL SG 5%",
+        "poso": "0,01 a 1,5 mcg/kg/min EV em BIC."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9%",
+        "poso": "2 a 4 mg EV lento ACM."
+      }
+    ]
+  },
+  {
+    "id": "d_infeccao_intra_abdominal",
+    "name": "Infecção intra-abdominal / peritonite / colangite aguda (adulto)",
+    "cid": "K65.0",
+    "templateId": "tpl_intra_abdominal_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_intra_abdominal_ps"
+    },
+    "hda": "Paciente adulto admitido com dor abdominal aguda progressiva (localizada ou difusa), febre/calafrios, náuseas/vômitos, parada de eliminação de gases/fezes ou icterícia colestática (tríade de Charcot na colangite: febre, dor em QSD e icterícia; pêntade de Reynolds: + confusão mental e hipotensão). Investigar comorbidades, cirurgias/internações prévias, doença biliar/pancreática, diverticulite, apendicite, cirrose (PBE), uso recente de antibióticos e imunossuprimidos.",
+    "ef": "Avaliação ABCDE. Sinais vitais, perfusão periférica e sensório. Exame abdominal: distensão, ruídos hidroaéreos, dor à palpação superficial/profunda, defesa involuntária, descompressão brusca dolorosa (Blumberg), sinal de Murphy, punho-percussão lombar. Avaliar icterícia em escleras/pele e estigmas de hepatopatia crônica.",
+    "conduta": "Prioridade dupla: controle rápido do foco infeccioso (cirurgia, drenagem percutânea ou CPRE na colangite obstrutiva) + antibioticoterapia empírica adequada.\n• Exames: 2 pares de hemoculturas (e cultura de líquido peritoneal/ascítico/biliar quando obtido), hemograma, bilirrubinas, FA/GGT, TGO/TGP, amilase/lipase, PCR, lactato, função renal, eletrólitos, coagulograma e gasometria. Imagem: USG de abdome (suspeita biliar) ou TC de abdome com contraste (peritonite/abscesso/perfuração).\n• Colangite aguda (CID K83.0 — Tokyo 2018): Grau I (leve), Grau II (moderada — drenagem biliar precoce), Grau III (grave/disfunção orgânica — drenagem de urgência por CPRE).\n• Antibioticoterapia empírica:\n  - Comunitária leve/moderada: Ceftriaxona 2 g EV 1x/dia + Metronidazol 500 mg EV 8/8h.\n  - Grave, hospitalar, imunossuprimido ou ATB recente: Piperacilina + tazobactam 4,5 g EV 6/6h OU Cefepima 2 g EV 8/8h + Metronidazol 500 mg EV 8/8h.\n  - ESBL estável sem risco de Pseudomonas: Ertapenem 1 g EV 1x/dia.\n  - Choque séptico, necrose pancreática infectada ou falha prévia: Meropenem 1 g EV 8/8h (± Vancomicina se MRSA/Enterococo).\n  - Carbapenemases (KPC/OXA-48/MBL): Ceftazidima + avibactam 2,5 g EV 8/8h + Metronidazol (+ Aztreonam se MBL).\n• Duração: 4 dias após controle adequado do foco (5–7 dias se bacteremia ou controle parcial).\n• Suporte: dieta zero, hidratação EV (SF 0,9%), analgesia/antieméticos, SNG se vômitos/íleo e profilaxia de TEV.",
+    "meds": [
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "2 frascos (2 g)",
+        "poso": "2 g EV 1x/dia."
+      },
+      {
+        "name": "Metronidazol 500 mg/100 mL",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "500 mg EV de 8/8h."
+      },
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g",
+        "via": "EV",
+        "qty": "1 frasco",
+        "poso": "4,5 g EV de 6/6h."
+      },
+      {
+        "name": "Cefepime 1 g",
+        "via": "EV",
+        "qty": "2 frascos (2 g)",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Ertapenem 1 g",
+        "via": "EV",
+        "qty": "1 frasco (1 g)",
+        "poso": "1 g EV 1x/dia em infusão de 30 min."
+      },
+      {
+        "name": "Meropeném 1 g",
+        "via": "EV",
+        "qty": "1 frasco (1 g)",
+        "poso": "1 g EV de 8/8h."
+      },
+      {
+        "name": "Vancomicina 500 mg",
+        "via": "EV",
+        "qty": "15 a 20 mg/kg/dose",
+        "poso": "Ataque: 20–25 mg/kg EV. Manutenção: 15–20 mg/kg EV de 8/8h a 12/12h (infusão ≥ 60 min)."
+      },
+      {
+        "name": "Ceftazidima + Avibactam 2,5 g",
+        "via": "EV",
+        "qty": "1 frasco (2,5 g)",
+        "poso": "2,5 g EV de 8/8h em infusão de 2 h."
+      },
+      {
+        "name": "Aztreonam 2 g",
+        "via": "EV",
+        "qty": "1 frasco (2 g)",
+        "poso": "2 g EV de 8/8h em infusão estendida."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "8 mg EV até de 8/8h ACM."
+      }
+    ]
+  },
+  {
+    "id": "d_eap",
+    "name": "Edema agudo de pulmão (EAP) (adulto)",
+    "cid": "J81",
+    "templateId": "tpl_eap_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_eap_ps"
+    },
+    "hda": "Paciente adulto admitido com dispneia súbita ou rapidamente progressiva, ortopneia intensa, taquipneia, sudorese fria, agitação/sensação de morte iminente e tosse com expectoração rósea espumosa. Rastrear fator precipitante (\"CHAMPIT\"): dor torácica (SCA), pico hipertensivo/falta de adesão (EAP hipertensivo / SCAPE), palpitações/arritmias, sopro novo (complicação mecânica/valvopatia), febre/infecção, sintomas de TEP e uso recente de inibidores de PDE-5 (sildenafila/tadalafila).",
+    "ef": "Avaliação ABCDE imediata. Sinais vitais (PA para classificar em hipertensivo, normotensivo ou hipotensivo; FC, FR, SpO₂). Paciente sentado inclinado para frente, uso de musculatura acessória, tiragem intercostal/supraclavicular, cianose. Ausculta pulmonar com estertores crepitantes bilaterais difusos (até ápices) e/ou sibilos (\"asma cardíaca\"). Avaliar estase jugular, B3, sopros agudos novos, edema periférico e perfusão (enchimento capilar, temperatura de extremidades).",
+    "conduta": "Emergência respiratória e cardiovascular — estabilizar imediatamente e identificar causa precipitante (\"CHAMPIT\").\n• Posicionamento e O₂/VNI: paciente sentado (cabeceira 90°); O₂ se SpO₂ < 90% (alvo 92–96%; DPOC 88–92%); iniciar VNI precocemente (CPAP 5–10 cmH₂O ou BiPAP EPAP 5–8 / IPAP 12–15 cmH₂O) — reduz IOT e mortalidade.\n• Conduta guiada pela PA:\n  - PAS ≥ 110 mmHg (sobretudo EAP hipertensivo / PAS ≥ 160 mmHg): vasodilatador é 1ª linha — Nitroglicerina EV em BIC (dinitrato de isossorbida SL enquanto prepara) ou Nitroprussiato EV se refratário / insuficiência mitral ou aórtica aguda grave.\n  - Furosemida EV: 20–40 mg (virgem) ou 1–2,5× a dose oral diária (uso crônico); checar resposta em 2 h (meta diurese > 100–150 mL/h).\n  - PAS < 90–100 mmHg: evitar vasodilatador e morfina; tratar como choque cardiogênico.\n• Morfina: NÃO usar de rotina (maior risco de IOT e mortalidade — ESC 2021); reservar para ansiedade/dispneia intensa refratária.\n• Nitratos são contraindicados após uso recente de sildenafila/vardenafila (< 24 h) ou tadalafila (< 48 h).\n• Diagnóstico e investigação: ECG (< 10 min), RX tórax / POCUS pulmonar (linhas B bilaterais), eco à beira-leito, troponina seriada, BNP/NT-proBNP, gasometria arterial + lactato, função renal, eletrólitos e hemograma.\n• Falha da VNI (acidose/hipoxemia refratária, rebaixamento, choque): IOT + VM protetora com preparo prévio contra hipotensão pós-intubação.",
+    "meds": [
+      {
+        "name": "Dinitrato de Isossorbida 5 mg",
+        "via": "SL",
+        "qty": "1 comprimido SL (até 3x)",
+        "poso": "5 mg SL ACM; repetir até mais 2 doses de 5/5 min."
+      },
+      {
+        "name": "Nitroglicerina 5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Iniciar 3–6 mL/h (10–20 mcg/min) EV em BIC; titular até 60 mL/h (200 mcg/min)."
+      },
+      {
+        "name": "Nitroprussiato 25 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "2 mL + 248 mL SG 5%",
+        "poso": "Iniciar 0,1–0,3 mcg/kg/min EV em BIC; titular até 5 mcg/kg/min (proteger da luz)."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (4 mL)",
+        "poso": "40 mg EV em bólus (20–40 mg se virgem; 1–2,5x dose oral diária se uso crônico)."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9%",
+        "poso": "2 a 4 mg EV lento ACM."
+      }
+    ]
+  },
+  {
+    "id": "d_choque_cardiogenico",
+    "name": "Choque cardiogênico (adulto)",
+    "cid": "R57.0",
+    "templateId": "tpl_choque_cardiogenico_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_choque_cardiogenico_ps"
+    },
+    "hda": "Paciente adulto com hipotensão sustentada (PAS < 90 mmHg ou queda ≥ 30 mmHg da basal por ≥ 30 min, ou em uso de vasopressor) associada a sinais de hipoperfusão orgânica (extremidades frias, rebaixamento do sensório, oligúria, hiperlactatemia). Pesquisar causa subjacente: dor torácica (IAM — principal causa), IC crônica agudizada, miocardite fulminante, arritmia sustentada, sopro novo (CIV, ruptura de músculo papilar/cordas), dispneia súbita (TEP maciço) ou sinais de tamponamento cardíaco.",
+    "ef": "Avaliação ABCDE imediata. Sinais vitais, temperatura/perfusão de extremidades (mottling, tempo de enchimento capilar > 3 s), nível de consciência e débito urinário. Estase jugular (exceto se hipovolemia associada), estertores pulmonares (congestão), B3/B4, sopros novos agudos (insuficiência mitral aguda, CIV), atrito/abafamento de bulhas (tamponamento). Classificar estágio SCAI (A–E).",
+    "conduta": "Emergência crítica — internar imediatamente em CTI/UCO e acionar Shock Team / hemodinâmica.\n• Etiologia coronariana (IAM): revascularização de emergência (CATE/angioplastia primária tratando somente a artéria culpada — CULPRIT-SHOCK). Iniciar AAS + HNF conforme contexto cirúrgico/hemodinâmico.\n• Suporte hemodinâmico:\n  - Vasopressor de 1ª escolha: Noradrenalina EV em BIC (meta PAM ≥ 65 mmHg). Evitar dopamina de rotina (mais arritmias e mortalidade — SOAP II). Associar Vasopressina se refratário.\n  - Inotrópico (após/com vasopressor para baixo débito): Dobutamina EV em BIC (1ª escolha). Milrinona ou Levosimendana como alternativas se betabloqueio crônico ou hipertensão pulmonar (atenção à hipotensão e ClCr).\n  - Volume: NÃO fazer bólus rotineiro; apenas prova volêmica cautelosa de 250 mL se sem congestão pulmonar.\n• Evitar na fase aguda: betabloqueadores, IECA/BRA, vasodilatadores enquanto hipotenso, BIA de rotina no IAM sem complicação mecânica.\n• Suporte mecânico circulatório (ECMO-VA, Impella ou BIA em complicação mecânica): avaliar precocemente se choque refratário (SCAI C–E).\n• Investigação/monitorização: ECG (< 10 min), ecocardiograma transtorácico imediato, PAI + CVC (SvO₂), SVD (meta ≥ 0,5 mL/kg/h), lactato seriado, gasometrias, troponina, BNP/NT-proBNP, função renal, eletrólitos, hepatograma, coagulograma, hemograma e RX tórax.",
+    "meds": [
+      {
+        "name": "Noradrenalina 4 mg/4 mL",
+        "via": "EV (BIC)",
+        "qty": "4 ampolas + 234 mL SG 5%",
+        "poso": "0,01 a 1,5 mcg/kg/min EV em BIC."
+      },
+      {
+        "name": "Dobutamina 250 mg/20 mL",
+        "via": "EV (BIC)",
+        "qty": "1 ampola + 230 mL SF 0,9%",
+        "poso": "2,5 a 20 mcg/kg/min EV em BIC."
+      },
+      {
+        "name": "Vasopressina 20 UI/mL",
+        "via": "EV (BIC)",
+        "qty": "1 ampola + 99 mL SF 0,9%",
+        "poso": "0,01 a 0,04 UI/min EV em BIC."
+      },
+      {
+        "name": "Milrinona 20 mg/20 mL",
+        "via": "EV (BIC)",
+        "qty": "1 ampola + 80 mL SF 0,9%",
+        "poso": "0,375 a 0,750 mcg/kg/min EV em BIC."
+      },
+      {
+        "name": "Levosimendana 2,5 mg/mL",
+        "via": "EV (BIC)",
+        "qty": "5 mL + 495 mL SG 5%",
+        "poso": "0,05 a 0,2 mcg/kg/min EV em BIC por 24 h."
+      },
+      {
+        "name": "Furosemida 20 mg/2 mL",
+        "via": "EV",
+        "qty": "40 mg (4 mL)",
+        "poso": "20 a 40 mg EV em bólus ACM."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "Ataque: 300 mg VO mastigado. Manutenção: 100 mg VO 1x/dia."
+      },
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL)",
+        "via": "EV (BIC)",
+        "qty": "5 mL + 245 mL SF 0,9%",
+        "poso": "Ataque: 60–80 UI/kg EV (máx. 5.000 UI). Manutenção: 12–18 UI/kg/h EV em BIC."
+      }
+    ]
+  },
+  {
+    "id": "d_tvp",
+    "name": "Trombose venosa profunda (TVP) (adulto)",
+    "cid": "I80.2",
+    "templateId": "tpl_tvp_alta",
+    "templateIds": {
+      "comum": "tpl_tvp_alta",
+      "especial": "",
+      "internamento": "tpl_tvp_internamento"
+    },
+    "hda": "Paciente adulto com edema assimétrico, dor/empastamento, calor e/ou eritema em membro inferior (ou superior), de início agudo/subagudo. Investigar fatores de risco da tríade de Virchow: imobilização prolongada/cirurgia recente (< 4 semanas), viagem longa, neoplasia ativa/quimioterapia, TVP/TEP prévios, uso de estrogênio/ACO, gestação/puerpério, cateter venoso central, trauma e trombofilias. Rastrear sintomas de TEP associado (dispneia súbita, dor pleurítica, síncope, hemoptise).",
+    "ef": "Sinais vitais (FC, FR, SpO₂, PA — descartar instabilidade/TEP). Medir circunferência comparativa bilateral (assimetria ≥ 3 cm a 10 cm abaixo da tuberosidade tibial). Inspecionar edema depressível unilateral, empastamento da panturrilha, eritema, calor, circulação colateral superficial (veias dilatadas não varicosas) ou sinais de gravidade (cianose/palidez, dor intensa, déficit neurovascular sugestivo de flegmasia). Sinal de Homans possui baixa sensibilidade e especificidade.",
+    "conduta": "Estratificar probabilidade pré-teste pelo Escore de Wells para TVP antes de solicitar exames.\n• Wells < 2 (improvável): solicitar D-dímero (ajustado pela idade se > 50 anos: idade × 10 ng/mL). Se negativo, exclui TVP; se positivo, realizar USG Doppler venoso com compressão.\n• Wells ≥ 2 (provável): solicitar USG Doppler venoso diretamente (não aguardar D-dímero). Se atraso > 4 h no exame em alta probabilidade e baixo risco de sangramento, iniciar anticoagulação empírica.\n• Exames basais antes de anticoagular: hemograma (plaquetas), coagulograma, função renal (ClCr), hepatograma e beta-HCG em mulheres em idade fértil.\n• Decisão ambulatorial vs. internamento:\n  - Estável (sem TEP, sem flegmasia, ClCr ≥ 30, baixo risco hemorrágico, bom suporte): alta com DOAC — Rivaroxabana (15 mg 12/12h × 21 dias → 20 mg 1x/dia) OU Apixabana (10 mg 12/12h × 7 dias → 5 mg 12/12h).\n  - Gestantes/lactantes: preferir enoxaparina SC (não usar DOAC nem varfarina).\n  - SAF tripla-positiva / válvula mecânica / DRC grave: preferir varfarina (ponte com HBPM/HNF ≥ 5 dias até INR 2–3).\n  - Flegmasia cerúlea dolens / TVP iliofemoral grave: internar e acionar cirurgia vascular.\n• Duração: 3 meses se provocada por fator transitório maior; ≥ 3–6 meses ou indefinida se não provocada, recorrente ou neoplasia ativa. Deambulação precoce conforme tolerância; meia elástica para alívio sintomático.\n• Rastreio de câncer: apenas exames apropriados para idade/sexo e sintomas (não fazer TC extensa de rotina).",
+    "meds": [
+      {
+        "name": "Rivaroxabana 15 mg",
+        "via": "VO",
+        "qty": "42 comprimidos",
+        "poso": "15 mg VO de 12/12h com refeição por 21 dias."
+      },
+      {
+        "name": "Rivaroxabana 20 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "20 mg VO 1x/dia com refeição."
+      },
+      {
+        "name": "Apixabana 5 mg",
+        "via": "VO",
+        "qty": "88 comprimidos",
+        "poso": "10 mg VO de 12/12h por 7 dias; depois 5 mg VO de 12/12h."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 mg/kg/dose",
+        "poso": "1 mg/kg SC de 12/12h (ClCr < 30: 1 mg/kg SC 1x/dia)."
+      },
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL)",
+        "via": "EV (BIC)",
+        "qty": "5 mL + 245 mL SF 0,9%",
+        "poso": "Ataque: 80 UI/kg EV (máx. 5.000 UI). Manutenção: 18 UI/kg/h EV em BIC."
+      },
+      {
+        "name": "Varfarina 5 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "5 mg VO 1x/dia inicialmente; ajustar pelo INR (alvo 2–3)."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "1 g VO até de 6/6h ACM."
+      }
+    ]
+  },
+  {
+    "id": "d_oclusao_arterial_aguda",
+    "name": "Oclusão arterial aguda / isquemia aguda de membro (adulto)",
+    "cid": "I74.3",
+    "templateId": "tpl_oaa_ps",
+    "templateIds": {
+      "comum": "",
+      "especial": "",
+      "internamento": "tpl_oaa_ps"
+    },
+    "hda": "Paciente adulto admitido com início súbito (minutos a horas, até 14 dias) de dor intensa em extremidade (membro inferior mais comum), associada a palidez, frio local, dormência/parestesia ou perda de força (os 6 \"P\"s). Investigar origem embólica (início abrupto, membro contralateral normal, FA, IAM recente, aneurisma, endocardite) vs. trombose in situ (claudicação intermitente prévia, fatores ateroscleróticos, enxerto/stent prévio), além de trauma, dissecção aórtica e uso de ergotamínicos/cocaína.",
+    "ef": "Avaliação ABCDE e sinais vitais (atentar para FA/instabilidade). Exame comparativo bilateral de ambos os membros com os 6 \"P\"s: dor (Pain), palidez (Pallor), ausência de pulsos palpáveis (Pulselessness), parestesia (Paresthesia), paralisia (Paralysis) e poiquilotermia/frialdade (Poikilothermia). Avaliar fluxo arterial e venoso com Doppler portátil e classificar viabilidade pela escala de Rutherford (I, IIa, IIb, III). Palpar compartimentos musculares (tensão/dor à dorsiflexão passiva).",
+    "conduta": "EMERGÊNCIA VASCULAR — o tempo de isquemia dita a perda do membro e a mortalidade.\n• Condutas imediatas (< 15–30 min): acionar cirurgia vascular, dieta zero, acesso venoso calibroso, analgesia potente (morfina EV + dipirona) e ANTICOAGULAÇÃO PLENA IMEDIATA com HNF EV em BIC (1ª escolha pela reversibilidade pré-operatória, salvo contraindicação absoluta).\n• Proteção do membro: manter em posição neutra ou levemente pendente (NÃO elevar!); NÃO aplicar calor local/bolsa quente.\n• Decisão guiada por Rutherford:\n  - Grau I (viável): anticoagulação + Angio-TC + planejamento de revascularização.\n  - Grau IIa (ameaçado marginalmente — déficit sensitivo leve, sem déficit motor): anticoagulação + imagem rápida + revascularização urgente (trombólise por cateter, trombectomia ou cirurgia).\n  - Grau IIb (ameaçado imediatamente — déficit motor leve/moderado, dor em repouso): REVASCULARIZAÇÃO DE EMERGÊNCIA (não atrasar por Angio-TC!).\n  - Grau III (irreversível — anestesia profunda, paralisia/rigidez, sem sinal Doppler arterial/venoso): amputação primária (revascularizar pode causar síndrome de reperfusão fatal).\n• Vigilância de complicações: síndrome compartimental (fasciotomia precoce) e rabdomiólise/reperfusão (hipercalemia, acidose, LRA — hidratação vigorosa e dosagem seriada de K+ e CK).\n• Exames: ECG imediato (FA/IAM), hemograma, coagulograma, ureia/creatinina, K+/eletrólitos, CK/CPK, lactato, gasometria, troponina e tipagem/reserva sanguínea.",
+    "meds": [
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL)",
+        "via": "EV (BIC)",
+        "qty": "5 mL + 245 mL SF 0,9%",
+        "poso": "Ataque: 80 UI/kg EV (máx. 5.000 UI). Manutenção: 18 UI/kg/h EV em BIC."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9%",
+        "poso": "2 a 4 mg EV lento ACM."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "1 g EV até de 6/6h ACM."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "8 mg EV até de 8/8h ACM."
+      },
+      {
+        "name": "Soro fisiológico 0,9%",
+        "via": "EV",
+        "qty": "1.000 mL",
+        "poso": "500 a 1.000 mL EV de 8/8h a 12/12h."
+      },
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "Ataque: 300 mg VO mastigado. Manutenção: 100 mg VO 1x/dia."
       }
     ]
   }
