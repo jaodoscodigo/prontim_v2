@@ -863,6 +863,10 @@
           <p class="text-xs text-slate-500">Monte pedidos laboratoriais, de imagem e métodos gráficos com kits rápidos, busca e impressão em 1 ou 2 vias.</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="openApacModal()" class="px-3.5 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-extrabold flex items-center gap-1.5 transition">
+            <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+            Emitir APAC (SUS)
+          </button>
           <button type="button" onclick="syncExamesFromAtendimento(true)" class="px-3.5 py-2 rounded-xl border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-bold flex items-center gap-1.5 transition">
             <i data-lucide="arrow-down-left" class="w-3.5 h-3.5"></i>
             Puxar do atendimento
@@ -990,7 +994,11 @@
         <div class="space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span class="text-xs font-bold text-slate-700">Pré-visualização do Pedido</span>
-            <div class="flex items-center gap-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="openApacModal()" class="px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-bold flex items-center gap-1.5 transition">
+                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                APAC
+              </button>
               <button type="button" onclick="copyExamesText()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold flex items-center gap-1.5 transition">
                 <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                 Copiar texto
@@ -1044,6 +1052,201 @@
       <div class="flex justify-end gap-2 pt-2">
         <button onclick="closeModal('doctor-modal')" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100">Cancelar</button>
         <button onclick="saveDoctorData()" class="px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-500 text-white">Salvar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: EMISSÃO DE APAC (SUS) -->
+  <div id="apac-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50 no-print">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between gap-3">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Emissão de APAC — Laudo Ambulatorial (SUS)</h3>
+          <p class="text-[11px] text-slate-500">Campos preenchidos automaticamente com os dados do paciente e dos exames selecionados.</p>
+        </div>
+        <button type="button" onclick="closeModal('apac-modal')" class="text-slate-400 hover:text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4 flex-1 text-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-[11px] text-amber-800">
+          <span>Consulte os códigos oficiais dos procedimentos na Tabela Unificada do DATASUS:</span>
+          <a href="http://sigtap.datasus.gov.br/tabela-unificada/app/sec/inicio.jsp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-extrabold underline hover:text-amber-900">
+            Abrir SIGTAP / DATASUS
+            <i data-lucide="external-link" class="w-3 h-3"></i>
+          </a>
+        </div>
+
+        <!-- Identificação do Estabelecimento -->
+        <div class="space-y-2">
+          <h4 class="text-[11px] font-extrabold uppercase tracking-wide text-slate-500 border-b border-slate-100 pb-1">1. Estabelecimento de Saúde Solicitante</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <div class="sm:col-span-2">
+              <label for="apac-estab" class="block font-semibold text-slate-600 mb-1">Nome do Estabelecimento</label>
+              <input id="apac-estab" type="text" placeholder="UBS / Hospital / Clínica" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="apac-cnes" class="block font-semibold text-slate-600 mb-1">CNES</label>
+              <input id="apac-cnes" type="text" placeholder="Ex.: 0000000" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Identificação do Paciente -->
+        <div class="space-y-2">
+          <h4 class="text-[11px] font-extrabold uppercase tracking-wide text-slate-500 border-b border-slate-100 pb-1">2. Identificação do Paciente</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-2.5">
+            <div class="sm:col-span-2">
+              <label for="apac-pat-name" class="block font-semibold text-slate-600 mb-1">Nome completo</label>
+              <input id="apac-pat-name" type="text" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="apac-pat-cns" class="block font-semibold text-slate-600 mb-1">Cartão Nacional de Saúde (CNS) / CPF</label>
+              <input id="apac-pat-cns" type="text" placeholder="000 0000 0000 0000" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="apac-pat-birth" class="block font-semibold text-slate-600 mb-1">Data de Nascimento</label>
+              <input id="apac-pat-birth" type="date" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="apac-pat-sex" class="block font-semibold text-slate-600 mb-1">Sexo</label>
+              <select id="apac-pat-sex" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="">Selecionar</option>
+                <option value="Masculino">Masculino</option>
+                <option value="Feminino">Feminino</option>
+              </select>
+            </div>
+            <div>
+              <label for="apac-pat-race" class="block font-semibold text-slate-600 mb-1">Raça / Cor</label>
+              <select id="apac-pat-race" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="">Não informado</option>
+                <option value="Branca">Branca</option>
+                <option value="Preta">Preta</option>
+                <option value="Parda">Parda</option>
+                <option value="Amarela">Amarela</option>
+                <option value="Indígena">Indígena</option>
+              </select>
+            </div>
+            <div>
+              <label for="apac-pat-phone" class="block font-semibold text-slate-600 mb-1">Telefone</label>
+              <input id="apac-pat-phone" type="text" placeholder="(00) 00000-0000" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="apac-pat-mother" class="block font-semibold text-slate-600 mb-1">Nome da Mãe</label>
+              <input id="apac-pat-mother" type="text" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="apac-pat-address" class="block font-semibold text-slate-600 mb-1">Endereço completo</label>
+              <input id="apac-pat-address" type="text" placeholder="Rua, nº, bairro" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="apac-pat-city" class="block font-semibold text-slate-600 mb-1">Município de Residência / UF</label>
+              <input id="apac-pat-city" type="text" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="apac-pat-cep" class="block font-semibold text-slate-600 mb-1">CEP</label>
+              <input id="apac-pat-cep" type="text" placeholder="00000-000" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="apac-prontuario" class="block font-semibold text-slate-600 mb-1">Nº Prontuário</label>
+              <input id="apac-prontuario" type="text" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Procedimentos -->
+        <div class="space-y-2">
+          <h4 class="text-[11px] font-extrabold uppercase tracking-wide text-slate-500 border-b border-slate-100 pb-1">3. Procedimento(s) Solicitado(s)</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+            <div class="sm:col-span-3">
+              <label for="apac-proc-code" class="block font-semibold text-slate-600 mb-1">Código SIGTAP (principal)</label>
+              <input id="apac-proc-code" type="text" placeholder="Ex.: 02.06.01.007-9" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-7">
+              <label for="apac-proc-name" class="block font-semibold text-slate-600 mb-1">Descrição do Procedimento Principal</label>
+              <input id="apac-proc-name" type="text" placeholder="Nome do exame de alta/média complexidade" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="apac-proc-qty" class="block font-semibold text-slate-600 mb-1">Qtde</label>
+              <input id="apac-proc-qty" type="number" min="1" value="1" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+          <div>
+            <label for="apac-proc-sec" class="block font-semibold text-slate-600 mb-1">Procedimento(s) Secundário(s) (um por linha — opcional)</label>
+            <textarea id="apac-proc-sec" rows="3" placeholder="Ex.: exames adicionais selecionados no pedido..." class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+        </div>
+
+        <!-- Justificativa Clínica -->
+        <div class="space-y-2">
+          <h4 class="text-[11px] font-extrabold uppercase tracking-wide text-slate-500 border-b border-slate-100 pb-1">4. Justificativa do(s) Procedimento(s) Solicitado(s)</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <label for="apac-cid-main" class="block font-semibold text-slate-600 mb-1">CID-10 Principal</label>
+              <input id="apac-cid-main" type="text" placeholder="Ex.: I63.9 — AVC isquêmico" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="apac-cid-sec" class="block font-semibold text-slate-600 mb-1">CID-10 Secundário / Associado (opcional)</label>
+              <input id="apac-cid-sec" type="text" placeholder="Ex.: I10 — HAS" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+          </div>
+          <div>
+            <label for="apac-symptoms" class="block font-semibold text-slate-600 mb-1">Principais sinais e sintomas clínicos / Diagnóstico</label>
+            <textarea id="apac-symptoms" rows="2" placeholder="História clínica e achados do exame físico que justificam o procedimento..." class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+          <div>
+            <label for="apac-prev-exams" class="block font-semibold text-slate-600 mb-1">Principais resultados de provas diagnósticas / Tratamentos prévios</label>
+            <textarea id="apac-prev-exams" rows="2" placeholder="Exames anteriores relevantes, medicações em uso, justificativa da indicação..." class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+          </div>
+        </div>
+
+        <!-- Profissional Solicitante -->
+        <div class="space-y-2">
+          <h4 class="text-[11px] font-extrabold uppercase tracking-wide text-slate-500 border-b border-slate-100 pb-1">5. Profissional Solicitante e Emissão</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-2.5">
+            <div class="sm:col-span-2">
+              <label for="apac-doc-name" class="block font-semibold text-slate-600 mb-1">Nome do Profissional Solicitante</label>
+              <input id="apac-doc-name" type="text" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="apac-doc-doc" class="block font-semibold text-slate-600 mb-1">CRM / CNS ou CPF</label>
+              <input id="apac-doc-doc" type="text" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="apac-date" class="block font-semibold text-slate-600 mb-1">Data da Solicitação</label>
+              <input id="apac-date" type="date" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="apac-copies" class="block font-semibold text-slate-600 mb-1">Vias</label>
+              <select id="apac-copies" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="1">1 via</option>
+                <option value="2">2 vias</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="apac-urgency" class="block font-semibold text-slate-600 mb-1">Caráter de Atendimento</label>
+              <select id="apac-urgency" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-teal-500 focus:outline-none">
+                <option value="Eletivo">Eletivo</option>
+                <option value="Urgência">Urgência</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-5 py-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 bg-slate-50">
+        <button type="button" onclick="clearApacFields()" class="px-3 py-2 rounded-xl border border-red-100 bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold transition">
+          Limpar APAC
+        </button>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="copyApacText()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-bold flex items-center gap-1.5 transition">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            Copiar texto
+          </button>
+          <button type="button" onclick="previewAndPrintApac()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-extrabold shadow flex items-center gap-1.5 transition">
+            <i data-lucide="printer" class="w-4 h-4"></i>
+            Pré-visualizar e Imprimir APAC
+          </button>
+        </div>
       </div>
     </div>
   </div>
@@ -3748,6 +3951,285 @@
       document.getElementById('preview-content').innerHTML = html;
       document.getElementById('print-area').innerHTML = html;
       openModal('preview-modal');
+    }
+
+    // --- EMISSÃO DE APAC (SUS) ---
+    function pickApacPrimaryExam(list) {
+      if (!Array.isArray(list) || !list.length) return { primary: null, secondary: [] };
+      const highComplexityRegex = /tomografia|angio-tc|resson[aâ]ncia|ecocardiograma|endoscopia|colonoscopia|mamografia|espirometria|holter|mapa|doppler/i;
+      let idx = list.findIndex((e) => highComplexityRegex.test(e.name));
+      if (idx < 0) idx = list.findIndex((e) => e.category === 'Imagem' || e.category === 'Métodos Gráficos / Outros');
+      if (idx < 0) idx = 0;
+      return {
+        primary: list[idx],
+        secondary: list.filter((_, i) => i !== idx)
+      };
+    }
+
+    function openApacModal() {
+      const doc = state.data.doctor || {};
+      const ex = getExamesFormData();
+      const patNameSrc = ex.patName || (document.getElementById('pat-name')?.value || '').trim();
+      const patSexRaw = (document.getElementById('pat-sex')?.value || '').trim();
+      const patSex = /^m/i.test(patSexRaw) ? 'Masculino' : (/^f/i.test(patSexRaw) ? 'Feminino' : '');
+      const diseaseName = (document.getElementById('atend-disease-select')?.value || '').trim();
+      const diseaseObj = diseaseName
+        ? (state.data.diseases || []).find((d) => (d.name || '').trim().toLowerCase() === diseaseName.toLowerCase())
+        : null;
+      const cidRaw = (document.getElementById('exame-cid')?.value || '').trim()
+        || (diseaseObj && diseaseObj.cid ? `${diseaseObj.cid}${diseaseName ? ` — ${diseaseName}` : ''}` : '');
+
+      const hda = (document.getElementById('atend-hda')?.value || '').trim();
+      const ef = (document.getElementById('atend-ef')?.value || '').trim();
+      const symptomsSrc = [ex.indication, hda, ef].filter(Boolean).join('\n');
+
+      const { primary, secondary } = pickApacPrimaryExam(state.selectedExams || []);
+
+      const setIfEmpty = (id, val) => {
+        const el = document.getElementById(id);
+        if (el && val && !el.value.trim()) el.value = val;
+      };
+      const setAlways = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.value = val;
+      };
+
+      setIfEmpty('apac-estab', doc.clinic || '');
+      setIfEmpty('apac-pat-name', patNameSrc);
+      if (patSex && !document.getElementById('apac-pat-sex')?.value) {
+        document.getElementById('apac-pat-sex').value = patSex;
+      }
+      setIfEmpty('apac-pat-city', doc.city || '');
+      setIfEmpty('apac-doc-name', doc.name || '');
+      setIfEmpty('apac-doc-doc', doc.crm || '');
+      setIfEmpty('apac-date', ex.issueDate || getTodayIsoLocal());
+      setIfEmpty('apac-cid-main', cidRaw);
+      setIfEmpty('apac-symptoms', symptomsSrc);
+      setIfEmpty('apac-prev-exams', ex.obs || '');
+
+      const urgEl = document.getElementById('apac-urgency');
+      if (urgEl) urgEl.value = ex.urgency !== 'Eletivo / Rotina' ? 'Urgência' : 'Eletivo';
+
+      if (primary) {
+        setAlways('apac-proc-name', primary.name);
+        setAlways('apac-proc-sec', secondary.map((s) => s.name).join('\n'));
+      }
+
+      openModal('apac-modal');
+      refreshIcons();
+    }
+
+    function clearApacFields() {
+      [
+        'apac-estab', 'apac-cnes', 'apac-pat-name', 'apac-pat-cns', 'apac-pat-birth',
+        'apac-pat-sex', 'apac-pat-race', 'apac-pat-phone', 'apac-pat-mother',
+        'apac-pat-address', 'apac-pat-city', 'apac-pat-cep', 'apac-prontuario',
+        'apac-proc-code', 'apac-proc-name', 'apac-proc-sec', 'apac-cid-main',
+        'apac-cid-sec', 'apac-symptoms', 'apac-prev-exams', 'apac-doc-name', 'apac-doc-doc'
+      ].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      const qtyEl = document.getElementById('apac-proc-qty');
+      if (qtyEl) qtyEl.value = '1';
+      const dateEl = document.getElementById('apac-date');
+      if (dateEl) dateEl.value = getTodayIsoLocal();
+      const copEl = document.getElementById('apac-copies');
+      if (copEl) copEl.value = '1';
+      const urgEl = document.getElementById('apac-urgency');
+      if (urgEl) urgEl.value = 'Eletivo';
+    }
+
+    function getApacData() {
+      const val = (id) => (document.getElementById(id)?.value || '').trim();
+      return {
+        estab: val('apac-estab'),
+        cnes: val('apac-cnes'),
+        patName: val('apac-pat-name'),
+        patCns: val('apac-pat-cns'),
+        patBirth: val('apac-pat-birth'),
+        patSex: val('apac-pat-sex'),
+        patRace: val('apac-pat-race'),
+        patPhone: val('apac-pat-phone'),
+        patMother: val('apac-pat-mother'),
+        patAddress: val('apac-pat-address'),
+        patCity: val('apac-pat-city'),
+        patCep: val('apac-pat-cep'),
+        prontuario: val('apac-prontuario'),
+        procCode: val('apac-proc-code'),
+        procName: val('apac-proc-name'),
+        procQty: val('apac-proc-qty') || '1',
+        procSec: val('apac-proc-sec').split(/\r?\n/).map((s) => s.trim()).filter(Boolean),
+        cidMain: val('apac-cid-main'),
+        cidSec: val('apac-cid-sec'),
+        symptoms: val('apac-symptoms'),
+        prevExams: val('apac-prev-exams'),
+        docName: val('apac-doc-name'),
+        docDoc: val('apac-doc-doc'),
+        date: val('apac-date') || getTodayIsoLocal(),
+        copies: val('apac-copies') === '2' ? 2 : 1,
+        urgency: val('apac-urgency') || 'Eletivo'
+      };
+    }
+
+    function formatDateBrShort(iso) {
+      if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return '';
+      const [y, m, d] = iso.split('-');
+      return `${d}/${m}/${y}`;
+    }
+
+    function buildApacSheetHtml(viaLabel = '') {
+      const d = getApacData();
+      const cell = (label, value, span = '') => `
+        <div class="${span} border border-slate-300 px-2 py-1 min-h-[34px]">
+          <div class="text-[8px] font-bold uppercase tracking-wide text-slate-500 leading-tight">${escapeHtml(label)}</div>
+          <div class="text-[11px] font-semibold text-slate-900 leading-snug mt-0.5 break-words">${value ? escapeHtml(value) : '&nbsp;'}</div>
+        </div>
+      `;
+      const secRows = d.procSec.length
+        ? d.procSec.map((name, i) => `
+            <div class="grid grid-cols-12">
+              ${cell(`Procedimento Secundário ${i + 1} (Código SIGTAP)`, '', 'col-span-3')}
+              ${cell('Descrição do Procedimento', name, 'col-span-7')}
+              ${cell('Qtde', '1', 'col-span-2')}
+            </div>
+          `).join('')
+        : `
+            <div class="grid grid-cols-12">
+              ${cell('Procedimento Secundário (Código SIGTAP)', '', 'col-span-3')}
+              ${cell('Descrição do Procedimento', '—', 'col-span-7')}
+              ${cell('Qtde', '', 'col-span-2')}
+            </div>
+          `;
+
+      return `
+        <div class="space-y-2 text-slate-900">
+          <div class="border-2 border-slate-900 px-3 py-2 flex items-center justify-between gap-3">
+            <div>
+              <p class="text-[9px] font-bold uppercase tracking-wider text-slate-600">Sistema Único de Saúde — Ministério da Saúde</p>
+              <h4 class="text-xs sm:text-sm font-extrabold uppercase text-slate-900">Laudo de Solicitação / Autorização de Procedimento Ambulatorial (APAC)</h4>
+            </div>
+            <div class="text-right shrink-0">
+              <span class="inline-block border border-slate-900 px-2 py-0.5 text-[9px] font-extrabold uppercase">${escapeHtml(d.urgency)}</span>
+              ${viaLabel ? `<div class="text-[9px] font-semibold text-slate-600 mt-0.5">${escapeHtml(viaLabel)}</div>` : ''}
+            </div>
+          </div>
+
+          <div class="border border-slate-900">
+            <div class="bg-slate-100 px-2 py-0.5 text-[9px] font-extrabold uppercase text-slate-800 border-b border-slate-900">Identificação do Estabelecimento de Saúde Solicitante</div>
+            <div class="grid grid-cols-12">
+              ${cell('Nome do Estabelecimento Solicitante', d.estab, 'col-span-9')}
+              ${cell('CNES', d.cnes, 'col-span-3')}
+            </div>
+          </div>
+
+          <div class="border border-slate-900">
+            <div class="bg-slate-100 px-2 py-0.5 text-[9px] font-extrabold uppercase text-slate-800 border-b border-slate-900">Identificação do Paciente</div>
+            <div class="grid grid-cols-12">
+              ${cell('Nome do Paciente', d.patName, 'col-span-8')}
+              ${cell('Nº Prontuário', d.prontuario, 'col-span-4')}
+              ${cell('Cartão Nacional de Saúde (CNS) / CPF', d.patCns, 'col-span-5')}
+              ${cell('Data de Nascimento', formatDateBrShort(d.patBirth), 'col-span-3')}
+              ${cell('Sexo', d.patSex, 'col-span-2')}
+              ${cell('Raça / Cor', d.patRace, 'col-span-2')}
+              ${cell('Nome da Mãe', d.patMother, 'col-span-8')}
+              ${cell('Telefone de Contato', d.patPhone, 'col-span-4')}
+              ${cell('Endereço (Rua, Nº, Bairro)', d.patAddress, 'col-span-6')}
+              ${cell('Município de Residência / UF', d.patCity, 'col-span-4')}
+              ${cell('CEP', d.patCep, 'col-span-2')}
+            </div>
+          </div>
+
+          <div class="border border-slate-900">
+            <div class="bg-slate-100 px-2 py-0.5 text-[9px] font-extrabold uppercase text-slate-800 border-b border-slate-900">Procedimento(s) Solicitado(s)</div>
+            <div class="grid grid-cols-12">
+              ${cell('Código do Procedimento Principal (SIGTAP)', d.procCode, 'col-span-3')}
+              ${cell('Descrição do Procedimento Principal', d.procName, 'col-span-7')}
+              ${cell('Qtde', d.procQty, 'col-span-2')}
+            </div>
+            ${secRows}
+          </div>
+
+          <div class="border border-slate-900">
+            <div class="bg-slate-100 px-2 py-0.5 text-[9px] font-extrabold uppercase text-slate-800 border-b border-slate-900">Justificativa do(s) Procedimento(s) Solicitado(s)</div>
+            <div class="grid grid-cols-12">
+              ${cell('CID-10 Principal', d.cidMain, 'col-span-6')}
+              ${cell('CID-10 Secundário / Associado', d.cidSec, 'col-span-6')}
+              <div class="col-span-12 border border-slate-300 px-2 py-1.5 min-h-[54px]">
+                <div class="text-[8px] font-bold uppercase tracking-wide text-slate-500">Principais Sinais e Sintomas Clínicos / Condições que Justificam o Procedimento</div>
+                <div class="text-[11px] text-slate-900 whitespace-pre-line mt-0.5">${d.symptoms ? escapeHtml(d.symptoms) : '&nbsp;'}</div>
+              </div>
+              <div class="col-span-12 border border-slate-300 px-2 py-1.5 min-h-[42px]">
+                <div class="text-[8px] font-bold uppercase tracking-wide text-slate-500">Principais Resultados de Provas Diagnósticas / Tratamentos Prévios</div>
+                <div class="text-[11px] text-slate-900 whitespace-pre-line mt-0.5">${d.prevExams ? escapeHtml(d.prevExams) : '&nbsp;'}</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="border border-slate-900">
+            <div class="bg-slate-100 px-2 py-0.5 text-[9px] font-extrabold uppercase text-slate-800 border-b border-slate-900">Solicitação</div>
+            <div class="grid grid-cols-12">
+              ${cell('Nome do Profissional Solicitante', d.docName, 'col-span-5')}
+              ${cell('Data da Solicitação', formatDateBrShort(d.date), 'col-span-2')}
+              ${cell('Assinatura e Carimbo (CRM / CNS)', d.docDoc, 'col-span-5')}
+            </div>
+          </div>
+
+          <div class="border border-slate-900">
+            <div class="bg-slate-100 px-2 py-0.5 text-[9px] font-extrabold uppercase text-slate-800 border-b border-slate-900">Autorização (uso do órgão regulador / autorizador)</div>
+            <div class="grid grid-cols-12">
+              ${cell('Nome do Profissional Autorizador', '', 'col-span-5')}
+              ${cell('Nº da Autorização (APAC)', '', 'col-span-4')}
+              ${cell('Data / Validade', '', 'col-span-3')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function previewAndPrintApac() {
+      const d = getApacData();
+      if (!d.procName) {
+        showToast('Informe ao menos o procedimento principal.', 'error');
+        document.getElementById('apac-proc-name')?.focus();
+        return;
+      }
+      const html = d.copies === 2
+        ? `<div class="space-y-6">${buildApacSheetHtml('1ª VIA — UNIDADE REGULADORA / EXECUTANTE')}<div class="border-t-2 border-dashed border-slate-300 pt-6">${buildApacSheetHtml('2ª VIA — PRONTUÁRIO / PACIENTE')}</div></div>`
+        : buildApacSheetHtml();
+      document.getElementById('preview-content').innerHTML = html;
+      document.getElementById('print-area').innerHTML = html;
+      closeModal('apac-modal');
+      openModal('preview-modal');
+    }
+
+    function copyApacText() {
+      const d = getApacData();
+      const lines = [
+        'LAUDO DE SOLICITAÇÃO / AUTORIZAÇÃO DE PROCEDIMENTO AMBULATORIAL (APAC — SUS)',
+        `Caráter: ${d.urgency} | Data: ${formatDateBrShort(d.date)}`,
+        `Estabelecimento: ${d.estab || '—'}${d.cnes ? ` (CNES: ${d.cnes})` : ''}`,
+        '',
+        `Paciente: ${d.patName || '—'}`,
+        `CNS/CPF: ${d.patCns || '—'} | DN: ${formatDateBrShort(d.patBirth) || '—'} | Sexo: ${d.patSex || '—'}`,
+        `Mãe: ${d.patMother || '—'} | Telefone: ${d.patPhone || '—'}`,
+        `Endereço: ${[d.patAddress, d.patCity, d.patCep].filter(Boolean).join(' — ') || '—'}`,
+        '',
+        `Procedimento principal: ${d.procCode ? `[${d.procCode}] ` : ''}${d.procName || '—'} (Qtde: ${d.procQty})`
+      ];
+      if (d.procSec.length) {
+        lines.push('Procedimentos secundários:');
+        d.procSec.forEach((p, i) => lines.push(`  ${i + 1}. ${p}`));
+      }
+      lines.push(
+        '',
+        `CID-10 Principal: ${d.cidMain || '—'}${d.cidSec ? ` | Secundário: ${d.cidSec}` : ''}`,
+        `Sinais/Sintomas e Justificativa:\n${d.symptoms || '—'}`,
+        `Provas diagnósticas / Prévios:\n${d.prevExams || '—'}`,
+        '',
+        `Solicitante: ${[d.docName, d.docDoc].filter(Boolean).join(' — ') || '—'}`
+      );
+      copyText(lines.join('\n'), 'Dados da APAC copiados!');
     }
 
     function printClinicalSheet() {

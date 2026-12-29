@@ -1806,5 +1806,773 @@
     "qty": "42 comprimidos",
     "cls": "Anticoagulante oral direto (DOAC)",
     "poso": "15 mg VO de 12/12h por 21 dias com refeição (após, passar para 20 mg VO 1x/dia)."
+  },
+  {
+    "id": "m_salina_hipertonica_3",
+    "name": "Solução salina hipertônica 3%",
+    "via": "EV",
+    "qty": "250 mL",
+    "cls": "Agente hiperosmolar (HIC / edema cerebral)",
+    "poso": "250 mL EV em 15–30 min (infusão contínua se necessária: 0,1–1 mL/kg/h em BIC; monitorar Na+ sérico de 6/6h)."
+  },
+  {
+    "id": "m_sumatriptano_50",
+    "name": "Sumatriptano 50 mg",
+    "via": "VO",
+    "qty": "2 a 4 comprimidos",
+    "cls": "Triptano (agonista 5-HT1B/1D)",
+    "poso": "50 a 100 mg VO no início da crise; repetir 1 dose após 2 h se necessário (máx. 200 mg/dia)."
+  },
+  {
+    "id": "m_clorpromazina_25_ev",
+    "name": "Clorpromazina 25 mg/5 mL",
+    "via": "EV",
+    "qty": "12,5 a 25 mg + 250 mL SF 0,9%",
+    "cls": "Antipsicótico típico (resgate enxaqueca refratária)",
+    "poso": "0,1 mg/kg (12,5 a 25 mg) + 250 a 500 mL SF 0,9% EV em 30–60 min."
+  },
+  {
+    "id": "m_meclizina_25",
+    "name": "Meclizina 25 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Antivertiginoso (anti-histamínico H1)",
+    "poso": "25 mg VO de 8/8h a 12/12h ACM por até 3 dias."
+  },
+  {
+    "id": "m_betaistina_24",
+    "name": "Betaistina 24 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Análogo da histamina (Doença de Ménière)",
+    "poso": "24 mg VO de 12/12h."
+  },
+  {
+    "id": "m_valaciclovir_500",
+    "name": "Valaciclovir 500 mg",
+    "via": "VO",
+    "qty": "42 comprimidos",
+    "cls": "Antiviral (análogos de nucleosídeo)",
+    "poso": "1.000 mg (2 comprimidos) VO de 8/8h por 7 dias."
+  },
+  {
+    "id": "m_aciclovir_vo_400",
+    "name": "Aciclovir 400 mg",
+    "via": "VO",
+    "qty": "35 comprimidos",
+    "cls": "Antiviral (análogos de nucleosídeo)",
+    "poso": "400 mg VO 5x/dia por 7 a 10 dias (Ramsay Hunt: 800 mg VO 5x/dia por 7 a 10 dias)."
+  },
+  {
+    "id": "m_pomada_lubrificante_oftal",
+    "name": "Pomada oftálmica lubrificante (dexpantenol ou petrolato/lanolina)",
+    "via": "Oftálmico",
+    "qty": "1 bisnaga",
+    "cls": "Lubrificante ocular",
+    "poso": "Aplicar pequena faixa (~1 cm) no saco conjuntival inferior do olho afetado ao deitar."
+  },
+  {
+    "id": "m_sg5_ev",
+    "name": "Soro glicosado 5% (SG 5%)",
+    "via": "EV",
+    "qty": "500 a 1.000 mL",
+    "cls": "Solução hipotônica (reposição de água livre)",
+    "poso": "Infusão EV conforme cálculo de déficit de água livre (Adrogué-Madias)."
+  },
+  {
+    "id": "m_sf045_ev",
+    "name": "Soro fisiológico 0,45% (NaCl 0,45%)",
+    "via": "EV",
+    "qty": "500 a 1.000 mL",
+    "cls": "Solução hipotônica",
+    "poso": "Infusão EV conforme cálculo de déficit de água livre (Adrogué-Madias)."
+  },
+  {
+    "id": "m_desmopressina_4",
+    "name": "Desmopressina (DDAVP) 4 mcg/mL",
+    "via": "EV / SC",
+    "qty": "1 a 2 mcg",
+    "cls": "Análogo do ADH",
+    "poso": "1 a 2 mcg EV ou SC de 8/8h a 12/12h."
+  },
+  {
+    "id": "m_nacl_vo_1g",
+    "name": "Cloreto de sódio (NaCl) 1 g (cápsulas)",
+    "via": "VO",
+    "qty": "Conforme prescrição",
+    "cls": "Eletrólito oral",
+    "poso": "1 a 3 g VO de 8/8h."
+  },
+  {
+    "id": "m_hidroxocobalamina_5g",
+    "name": "Hidroxocobalamina 5 g (Cyanokit)",
+    "via": "EV",
+    "qty": "5 g + 200 mL SF 0,9%",
+    "cls": "Antídoto (intoxicação por cianeto)",
+    "poso": "5 g EV em 15 min (repetir 5 g EV em 15 min a 2 h se parada cardíaca ou coma refratário)."
+  },
+  {
+    "id": "m_tiossulfato_sodio_25",
+    "name": "Tiossulfato de sódio 25%",
+    "via": "EV",
+    "qty": "12,5 g (50 mL)",
+    "cls": "Antídoto (intoxicação por cianeto)",
+    "poso": "12,5 g (50 mL) EV em 10–30 min."
+  },
+  {
+    "id": "m_naloxona_04",
+    "name": "Naloxona 0,4 mg/mL",
+    "via": "EV / IM / SC / IN",
+    "qty": "1 ampola (0,4 mg/mL)",
+    "cls": "Antídoto (intoxicação por opioides)",
+    "poso": "0,04–0,4 mg EV a cada 2–3 min conforme FR e ventilação (até 2–10 mg). Infusão contínua (se renarcotização): 2/3 da dose eficaz por hora EV em SF 0,9%."
+  },
+  {
+    "id": "m_flumazenil_05",
+    "name": "Flumazenil 0,5 mg/5 mL (0,1 mg/mL)",
+    "via": "EV",
+    "qty": "1 ampola (0,5 mg/5 mL)",
+    "cls": "Antídoto (intoxicação por benzodiazepínicos)",
+    "poso": "0,2 mg EV em 15–30 s; se necessário, 0,3 mg EV após 30–60 s e 0,5 mg EV a cada 60 s até dose máxima de 3 mg."
+  },
+  {
+    "id": "m_metildopa_250",
+    "name": "Metildopa 250 mg",
+    "via": "VO",
+    "qty": "60 comprimidos",
+    "cls": "Anti-hipertensivo oral (gestação)",
+    "poso": "250–500 mg VO de 8/8h ou 12/12h (máx. 2–3 g/dia)."
+  },
+  {
+    "id": "m_nifedipino_retard_20",
+    "name": "Nifedipino retard 20 mg",
+    "via": "VO",
+    "qty": "60 comprimidos",
+    "cls": "Anti-hipertensivo oral (BCC — gestação)",
+    "poso": "20 mg VO de 12/12h (ajustar até 120 mg/dia conforme PA)."
+  },
+  {
+    "id": "m_ocitocina_5ui",
+    "name": "Ocitocina 5 UI/mL",
+    "via": "EV / IM",
+    "qty": "4 ampolas (20 UI) + 500 mL RL/SF 0,9%",
+    "cls": "Uterotônico (1ª linha na HPP)",
+    "poso": "Profilaxia: 10 UI IM logo após nascimento. Tratamento HPP: 20–40 UI em 500–1.000 mL SF 0,9%/RL EV em infusão contínua (125–250 mL/h; titular conforme tônus uterino)."
+  },
+  {
+    "id": "m_metilergometrina_02",
+    "name": "Metilergometrina 0,2 mg/mL",
+    "via": "IM",
+    "qty": "1 ampola (0,2 mg)",
+    "cls": "Uterotônico (alcaloide do ergot)",
+    "poso": "0,2 mg IM; pode repetir a cada 2–4 h (máx. 5 doses/24 h)."
+  },
+  {
+    "id": "m_misoprostol_200",
+    "name": "Misoprostol 200 mcg",
+    "via": "SL / VR / Vaginal",
+    "qty": "4 comprimidos (800 mcg)",
+    "cls": "Uterotônico (análogo de PGE1)",
+    "poso": "HPP: 800 mcg SL ou 800–1.000 mcg VR em dose única. Abortamento: 600–800 mcg vaginal/SL conforme idade gestacional e protocolo institucional."
+  },
+  {
+    "id": "m_imunoglobulina_anti_d_300",
+    "name": "Imunoglobulina anti-D humana 300 mcg",
+    "via": "IM",
+    "qty": "1 frasco-ampola (300 mcg)",
+    "cls": "Imunoglobulina (profilaxia Rh)",
+    "poso": "300 mcg IM em dose única até 72 h após evento obstétrico (< 12 sem: 50 mcg ou 300 mcg conforme disponibilidade)."
+  },
+  {
+    "id": "m_metotrexato_50_im",
+    "name": "Metotrexato 50 mg/2 mL",
+    "via": "IM",
+    "qty": "50 mg/m² (dose única)",
+    "cls": "Antimetabólito (gravidez ectópica)",
+    "poso": "50 mg/m² IM em dose única (protocolo de dose única)."
+  },
+  {
+    "id": "m_metronidazol_vo_500",
+    "name": "Metronidazol 500 mg",
+    "via": "VO",
+    "qty": "28 comprimidos",
+    "cls": "Antibiótico (nitroimidazol)",
+    "poso": "500 mg VO de 12/12h por 14 dias."
+  },
+  {
+    "id": "m_sertralina_50",
+    "name": "Sertralina 50 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Antidepressivo (ISRS — lista C1)",
+    "poso": "25 mg VO 1x/dia por 7 dias; após, 50 mg VO 1x/dia pela manhã (titular até 200 mg/dia se necessário)."
+  },
+  {
+    "id": "m_lorazepam_1",
+    "name": "Lorazepam 1 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Ansiolítico (benzodiazepínico — lista B1)",
+    "poso": "1 a 2 mg VO (até de 8/8h ACM; uso breve de resgate)."
+  },
+  {
+    "id": "m_lorazepam_ev_4",
+    "name": "Lorazepam 4 mg/mL (se disponível)",
+    "via": "EV / IM",
+    "qty": "1 ampola (4 mg/mL)",
+    "cls": "Benzodiazepínico parenteral (lista B1)",
+    "poso": "1 a 2 mg EV lento ou IM a cada 4–6 h conforme agitação ou rigidez."
+  },
+  {
+    "id": "m_bromocriptina_25",
+    "name": "Bromocriptina 2,5 mg",
+    "via": "VO / SNG",
+    "qty": "30 comprimidos",
+    "cls": "Agonista dopaminérgico (SNM)",
+    "poso": "2,5 a 5 mg VO ou SNG de 8/8h (máx. 30–45 mg/dia)."
+  },
+  {
+    "id": "m_dantroleno_20",
+    "name": "Dantroleno 20 mg (pó liofilizado)",
+    "via": "EV",
+    "qty": "1 a 2,5 mg/kg/dose",
+    "cls": "Relaxante muscular esquelético (SNM / hipertermia maligna)",
+    "poso": "1 a 2,5 mg/kg EV em bólus lento; repetir 1 mg/kg a cada 6 h se necessário (máx. 10 mg/kg/dia)."
+  },
+  {
+    "id": "m_amantadina_100",
+    "name": "Amantadina 100 mg",
+    "via": "VO / SNG",
+    "qty": "20 comprimidos",
+    "cls": "Agente dopaminérgico (alternativa na SNM)",
+    "poso": "100 mg VO ou SNG de 12/12h (ajustar conforme função renal)."
+  },
+  {
+    "id": "m_colchicina_05",
+    "name": "Colchicina 0,5 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Anti-inflamatório antigotoso",
+    "poso": "Crise aguda (< 36 h): 1 mg (2 cp) VO na 1ª dose + 0,5 mg (1 cp) após 1 h no D1; depois 0,5 mg VO de 12/12h até melhora da crise (máx. 1,5 mg/dia no D1 e 1 mg/dia manutenção)."
+  },
+  {
+    "id": "m_alopurinol_100",
+    "name": "Alopurinol 100 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Hipouricemiante (inibidor da xantina oxidase)",
+    "poso": "Iniciar 100 mg VO 1x/dia (após resolução da crise aguda) e titular a cada 2–4 semanas até alvo de ácido úrico < 6 mg/dL (ClCr < 30 mL/min: iniciar 50 mg/dia)."
+  },
+  {
+    "id": "m_indometacina_50",
+    "name": "Indometacina 50 mg",
+    "via": "VO",
+    "qty": "15 cápsulas",
+    "cls": "AINE (crise aguda de gota)",
+    "poso": "50 mg VO de 8/8h após refeições por 3 a 5 dias (reduzir conforme melhora da dor)."
+  },
+  {
+    "id": "m_mupirocina_nasal_2",
+    "name": "Mupirocina pomada 2%",
+    "via": "Nasal / Tópica",
+    "qty": "1 bisnaga",
+    "cls": "Antibiótico tópico nasal",
+    "poso": "Aplicar pequena quantidade na entrada da narina (septo anterior) de 12/12h por 5 a 7 dias."
+  },
+  {
+    "id": "m_proximetacaina_05",
+    "name": "Proximetacaína 0,5% (colírio anestésico)",
+    "via": "Oftálmico",
+    "qty": "1 frasco (uso exclusivo no PS)",
+    "cls": "Anestésico tópico ocular",
+    "poso": "1 a 2 gotas no olho acometido em dose única para exame/remoção (NUNCA prescrever para casa!)."
+  },
+  {
+    "id": "m_soro_gel_nasal",
+    "name": "Gel nasal hidratante (cloreto de sódio 0,9% gel)",
+    "via": "Nasal",
+    "qty": "1 frasco/bisnaga",
+    "cls": "Umidificante nasal",
+    "poso": "Aplicar na narina acometida 3 a 4x/dia por 7 a 14 dias."
+  },
+  {
+    "id": "m_acetazolamida_250",
+    "name": "Acetazolamida 250 mg",
+    "via": "VO",
+    "qty": "10 comprimidos",
+    "cls": "Inibidor da anidrase carbônica (glaucoma agudo)",
+    "poso": "Ataque: 500 mg (2 cp) VO dose única; manutenção: 250 mg VO de 6/6h."
+  },
+  {
+    "id": "m_timolol_colirio_05",
+    "name": "Timolol 0,5% (colírio)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Betabloqueador tópico ocular (glaucoma)",
+    "poso": "1 gota no olho acometido a cada 15 min (2 doses na emergência); manutenção: 1 gota de 12/12h."
+  },
+  {
+    "id": "m_brimonidina_colirio_02",
+    "name": "Brimonidina 0,2% (colírio)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Agonista alfa-2 adrenérgico ocular (glaucoma)",
+    "poso": "1 gota no olho acometido a cada 15 min (2 doses na emergência); manutenção: 1 gota de 8/8h ou 12/12h."
+  },
+  {
+    "id": "m_pilocarpina_colirio_2",
+    "name": "Pilocarpina 2% (colírio)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Miótico colinérgico ocular (glaucoma de ângulo fechado)",
+    "poso": "1 gota no olho acometido a cada 15 min (2 doses) após início da queda da PIO (< 40 mmHg); manutenção: 1 gota de 6/6h."
+  },
+  {
+    "id": "m_acetato_prednisolona_1",
+    "name": "Acetato de prednisolona 1% (colírio)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Corticosteroide tópico ocular (uveíte)",
+    "poso": "1 gota no olho acometido a cada 1–2 h inicialmente (reduzir gradualmente conforme orientação oftalmológica)."
+  },
+  {
+    "id": "m_ciclopentolato_1",
+    "name": "Ciclopentolato 1% (colírio)",
+    "via": "Oftálmico",
+    "qty": "1 frasco",
+    "cls": "Cicloplégico / midriático ocular (uveíte)",
+    "poso": "1 gota no olho acometido de 8/8h."
+  },
+  {
+    "id": "m_albumina_humana_20",
+    "name": "Albumina humana 20% (10 g/50 mL)",
+    "via": "EV",
+    "qty": "0,5 a 1 g/kg",
+    "cls": "Expansor plasmático (coloide)",
+    "poso": "0,5 a 1 g/kg EV em 2 a 4 h (máx. 1 g/kg), conforme protocolo institucional."
+  },
+  {
+    "id": "m_quetiapina_25",
+    "name": "Quetiapina 25 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Antipsicótico atípico (Parkinson / Lewy / idoso)",
+    "poso": "12,5 a 25 mg VO à noite ou de 12/12h (titular lentamente conforme resposta e PA)."
+  },
+  {
+    "id": "m_risperidona_1",
+    "name": "Risperidona 1 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Antipsicótico atípico",
+    "poso": "0,25 a 0,5 mg VO (idoso) ou 1 a 2 mg VO (adulto) até de 12/12h ACM."
+  },
+  {
+    "id": "m_olanzapina_5",
+    "name": "Olanzapina 5 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Antipsicótico atípico",
+    "poso": "2,5 a 5 mg VO (idoso) ou 5 a 10 mg VO (adulto) 1x/dia ou ACM (não associar parenteral com BZD!)."
+  },
+  {
+    "id": "m_dexmedetomidina_200",
+    "name": "Dexmedetomidina 200 mcg/2 mL (Precedex)",
+    "via": "EV em BIC",
+    "qty": "2 mL + 48 mL SF 0,9% (4 mcg/mL)",
+    "cls": "Agonista alfa-2 (delirium refratário em UTI)",
+    "poso": "0,2 a 0,7 mcg/kg/h EV em BIC (evitar bólus de ataque pelo risco de bradicardia/hipotensão)."
+  },
+  {
+    "id": "m_doxazosina_2",
+    "name": "Doxazosina 2 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Alfabloqueador (HPB / retenção urinária)",
+    "poso": "Iniciar 1 a 2 mg VO 1x/dia à noite (titular até 4–8 mg/dia conforme resposta e PA)."
+  },
+  {
+    "id": "m_finasterida_5",
+    "name": "Finasterida 5 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Inibidor da 5-alfa-redutase (HPB)",
+    "poso": "5 mg VO 1x/dia (uso contínuo; indicado em próstata aumentada > 30–40 g)."
+  },
+  {
+    "id": "m_macrogol_3350",
+    "name": "Macrogol 3350 / Polietilenoglicol (PEG 3350) 13,125 g",
+    "via": "VO",
+    "qty": "20 sachês",
+    "cls": "Laxante osmótico (1ª escolha)",
+    "poso": "Manutenção: 1 sachê diluído em 125–200 mL de água 1 a 2x/dia. Desimpactação oral (sem obstrução): 4 a 8 sachês diluídos em 1 L de água ao longo de 4–6 h por até 3 dias."
+  },
+  {
+    "id": "m_lactulose_667",
+    "name": "Lactulose 667 mg/mL (xarope)",
+    "via": "VO",
+    "qty": "1 frasco (120 mL)",
+    "cls": "Laxante osmótico",
+    "poso": "15 a 30 mL VO 1 a 2x/dia (ajustar conforme consistência das fezes)."
+  },
+  {
+    "id": "m_enema_glicerina_12",
+    "name": "Solução glicerinada 12% (enema retal)",
+    "via": "Retal",
+    "qty": "1 frasco (250 a 500 mL)",
+    "cls": "Enema osmótico retal",
+    "poso": "250 a 500 mL por via retal lentamente, reter por 5–15 min se tolerado (repetir se necessário)."
+  },
+  {
+    "id": "m_bisacodil_5",
+    "name": "Bisacodil 5 mg",
+    "via": "VO",
+    "qty": "20 comprimidos",
+    "cls": "Laxante estimulante",
+    "poso": "5 a 10 mg (1 a 2 cp) VO 1x/dia à noite (NÃO mastigar; evitar uso contínuo prolongado)."
+  },
+  {
+    "id": "m_supositorio_glicerina",
+    "name": "Glicerina supositório adulto",
+    "via": "Retal",
+    "qty": "1 caixa",
+    "cls": "Laxante retal suave",
+    "poso": "1 supositório por via retal 1x/dia ACM (efeito em 15–60 min)."
+  },
+  {
+    "id": "m_psyllium_sach",
+    "name": "Psyllium (Plantago ovata) 3,5 g",
+    "via": "VO",
+    "qty": "1 caixa (30 sachês)",
+    "cls": "Fibra formadora de bolo fecal",
+    "poso": "1 sachê diluído em 250 mL de água 1 a 2x/dia (ingerir imediatamente + bastante água; NÃO usar em fecaloma/obstrução!)."
+  },
+  {
+    "id": "m_nac_ev_300",
+    "name": "N-acetilcisteína (NAC) 100 mg/mL (300 mg/3 mL)",
+    "via": "EV em BIC",
+    "qty": "Conforme peso (3 bolsas)",
+    "cls": "Antídoto (intoxicação por paracetamol)",
+    "poso": "1ª bolsa: 150 mg/kg + 200 mL SG 5% EV em 1 h; 2ª bolsa: 50 mg/kg + 500 mL SG 5% EV em 4 h; 3ª bolsa: 100 mg/kg + 1.000 mL SG 5% EV em 16 h."
+  },
+  {
+    "id": "m_emulsao_lipidica_20",
+    "name": "Emulsão lipídica 20% (Intralipid)",
+    "via": "EV",
+    "qty": "1,5 mL/kg bólus + infusão",
+    "cls": "Antídoto (choque refratário por BCC/BB/anestésicos locais)",
+    "poso": "Bólus: 1,5 mL/kg EV em 1–3 min; manutenção: 0,25 mL/kg/min por 30–60 min (repetir bólus se PCR/choque refratário; máx. 10–12 mL/kg)."
+  },
+  {
+    "id": "m_cloreto_calcio_10",
+    "name": "Cloreto de cálcio 10% (1 g/10 mL)",
+    "via": "EV (acesso central)",
+    "qty": "10 mL (1 ampola)",
+    "cls": "Antídoto (intoxicação grave por BCC)",
+    "poso": "10 mL (1 g) EV lento em 5–10 min em acesso venoso central; repetir em 15–20 min se necessário."
+  },
+  {
+    "id": "m_insulina_regular_ev",
+    "name": "Insulina regular (terapia hiperinsulinêmica-euglicêmica)",
+    "via": "EV em BIC",
+    "qty": "1 UI/kg bólus + 0,5–1 UI/kg/h",
+    "cls": "Antídoto (choque refratário por BB/BCC)",
+    "poso": "Ataque: 1 UI/kg EV bólus (se glicemia < 200 mg/dL, fazer 25 g glicose antes); manutenção: 0,5–1 UI/kg/h em BIC (titular até 10 UI/kg/h se refratário) com SG 10–50% mantendo HGT 100–150 mg/dL."
+  },
+  {
+    "id": "m_soro_antibotropico",
+    "name": "Soro antibotrópico (SAB / SABL)",
+    "via": "EV",
+    "qty": "4, 8 ou 12 ampolas",
+    "cls": "Soroterapia antiveneno (jararaca)",
+    "poso": "Leve: 4 amp; moderado: 8 amp; grave: 12 amp EV diluídas em 100–250 mL SF 0,9%/SG 5% em 20–60 min (iniciar lento)."
+  },
+  {
+    "id": "m_soro_anticrotalico",
+    "name": "Soro anticrotálico (SAC)",
+    "via": "EV",
+    "qty": "5, 10 ou 20 ampolas",
+    "cls": "Soroterapia antiveneno (cascavel)",
+    "poso": "Leve: 5 amp; moderado: 10 amp; grave: 20 amp EV diluídas em 100–250 mL SF 0,9%/SG 5% em 20–60 min."
+  },
+  {
+    "id": "m_soro_antilaquetico",
+    "name": "Soro antibotrópico-laquético (SABL)",
+    "via": "EV",
+    "qty": "10 ou 20 ampolas",
+    "cls": "Soroterapia antiveneno (surucucu)",
+    "poso": "Moderado: 10 amp; grave: 20 amp EV diluídas em 100–250 mL SF 0,9%/SG 5% em 20–60 min."
+  },
+  {
+    "id": "m_soro_antielapidico",
+    "name": "Soro antielapídico (SAE)",
+    "via": "EV",
+    "qty": "10 ampolas",
+    "cls": "Soroterapia antiveneno (coral verdadeira)",
+    "poso": "10 ampolas EV (todo acidente elapídico é grave!) diluídas em 100–250 mL SF 0,9%/SG 5% em 20–60 min."
+  },
+  {
+    "id": "m_soro_antilonomico",
+    "name": "Soro antilonômico (SALon)",
+    "via": "EV",
+    "qty": "5 ou 10 ampolas",
+    "cls": "Soroterapia antiveneno (lagarta Lonomia)",
+    "poso": "Moderado: 5 amp; grave: 10 amp EV diluídas em 100–250 mL SF 0,9%/SG 5% em 20–60 min."
+  },
+  {
+    "id": "m_neostigmina_05",
+    "name": "Neostigmina 0,5 mg/mL",
+    "via": "EV",
+    "qty": "0,05 mg/kg/dose",
+    "cls": "Anticolinesterásico (reversão neurotóxica — coral)",
+    "poso": "0,05 mg/kg EV lento (antecedida sempre por Atropina 0,05 mg/kg EV [máx. 0,5–1 mg]); repetir em 30 min se necessário."
+  },
+  {
+    "id": "m_sulfadiazina_prata_1",
+    "name": "Sulfadiazina de prata 1% (creme)",
+    "via": "Tópica",
+    "qty": "1 pote / bisnaga",
+    "cls": "Antimicrobiano tópico (queimaduras)",
+    "poso": "Aplicar camada fina (~1–2 mm) sobre áreas queimadas de 2º/3º grau após limpeza estéril, 1 a 2x/dia."
+  },
+  {
+    "id": "m_propiltiouracil_100",
+    "name": "Propiltiouracil (PTU) 100 mg",
+    "via": "VO / SNE",
+    "qty": "5 a 10 comprimidos (ataque)",
+    "cls": "Antitireoidiano (tionamida)",
+    "poso": "Ataque: 500 a 1.000 mg VO ou SNE. Manutenção: 250 mg VO ou SNE de 4/4h."
+  },
+  {
+    "id": "m_metimazol_10",
+    "name": "Metimazol (Tiamazol) 10 mg",
+    "via": "VO / SNE",
+    "qty": "2 comprimidos (20 mg)",
+    "cls": "Antitireoidiano (tionamida)",
+    "poso": "Tempestade tireoidiana: 20 mg VO ou SNE de 4/4h a 6/6h (60 a 80 mg/dia)."
+  },
+  {
+    "id": "m_lugol_5",
+    "name": "Solução de Lugol 5%",
+    "via": "VO / SNE",
+    "qty": "1 frasco",
+    "cls": "Iodo inorgânico (antitireoidiano)",
+    "poso": "5 a 10 gotas VO ou SNE de 8/8h (iniciar somente 1 hora após a tionamida)."
+  },
+  {
+    "id": "m_propranolol_40",
+    "name": "Propranolol 40 mg",
+    "via": "VO / SNE",
+    "qty": "1 a 2 comprimidos",
+    "cls": "Betabloqueador não seletivo",
+    "poso": "Tempestade tireoidiana: 60 a 80 mg VO ou SNE de 4/4h a 6/6h."
+  },
+  {
+    "id": "m_colestiramina_4g",
+    "name": "Colestiramina 4 g",
+    "via": "VO / SNE",
+    "qty": "1 envelope (4 g)",
+    "cls": "Sequestrador de ácidos biliares (adjuvante)",
+    "poso": "4 g diluídos em água VO ou SNE de 6/6h."
+  },
+  {
+    "id": "m_levotiroxina_ev_200",
+    "name": "Levotiroxina (T4) 200 mcg",
+    "via": "EV / SNE",
+    "qty": "1 a 2 frascos (ataque)",
+    "cls": "Hormônio tireoidiano",
+    "poso": "Ataque: 200 a 400 mcg EV (200 mcg em idosos/cardiopatas). Manutenção: 50 a 100 mcg EV 1x/dia (ou via SNE 75–80% da dose se EV indisponível)."
+  },
+  {
+    "id": "m_liotironina_25",
+    "name": "Liotironina (T3) 25 mcg",
+    "via": "VO / SNE (ou EV)",
+    "qty": "Conforme prescrição",
+    "cls": "Hormônio tireoidiano (T3)",
+    "poso": "Ataque: 5 a 20 mcg EV/SNE (doses menores em idosos/cardiopatas). Manutenção: 2,5 a 10 mcg de 8/8h."
+  },
+  {
+    "id": "m_acido_zoledronico_4",
+    "name": "Ácido zoledrônico 4 mg",
+    "via": "EV",
+    "qty": "1 frasco + 100 mL SF 0,9%",
+    "cls": "Bifosfonato EV",
+    "poso": "4 mg EV diluído em 100 mL SF 0,9%, infundir em no mínimo 15 minutos (dose única)."
+  },
+  {
+    "id": "m_pamidronato_90",
+    "name": "Pamidronato dissódico 90 mg",
+    "via": "EV",
+    "qty": "1 frasco + 500 mL SF 0,9%",
+    "cls": "Bifosfonato EV",
+    "poso": "60 a 90 mg EV em 500 mL SF 0,9%, infundir em 2 a 4 horas (dose única)."
+  },
+  {
+    "id": "m_calcitonina_salmao_100",
+    "name": "Calcitonina de salmão 100 UI/mL",
+    "via": "SC / IM",
+    "qty": "Conforme peso",
+    "cls": "Hormônio hipocalcemiante",
+    "poso": "4 UI/kg SC ou IM de 12/12h por até 48 horas (pode aumentar para 8 UI/kg até de 6/6h)."
+  },
+  {
+    "id": "m_carbonato_calcio_vo_500",
+    "name": "Carbonato de cálcio 1.250 mg (500 mg Ca elementar)",
+    "via": "VO",
+    "qty": "60 comprimidos",
+    "cls": "Suplemento de cálcio",
+    "poso": "500 a 1.000 mg de cálcio elementar (1 a 2 comprimidos) VO 2 a 3x/dia junto às refeições."
+  },
+  {
+    "id": "m_calcitriol_025",
+    "name": "Calcitriol 0,25 mcg",
+    "via": "VO",
+    "qty": "30 cápsulas",
+    "cls": "Vitamina D ativa",
+    "poso": "0,25 a 0,5 mcg VO 1 a 2x/dia."
+  },
+  {
+    "id": "m_clorexidina_degermante_2",
+    "name": "Clorexidina degermante 2%",
+    "via": "Tópico (banho)",
+    "qty": "1 frasco",
+    "cls": "Antisséptico tópico (descolonização)",
+    "poso": "Aplicar em todo o corpo (evitar olhos e mucosas) durante o banho, deixar agir 2 a 3 min e enxaguar, 1x/dia por 5 dias."
+  },
+  {
+    "id": "m_vacina_antirrabica",
+    "name": "Vacina antirrábica humana (cultivo celular)",
+    "via": "IM",
+    "qty": "4 doses (esquema D0, D3, D7, D14)",
+    "cls": "Imunização ativa (raiva)",
+    "poso": "0,5 ou 1 mL (conforme fabricante) IM no deltoide nos dias D0, D3, D7 e D14."
+  },
+  {
+    "id": "m_soro_antirrabico_ighar",
+    "name": "Soro antirrábico (SAR) / IGHAR",
+    "via": "Infiltração local / IM",
+    "qty": "SAR: 40 UI/kg | IGHAR: 20 UI/kg",
+    "cls": "Imunização passiva (raiva)",
+    "poso": "SAR 40 UI/kg ou IGHAR 20 UI/kg (dose única no D0): infiltrar o máximo possível na ferida e ao redor; aplicar o restante IM em local diferente da vacina."
+  },
+  {
+    "id": "m_gabapentina_300",
+    "name": "Gabapentina 300 mg",
+    "via": "VO",
+    "qty": "30 a 90 cápsulas",
+    "cls": "Anticonvulsivante / dor neuropática (receita especial C1)",
+    "poso": "Dia 1: 300 mg VO à noite; Dia 2: 300 mg VO de 12/12h; Dia 3 em diante: 300 mg VO de 8/8h (ajustar conforme resposta e ClCr)."
+  },
+  {
+    "id": "m_amitriptilina_25",
+    "name": "Amitriptilina 25 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Antidepressivo tricíclico / dor neuropática (receita especial C1)",
+    "poso": "12,5 a 25 mg VO 1x/dia à noite (titular lentamente até 50–75 mg/dia conforme tolerância; iniciar com 10–12,5 mg em idosos)."
+  },
+  {
+    "id": "m_aciclovir_creme_5",
+    "name": "Aciclovir creme 5%",
+    "via": "Tópico",
+    "qty": "1 bisnaga (10 g)",
+    "cls": "Antiviral tópico",
+    "poso": "Aplicar fina camada sobre a lesão 5x/dia (de 4/4h, omitindo a noite) por 4 a 5 dias."
+  },
+  {
+    "id": "m_hidroxido_al_mg",
+    "name": "Hidróxido de alumínio + Hidróxido de magnésio (suspensão oral)",
+    "via": "VO",
+    "qty": "1 frasco (240 mL)",
+    "cls": "Antiácido",
+    "poso": "10 a 15 mL (1 colher de sopa) VO após as refeições e ao deitar ACM (máx. 4x/dia)."
+  },
+  {
+    "id": "m_domperidona_10",
+    "name": "Domperidona 10 mg",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Procinético / antiemético",
+    "poso": "10 mg VO 3x/dia, 15 a 30 minutos antes das refeições (máx. 30 mg/dia; evitar se QT longo)."
+  },
+  {
+    "id": "m_sucralfato_1g",
+    "name": "Sucralfato 1 g",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Protetor de mucosa gástrica",
+    "poso": "1 g VO 4x/dia (1 h antes das refeições e ao deitar) ou 2 g 12/12h."
+  },
+  {
+    "id": "m_tdf_3tc_300",
+    "name": "Tenofovir (TDF) 300 mg + Lamivudina (3TC) 300 mg",
+    "via": "VO",
+    "qty": "28 comprimidos",
+    "cls": "Antirretroviral (ITRN — PEP HIV)",
+    "poso": "1 comprimido VO 1x/dia por 28 dias."
+  },
+  {
+    "id": "m_dolutegravir_50",
+    "name": "Dolutegravir (DTG) 50 mg",
+    "via": "VO",
+    "qty": "28 comprimidos",
+    "cls": "Antirretroviral (INI — PEP HIV)",
+    "poso": "1 comprimido (50 mg) VO 1x/dia por 28 dias."
+  },
+  {
+    "id": "m_penicilina_cristalina_5m",
+    "name": "Penicilina G cristalina 5.000.000 UI",
+    "via": "EV",
+    "qty": "Conforme esquema (18–24 milhões UI/dia)",
+    "cls": "Antibiótico (penicilina EV)",
+    "poso": "Neurossífilis: 3 a 4 milhões UI EV de 4/4h (18 a 24 milhões UI/dia) por 10 a 14 dias."
+  },
+  {
+    "id": "m_smx_tmp_ev_80",
+    "name": "Sulfametoxazol + Trimetoprim 400/80 mg (5 mL)",
+    "via": "EV",
+    "qty": "15–20 mg/kg/dia de TMP",
+    "cls": "Antibiótico / antiprotozoário EV",
+    "poso": "PCP grave: 15 a 20 mg/kg/dia (componente TMP) EV divididos de 6/6h ou 8/8h em 60–90 min por 21 dias."
+  },
+  {
+    "id": "m_sulfadiazina_500",
+    "name": "Sulfadiazina 500 mg",
+    "via": "VO",
+    "qty": "Conforme peso (6 semanas)",
+    "cls": "Sulfonamida (neurotoxoplasmose)",
+    "poso": "1.000 mg (< 60 kg) a 1.500 mg (≥ 60 kg) VO de 6/6h por 6 semanas."
+  },
+  {
+    "id": "m_pirimetamina_25",
+    "name": "Pirimetamina 25 mg",
+    "via": "VO",
+    "qty": "Conforme peso (6 semanas)",
+    "cls": "Antiprotozoário (neurotoxoplasmose)",
+    "poso": "Ataque: 200 mg VO no D1. Manutenção: 50 mg (< 60 kg) a 75 mg (≥ 60 kg) VO 1x/dia por 6 semanas."
+  },
+  {
+    "id": "m_acido_folinico_15",
+    "name": "Ácido folínico (leucovorina) 15 mg",
+    "via": "VO",
+    "qty": "42 comprimidos",
+    "cls": "Protetor hematológico (neurotoxoplasmose)",
+    "poso": "10 a 15 mg VO 1x/dia durante todo o uso da pirimetamina."
+  },
+  {
+    "id": "m_anfotericina_b_lipossomal_50",
+    "name": "Anfotericina B lipossomal 50 mg",
+    "via": "EV",
+    "qty": "3 a 4 mg/kg/dia",
+    "cls": "Antifúngico poliênico EV",
+    "poso": "Meningite criptocócica (indução): 3 a 4 mg/kg/dia EV diluído em SG 5% em 1 a 2 horas por 14 dias."
+  },
+  {
+    "id": "m_fluconazol_ev_200",
+    "name": "Fluconazol 200 mg/100 mL",
+    "via": "EV",
+    "qty": "2 a 6 bolsas/dia conforme indicação",
+    "cls": "Antifúngico triazólico EV",
+    "poso": "400 a 1.200 mg/dia EV (infusão máx. 200 mg/h), ajustando conforme indicação e função renal."
   }
 ]
