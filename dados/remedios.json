@@ -389,7 +389,15 @@
     "via": "EV",
     "qty": "4 a 5 ampolas (20–25 g)",
     "cls": "Solução hipertônica",
-    "poso": "Hipoglicemia: 4–5 ampolas (20–25 g) EV em bólus lento; repetir em 15 min se HGT < 70 mg/dL. Hipercalemia: 25 g (50 mL) EV em 15–30 min com 10 UI de insulina regular."
+    "poso": "Hipoglicemia (alternativa à SG 10% se restrição hídrica ou acesso venoso calibroso seguro): 4–5 ampolas (20–25 g) EV em bólus lento; repetir HGT em 15 min. Hipercalemia: 25 g (50 mL) EV em 15–30 min com 10 UI de insulina regular."
+  },
+  {
+    "id": "m_glicose_10",
+    "name": "Glicose 10% (SG 10%)",
+    "via": "EV",
+    "qty": "125 a 250 mL (12,5–25 g)",
+    "cls": "Solução glicosada",
+    "poso": "Hipoglicemia no adulto (1ª escolha — menor risco de hiperglicemia rebote e necrose por extravasamento que D50W): 125–250 mL EV (12,5–25 g). Reavaliar HGT em 15 min. Em etilistas/desnutridos, associar tiamina EV/IM sem atrasar o resgate glicêmico."
   },
   {
     "id": "m_metoprolol_ev_5",
@@ -690,10 +698,18 @@
   {
     "id": "m_tiamina_100",
     "name": "Tiamina 100 mg/mL",
-    "via": "EV",
-    "qty": "100 mg (1 mL) + 100 mL SF 0,9% ou SG 5%",
+    "via": "EV / IM",
+    "qty": "100–300 mg (profilaxia) ou 500 mg (Wernicke)",
     "cls": "Vitamina B1",
-    "poso": "Ataque: 100 mg EV. Manutenção: 100 mg + 100 mL SG 5% EV de 8/8h."
+    "poso": "Profilaxia/alto risco: 100–300 mg EV (diluída em 100 mL SF 0,9%, infusão lenta ≥ 30 min pelo risco raro de anafilaxia em bólus rápido) ou IM. Suspeita de Encefalopatia de Wernicke: 500 mg EV em 100 mL SF 0,9% (≥ 30 min) de 8/8h por 3–5 dias."
+  },
+  {
+    "id": "m_complexo_b_ev",
+    "name": "Complexo B (solução injetável — ex.: Hyplex B 8 mg de tiamina/ampola de 2 mL)",
+    "via": "EV",
+    "qty": "Conforme rótulo (Hyplex B: 13 amp ≈ 104 mg)",
+    "cls": "Vitamina / Substituto de Tiamina",
+    "poso": "Alternativa APENAS profilática se tiamina isolada (100 mg/mL) estiver indisponível: conferir sempre a concentração de B1 no rótulo do fabricante (Hyplex B = 4 mg/mL, ou 8 mg por ampola de 2 mL → 13 ampolas ≈ 104 mg). Diluir em SF 0,9% e infundir lentamente (≥ 30 min). Não substitui tiamina isolada em alta dose (500 mg EV 8/8h) na suspeita de Wernicke."
   },
   {
     "id": "m_octreotida_100",
@@ -2574,5 +2590,229 @@
     "qty": "2 a 6 bolsas/dia conforme indicação",
     "cls": "Antifúngico triazólico EV",
     "poso": "400 a 1.200 mg/dia EV (infusão máx. 200 mg/h), ajustando conforme indicação e função renal."
+  },
+  {
+    "id": "m_rhze_dfc",
+    "name": "RHZE (Rifampicina 150 mg + Isoniazida 75 mg + Pirazinamida 400 mg + Etambutol 275 mg)",
+    "via": "VO",
+    "qty": "Conforme faixa de peso (SUS / TDO)",
+    "cls": "Antituberculostático — dose fixa combinada (fase intensiva)",
+    "poso": "Adultos e adolescentes >= 10 anos (2 meses, 1x/dia em jejum): 20–35 kg = 2 cp; 36–50 kg = 3 cp; 51–70 kg = 4 cp; > 70 kg = 5 cp. Dispensação exclusiva SUS (SINAN)."
+  },
+  {
+    "id": "m_rh_300_150",
+    "name": "RH 300/150 mg (Rifampicina 300 mg + Isoniazida 150 mg)",
+    "via": "VO",
+    "qty": "Conforme faixa de peso (SUS / TDO)",
+    "cls": "Antituberculostático — dose fixa combinada (manutenção dose plena)",
+    "poso": "Manutenção 1x/dia em jejum (4 meses TB pulmonar; 10 meses neuroTB/osteoarticular): 20–35 kg = 1 cp 300/150; 36–50 kg = 1 cp 300/150 + 1 cp 150/75; 51–70 kg = 2 cp 300/150; > 70 kg = 2 cp 300/150 + 1 cp 150/75."
+  },
+  {
+    "id": "m_rh_150_75",
+    "name": "RH 150/75 mg (Rifampicina 150 mg + Isoniazida 75 mg)",
+    "via": "VO",
+    "qty": "Conforme faixa de peso (SUS / TDO)",
+    "cls": "Antituberculostático — dose fixa combinada (manutenção)",
+    "poso": "Complemento ou alternativa à dose plena (1x/dia em jejum): 20–35 kg = 2 cp; 36–50 kg = 3 cp; 51–70 kg = 4 cp; > 70 kg = 5 cp."
+  },
+  {
+    "id": "m_piridoxina_50",
+    "name": "Piridoxina (Vitamina B6) 50 mg",
+    "via": "VO",
+    "qty": "1 comprimido/dia durante o tratamento",
+    "cls": "Vitamina / profilaxia de neuropatia por isoniazida",
+    "poso": "50 mg VO 1x/dia (MS Brasil — NI nº 16/2024): indicada em TB-HIV, gestantes, diabetes, desnutrição, etilismo e TPT com isoniazida. Na neuropatia já instalada: 50 a 100 mg/dia conforme resposta."
+  },
+  {
+    "id": "m_rifaximina_550",
+    "name": "Rifaximina 550 mg",
+    "via": "VO",
+    "qty": "56 a 60 comprimidos",
+    "cls": "Antibiótico intestinal não absorvível",
+    "poso": "Encefalopatia hepática (tratamento adjuvante e profilaxia secundária): 550 mg VO de 12/12h associada à lactulose."
+  },
+  {
+    "id": "m_lola_5g",
+    "name": "L-ornitina L-aspartato (LOLA) 5 g",
+    "via": "VO / EV",
+    "qty": "1 a 2 envelopes/dia (ou 20–40 g/dia EV em BIC)",
+    "cls": "Adjuvante redutor de amônia (encefalopatia hepática)",
+    "poso": "VO (refratários / adjuvante): 1 envelope (5 g) diluído em água de 12/12h ou 8/8h (pode causar náusea). EV em casos graves: até 20–30 g/dia diluídos em SF 0,9% / SG 5% conforme protocolo."
+  },
+  {
+    "id": "m_diosmina_hesperidina_500",
+    "name": "Diosmina 450 mg + Hesperidina 50 mg (MPFF 500 mg)",
+    "via": "VO",
+    "qty": "30 comprimidos",
+    "cls": "Flebotônico / fração flavonoide purificada micronizada",
+    "poso": "Crise hemorroidária aguda: 2 cp (1.000 mg) VO 8/8h por 4 dias; depois 2 cp (1.000 mg) VO 12/12h por 3 dias (ou 1 cp 12/12h na manutenção). Recomendação condicional (ASCRS 2024)."
+  },
+  {
+    "id": "m_lidocaina_hidrocort_pomada",
+    "name": "Policresuleno 50 mg/g + Cinchocaína 10 mg/g (ou Lidocaína 5% + Hidrocortisona 0,25–1%)",
+    "via": "Tópico retal",
+    "qty": "1 bisnaga",
+    "cls": "Pomada proctológica (anestésico local +/- corticoide)",
+    "poso": "Aplicar pequena quantidade (1 polpa digital) na região perianal 2 a 3x/dia. Se contiver corticoide tópico: limitar a no máximo 7 dias (risco de atrofia/maceração perianal!)."
+  },
+  {
+    "id": "m_norfloxacino_400",
+    "name": "Norfloxacino 400 mg",
+    "via": "VO",
+    "qty": "30 comprimidos (uso contínuo conforme indicação)",
+    "cls": "Fluoroquinolona (profilaxia de PBE)",
+    "poso": "Profilaxia secundária de PBE (ou primária em alto risco): 400 mg VO 1x/dia. Alternativa em alergia/cautela com quinolona: SMX-TMP 800/160 mg VO 1x/dia."
+  },
+  {
+    "id": "m_cefotaxima_1g",
+    "name": "Cefotaxima 1 g",
+    "via": "EV",
+    "qty": "2 g de 8/8h",
+    "cls": "Cefalosporina de 3ª geração EV",
+    "poso": "PBE (1ª escolha clássica): 2 g EV de 8/8h (ou 12/12h se menor gravidade/ajuste renal) por 5 a 7 dias. Alternativa prática em dose única diária: ceftriaxona 2 g EV 24/24h."
+  },
+  {
+    "id": "m_escopolamina_20",
+    "name": "Butilbrometo de escopolamina (Buscopan) 20 mg/mL",
+    "via": "EV / IM",
+    "qty": "1 ampola (20 mg)",
+    "cls": "Antiespasmódico anticolinérgico",
+    "poso": "Cólica biliar / intestinal: 20 mg (1 ampola) EV lento diluído ou IM até 8/8h. Atenção a glaucoma de ângulo fechado, megacólon e taquiarritmias."
+  },
+  {
+    "id": "m_carboximaltose_ferrica_500",
+    "name": "Carboximaltose férrica (Ferinject) 500 mg/10 mL",
+    "via": "EV",
+    "qty": "1 a 2 frascos (500 a 1.000 mg)",
+    "cls": "Ferro parenteral",
+    "poso": "Reposição rápida (máx. 1.000 mg ou 20 mg/kg por semana): diluir 500–1.000 mg em 100–250 mL SF 0,9% e infundir EV em 15 min. ALERTA (AGA 2024): risco de hipofosfatemia mediada por FGF-23 — monitorar fosfato sérico, sobretudo em doses repetidas."
+  },
+  {
+    "id": "m_sacarato_ferrico_100",
+    "name": "Sacarato de hidróxido férrico (Noripurum) 100 mg/5 mL",
+    "via": "EV",
+    "qty": "1 a 2 ampolas por sessão (100 a 200 mg)",
+    "cls": "Ferro parenteral",
+    "poso": "Diluir cada 100 mg (5 mL) em 100 mL SF 0,9% (ou 200 mg em 200 mL) e infundir EV em 30 min (máx. 200 mg/dose e 600 mg/semana). Calcular déficit total pela fórmula de Ganzoni."
+  },
+  {
+    "id": "m_acido_ascorbico_500",
+    "name": "Ácido ascórbico (Vitamina C) 500 mg",
+    "via": "VO",
+    "qty": "30 a 60 comprimidos",
+    "cls": "Vitamina (adjuvante na absorção de ferro)",
+    "poso": "Tomar 1 comprimido (500 mg) VO junto com o ferro oral em dias alternados (ou 1x/dia em jejum) para potencializar a absorção de ferro não heme (alternativa: suco cítrico natural)."
+  },
+  {
+    "id": "m_insulina_nph_100",
+    "name": "Insulina NPH humana 100 UI/mL",
+    "via": "SC",
+    "qty": "Frasco 10 mL ou caneta 3 mL",
+    "cls": "Insulina de ação intermediária (basal)",
+    "poso": "Controle glicêmico hospitalar (ADA 2024): cerca de 50% da dose total diária (0,2–0,5 UI/kg/dia), dividida em 1 a 2 aplicações SC (antes do café e ao deitar). Evitar esquema isolado de correção (sliding scale)."
+  },
+  {
+    "id": "m_insulina_glargina_100",
+    "name": "Insulina glargina 100 UI/mL",
+    "via": "SC",
+    "qty": "Caneta 3 mL ou frasco 10 mL",
+    "cls": "Insulina análoga de ação longa (basal)",
+    "poso": "Controle glicêmico hospitalar (ADA 2024): cerca de 50% da dose total diária (0,2–0,5 UI/kg/dia) SC 1x/dia no mesmo horário (reduz risco de hipoglicemia noturna vs NPH). Alvo internado: 140–180 mg/dL."
+  },
+  {
+    "id": "m_bicarbonato_sodio_po",
+    "name": "Bicarbonato de sódio (pó para banho de assento)",
+    "via": "Tópico vaginal / banho de assento",
+    "qty": "1 pacote (500 g)",
+    "cls": "Alcalinizante vaginal",
+    "poso": "Vaginose citolítica: dissolver 30 a 60 g (2 a 4 colheres de sopa) em 1 a 2 litros de água morna limpa e realizar banho de assento por 10–15 min, 2 a 3x/dia por 7 dias (depois espaçar conforme sintomas)."
+  },
+  {
+    "id": "m_levofloxacino_vo_500",
+    "name": "Levofloxacino 500 mg",
+    "via": "VO",
+    "qty": "10 comprimidos (receita em 2 vias)",
+    "cls": "Fluoroquinolona respiratória/urinária",
+    "poso": "Orquiepididimite não IST / risco entérico: 500 mg (1 cp) VO 1x/dia por 10 dias. Ajustar se ClCr < 50 mL/min. Atenção a tendinopatia, prolongamento de QT e neuropatia periférica."
+  },
+  {
+    "id": "m_mirtazapina_15",
+    "name": "Mirtazapina 15 mg",
+    "via": "VO",
+    "qty": "30 comprimidos (receita de controle especial C1)",
+    "cls": "Antidepressivo tetracíclico (antagonista 5-HT2A)",
+    "poso": "Acatisia induzida por antipsicóticos (1ª linha em meta-análises recentes): 15 mg VO à noite (dose baixa). CUIDADO: doses > 30 mg/dia podem paradoxalmente piorar a acatisia!"
+  },
+  {
+    "id": "m_soro_antitetanico_5000",
+    "name": "Soro antitetânico (SAT) 5.000 UI",
+    "via": "IM / EV",
+    "qty": "1 ampola (5.000 UI) — terapêutico: 20.000 UI",
+    "cls": "Imunobiológico heterólogo (equino)",
+    "poso": "Profilaxia (na falta de IGHAT): 5.000 UI IM em sítio anatômico diferente da vacina dT. Tétano ativo (na falta de IGHAT): 20.000 UI IM/EV conforme protocolo MS. Avaliar risco de anafilaxia/doença do soro."
+  },
+  {
+    "id": "m_terbinafina_creme_1",
+    "name": "Terbinafina creme 1%",
+    "via": "Tópico",
+    "qty": "1 bisnaga (20 g)",
+    "cls": "Antifúngico tópico (alilamina)",
+    "poso": "Tinea corporis localizada: aplicar camada fina 1 a 2x/dia sobre a lesão e 2 cm ao redor por 2 a 4 semanas (manter por cerca de 1 semana após resolução clínica)."
+  },
+  {
+    "id": "m_terbinafina_vo_250",
+    "name": "Terbinafina 250 mg",
+    "via": "VO",
+    "qty": "14 a 28 comprimidos",
+    "cls": "Antifúngico sistêmico (alilamina)",
+    "poso": "Tinea corporis extensa ou refratária: 250 mg (1 cp) VO 1x/dia por 2 a 4 semanas. Avaliar função hepática se hepatopatia prévia ou uso prolongado."
+  },
+  {
+    "id": "m_itraconazol_100",
+    "name": "Itraconazol 100 mg",
+    "via": "VO",
+    "qty": "10 a 14 cápsulas",
+    "cls": "Antifúngico sistêmico (triazol)",
+    "poso": "Pitiríase versicolor extensa/refratária: 200 mg VO 1x/dia por 5 a 7 dias. Tinea corporis refratária: 100–200 mg/dia por 1–2 semanas. Tomar com refeição e checar interações (CYP3A4)."
+  },
+  {
+    "id": "m_cetoconazol_xampu_2",
+    "name": "Cetoconazol xampu 2%",
+    "via": "Tópico / banho",
+    "qty": "1 frasco (100 mL)",
+    "cls": "Antifúngico tópico (imidazol)",
+    "poso": "Pitiríase versicolor: aplicar nas áreas afetadas durante o banho, deixar agir por 5 a 10 minutos e enxaguar, 1x/dia por 3 a 5 dias. Profilaxia de recidiva: 1x/semana nos meses quentes."
+  },
+  {
+    "id": "m_hidrocortisona_creme_1",
+    "name": "Hidrocortisona creme 1%",
+    "via": "Tópico",
+    "qty": "1 bisnaga (20 g)",
+    "cls": "Corticosteroide tópico de baixa potência",
+    "poso": "Dermatite atópica (face, pescoço, axilas e dobras): aplicar camada fina 1 a 2x/dia por 7 a 14 dias nas crises. Preferir baixa potência em pele fina/áreas intertriginosas."
+  },
+  {
+    "id": "m_mometasona_creme_01",
+    "name": "Furoato de mometasona creme 0,1%",
+    "via": "Tópico",
+    "qty": "1 bisnaga (20 g)",
+    "cls": "Corticosteroide tópico de média/alta potência",
+    "poso": "Dermatite atópica (tronco e membros): aplicar camada fina 1x/dia nas placas ativas por 1 a 2 semanas. EVITAR em face, pálpebras e dobras (risco de atrofia/estrias)."
+  },
+  {
+    "id": "m_tacrolimo_pomada_01",
+    "name": "Tacrolimo pomada 0,03% / 0,1%",
+    "via": "Tópico",
+    "qty": "1 bisnaga (10 g ou 30 g)",
+    "cls": "Inibidor de calcineurina tópico (poupador de corticoide)",
+    "poso": "Dermatite atópica (face, pálpebras e dobras / manutenção proativa): aplicar camada fina 2x/dia na crise e, após controle, 2x/semana nas áreas de recidiva. Não causa atrofia cutânea."
+  },
+  {
+    "id": "m_sulfeto_selenio_25",
+    "name": "Sulfeto de selênio loção/xampu 2,5%",
+    "via": "Tópico / banho",
+    "qty": "1 frasco (120 mL)",
+    "cls": "Antifúngico/queratolítico tópico",
+    "poso": "Pitiríase versicolor (alternativa ao cetoconazol 2%): aplicar nas lesões, deixar agir por 10 minutos e enxaguar bem, 1x/dia por 7 dias. Evitar mucosas e genitália."
   }
 ]

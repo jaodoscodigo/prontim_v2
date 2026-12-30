@@ -6851,7 +6851,7 @@
     "id": "tpl_avch_ps",
     "name": "AVC hemorrágico intraparenquimatoso (AVCh) — internamento/CTI",
     "type": "internamento",
-    "obs": "EMERGÊNCIA NEUROLÓGICA E NEUROCIRÚRGICA — INTERNAR EM CTI / UNIDADE DE AVC.\n• CONTROLE PRESSÓRICO (AHA/ASA 2022):\n  - Se PAS 150–220 mmHg: redução suave e sustentada para alvo PAS ~140 mmHg (faixa segura: 130–150 mmHg) em 1 h; EVITAR PAS < 130 mmHg ou quedas > 60–90 mmHg em 1 h.\n  - Se PAS > 220 mmHg: redução controlada em BIC com monitorização invasiva contínua (PAI).\n  - 1ª escolha: Nicardipino ou Labetalol EV (alternativas no Brasil: Esmolol ou Nitroprussiato EV com cautela pelo risco de elevar PIC).\n• REVERSÃO IMEDIATA DE ANTICOAGULANTES (NÃO esperar resultado completo se clínica evidente de sangramento ativo):\n  - Varfarina (INR ≥ 1,4): PCC 4 fatores (1ª escolha) + Vitamina K 10 mg EV em 30 min.\n  - Dabigatrana: Idarucizumabe 5 g EV.\n  - Apixabana / Rivaroxabana: PCC 4 fatores 50 UI/kg EV (ou Andexanet alfa se disponível).\n  - Heparina (HNF): Sulfato de protamina (1 mg por 100 UI de HNF; máx. 50 mg).\n  - Antiplaquetários: NÃO transfundir plaquetas de rotina (estudo PATCH — maior mortalidade), exceto se cirurgia neurocirúrgica imediata.\n• HIPERTENSÃO INTRACRANIANA (ponte para neurocirurgia / sinais de herniação): cabeceira 30°, Manitol 20% OU Solução salina hipertônica 3%; considerar DVE se hidrocefalia ou hemorragia intraventricular (HVI).\n• O QUE EVITAR: CORTICOIDES (não recomendados), anticonvulsivante profilático de rotina (usar apenas se crise clínica ou eletrográfica — preferir levetiracetam), hipoglicemia (< 70 mg/dL) e hiperglicemia (> 180 mg/dL), febre (> 37,5 °C), hipotonia/queda brusca de PA.\n• INDICAÇÕES NEUROCIRÚRGICAS URGENTES: hemorragia cerebelar > 3 cm, compressão de tronco ou hidrocefalia obstrutiva; avaliar hematoma lobar superficial com deterioração neurológica.\n• PROFILAXIA DE TEV: compressão pneumática intermitente (CPI) desde a admissão; iniciar heparina profilática apenas após 24–48 h de estabilidade comprovada do hematoma na TC de controle.\n• EXAMES: TC de crânio sem contraste imediata (calcular volume ABC/2 e ICH Score), Angio-TC cerebral (pesquisar spot sign / malformação se jovem, lobar ou normotenso), hemograma, coagulograma (INR, TTPa, fibrinogênio), Na+/K+/Mg2+, função renal, troponina, glicemia, gasometria, tipagem/reserva sanguínea e ECG.\n• Referências: AHA/ASA 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage.",
+    "obs": "EMERGÊNCIA NEUROLÓGICA E NEUROCIRÚRGICA — INTERNAR EM CTI / UNIDADE DE AVC.\n• PACOTE DE METAS NA 1ª HORA (INTERACT3 2023 / AHA/ASA 2022):\n  - PAS 150–220 mmHg: redução suave e sustentada para alvo PAS ~140 mmHg (faixa segura: 130–150 mmHg) em 1 h; EVITAR PAS < 130 mmHg ou quedas > 60–90 mmHg em 1 h.\n  - PAS > 220 mmHg: redução controlada em BIC com monitorização invasiva contínua (PAI).\n  - Glicemia: sem DM 110–140 mg/dL; com DM 140–180 mg/dL (evitar < 70 e > 180 mg/dL).\n  - Temperatura central ≤ 37,5 °C (tratar febre ativamente).\n  - Reversão de varfarina para INR < 1,5 em < 1 h.\n• ANTI-HIPERTENSIVOS: 1ª escolha Nicardipino ou Labetalol EV (alternativas no Brasil: Esmolol ou Nitroprussiato EV com cautela pelo risco de elevar PIC).\n• REVERSÃO IMEDIATA DE ANTICOAGULANTES:\n  - Varfarina (INR ≥ 1,4): PCC 4 fatores por INR (peso máx. 100 kg) + Vitamina K 10 mg EV em 30 min.\n  - Dabigatrana: Idarucizumabe 5 g EV.\n  - Apixabana / Rivaroxabana: PCC 4 fatores 50 UI/kg EV (Andexanet alfa foi retirado do mercado nos EUA / licença revogada pelo FDA em 2025–2026 por excesso de eventos tromboembólicos no estudo ANNEXA-I).\n  - Heparina (HNF): Sulfato de protamina (1 mg por 100 UI de HNF; máx. 50 mg).\n  - Antiplaquetários: NÃO transfundir plaquetas de rotina (estudo PATCH — maior mortalidade), exceto se cirurgia neurocirúrgica imediata.\n  - Ácido tranexâmico: NÃO é recomendado de rotina (TICH-2 sem melhora funcional em 90 dias).\n• HIPERTENSÃO INTRACRANIANA (ponte para neurocirurgia / sinais de herniação): cabeceira 30°, Manitol 20% OU Solução salina hipertônica 3%; considerar DVE se hidrocefalia ou hemorragia intraventricular (HVI).\n• O QUE EVITAR: CORTICOIDES, anticonvulsivante profilático de rotina (usar apenas se crise clínica ou eletrográfica — preferir levetiracetam), hipoglicemia (< 70 mg/dL), hiperglicemia (> 180 mg/dL), febre (> 37,5 °C) e queda brusca de PA.\n• INDICAÇÕES NEUROCIRÚRGICAS: urgência em hemorragia cerebelar > 3 cm, compressão de tronco ou hidrocefalia obstrutiva; avaliar cirurgia minimamente invasiva precoce (< 24 h) em hematoma lobar supratentorial selecionado (30–80 mL — estudo ENRICH 2024).\n• PROFILAXIA DE TEV: compressão pneumática intermitente (CPI) desde a admissão; iniciar heparina profilática apenas após 24–48 h de estabilidade comprovada do hematoma na TC de controle.\n• EXAMES: TC de crânio sem contraste imediata (ABC/2 e ICH Score), Angio-TC cerebral (pesquisar spot sign / malformação se jovem, lobar ou normotenso), hemograma, coagulograma (INR, TTPa, fibrinogênio), Na+/K+/Mg2+, função renal, troponina, glicemia, gasometria, tipagem/reserva sanguínea e ECG.\n• Referências: AHA/ASA 2022 Guideline (ICH); INTERACT3 (Lancet 2023); ENRICH (NEJM 2024); ANNEXA-I (NEJM 2024) / FDA (2025–2026).",
     "items": [
       {
         "name": "Nicardipino 2,5 mg/mL (se disponível — 1ª escolha)",
@@ -6881,7 +6881,7 @@
         "name": "Concentrado de complexo protrombínico (PCC 4 fatores — se varfarina ou anti-Xa)",
         "via": "EV",
         "qty": "10–50 UI/kg conforme INR",
-        "poso": "INR 1,3–1,9: 10–20 UI/kg EV; INR ≥ 2,0: 25–50 UI/kg EV (anti-Xa: 50 UI/kg EV)."
+        "poso": "Varfarina (peso máx. 100 kg): INR 1,3–1,9: 10–20 UI/kg; INR 2,0–3,9: 25 UI/kg (máx. 2.500 UI); INR 4,0–6,0: 35 UI/kg (máx. 3.500 UI); INR > 6,0: 50 UI/kg (máx. 5.000 UI). Anti-Xa: 50 UI/kg EV."
       },
       {
         "name": "Fitomenadiona (vitamina K) 10 mg/mL (se varfarina)",
@@ -6932,10 +6932,10 @@
         "poso": "2 a 12 UI SC conforme glicemia capilar (evitar HGT < 70 mg/dL)."
       },
       {
-        "name": "Glicose hipertônica 50% (se HGT < 70 mg/dL)",
+        "name": "Glicose 10% (SG 10% — se HGT < 70 mg/dL)",
         "via": "EV",
-        "qty": "20 mL",
-        "poso": "20 mL EV (repetir HGT em 15 min)."
+        "qty": "125 a 250 mL (12,5–25 g)",
+        "poso": "1ª escolha se HGT < 70 mg/dL (alternativa em restrição hídrica: glicose 50% 40–50 mL EV lento). Repetir HGT em 15 min."
       },
       {
         "name": "Dipirona 1 g (500 mg/mL — dor / febre)",
@@ -9670,6 +9670,100 @@
     ]
   },
   {
+    "id": "tpl_intoxicacao_alcoolica_ps",
+    "name": "Intoxicação alcoólica aguda (Intoxicação por Etanol) — PS",
+    "type": "internamento",
+    "obs": "Manejo de suporte na intoxicação aguda por etanol (CID F10.0). NÃO realizar lavagem gástrica nem carvão ativado. Hidratação EV de rotina NÃO acelera a depuração do etanol nem encurta a permanência no PS — usar cristaloides apenas se desidratação, vômitos persistentes, hipotensão ou distúrbio metabólico. Gravidade clínica avaliada por Glasgow, estabilidade respiratória/hemodinâmica, trauma e complicações metabólicas (os critérios 2–3 / 4–5 / ≥ 6 sinais pertencem ao Transtorno por Uso de Álcool, não à intoxicação aguda). Sempre pesquisar traumas/quedas, co-ingestão (opioides, benzodiazepínicos, estimulantes), cetoacidose alcoólica (tratar com tiamina + SF 0,9% + SG 5% + K+/Mg2+/P) e intoxicação por metanol (NT MS 2025–2026 / ABRAMEDE: bebida clandestina/adulterada, sintomas visuais, acidose com AG elevado, gap osmolar alto ou piora após 6–72 h → notificação compulsória, CIATox, fomepizol ou etanol farmacêutico e hemodiálise). Na agitação pura por etanol, evitar benzodiazepínicos isolados (depressão respiratória sinérgica) e preferir haloperidol IM (ou droperidol se disponível; atenção ao QTc). Referências: DSM-5-TR; ACEP Clinical Policy 2023/2024; NICE NG232 (2023); StatPearls/UpToDate; EFNS/NICE (Wernicke); Notas Técnicas MS/ABRAMEDE (metanol, 2025–2026).",
+    "items": [
+      {
+        "name": "Posição lateral de segurança + Monitorização",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Decúbito lateral (preferencialmente esquerdo; obrigatório esquerdo em gestantes) para evitar broncoaspiração. Monitorizar PA, FC, FR, Tax (atenção à hipotermia), SpO2 e reavaliações neurológicas seriadas (Glasgow/pupilas)."
+      },
+      {
+        "name": "Glicemia capilar (HGT) à admissão",
+        "via": "Capilar",
+        "qty": "Admissão + seriado ACM",
+        "poso": "Aferir imediatamente na admissão; repetir em 15 min se hipoglicemia tratada e de forma seriada se alteração do sensório."
+      },
+      {
+        "name": "Tiamina 100 mg/mL",
+        "via": "EV / IM",
+        "qty": "100–300 mg (profilaxia) ou 500 mg (Wernicke)",
+        "poso": "Indicada em uso crônico, desnutrição, caso grave/coma ou antes/junto à glicose. Diluir em 100 mL SF 0,9% e infundir EV em ≥ 30 min (risco raro de anafilaxia em bólus rápido). Suspeita de Wernicke (confusão persistente, ataxia, oftalmoplegia): 500 mg EV de 8/8h por 3–5 dias. Alternativa apenas profilática: Complexo B (ex.: Hyplex B = 8 mg tiamina/amp de 2 mL — conferir rótulo do fabricante)."
+      },
+      {
+        "name": "Glicose 10% (SG 10%)",
+        "via": "EV",
+        "qty": "125 a 250 mL (12,5–25 g)",
+        "poso": "1ª escolha SOMENTE se HGT < 70 mg/dL (junto/após tiamina; nunca atrasar na hipoglicemia grave). Reavaliar HGT em 15 min."
+      },
+      {
+        "name": "Glicose hipertônica 50% (alternativa)",
+        "via": "EV",
+        "qty": "40 a 50 mL (20–25 g)",
+        "poso": "Alternativa à SG 10% apenas se restrição hídrica ou acesso venoso calibroso seguro (evitar extravasamento). Reavaliar HGT em 15 min."
+      },
+      {
+        "name": "Ringer lactato ou SF 0,9% (seletivo)",
+        "via": "EV",
+        "qty": "500 a 1.000 mL ACM",
+        "poso": "NÃO prescrever de rotina em intoxicação leve/não complicada. Indicar se desidratação, vômitos persistentes, hipotensão ou distúrbio eletrolítico/metabólico (cautela em cardiopatas/hepatopatas/idosos). Se cetoacidose alcoólica: associar SG 5% + tiamina + reposição de K+/Mg2+/P."
+      },
+      {
+        "name": "Haloperidol 5 mg/mL (somente se agitação grave)",
+        "via": "IM",
+        "qty": "2,5 a 5 mg (0,5 a 1 mL) ACM",
+        "poso": "Somente após desescalada verbal e exclusão de hipóxia/hipoglicemia/TCE/abstinência. Preferível a benzodiazepínicos na intoxicação alcoólica pura (menor depressão respiratória). Droperidol 2,5–5 mg IM/EV é opção se disponível. Vigiar QTc; evitar associação parenteral de olanzapina com BZD."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "4 a 8 mg ACM",
+        "poso": "4–8 mg EV até de 8/8h ACM se náuseas ou vômitos (vigiar QTc se associada a antipsicótico, hipocalemia ou hipomagnesemia). Evitar prometazina de rotina."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL) ACM",
+        "poso": "1 g EV lento até de 6/6h ACM se dor/cefaleia ou febre (evitar AINEs; cautela com paracetamol em etilismo crônico/hepatopatia)."
+      },
+      {
+        "name": "Exames, TC de crânio e proteção de via aérea",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "IOT se Glasgow ≤ 8, perda de reflexo protetor ou falência respiratória. Casos moderados/graves ou sem melhora esperada: hemograma, Ur/Cr, eletrólitos (Na+, K+, Mg2+, P), função hepática, gasometria + lactato (avaliar cetoacidose/metanol). TC de crânio (NICE NG232): trauma com Glasgow < 13 na admissão ou < 15 em 2 h, déficit focal, convulsão pós-traumática, > 1 vômito, suspeita de fratura craniana/base, anticoagulantes/coagulopatia ou ausência de melhora neurológica progressiva."
+      }
+    ]
+  },
+  {
+    "id": "tpl_intoxicacao_alcoolica_alta",
+    "name": "Intoxicação alcoólica aguda — Alta (orientações após sobriedade)",
+    "type": "comum",
+    "obs": "Critérios de alta: sobriedade clínica completa, paciente consciente e orientado, deambulando com segurança, SSVV e HGT normais, ausência de vômitos incoercíveis, sem sinais precoces de abstinência alcoólica e sem risco de auto/heteroagressividade — preferencialmente com acompanhante responsável. Orientar hidratação oral, alimentação leve, não dirigir nem operar máquinas, evitar álcool e medicamentos sedativos/depressores do SNC (BZD, opioides) e evitar AINEs/excesso de paracetamol. Realizar intervenção breve/rastreio de uso nocivo (ex.: AUDIT) e encaminhar para UBS/CAPS AD (avaliar naltrexona ambulatorial quando indicado). Retornar imediatamente ao PS se: sonolência/rebaixamento, confusão persistente, vômitos incoercíveis, convulsões, falta de ar, tremor intenso/sudorese/agitação (abstinência), alterações visuais (visão turva, escotomas, fotofobia, campo nevado — suspeita de metanol, especialmente até 72 h pós-ingestão) ou sinais de trauma tardio.",
+    "items": [
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "VO",
+        "qty": "1 caixa (10 comprimidos)",
+        "poso": "Tomar 1 comprimido por via oral até de 8/8h, se náuseas ou vômitos."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "1 caixa (10 comprimidos)",
+        "poso": "Tomar 1 comprimido por via oral até de 6/6h, se dor ou cefaleia (evitar se alergia/contraindicação; evitar AINEs e excesso de paracetamol)."
+      },
+      {
+        "name": "Orientações gerais, redução de danos e sinais de alarme",
+        "via": "Orientação",
+        "qty": "-",
+        "poso": "Hidratação oral, repouso e dieta leve conforme aceitação. Não dirigir veículos nem operar máquinas. Evitar álcool e depressores do SNC. Se uso frequente/dependência, procurar UBS ou CAPS AD para seguimento. Retornar imediatamente se vômitos persistentes, sonolência/confusão, convulsões, falta de ar, tremores intensos, sinais tardios de trauma ou alteração visual (turvação/escotomas até 72 h — risco de metanol)."
+      }
+    ]
+  },
+  {
     "id": "tpl_abstinencia_alcoolica_ps",
     "name": "Intoxicação etílica aguda / abstinência alcoólica (DT) — PS / UTI",
     "type": "internamento",
@@ -11644,6 +11738,1156 @@
         "via": "Cuidados",
         "qty": "-",
         "poso": "**Telemetria contínua (mín. 24–48 h — risco de TV/FV e BAV!)** + **O2/VNI** se hipóxia. Colher **troponina seriada, BNP/NT-proBNP, PCR/VHS, lactato, função renal/hepática, eletrólitos** e sorologias selecionadas (HIV, hepatites, **Chagas**, arboviroses se epidemia!). Solicitar **Ecocardiograma**, **CATE/angioTC** (excluir DAC!) e **RM cardíaca**. **Proibir atividade física intensa por 3–6 meses!**"
+      }
+    ]
+  },
+  {
+    "id": "tpl_tb_pulmonar_alta",
+    "name": "Tuberculose pulmonar — esquema básico SUS (2RHZE / 4RH)",
+    "type": "comum",
+    "obs": "DISPENSAÇÃO EXCLUSIVA PELO SUS (componente estratégico) mediante notificação compulsória no SINAN e acompanhamento em Tratamento Diretamente Observado (TDO).\n• REFERÊNCIAS: Manual de Recomendações para o Controle da Tuberculose no Brasil (MS) e Nota Informativa nº 16/2024-CGTM/DATHI/SVSA/MS (piridoxina 50 mg).\n• INVESTIGAÇÃO INICIAL OBRIGATÓRIA: TRM-TB (GeneXpert Ultra), baciloscopia de escarro (2 amostras), cultura + teste de sensibilidade (TSA), RX de tórax, teste rápido para HIV, hepatites B/C e glicemia.\n• TB-HIV: rifampicina reduz níveis de dolutegravir — dobrar dose de dolutegravir para 50 mg VO 12/12h durante o tratamento e por 2 semanas após o término. Iniciar TARV geralmente em 2–8 semanas (se CD4 < 50: em até 2 semanas), exceto na neuroTB.\n• SINAIS DE ALARME / RETORNO IMEDIATO: hemoptise, dispneia, dor torácica, febre persistente, icterícia, náuseas/vômitos incoercíveis, colúria (hepatotoxicidade!), parestesias ou alteração visual (etambutol!).\n• ISOLAMENTO DOMICILIAR: manter ambientes ventilados e com luz solar; máscara cirúrgica em ambientes fechados/serviços de saúde até baciloscopia negativa (em geral após 15 dias de tratamento eficaz com melhora clínica). Avaliar contatos domiciliares (ILTB/TPT).",
+    "items": [
+      {
+        "name": "RHZE (Rifampicina 150 mg + Isoniazida 75 mg + Pirazinamida 400 mg + Etambutol 275 mg) — FASE INTENSIVA (2 meses)",
+        "via": "VO",
+        "qty": "Conforme faixa de peso (60 dias)",
+        "poso": "Tomar em dose única diária, em jejum (1 h antes ou 2 h após café da manhã; se intolerância GI, após refeição leve sem laticínios):\n• 20–35 kg: 2 cp/dia\n• 36–50 kg: 3 cp/dia\n• 51–70 kg: 4 cp/dia\n• > 70 kg: 5 cp/dia."
+      },
+      {
+        "name": "RH (Rifampicina 300/150 mg e/ou 150/75 mg) — FASE DE MANUTENÇÃO (4 meses)",
+        "via": "VO",
+        "qty": "Conforme faixa de peso (120 dias)",
+        "poso": "Iniciar após completar 2 meses de RHZE (dose única diária, em jejum — preferir dose plena RH 300/150 mg):\n• 20–35 kg: 1 cp RH 300/150 (ou 2 cp RH 150/75)\n• 36–50 kg: 1 cp RH 300/150 + 1 cp RH 150/75 (ou 3 cp RH 150/75)\n• 51–70 kg: 2 cp RH 300/150 (ou 4 cp RH 150/75)\n• > 70 kg: 2 cp RH 300/150 + 1 cp RH 150/75 (ou 5 cp RH 150/75)."
+      },
+      {
+        "name": "Piridoxina (Vitamina B6) 50 mg (se grupo de risco)",
+        "via": "VO",
+        "qty": "30 comprimidos/mês (repor durante tratamento)",
+        "poso": "Tomar 1 comprimido (50 mg) VO 1x/dia (NI nº 16/2024 MS) se: HIV/TARV, gestante, diabetes, desnutrição, etilismo, DRC ou idoso. Se neuropatia periférica já instalada: 50 a 100 mg/dia e reavaliar."
+      },
+      {
+        "name": "Orientações gerais e farmacovigilância",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Avisar que a rifampicina deixa urina, suor e lágrimas alaranjados (efeito esperado) e reduz a eficácia de anticoncepcionais hormonais orais (orientar método de barreira!). Evitar álcool. Coletar TGO/TGP/bilirrubinas basais e se sintomas de hepatotoxicidade (suspender esquema se TGP > 5x LSN assintomático ou > 3x LSN com sintomas/icterícia!)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tb_internamento",
+    "name": "Tuberculose pulmonar grave / internamento (isolamento por aerossóis)",
+    "type": "internamento",
+    "obs": "CRITÉRIOS DE INTERNAÇÃO: insuficiência respiratória/hipoxemia, hemoptise moderada a maciça, instabilidade hemodinâmica, TB miliar/disseminada, intolerância oral, hepatotoxicidade grave, risco social/falta de adesão ou impossibilidade de isolamento em suspeita/bacilífero.\n• PRECAUÇÃO PARA AEROSSÓIS: quarto com pressão negativa (ou isolado com janela aberta e porta fechada), máscara PFF2/N95 para toda a equipe e máscara cirúrgica para o paciente ao sair do quarto.\n• NOTIFICAÇÃO COMPULSÓRIA (SINAN) + solicitação de HIV, hepatites B/C, TGO/TGP, bilirrubinas, função renal, glicemia, albumina, hemograma e cultura/TSA (sempre que suspeita de TB-MDR/recidiva/abandono!).\n• REFERÊNCIAS: Manual MS Brasil (2RHZE / 4RH) + Nota Informativa nº 16/2024 MS.",
+    "items": [
+      {
+        "name": "RHZE (150/75/400/275 mg) — dose fixa combinada",
+        "via": "VO / SNE",
+        "qty": "Conforme peso (1x/dia)",
+        "poso": "Dose diária única em jejum: 20–35 kg = 2 cp; 36–50 kg = 3 cp; 51–70 kg = 4 cp; > 70 kg = 5 cp. Vigiar intolerância gástrica, função hepática (TGO/TGP/BT) e acuidade visual."
+      },
+      {
+        "name": "Piridoxina (Vitamina B6) 50 mg",
+        "via": "VO",
+        "qty": "50 mg/dia",
+        "poso": "50 mg VO 1x/dia em PVHA, gestantes, desnutridos, diabéticos, etilistas ou neuropatia (50–100 mg/dia se sintomas)."
+      },
+      {
+        "name": "Oxigenoterapia (se SpO2 < 92%)",
+        "via": "Inalatória",
+        "qty": "Conforme meta",
+        "poso": "Alvo SpO2 >= 92–96% (88–92% se DPOC/hipercapnia). Se hemoptise maciça: decúbito lateral para o lado sangrante, proteção de via aérea, ácido tranexâmico/broncoscopia/embolização de artéria brônquica."
+      },
+      {
+        "name": "Dipirona 1 g/2 mL (se febre ou dor torácica)",
+        "via": "EV",
+        "qty": "1 ampola até 6/6h",
+        "poso": "1 g EV lento se Tax >= 37,8 °C ou dor pleurítica. Evitar paracetamol em altas doses se hepatopatia ou risco de hepatotoxicidade por RHZ."
+      },
+      {
+        "name": "Ondansetrona 4 mg/2 mL (se náuseas/vômitos)",
+        "via": "EV",
+        "qty": "4 a 8 mg até 8/8h",
+        "poso": "Se náuseas pós-RHZE (afastar hepatite medicamentosa antes de manter apenas sintomático!)."
+      },
+      {
+        "name": "Cuidados e exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Precaução para aerossóis + notificação SINAN. Coletar TRM-TB, 2 baciloscopias, cultura + TSA, RX/TC tórax, HIV, hepatites, TGO/TGP/BT/FA/GGT, ureia, creatinina, glicemia e hemograma. Discutir esquema alternativo sem hepatotóxicos se TGP > 3x LSN sintomático ou > 5x LSN assintomático."
+      }
+    ]
+  },
+  {
+    "id": "tpl_neurotb_ps",
+    "name": "Neurotuberculose / TB meningoencefálica — internamento / CTI",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA NEUROLÓGICA — NÃO ATRASAR TRATAMENTO EMPÍRICO se alta suspeita clínica + LCR compatível (pleocitose linfocítica, hiperproteinorraquia elevada, hipoglicorraquia).\n• DURAÇÃO ESTENDIDA (MS Brasil): 12 MESES no total = 2 meses de RHZE (fase intensiva) + 10 meses de RH (fase de manutenção).\n• CORTICOSTEROIDE ADJUVANTE OBRIGATÓRIO (ensaio Thwaites / MS Brasil): reduz mortalidade e sequelas neurológicas em pacientes HIV-negativos e reduz edema/HIC. NÃO suspender abruptamente (desmame gradual em 4 semanas!).\n• COINFECÇÃO TB-HIV (CRÍTICO): postergar o início da TARV para 4 a 8 SEMANAS após o início dos tuberculostáticos (reduz risco de SIRI fatal no SNC!). Se em uso de dolutegravir, dobrar dose para 50 mg VO 12/12h durante rifampicina.\n• ISOLAMENTO: precaução por aerossóis se TB pulmonar associada ou ainda não descartada. Notificação compulsória SINAN.\n• REFERÊNCIAS: Manual MS Brasil (2RHZE / 10RH) + Nota Informativa nº 16/2024 MS + Thwaites et al. (NEJM).",
+    "items": [
+      {
+        "name": "RHZE (150/75/400/275 mg) — FASE INTENSIVA (2 meses)",
+        "via": "VO / SNE",
+        "qty": "Conforme peso (1x/dia)",
+        "poso": "Dose única diária em jejum: 20–35 kg = 2 cp; 36–50 kg = 3 cp; 51–70 kg = 4 cp; > 70 kg = 5 cp. Após 2 meses: manter RH por 10 meses (total = 12 meses!)."
+      },
+      {
+        "name": "RH 300/150 mg (e/ou 150/75 mg) — FASE DE MANUTENÇÃO (10 meses)",
+        "via": "VO",
+        "qty": "Conforme peso (1x/dia)",
+        "poso": "Iniciar após 2 meses de RHZE: 20–35 kg = 1 cp 300/150; 36–50 kg = 1 cp 300/150 + 1 cp 150/75; 51–70 kg = 2 cp 300/150; > 70 kg = 2 cp 300/150 + 1 cp 150/75."
+      },
+      {
+        "name": "Dexametasona 4 mg/mL (casos graves / rebaixamento / déficit focal / HIC)",
+        "via": "EV -> VO",
+        "qty": "0,3 a 0,4 mg/kg/dia",
+        "poso": "Iniciar 0,3 a 0,4 mg/kg/dia EV (ex.: 20–28 mg/dia em adulto de 70 kg, divididos de 6/6h ou 8/8h) por 4 a 8 semanas conforme gravidade clínica; após transição para VO, realizar desmame gradual ao longo das 4 semanas subsequentes."
+      },
+      {
+        "name": "Prednisona 20 mg (alternativa em casos moderados / sem coma)",
+        "via": "VO",
+        "qty": "1 a 2 mg/kg/dia",
+        "poso": "1 a 2 mg/kg/dia VO (máx. habitual 60 mg/dia) por 4 semanas, seguido de redução gradual em 4 semanas (NÃO associar com dexametasona!)."
+      },
+      {
+        "name": "Piridoxina (Vitamina B6) 50 mg",
+        "via": "VO",
+        "qty": "50 mg/dia",
+        "poso": "50 mg VO 1x/dia (especialmente TB-HIV, gestantes, diabetes, desnutrição ou etilismo). Se neuropatia periférica: 50–100 mg/dia."
+      },
+      {
+        "name": "Profilaxia gástrica (Omeprazol 40 mg)",
+        "via": "EV / VO",
+        "qty": "40 mg 1x/dia",
+        "poso": "Considerar enquanto em uso de corticoide em dose alta em paciente crítico/com fatores de risco para úlcera de estresse."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL (se crise convulsiva)",
+        "via": "EV",
+        "qty": "Ataque 60 mg/kg (máx. 4,5 g)",
+        "poso": "Preferir levetiracetam em caso de crise (menos interações com rifampicina que fenitoína/carbamazepina!). Manutenção: 500–1.000 mg EV/VO 12/12h."
+      },
+      {
+        "name": "Cuidados e exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Cabeceira a 30°, monitorização neurológica seriada (Glasgow, pupilas, pares cranianos — VI par!). Investigar: LCR (celularidade, proteína, glicose, ADA, TRM-TB Ultra, cultura BAAR, fungos/criptococo, VDRL), TC/RM de crânio (realce basal, hidrocefalia, tuberculomas — avaliar neurocirurgia/DVE se hidrocefalia!), RX/TC de tórax, HIV, TGO/TGP/BT e sódio sérico (hiponatremia por SIADH vs perda cerebral de sal!)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_pneumotorax_ps",
+    "name": "Pneumotórax — descompressão, drenagem pleural e analgesia",
+    "type": "internamento",
+    "obs": "CONDIÇÃO POTENCIALMENTE FATAL — SE PNEUMOTÓRAX HIPERTENSIVO (instabilidade, choque, turgência jugular, desvio de traqueia, MV abolido), REALIZAR DESCOMPRESSÃO IMEDIATA (NÃO aguardar RX!).\n• ATLS 11 (hipotensão / hipertensivo): descompressão por agulha calibrosa (14G >= 8 cm) ou toracostomia digital no 4º ou 5º EIC anterior à linha axilar média (LAM/LAA), SEGUIDA imediatamente de drenagem pleural definitiva em selo d'água (no trauma: 20–28 Fr; se hemopneumotórax: 28–32 Fr).\n• PNEUMOTÓRAX ABERTO: curativo oclusivo de 3 pontas (efeito valvulado) + drenagem torácica definitiva em OUTRO sítio anatômico.\n• PNEUMOTÓRAX ESPONTÂNEO (BTS 2023 / ERS-EACTS-ESTS 2024):\n  - Primário (PSP) estável e pouco sintomático: manejo conservador/observação é seguro independentemente do tamanho.\n  - PSP sintomático: preferir aspiração simples (16–18G, interromper se tosse/dor ou > 2,5 L — risco de edema de reexpansão!) ou dispositivo ambulatorial (válvula de Heimlich) antes de indicar dreno hospitalar.\n  - Secundário (SSP: doença pulmonar prévia ou > 50 anos com carga tabágica importante): internar; limiar baixo para drenagem fina (12–14 Fr, Seldinger).\n• PÓS-EPISÓDIO: proibir viagens aéreas até resolução completa confirmada por imagem (habitual >= 7 dias após reexpansão) e proibir mergulho autônomo permanentemente (exceto após pleurectomia bilateral avaliada por especialista).",
+    "items": [
+      {
+        "name": "Oxigenoterapia suplementar (se hipoxemia ou SSP)",
+        "via": "Inalatória",
+        "qty": "Conforme meta",
+        "poso": "Se SpO2 < 92–94% (ou em pneumotórax espontâneo secundário com DPOC: alvo 88–92%)."
+      },
+      {
+        "name": "Lidocaína 2% SEM vasoconstritor (anestesia local para drenagem)",
+        "via": "Infiltração local",
+        "qty": "10 a 15 mL (máx. 4,5 mg/kg)",
+        "poso": "Infiltrar pele, subcutâneo, periósteo da borda SUPERIOR da costela inferior e pleura parietal (4º–5º EIC entre LAA e LAM). Aspirar antes de injetar."
+      },
+      {
+        "name": "Cetamina (Escetamina) 50 mg/mL (sedoanalgesia para drenagem — se indicado)",
+        "via": "EV",
+        "qty": "0,5 a 1 mg/kg EV lento",
+        "poso": "Exemplo adulto 70 kg: 35 a 70 mg (0,7 a 1,4 mL) EV lento em 1–2 min (ATENÇÃO: nunca confundir 1 mL = 50 mg com 5 mg!). Em idosos/instáveis, titular alíquotas menores (10–20 mg). Monitorização + O2 + material de via aérea prontos."
+      },
+      {
+        "name": "Midazolam 1 mg/mL (adjuvante opcional na sedação para procedimento)",
+        "via": "EV",
+        "qty": "1 a 2 mg EV",
+        "poso": "Opcional e com cautela (1–2 mg EV lento titulado; reduzir dose em idosos/instáveis ou se associado a opioide pelo risco de depressão respiratória!)."
+      },
+      {
+        "name": "Dipirona 1 g/2 mL",
+        "via": "EV",
+        "qty": "1 ampola 6/6h",
+        "poso": "1 g EV lento de 6/6h para analgesia de base."
+      },
+      {
+        "name": "Tramadol 100 mg/2 mL (se dor moderada a intensa)",
+        "via": "EV",
+        "qty": "1 ampola em 100 mL SF 0,9%",
+        "poso": "Infundir em 20–30 min até de 8/8h se dor pós-drenagem (ou morfina titulada 2–4 mg EV se dor intensa)."
+      },
+      {
+        "name": "Cefazolina 1 g (APENAS se pneumotórax TRAUMÁTICO drenado — EAST 2022)",
+        "via": "EV",
+        "qty": "2 g (dose única)",
+        "poso": "NÃO indicar rotineiramente em pneumotórax espontâneo! No trauma (sobretudo penetrante): 2 g EV na passagem do dreno (reduz risco de empiema)."
+      },
+      {
+        "name": "Cuidados pós-drenagem",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Conectar dreno em selo d'água (abaixo do nível do tórax; vigiar oscilação e borbulhamento/fístula aérea). Solicitar RX de tórax de controle (posição + reexpansão). Vigiar EDEMA PULMONAR DE REEXPANSÃO (dispneia, tosse, hipoxemia súbitas). Avaliar Cirurgia Torácica se fístula aérea persistente > 3–5 dias ou recorrência."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hemotorax_ps",
+    "name": "Hemotórax — drenagem 28–32 Fr, profilaxia e suporte (PS / CTI)",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA TRAUMÁTICA / HEMORRÁGICA (ATLS 11) — conduzir em protocolo xABCDE com 2 acessos calibrosos, tipagem sanguínea + prova cruzada e acionamento precoce da Cirurgia!\n• DRENO DE TÓRAX: 4º ou 5º EIC entre linha axilar anterior (LAA) e média (LAM), borda superior da costela inferior; em hemotórax significativo preferir calibre 28–32 Fr para evitar obstrução por coágulos (cateteres finos podem ser usados apenas em pneumotórax simples ou coleções líquidas claras pequenas).\n• CRITÉRIOS DE TORACOTOMIA DE URGÊNCIA:\n  - Débito imediato >= 1.500 mL na passagem do dreno; OU\n  - Sangramento persistente >= 200 mL/h por 2 a 4 horas consecutivas; OU\n  - Instabilidade hemodinâmica persistente / necessidade contínua de hemotransfusão.\n• NÃO clampear dreno sangrante (risco de tamponamento/hemotórax hipertensivo!). Considerar autotransfusão se disponível e sem contaminação.\n• PROFILAXIA ANTIBIÓTICA (EAST 2022): recomendação condicional de dose única peri-inserção (cefazolina 2 g EV) para reduzir empiema pós-traumático, sobretudo no trauma penetrante.\n• HEMOTÓRAX RETIDO: se sangue residual após drenagem inicial, solicitar TC de tórax e acionar Cirurgia Torácica para VATS precoce (3–7 dias) — reduz empiema e fibrotórax.",
+    "items": [
+      {
+        "name": "Cefazolina 1 g (profilaxia na passagem do dreno — EAST 2022)",
+        "via": "EV",
+        "qty": "2 frascos (2 g EV dose única)",
+        "poso": "Reconstituir em 20 mL AD e administrar 2 g EV no momento da inserção do dreno torácico (particularmente em trauma penetrante)."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (se trauma <= 3 h com hemorragia / choque)",
+        "via": "EV",
+        "qty": "1 g (ataque) + 1 g (manutenção)",
+        "poso": "Protocolo CRASH-2: 1 g (4 ampolas) em 100 mL SF 0,9% EV em 10 min, seguido de 1 g EV em BIC por 8 h. Não iniciar após 3 h do trauma."
+      },
+      {
+        "name": "Lidocaína 2% SEM vasoconstritor (anestesia local)",
+        "via": "Infiltração local",
+        "qty": "10 a 15 mL (máx. 4,5 mg/kg)",
+        "poso": "Infiltrar pele, subcutâneo, periósteo da borda superior da costela inferior e pleura parietal antes da incisão."
+      },
+      {
+        "name": "Cetamina (Escetamina) 50 mg/mL (sedoanalgesia em trauma/instabilidade)",
+        "via": "EV",
+        "qty": "0,5 a 1 mg/kg EV lento",
+        "poso": "Preserva tônus simpático no paciente hipovolêmico (ex. 70 kg: 35–70 mg = 0,7–1,4 mL EV lento; se choque grave, reduzir dose). Nunca confundir 1 mL = 50 mg com 5 mg!"
+      },
+      {
+        "name": "Ringer Lactato aquecido + Hemocomponentes (se choque/sangramento ativo)",
+        "via": "EV",
+        "qty": "Conforme resposta hemodinâmica",
+        "poso": "Ressuscitação hemostática ATLS 11: limitar cristaloide (máx. ~1 L inicial) e priorizar protocolo de transfusão maciça 1:1:1 (CH : PFC : Plaquetas) + cálcio se transfusão maciça. Evitar hipotermia!"
+      },
+      {
+        "name": "Dipirona 1 g/2 mL + Tramadol 100 mg/2 mL (analgesia pós-drenagem)",
+        "via": "EV",
+        "qty": "Dipirona 6/6h; Tramadol 8/8h",
+        "poso": "Dipirona 1 g EV 6/6h + Tramadol 100 mg em 100 mL SF 0,9% EV em 30 min 8/8h (ou morfina titulada se dor refratária). Evitar AINEs na fase aguda com sangramento!"
+      },
+      {
+        "name": "Cuidados e monitorização horária",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Medir débito do frasco em selo d'água (nível zerado/marcado com horário!) de hora em hora (alerta >= 200 mL/h!). Monitorização multiparamétrica, SVD (meta diurese >= 0,5 mL/kg/h), gasometria/lactato, Hb/Ht seriado, coagulograma/fibrinogênio, tipagem e RX tórax pós-drenagem (TC tórax se dúvida de lesão associada ou hemotórax retido)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_doenca_hemorroidaria_alta",
+    "name": "Doença hemorroidária aguda / crise — alta",
+    "type": "comum",
+    "obs": "ORIENTAÇÕES (ASCRS 2024):\n• TROMBOSE HEMORROIDÁRIA EXTERNA (< 72 h do início da dor intensa): considerar excisão elíptica sob anestesia local (evitar incisão simples + evacuação isolada pelo maior risco de recorrência!). Se > 72 h ou em regressão: manejo conservador.\n• MEDIDAS NÃO FARMACOLÓGICAS (1ª linha): banho de assento com água morna 2–3x/dia (10–15 min), aumentar fibras (25–30 g/dia) e ingesta hídrica (>= 2 L/dia), evitar esforço evacuatório e tempo prolongado no vaso sanitário.\n• ALERTA: pomadas com corticoide tópico devem ser usadas por NO MÁXIMO 7 DIAS (risco de atrofia e dermatite perianal!). Não atribuir hematoquezia apenas a hemorroidas sem avaliar sinais de alarme/indicação de colonoscopia (>= 45 anos, anemia, perda ponderal, mudança do hábito intestinal ou história familiar de CCR).",
+    "items": [
+      {
+        "name": "Macrogol 3350 / Polietilenoglicol (PEG 3350) 13,125 g (ou 10–30 g/dia)",
+        "via": "VO",
+        "qty": "14 a 30 sachês",
+        "poso": "Diluir 1 sachê (ou 10–20 g) em 150–200 mL de água VO 1x/dia (ajustar para fezes macias sem esforço; preferível ao óleo mineral pelo risco de aspiração/escape anal)."
+      },
+      {
+        "name": "Diosmina 450 mg + Hesperidina 50 mg (MPFF 500 mg)",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Crise aguda (recomendação condicional ASCRS 2024 — reduz dor, edema e sangramento): tomar 2 cp (1.000 mg) VO 8/8h por 4 dias; depois 2 cp VO 12/12h por 3 dias."
+      },
+      {
+        "name": "Policresuleno 50 mg/g + Cinchocaína 10 mg/g (pomada proctológica)",
+        "via": "Tópico retal",
+        "qty": "1 bisnaga",
+        "poso": "Aplicar 1 polpa digital na região perianal após higiene e banhos de assento, de 8/8h ou 12/12h, por até 7 dias. (Se usar associação com hidrocortisona tópica, NÃO exceder 7 dias!)"
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 6/6h se dor."
+      },
+      {
+        "name": "Ibuprofeno 400 mg (se dor intensa — curto prazo)",
+        "via": "VO",
+        "qty": "12 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 8/8h (ou 6/6h) por até 3 dias após refeição, se ausência de sangramento ativo, úlcera, DRC, gestação ou cirrose."
+      }
+    ]
+  },
+  {
+    "id": "tpl_encefalopatia_hepatica_ps",
+    "name": "Encefalopatia hepática — internamento / PS (EASL / AASLD)",
+    "type": "internamento",
+    "obs": "PRIORIDADE Nº 1: IDENTIFICAR E TRATAR O FATOR PRECIPITANTE (PBE/infecção, HDA, constipação, desidratação/hiperdiurese, hipocalemia/alcalose metabólica, hiponatremia, sedativos/opioides, lesão renal aguda, trombose de porta, SHP/CHV)!\n• NÃO RESTRINGIR PROTEÍNA! (EASL 2022 / AASLD): manter aporte proteico de 1,0 a 1,5 g/kg/dia (e 30–35 kcal/kg/dia), preferindo fontes vegetais/lácteas se mal tolerado, além de ceia noturna para combater sarcopenia.\n• METRONIDAZOL NÃO é recomendado rotineiramente (risco de neurotoxicidade/neuropatia periférica e ototoxicidade — usar apenas exceção sob supervisão).\n• VIA AÉREA: intubação orotraqueal se Glasgow <= 8 (risco de broncoaspiração) — se necessário lactulose, fazer via SNE ou enema retal (300 mL de lactulose + 700 mL de água).\n• AMÔNIA SÉRICA: não é necessária para diagnóstico nem acompanhamento de rotina; um valor normal questiona o diagnóstico de EH.\n• REFERÊNCIAS: EASL Clinical Practice Guidelines on Hepatic Encephalopathy (2022) + AASLD/ACG.",
+    "items": [
+      {
+        "name": "Lactulose 667 mg/mL (xarope — 1ª linha!)",
+        "via": "VO / SNE / Retal",
+        "qty": "20 a 30 mL 12/12h (ou 1/1h na fase aguda)",
+        "poso": "Fase aguda grave: 20–30 mL VO/SNE a cada 1–2 h até 1ª evacuação; depois titular (habitual 20–40 mL de 8/8h ou 12/12h) para alvo de 2 a 3 evacuações pastosas/dia. EVITAR excesso (desidratação, hipernatremia e LRA pioram EH!). Se sem VO/risco de aspiração: enema (300 mL lactulose + 700 mL água)."
+      },
+      {
+        "name": "Rifaximina 550 mg (adjuvante preferencial + profilaxia secundária!)",
+        "via": "VO / SNE",
+        "qty": "550 mg de 12/12h",
+        "poso": "Adicionar à lactulose no episódio agudo manifesto e manter como profilaxia secundária para reduzir recorrência e mortalidade (EASL 2022)."
+      },
+      {
+        "name": "Macrogol 3350 / PEG 3350 (alternativa/limpeza intestinal rápida)",
+        "via": "VO / SNE",
+        "qty": "Conforme protocolo (ex. 4 L em 4 h se preparado)",
+        "poso": "Alternativa à lactulose na fase aguda (evidência de resolução mais rápida em 24 h em alguns estudos) — monitorar eletrólitos e hidratação."
+      },
+      {
+        "name": "L-ornitina L-aspartato (LOLA) 5 g (adjuvante se refratariedade)",
+        "via": "EV / VO",
+        "qty": "1 envelope 8/8h–12/12h (ou 20–30 g/dia EV)",
+        "poso": "Opção adjuvante à lactulose + rifaximina em EH persistente/refratária (EASL 2022)."
+      },
+      {
+        "name": "Tiamina 100 mg/mL (se etilismo / desnutrição)",
+        "via": "EV",
+        "qty": "100 a 300 mg EV",
+        "poso": "Administrar antes de qualquer infusão de glicose para prevenir encefalopatia de Wernicke (diagnóstico diferencial!)."
+      },
+      {
+        "name": "Cuidados e rastreio de precipitantes",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Cabeceira 30°, evitar benzodiazepínicos/opioides/sedativos! Colher: paracentese diagnóstica OBRIGATÓRIA se ascite (descartar PBE!), hemoculturas, urocultura/EAS, RX tórax, hemograma, Na/K/Cr/U/Mg/P, TGO/TGP/BT/INR/albumina, gasometria e HGT. Dieta hipercalórica/normo-hiperproteica (1,0–1,5 g/kg/dia) assim que via oral segura. Rever uso de diuréticos/BB/lactulose se desidratação ou LRA."
+      }
+    ]
+  },
+  {
+    "id": "tpl_colelitiase_ps",
+    "name": "Colelitíase / cólica biliar — pronto-socorro",
+    "type": "internamento",
+    "obs": "CONDIÇÃO NÃO COMPLICADA — sempre excluir complicações antes da alta (dor > 6 h, febre, sinal de Murphy, leucocitose, icterícia/colúria, lipase elevada = pensar em colecistite aguda, colangite ou pancreatite biliar!).\n• ANALGESIA (1ª linha): AINEs (cetorolaco / diclofenaco / cetoprofeno) têm eficácia equivalente ou superior aos opioides na cólica biliar, reduzem progressão para colecistite e evitam espasmo do esfíncter de Oddi.\n• EXAMES: USG abdominal superior (sensibilidade > 95% para cálculos; avaliar espessura da parede > 3 mm, líquido pericolecístico e dilatação de via biliar!). Laboratório: hemograma, TGO, TGP, bilirrubinas totais/frações, FA, GGT, lipase/amilase e PCR.\n• CONDUTA APÓS ALÍVIO: encaminhamento para Cirurgia Geral visando colecistectomia videolaparoscópica eletiva (evita recorrências e complicações biliares!).",
+    "items": [
+      {
+        "name": "Cetorolaco de trometamol 30 mg/mL (1ª escolha se sem contraindicação renal/GI)",
+        "via": "EV / IM",
+        "qty": "30 mg (15 mg se >= 65 anos ou < 50 kg)",
+        "poso": "15 a 30 mg EV lento (em 15–30 s) ou IM dose única (evitar se DRC, úlcera ativa, sangramento, gestação ou cirrose). Alternativa: Cetoprofeno 100 mg em 100 mL SF 0,9% EV em 20 min."
+      },
+      {
+        "name": "Dipirona 1 g/2 mL",
+        "via": "EV",
+        "qty": "1 ampola (1 g)",
+        "poso": "1 g EV lento (pode associar ao AINE ou usar isolada se contraindicação a AINE)."
+      },
+      {
+        "name": "Butilbrometo de escopolamina (Buscopan) 20 mg/mL (adjuvante)",
+        "via": "EV / IM",
+        "qty": "1 ampola (20 mg)",
+        "poso": "20 mg EV lento diluído ou IM como antiespasmódico adjuvante (evitar se glaucoma de ângulo fechado/taquiarritmia)."
+      },
+      {
+        "name": "Ondansetrona 4 mg/2 mL (se náuseas/vômitos)",
+        "via": "EV",
+        "qty": "4 a 8 mg",
+        "poso": "Diluir em 100 mL SF 0,9% e infundir em 15–20 min (alternativa: metoclopramida 10 mg EV lento)."
+      },
+      {
+        "name": "Tramadol 100 mg/2 mL (resgate se dor refratária)",
+        "via": "EV",
+        "qty": "1 ampola em 100 mL SF 0,9%",
+        "poso": "Infundir em 30 min apenas se falha da analgesia de 1ª linha (ou morfina titulada 2–4 mg EV se dor intensa refratária — reavaliar diagnóstico diferencial!)."
+      },
+      {
+        "name": "Cuidados e reavaliação",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Jejum até excluir complicação cirúrgica. Reavaliar dor e abdome em 30–60 min. Se dor persistente > 6 h, febre, vômitos incoercíveis, icterícia ou alterações laboratoriais biliares/pancreáticas: conduzir como colecistite, colangite ou pancreatite e acionar Cirurgia Geral."
+      }
+    ]
+  },
+  {
+    "id": "tpl_colelitiase_alta",
+    "name": "Colelitíase / cólica biliar não complicada — alta",
+    "type": "comum",
+    "obs": "ORIENTAÇÕES DE ALTA: dieta pobre em gorduras/frituras até avaliação cirúrgica eletiva. Encaminhar ao ambulatório de Cirurgia Geral para programação de colecistectomia videolaparoscópica.\n• RETORNAR IMEDIATAMENTE SE: dor abdominal contínua > 6 horas, febre ou calafrios, pele/olhos amarelados (icterícia), urina escura (colúria), fezes claras, vômitos persistentes ou piora importante da dor.",
+    "items": [
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 6/6h se dor."
+      },
+      {
+        "name": "Ibuprofeno 400 mg (ou Cetoprofeno 100 mg 12/12h)",
+        "via": "VO",
+        "qty": "12 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 8/8h após refeição, por até 3 dias se cólica (evitar se DRC, úlcera gástrica, sangramento ou gestação)."
+      },
+      {
+        "name": "Butilbrometo de escopolamina 10 mg",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 6/6h ou 8/8h se cólica biliar."
+      },
+      {
+        "name": "Ondansetrona 8 mg (se náuseas)",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 8/8h se náuseas ou vômitos."
+      }
+    ]
+  },
+  {
+    "id": "tpl_ascite_pbe_ps",
+    "name": "Ascite / Peritonite Bacteriana Espontânea (PBE) — internamento / PS",
+    "type": "internamento",
+    "obs": "DIAGNÓSTICO DE PBE (paracentese diagnóstica OBRIGATÓRIA em toda ascite na admissão ou com piora clínica, febre, dor abdominal, EH ou LRA!): polimorfonucleares (PMN) >= 250/mm³ no líquido ascítico (corrigir descontando 1 PMN para cada 250 hemácias se punção traumática!). Semear líquido em frascos de hemocultura à beira do leito!\n• ATENÇÃO (dose correta AASLD / EASL): Ceftriaxona é 2 g EV 1x/dia (24/24h) — NÃO usar 2 g de 8/8h! Alternativa clássica: Cefotaxima 2 g EV 8/8h. Se nosocomial ou risco MDR/choque séptico: escalonar (ex. piperacilina-tazobactam ou meropenem conforme CCIH).\n• ALBUMINA NA PBE (reduz síndrome hepatorrenal e mortalidade!): 1,5 g/kg EV no Dia 1 (primeiras 6 h) + 1,0 g/kg EV no Dia 3 (benefício máximo se Cr > 1 mg/dL, ureia > 60 / BUN > 30 ou BT > 4 mg/dL).\n• PARACENTESE DE ALÍVIO (LVP > 5 L): repor 6 a 8 g de albumina por litro de ascite retirado (previne disfunção circulatória pós-paracentese!).\n• DIURÉTICOS: NÃO suspender por rotina na ascite não complicada! Suspender temporariamente se PBE com LRA/hipotensão, Na < 125, K > 5,5/6,0, EH grave ou choque. Diferenciar de peritonite secundária (critérios de Runyon: glicose < 50, PTN > 1 g/dL, DHL > LSN sérico, flora polimicrobiana — requer TC + cirurgia!).\n• REFERÊNCIAS: AASLD Practice Guidance (2021) + EASL Decompensated Cirrhosis Guidelines.",
+    "items": [
+      {
+        "name": "Ceftriaxona 1 g (1ª escolha prática PBE comunitária — 5 a 7 dias)",
+        "via": "EV",
+        "qty": "2 frascos (2 g EV 1x/dia)",
+        "poso": "2 g EV de 24/24h por 5 dias (estender para 7 dias se má resposta). Alternativa equivalente: Cefotaxima 2 g EV de 8/8h. Se PBE nosocomial/choque/MDR: discutir Piperacilina-Tazobactam ou Meropenem."
+      },
+      {
+        "name": "Albumina humana 20% (10 g/50 mL) — PBE",
+        "via": "EV",
+        "qty": "Dia 1: 1,5 g/kg | Dia 3: 1,0 g/kg",
+        "poso": "Exemplo 70 kg: Dia 1 = 105 g (10–11 frascos, infundir até em 6 h); Dia 3 = 70 g (7 frascos). Se paracentese de grande volume (> 5 L): repor 6 a 8 g de albumina por litro retirado."
+      },
+      {
+        "name": "Espironolactona 25 mg + Furosemida 40 mg (MANUTENÇÃO da ascite após estabilização)",
+        "via": "VO",
+        "qty": "Proporção 100 mg : 40 mg/dia",
+        "poso": "Iniciar/retomar pela manhã quando estável (sem choque, LRA, hiponatremia grave ou EH grave): Espironolactona 100 mg + Furosemida 40 mg VO 1x/dia (titular mantendo proporção até máx. 400 mg : 160 mg/dia!)."
+      },
+      {
+        "name": "Cuidados e exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Dieta hipossódica (2 g Na/dia = ~5 g sal/dia); NÃO restringir líquido se Na >= 125. Peso diário (meta perda 0,5 kg/dia sem edema ou até 1 kg/dia com edema). Calcular GASA (albumina sérica - albumina da ascite >= 1,1 = hipertensão portal!). Repetir paracentese em 48 h se piora clínica ou suspeita de MDR (queda esperada PMN >= 25%). Colher hemoculturas, ureia, Cr, Na/K, TGO/TGP/BT/INR/albumina. Evitar AINEs e aminoglicosídeos!"
+      }
+    ]
+  },
+  {
+    "id": "tpl_ascite_alta",
+    "name": "Ascite cirrótica / pós-PBE — manutenção ambulatorial",
+    "type": "comum",
+    "obs": "ORIENTAÇÕES: dieta restrita em sódio (~2 g de sódio/dia; evitar temperos prontos, embutidos e enlatados). Pesar-se diariamente pela manhã. Proibir álcool e AINEs (ibuprofeno, diclofenaco, cetoprofeno, nimesulida — risco grave de LRA e HDA!).\n• PROFILAXIA SECUNDÁRIA DE PBE (obrigatória após 1º episódio!): manter uso contínuo conforme prescrição até resolução da ascite ou transplante hepático.\n• RETORNO IMEDIATO: febre, dor abdominal, piora rápida do volume abdominal, sonolência/confusão mental, redução do volume urinário, vômitos com sangue ou fezes enegrecidas.",
+    "items": [
+      {
+        "name": "Espironolactona 100 mg (ou 4 cp de 25 mg)",
+        "via": "VO",
+        "qty": "Conforme dose ajustada",
+        "poso": "Tomar pela manhã (dose inicial habitual: 100 mg VO 1x/dia, mantendo proporção 100:40 com furosemida; ajustar conforme K+ e função renal)."
+      },
+      {
+        "name": "Furosemida 40 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Tomar 1 comprimido (40 mg) VO pela manhã junto com espironolactona (titular até 160 mg/dia se necessário e tolerado)."
+      },
+      {
+        "name": "Norfloxacino 400 mg (profilaxia secundária pós-PBE)",
+        "via": "VO",
+        "qty": "30 comprimidos/mês (contínuo)",
+        "poso": "Tomar 1 comprimido VO 1x/dia continuamente (alternativa em cautela/alergia a quinolonas: SMX-TMP 800/160 mg VO 1x/dia)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_abdome_agudo_hemorragico_ps",
+    "name": "Abdome agudo hemorrágico — sala de emergência / pré-operatório",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA COM RISCO IMINENTE DE MORTE — NÃO atrasar laparotomia ou reparo endovascular (EVAR) por exames demorados!\n• CAUSAS PRINCIPAIS: rotura de aneurisma de aorta abdominal (rAAA), gravidez ectópica rota, rotura esplênica/hepática (trauma), rotura de cisto ovariano hemorrágico ou CHC roto.\n• HIPOTENSÃO PERMISSIVA (ESVS 2024 para rAAA / ATLS 11 sem TCE grave): manter PAS alvo 70–90 mmHg (80–90 mmHg no trauma sem TCE grave) até controle cirúrgico/endovascular — evitar sobrecarga de cristaloide (rompe coágulo e causa coagulopatia dilucional!).\n• RESSUSCITAÇÃO HEMOSTÁTICA: ativar protocolo de transfusão maciça (1:1:1 — CH : PFC : Plaquetas) precoce + prevenir a tríade/tétrade letal (hipotermia, acidose, coagulopatia, hipocalcemia!). Não confiar apenas na Hb inicial (pode estar falsamente normal na hemorragia hiperaguda!).\n• REFERÊNCIAS: ESVS Abdominal Aorto-iliac Aneurysm Guidelines (2024) + ATLS 11.",
+    "items": [
+      {
+        "name": "Acesso venoso calibroso (2x 14G/16G) + Tipagem + PTM",
+        "via": "EV",
+        "qty": "Protocolo transfusão maciça 1:1:1",
+        "poso": "Colher tipagem sanguínea/prova cruzada (liberar O negativo/O positivo sem prova se choque exsanguinante!), Hb/Ht, gasometria/lactato, coagulograma/fibrinogênio, Ca2+ iônico e beta-HCG (em mulheres em idade fértil!)."
+      },
+      {
+        "name": "Ringer Lactato aquecido (restritivo — ponte até sangue!)",
+        "via": "EV",
+        "qty": "Máx. 500–1.000 mL inicial",
+        "poso": "Evitar grandes volumes de cristaloide (ESVS 2024 / ATLS 11). Manter PAS 70–90 mmHg em rAAA (ou 80–90 mmHg no trauma sem TCE grave) enquanto aguarda cirurgia/hemoderivados."
+      },
+      {
+        "name": "Ácido tranexâmico 250 mg/5 mL (se TRAUMA <= 3 h)",
+        "via": "EV",
+        "qty": "1 g (ataque) + 1 g (manutenção)",
+        "poso": "Protocolo CRASH-2: 1 g (4 ampolas) em 100 mL SF 0,9% EV em 10 min, seguido de 1 g EV em BIC por 8 h. Não iniciar após 3 h do evento."
+      },
+      {
+        "name": "Gluconato de cálcio 10% (se transfusão maciça)",
+        "via": "EV",
+        "qty": "1 a 2 g (1–2 ampolas de 10 mL)",
+        "poso": "Repor 1 g EV lento (10 min) a cada 2–4 concentrados de hemácias ou para manter Ca2+ iônico >= 1,0–1,1 mmol/L (o citrato dos hemocomponentes quela cálcio!)."
+      },
+      {
+        "name": "Noradrenalina 4 mg/4 mL (APENAS resgate transitório se choque refratário)",
+        "via": "EV em BIC",
+        "qty": "4 ampolas + 234 mL SG 5% (64 mcg/mL)",
+        "poso": "Usar somente como ponte se hipotensão crítica persistente (PAS < 70 mmHg / perda de perfusão cerebral/coronariana) durante reposição de sangue/caminho para centro cirúrgico — vasopressor NÃO substitui controle do sangramento!"
+      },
+      {
+        "name": "Cuidados pré-operatórios imediatos",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Dieta zero absoluta + acionar Cirurgia Geral/Vascular/GO + Reserva de CTI/centro cirúrgico + manta térmica (combater hipotermia!). e-FAST à beira do leito (líquido livre / AAA); TC com contraste APENAS se hemodinamicamente estável. SVD para diurese horária (após excluir trauma uretral)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_anemia_ferropriva_alta",
+    "name": "Anemia ferropriva — reposição oral (adulto)",
+    "type": "comum",
+    "obs": "DIRETRIZ AGA 2024:\n• Posologia em DIAS ALTERNADOS (ou no máximo 1x/dia) reduz o pico de hepcidina, mantendo absorção semelhante ou superior e com menos efeitos gastrointestinais (náusea, constipação, dor abdominal) do que 2–3x/dia.\n• Tomar em jejum (ou 1 h antes das refeições) com vitamina C; evitar café, chá preto, leite/cálcio e antiácidos/IBP perto da tomada.\n• Sempre investigar a CAUSA da ferropenia (sangramento GI, doença celíaca, H. pylori, sangramento uterino anormal, dieta).\n• Reavaliar hemograma/reticulócitos em 2–4 semanas e manter reposição por 3–6 meses após normalizar Hb para repor ferritina.",
+    "items": [
+      {
+        "name": "Sulfato ferroso 300 mg (60 mg de ferro elementar)",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Tomar 1 comprimido VO em dias alternados (ex.: segunda, quarta e sexta), em jejum, com água ou suco cítrico. Em caso de intolerância GI persistente, considerar ferro parenteral."
+      },
+      {
+        "name": "Ácido ascórbico (Vitamina C) 500 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Tomar 1 comprimido VO junto com o sulfato ferroso para melhorar a absorção intestinal (alternativa: meio copo de suco de laranja/limão)."
+      },
+      {
+        "name": "Orientações gerais e investigação etiológica",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Escurecimento das fezes é esperado. Evitar laticínios, café, chá e antiácidos por 2 h ao redor da dose. Retorno com hemograma, reticulócitos e perfil de ferro em 4 semanas; investigar perda oculta (especialmente em homens e mulheres pós-menopausa)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_anemia_ferropriva_ev",
+    "name": "Anemia ferropriva — ferro parenteral (intolerância oral / má absorção / urgência)",
+    "type": "internamento",
+    "obs": "INDICAÇÕES DE FERRO EV (AGA 2024): intolerância ou refratariedade ao ferro oral, má absorção GI (doença celíaca, DII, pós-bariátrica), perda sanguínea contínua/rápida, DRC ou necessidade de reposição acelerada (2º/3º trimestres da gestação, pré-operatório).\n• ALERTA IMPORTANTE (AGA 2024): Carboximaltose férrica (FCM) está associada a maior risco de HIPOFOSFATEMIA sintomática mediada por FGF-23 — dosar fósforo sérico antes e após, principalmente em doses repetidas ou má nutrição!\n• Cálculo do déficit total (Ganzoni): Peso (kg) x (Hb alvo − Hb atual) x 2,4 + 500 mg (reservas).",
+    "items": [
+      {
+        "name": "Carboximaltose férrica (Ferinject) 500 mg/10 mL (1ª opção rápida)",
+        "via": "EV",
+        "qty": "1 a 2 frascos (500 a 1.000 mg)",
+        "poso": "Diluir 500 a 1.000 mg (máx. 20 mg/kg ou 1.000 mg/semana) em 100 a 250 mL de SF 0,9% e infundir EV em 15 minutos. Monitorar fosfato sérico se doses repetidas (risco de hipofosfatemia)."
+      },
+      {
+        "name": "Sacarato de hidróxido férrico (Noripurum) 100 mg/5 mL (alternativa)",
+        "via": "EV",
+        "qty": "1 a 2 ampolas (100 a 200 mg/sessão)",
+        "poso": "Diluir 100 mg em 100 mL de SF 0,9% (ou 200 mg em 200 mL) e infundir EV em 30 min, 1 a 3x/semana (máx. 200 mg/dose e 600 mg/semana) até completar o déficit calculado."
+      },
+      {
+        "name": "Monitorização pós-infusão",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Observar sinais vitais e reação alérgica/infusional durante e por 30 min após o término (não há indicação rotineira de pré-medicação com anti-histamínico ou corticoide). Atenção para extravasamento (mancha cutânea)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_neutropenia_febril_ps",
+    "name": "Neutropenia febril — alto risco (MASCC < 21 / internamento)",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA ONCOLÓGICA (IDSA) — iniciar antibiótico EV antipseudomonas EM ATÉ 1 HORA da chegada (após colher culturas, sem atrasar a 1ª dose!).\n• DEFINIÇÃO: febre >= 38,3 °C única OU >= 38,0 °C sustentada por >= 1 h + neutrófilos < 500/mm³ (ou < 1.000 com queda prevista para < 500 em 48 h).\n• CORREÇÃO CRÍTICA: Vancomicina na neutropenia febril é SEMPRE ENDOVENOSA (15–20 mg/kg EV 12/12h), NUNCA via oral (VO é apenas para C. difficile)! Além disso, NÃO usar vancomicina de rotina — apenas se choque/instabilidade, suspeita de infecção de cateter, colonização prévia por MRSA, infecção de pele/partes moles, pneumonia ou hemocultura com Gram+.\n• Mucosite grave isolada NÃO indica vancomicina de rotina.\n• Escalonar para carbapenêmico se instabilidade ou flora ESBL; considerar antifúngico se febre persistente >= 4–7 dias.",
+    "items": [
+      {
+        "name": "Cefepime 2 g (1ª escolha — monoterapia antipseudomonas)",
+        "via": "EV",
+        "qty": "1 frasco (2 g) de 8/8h",
+        "poso": "Reconstituir 2 g em 10 mL AD + 100 mL SF 0,9% e infundir EV em 30 min de 8/8h (primeira dose imediata — ajustar por função renal). Alternativa: Piperacilina-tazobactam 4,5 g EV em 30 min de 6/6h (ou Meropenem 1 g EV 8/8h se choque/suspeita de ESBL)."
+      },
+      {
+        "name": "Vancomicina 500 mg (SE critério específico — NÃO rotineiro)",
+        "via": "EV",
+        "qty": "15–20 mg/kg/dose (ataque 25–30 mg/kg se grave)",
+        "poso": "Reconstituir e diluir em 250 mL SF 0,9% e infundir EV em >= 2 h de 12/12h (ex. 70 kg: 1 g = 2 frascos de 12/12h). USAR APENAS se instabilidade hemodinâmica, suspeita de infecção de cateter, MRSA prévio, pele/partes moles, pneumonia ou hemocultura Gram+. Reavaliar em 48–72 h para suspender se culturas negativas."
+      },
+      {
+        "name": "Exames e culturas imediatas (não atrasar ATB > 1 h)",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma, ureia/creatinina, TGO/TGP, bilirrubinas, PCR, lactato/gasometria, EAS + urocultura, 2 pares de hemoculturas (periférica + cateter se presente, para tempo diferencial), Rx/TC tórax se sintomas respiratórios. Precaução de contato/protetora conforme protocolo local."
+      },
+      {
+        "name": "Dipirona 500 mg/mL (sintomático)",
+        "via": "EV",
+        "qty": "1 ampola (2 mL = 1 g)",
+        "poso": "Diluir 2 mL em 18 mL AD e administrar EV lento até de 6/6h se dor ou febre sintomática (lembrar que antitérmico pode mascarar febre persistente — vigiar sinais vitais)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_neutropenia_febril_baixo_risco",
+    "name": "Neutropenia febril — baixo risco (MASCC >= 21, selecionado)",
+    "type": "comum",
+    "obs": "SOMENTE se TODOS os critérios (IDSA): MASCC >= 21, neutropenia prevista <= 7 dias, sem comorbidades graves/instabilidade, sem disfunção renal/hepática, boa tolerância VO, moradia próxima e acesso garantido para reavaliação em 24–48 h.\n• Se qualquer dúvida, falha social ou queda clínica: INTERNAR e usar esquema EV (Cefepime 2 g EV 8/8h).\n• Receita de antimicrobiano em 2 vias (RDC 471/2021).",
+    "items": [
+      {
+        "name": "Ciprofloxacino 500 mg",
+        "via": "VO",
+        "qty": "14 comprimidos (2 vias)",
+        "poso": "Tomar 1 comprimido (500 mg) VO de 12/12h por 7 dias (associado à amoxicilina-clavulanato). Obs.: não usar profilaxia prévia com quinolona como indicação deste esquema."
+      },
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "14 comprimidos (2 vias)",
+        "poso": "Tomar 1 comprimido VO de 12/12h (junto às refeições) por 7 dias. Se alergia grave a beta-lactâmico: discutir internamento ou substituir por clindamicina 300 mg VO 8/8h."
+      },
+      {
+        "name": "Sinais de alarme e reavaliação obrigatória",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Reavaliação clínica/laboratorial em 24–48 h com oncologista/PS. Retornar IMEDIATAMENTE se febre persistente > 48–72 h, calafrios, hipotensão, falta de ar, vômitos impedindo VO ou confusão mental."
+      }
+    ]
+  },
+  {
+    "id": "tpl_ehh_ps",
+    "name": "Estado hiperglicêmico hiperosmolar (EHH) — sala de emergência",
+    "type": "internamento",
+    "obs": "CONSENSO ADA/EASD 2024 (adultos):\n• DIAGNÓSTICO EHH: glicemia >= 600 mg/dL, osmolalidade sérica efetiva >= 300 mOsm/kg (ou total >= 320), ausente/mínima cetose (beta-OHB < 3 mmol/L, pH >= 7,30, HCO3 >= 15 mEq/L). Se quadro misto CAD/EHH (cetose significativa/acidose), seguir dose de insulina de CAD (0,1 UI/kg/h)!\n• PRIORIDADE 1 — HIDRATAÇÃO VENOSA antes da insulina (reduz glicemia e osmolalidade com segurança!).\n• PRIORIDADE 2 — POTÁSSIO antes da insulina: K < 3,5 mEq/L = ADIAR insulina e repor K+ vigorosamente; K 3,5–5,0 mEq/L = iniciar insulina + KCl 10–20 mEq/L no soro (alvo K 4,0–5,0); K > 5,0 mEq/L = não adicionar K+ e monitorar.\n• INSULINA NO EHH PURO (ADA 2024): 0,05 UI/kg/h EV em BIC (METADE da dose da CAD!). Quando glicemia < 300 mg/dL, adicionar SG 5% ou 10% e reduzir insulina para 0,02–0,05 UI/kg/h para evitar queda abrupta da osmolalidade/edema cerebral.",
+    "items": [
+      {
+        "name": "SF 0,9% (ou Ringer Lactato) — expansão inicial",
+        "via": "EV",
+        "qty": "1.000 mL na 1ª hora (15–20 mL/kg)",
+        "poso": "Correr 1.000 mL EV na 1ª hora (cautela se IC/DRC). Após, ajustar para 250–500 mL/h conforme Na corrigido [Na + 1,6 x ((glicemia − 100)/100)], volemia e diurese. Se Na corrigido >= 135 mEq/L, considerar NaCl 0,45% (250–500 mL/h)."
+      },
+      {
+        "name": "Cloreto de potássio (KCl) 19,1% (conforme K+ sérico)",
+        "via": "EV em BIC",
+        "qty": "10 a 20 mEq/L de hidratação",
+        "poso": "Se K < 3,5 mEq/L: NÃO iniciar insulina; repor KCl 20–40 mEq/h em acesso adequado até K >= 3,5. Se K 3,5–5,0 mEq/L: adicionar 10–20 mEq/L (ex.: 4–8 mL de KCl 19,1% em 1 L SF) — meta K 4,0–5,0 mEq/L. Se K > 5,0 mEq/L: não repor."
+      },
+      {
+        "name": "Insulina regular 100 UI/mL — dose EHH (0,05 UI/kg/h)",
+        "via": "EV em BIC",
+        "qty": "100 UI + 99 mL SF 0,9% (1 UI/mL)",
+        "poso": "Iniciar SOMENTE após hidratação inicial e K+ >= 3,5 mEq/L. No EHH puro: 0,05 UI/kg/h em BIC (ex. 70 kg = 3,5 mL/h). Se CAD/EHH misto: 0,1 UI/kg/h. Checar glicemia 1/1h (meta de queda 50–70 mg/dL/h; queda da osmolalidade <= 3–8 mOsm/kg/h)."
+      },
+      {
+        "name": "Glicose 5% ou 10% (quando glicemia < 300 mg/dL)",
+        "via": "EV",
+        "qty": "150–250 mL/h (manter glicemia 200–300 mg/dL)",
+        "poso": "Ao atingir glicemia < 300 mg/dL, associar SG 5% ou 10% e reduzir insulina para 0,02–0,05 UI/kg/h até normalização da osmolalidade (< 300 mOsm/kg), melhora neurológica e tolerância à dieta VO (transição com insulina SC 1–2 h antes de desligar BIC)."
+      },
+      {
+        "name": "Investigação do precipitante e monitorização",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Coletar eletrólitos (Na, K, Cl, Mg, P), gasometria, beta-OHB/cetonúria, ureia/creatinina, hemograma, PCR, EAS/urocultura, ECG e troponina (pesquisar sepse, IAM, AVC, omissão de fármacos). Profilaxia de TEV (enoxaparina 40 mg SC 1x/dia, salvo contraindicação) e glicemia 1/1h."
+      }
+    ]
+  },
+  {
+    "id": "tpl_controle_glicemico_hosp",
+    "name": "Controle glicêmico hospitalar (não crítico — ADA/EASD 2024–2026)",
+    "type": "internamento",
+    "obs": "DIRETRIZ ADA/EASD 2024–2026:\n• META GLICÊMICA (maioria dos pacientes não críticos): 140–180 mg/dL (em casos selecionados sem risco de hipoglicemia, 110–140 mg/dL).\n• NÃO USAR insulina de correção isolada (sliding scale) como esquema único em diabéticos ou hiperglicemia persistente (>= 2 medidas > 180 mg/dL)!\n• Esquema preferencial: BASAL-BOLUS (0,2–0,5 UI/kg/dia): 50% basal (NPH ou glargina) + 50% prandial (regular ou ultrarrápida dividida em 3 refeições) + escala de correção. Em dieta zero/baixa ingesta: basal-plus (basal + correção 6/6h).",
+    "items": [
+      {
+        "name": "Insulina basal — Glargina 100 UI/mL (ou NPH 100 UI/mL)",
+        "via": "SC",
+        "qty": "50% da dose total diária",
+        "poso": "Calcular dose total 0,2–0,5 UI/kg/dia (0,2–0,3 se idoso, DRC ou frágil; 0,4–0,5 se obeso/corticoide). Ex. 70 kg com 0,3 UI/kg = 21 UI/dia -> 10 UI glargina SC 1x/dia no mesmo horário (ou NPH 7 UI antes do café + 3–4 UI às 22h)."
+      },
+      {
+        "name": "Insulina prandial — Regular 100 UI/mL (se dieta VO)",
+        "via": "SC",
+        "qty": "50% da dose total dividida em 3 refeições",
+        "poso": "Aplicar 30 min antes do café, almoço e jantar (ex. 3 a 4 UI em cada refeição no exemplo acima). SUSPENDER prandial se paciente ficar em dieta zero ou sem aceitar refeição!"
+      },
+      {
+        "name": "Escala de correção (adjuvante ao esquema basal-bolus)",
+        "via": "SC",
+        "qty": "Antes das refeições (ou 6/6h se dieta zero)",
+        "poso": "Insulina regular SC conforme glicemia capilar: 181–220 mg/dL = 2 UI; 221–260 = 4 UI; 261–300 = 6 UI; 301–350 = 8 UI; > 350 = 10 UI e avisar plantonista (reduzir escala pela metade em idosos/DRC/sensíveis à insulina)."
+      },
+      {
+        "name": "Protocolo de hipoglicemia (< 70 mg/dL)",
+        "via": "VO / EV",
+        "qty": "15 g de carboidrato VO ou Glicose 50% 40 mL EV",
+        "poso": "Se consciente e deglutindo: 15 g de carboidrato rápido VO (150 mL suco/refrigerante comum). Se RNC ou jejum: Glicose 50% 40 mL EV. Repetir glicemia capilar em 15 min até >= 70 mg/dL e revisar/reduzir dose diária de insulina em 20–30%."
+      },
+      {
+        "name": "Monitorização glicêmica",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Glicemia capilar antes do café, almoço, jantar e às 22h (ou 6/6h se dieta zero/enteral contínua). Suspender hipoglicemiantes orais de risco na internação (sulfonilureias, metformina se IRA/contraste, iSGLT2 se jejum/cirurgia/sepse)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_vaginose_citolitica_alta",
+    "name": "Vaginose citolítica — alcalinização vaginal",
+    "type": "comum",
+    "obs": "DIAGNÓSTICO DE EXCLUSÃO: corrimento branco/pastoso e prurido/ardor cíclico (piora na fase lútea pré-menstrual e melhora durante a menstruação), frequentemente confundido com candidíase recorrente que não responde a antifúngicos!\n• Exame microscópico: pH vaginal ácido (< 4,5), abundância de lactobacilos, citólise epitelial e núcleos nus, AUSÊNCIA de hifas/esporos, clue cells ou Trichomonas.\n• CONDUTA: suspender antifúngicos desnecessários e alcalinizar levemente o meio vaginal.",
+    "items": [
+      {
+        "name": "Bicarbonato de sódio (pó para banho de assento)",
+        "via": "Tópico vaginal / banho de assento",
+        "qty": "1 pacote (500 g)",
+        "poso": "Dissolver 30 a 60 g (2 a 4 colheres de sopa) em 1 a 2 litros de água morna limpa. Fazer banho de assento por 10 a 15 minutos, 2 a 3x/dia por 7 dias (evitar duchas internas vigorosas). Após melhora, pode manter 1–2x/semana se recidiva cíclica."
+      },
+      {
+        "name": "Orientações comportamentais",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Suspender antifúngicos vaginais/orais desnecessários (e sabonetes íntimos ácidos). Usar roupas íntimas de algodão soltas e evitar protetor diário. Retornar para reavaliação ginecológica se ausência de melhora em 1–2 semanas ou surgimento de odor fétido/febre/dor pélvica."
+      }
+    ]
+  },
+  {
+    "id": "tpl_orquiepididimite_ist",
+    "name": "Orquiepididimite aguda — provável IST (< 35 anos / risco sexual)",
+    "type": "comum",
+    "obs": "REGRA DE OURO: SEMPRE descartar TORÇÃO TESTICULAR antes (dor súbita intensa, reflexo cremastérico ausente, testículo elevado/horizontalizado, náuseas) — na dúvida, USG Doppler escrotal imediato e avaliação urológica de urgência!\n• Diretrizes PCDT-IST MS Brasil / CDC STI: em risco de Gonococo/Clamídia (< 35 anos ou múltiplos parceiros), usar Ceftriaxona + Doxiciclina.\n• Se houver prática de sexo anal insertivo (risco também de enterobactérias): usar Ceftriaxona 500 mg IM dose única + Levofloxacino 500 mg VO 1x/dia por 10 dias.\n• Tratar parcerias sexuais dos últimos 60 dias e orientar abstinência até fim do tratamento. Receita de antimicrobiano em 2 vias (RDC 471/2021).",
+    "items": [
+      {
+        "name": "Ceftriaxona 500 mg (frasco-ampola para uso IM)",
+        "via": "IM",
+        "qty": "1 ampola (dose única)",
+        "poso": "Reconstituir com diluente com lidocaína e aplicar 500 mg IM em glúteo em dose única (cobrir Neisseria gonorrhoeae)."
+      },
+      {
+        "name": "Doxiciclina 100 mg",
+        "via": "VO",
+        "qty": "20 comprimidos (2 vias)",
+        "poso": "Tomar 1 comprimido (100 mg) VO de 12/12h por 10 dias (com bastante água, sem deitar por 30 min). Se sexo anal insertivo/risco entérico, trocar por Levofloxacino 500 mg VO 1x/dia por 10 dias."
+      },
+      {
+        "name": "Ibuprofeno 600 mg (ou Dipirona 500 mg se AINE contraindicado)",
+        "via": "VO",
+        "qty": "15 comprimidos",
+        "poso": "Tomar 1 comprimido VO de 8/8h após refeições por 3 a 5 dias para dor e edema (associar proteção gástrica se risco GI)."
+      },
+      {
+        "name": "Medidas de suporte e sinais de alarme",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Elevação escrotal (suspensório/cueca firme), compressa fria local (15–20 min várias vezes/dia) e repouso relativo. Testar outras ISTs (HIV, sífilis, hepatites B e C) e orientar parceiro(a). Retornar imediatamente se dor piorar subitamente, febre alta, vômitos ou flutuação (abscesso)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_orquiepididimite_enterica",
+    "name": "Orquiepididimite aguda — não IST / uropatógenos entéricos (> 35 anos)",
+    "type": "comum",
+    "obs": "REGRA DE OURO: descartar torção testicular antes! Coletar EAS + urocultura antes do antibiótico.\n• Causa mais comum em homens mais velhos ou com obstrução urinária (HPB, sondagem, manipulação urológica): enterobactérias (E. coli).\n• Se febre alta, vômitos, sepse, imunossupressão ou abscesso: INTERNAR para ceftriaxona EV (ou fluoroquinolona EV) + urologia. Receita em 2 vias (RDC 471/2021).",
+    "items": [
+      {
+        "name": "Levofloxacino 500 mg",
+        "via": "VO",
+        "qty": "10 comprimidos (2 vias)",
+        "poso": "Tomar 1 comprimido (500 mg) VO 1x/dia por 10 dias (ajustar conforme urocultura e função renal; alerta para tendinopatia em idosos). Se risco misto IST + entérico, associar Ceftriaxona 500 mg IM dose única."
+      },
+      {
+        "name": "Dipirona 500 mg (ou Ibuprofeno 600 mg se sem contraindicação renal/GI)",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Tomar 1 a 2 comprimidos VO de 6/6h se dor ou febre."
+      },
+      {
+        "name": "Medidas locais e seguimento urológico",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Suspensório escrotal, compressas frias locais e hidratação oral. Reavaliar em 48–72 h com resultado da urocultura; investigar HPB/alterações estruturais se recidiva ou > 50 anos."
+      }
+    ]
+  },
+  {
+    "id": "tpl_acatisia_alta",
+    "name": "Acatisia induzida por antipsicóticos — manejo ambulatorial",
+    "type": "especial",
+    "obs": "1º PASSO ESSENCIAL: reduzir a dose do antipsicótico causador ou trocar por agente de menor risco (ex.: quetiapina) sempre que clinicamente seguro (em alinhamento com psiquiatria).\n• Mirtazapina em dose BAIXA (15 mg/dia) destaca-se como 1ª escolha nas meta-análises recentes — ATENÇÃO: doses > 30 mg/dia podem piorar a acatisia!\n• Propranolol é opção clássica eficaz (checar FC, PA, asma/DPOC e bloqueio AV).\n• Receita de controle especial (C1) para mirtazapina.",
+    "items": [
+      {
+        "name": "Mirtazapina 15 mg (1ª escolha em evidência recente)",
+        "via": "VO",
+        "qty": "30 comprimidos (controle especial C1)",
+        "poso": "Tomar 1 comprimido (15 mg) VO à noite ao deitar (não ultrapassar 15–30 mg para acatisia; doses mais altas podem agravar o quadro!). Avisar sobre sonolência e ganho de peso."
+      },
+      {
+        "name": "Propranolol 40 mg (alternativa / opção clássica)",
+        "via": "VO",
+        "qty": "60 comprimidos",
+        "poso": "Iniciar com 10 a 20 mg VO de 12/12h e titular conforme resposta e tolerância até 40 mg de 8/8h (máx. 80–120 mg/dia). CONTRAINDICADO em asma/DPOC broncoespástico, bradicardia importante, hipotensão ou BAV avançado."
+      },
+      {
+        "name": "Piridoxina (Vitamina B6) 50 mg (alternativa adjuvante)",
+        "via": "VO",
+        "qty": "Frasco/caixa conforme dose",
+        "poso": "Evidência favorável em altas doses (600 a 1.200 mg/dia divididos em 2 tomadas por curto período). Uso adjuvante quando betabloqueador ou mirtazapina forem contraindicados."
+      },
+      {
+        "name": "Clonazepam 0,5 mg (APENAS curto prazo se sofrimento intenso)",
+        "via": "VO",
+        "qty": "1 caixa (receita azul B1)",
+        "poso": "0,5 mg VO 1 a 2x/dia por curto período (dias a poucas semanas) até controle/troca do antipsicótico. Evitar uso prolongado (risco de dependência, quedas e sedação)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sindrome_psicotica_ps",
+    "name": "Síndrome psicótica / surto psicótico agudo — manejo de urgência",
+    "type": "internamento",
+    "obs": "SEMPRE excluir causa orgânica/tóxica ANTES de atribuir a transtorno psiquiátrico primário: glicemia capilar, hipóxia, delirium, infecção/sepse, meningite/encefalite, AVC/trauma, intoxicação ou abstinência (álcool/BZD/estimulantes)!\n• Desescalonamento verbal primeiro. Se cooperativo, PREFERIR antipsicótico atípico via oral.\n• Se agitação grave com risco iminente: haloperidol IM (+ prometazina IM ou benzodiazepínico) — checar QTc! EVITAR haloperidol se QTc > 500 ms (risco de Torsades) e evitar haloperidol EV de rotina.\n• Se suspeita de intoxicação por cocaína/estimulantes ou abstinência alcoólica: PREFERIR benzodiazepínico (evitar antipsicótico isolado!).",
+    "items": [
+      {
+        "name": "Haloperidol 5 mg/mL (se agitação grave não responsiva a abordagem verbal/VO)",
+        "via": "IM",
+        "qty": "0,5 a 1 ampola (2,5 a 5 mg)",
+        "poso": "Aplicar 2,5 a 5 mg IM (dose reduzida 1–2,5 mg em idosos). Pode repetir após 20–30 min se necessário (dose máx. habitual 20 mg/dia). Checar ECG/QTc (evitar se QTc > 500 ms) e evitar uso em doença de Parkinson/corpos de Lewy."
+      },
+      {
+        "name": "Prometazina 50 mg/2 mL (associação sedativa/anti-SEP clássica no Brasil)",
+        "via": "IM",
+        "qty": "0,5 a 1 ampola (25 a 50 mg)",
+        "poso": "Aplicar 25 a 50 mg IM junto com o haloperidol (reduz risco de distonia aguda e potencializa tranquilização). Cautela em idosos (efeito anticolinérgico / delirium)."
+      },
+      {
+        "name": "Midazolam 1 mg/mL (ou Lorazepam 4 mg/mL — alternativa/adjuvante)",
+        "via": "IM",
+        "qty": "2 a 5 mg (ou lorazepam 2 mg)",
+        "poso": "Preferir benzodiazepínico se agitação por estimulantes (cocaína/anfetamina), abstinência alcoólica ou contraindicação a haloperidol. Monitorar frequência respiratória e SatO2 (risco de depressão respiratória)."
+      },
+      {
+        "name": "Risperidona 1 mg ou Olanzapina 5 mg (1ª opção se paciente cooperativo)",
+        "via": "VO",
+        "qty": "1 a 2 mg (risperidona) ou 5–10 mg (olanzapina)",
+        "poso": "Oferecer via oral antes de injetável quando possível. ATENÇÃO: NÃO associar olanzapina parenteral com benzodiazepínico parenteral simultaneamente (risco de hipotensão/depressão cardiorrespiratória)."
+      },
+      {
+        "name": "Triagem orgânica e vigilância",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Glicemia capilar imediata, sinais vitais/SatO2, ECG (QTc), hemograma, eletrólitos, função renal/hepática, TSH, EAS/toxicológico e TC crânio se 1º episódio tardio, sinal focal ou trauma. Ambiente seguro e avaliação psiquiátrica."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sindrome_psicotica_alta",
+    "name": "Síndrome psicótica — prescrição de transição / alta (controle especial C1)",
+    "type": "especial",
+    "obs": "SOMENTE após excluir causa orgânica, ausência de risco de auto/heteroagressividade, suporte familiar presente e garantia de seguimento rápido em CAPS / psiquiatria.\n• Receita de controle especial em 2 vias (Lista C1).",
+    "items": [
+      {
+        "name": "Risperidona 1 mg (ou Olanzapina 5 mg)",
+        "via": "VO",
+        "qty": "30 comprimidos (controle especial C1)",
+        "poso": "Risperidona: iniciar 1 mg VO 12/12h (ou 2 mg à noite), ajustando com psiquiatra. Alternativa: Olanzapina 5 a 10 mg VO à noite (maior ganho de peso/sedação). Vigiar sintomas extrapiramidais e acatisia."
+      },
+      {
+        "name": "Seguimento e sinais de alarme",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Encaminhar com prioridade ao CAPS / psiquiatria. Retornar imediatamente se piora da agitação, ideação suicida/agressividade, febre alta com rigidez muscular (suspeita de síndrome neuroléptica maligna!) ou espasmo muscular súbito (distonia)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tetano_ativo_ps",
+    "name": "Tétano acidental ativo — manejo hospitalar / UTI (MS Brasil)",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA DE NOTIFICAÇÃO COMPULSÓRIA IMEDIATA (MS Brasil) — internar em leito de UTI em ambiente silencioso, escuro e com mínimo estímulo tátil/sonoro.\n• ANTIBIÓTICO DE 1ª LINHA: Metronidazol 500 mg EV de 8/8h (ou 6/6h) por 7–10 dias (superior à penicilina G cristalina, que antagoniza GABA e pode piorar espasmos!).\n• NEUTRALIZAÇÃO DA TOXINA: IGHAT terapêutica 500 UI IM (preferível) OU SAT 20.000 UI IM/EV em sítio anatômico diferente da vacina dT (a doença não confere imunidade — vacinar sempre!).\n• Não atrasar proteção de via aérea se laringoespasmo/espasmos generalizados graves.",
+    "items": [
+      {
+        "name": "Imunoglobulina antitetânica humana (IGHAT) — dose terapêutica",
+        "via": "IM",
+        "qty": "500 UI (ou SAT 20.000 UI se IGHAT indisponível)",
+        "poso": "Aplicar 500 UI IM (dose única; em sítio diferente da vacina dT). Na indisponibilidade de IGHAT, usar SAT 20.000 UI IM/EV conforme protocolo MS e vigilância de anafilaxia."
+      },
+      {
+        "name": "Metronidazol 500 mg/100 mL (antibiótico de 1ª escolha)",
+        "via": "EV",
+        "qty": "1 bolsa (500 mg) de 8/8h",
+        "poso": "Infundir 500 mg EV em 30 min de 8/8h (alguns protocolos usam 6/6h) por 7 a 10 dias. Penicilina G cristalina (2.000.000 UI EV 4/4h) é 2ª opção (maior risco de exacerbar espasmos)."
+      },
+      {
+        "name": "Diazepam 10 mg/2 mL (controle de espasmos e rigidez)",
+        "via": "EV",
+        "qty": "Titular conforme espasmos",
+        "poso": "Iniciar 10 mg EV lento e titular (pode necessitar doses altas em BIC de midazolam em UTI + sulfato de magnésio para disautonomia/espasmos refratários). Vigiar depressão respiratória — preparar IOT/traqueostomia precoce se espasmos graves."
+      },
+      {
+        "name": "Vacina dT (dupla adulto) — imunização ativa obrigatória",
+        "via": "IM",
+        "qty": "1 dose (0,5 mL) + completar esquema",
+        "poso": "Aplicar em grupo muscular DIFERENTE da IGHAT/SAT. O tétano não confere imunidade permanente; agendar reforços para completar 3 doses."
+      },
+      {
+        "name": "Debridamento do foco e suporte em UTI",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Limpeza e debridamento cirúrgico amplo da ferida APÓS neutralização da toxina (IGHAT/SAT) e controle inicial de espasmos. Quarto escuro/silencioso, nutrição enteral precoce, profilaxia de TEV e notificação compulsória imediata ao SINAN."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tetano_profilaxia",
+    "name": "Profilaxia antitetânica pós-ferimento — tabela MS Brasil",
+    "type": "comum",
+    "obs": "TABELA DE PROFILAXIA ANTITETÂNICA (MS Brasil):\n• FERIMENTO DE RISCO MÍNIMO (superficial, limpo, sem corpo estranho ou tecido desvitalizado):\n  - Incerto ou < 3 doses: Vacina dT = SIM | SAT/IGHAT = NÃO\n  - >= 3 doses (< 5 anos): NÃO | NÃO\n  - >= 3 doses (5 a 10 anos): NÃO | NÃO\n  - >= 3 doses (>= 10 anos): Vacina dT = SIM | SAT/IGHAT = NÃO\n• FERIMENTO DE ALTO RISCO (profundo, sujo, terra/fezes, corpo estranho, necrose, queimadura, puntura, mordedura, fratura exposta, politrauma):\n  - Incerto ou < 3 doses: Vacina dT = SIM | SAT/IGHAT = SIM\n  - >= 3 doses (< 5 anos): NÃO | NÃO\n  - >= 3 doses (5 a 10 anos): Vacina dT = SIM | SAT/IGHAT = NÃO\n  - >= 3 doses (>= 10 anos): Vacina dT = SIM | SAT/IGHAT = SIM\n• ATENÇÃO: em imunossuprimidos graves, desnutridos graves ou idosos com alto risco, preferir IGHAT sempre que indicada. Aplicar vacina e IGHAT/SAT em LOCAIS ANATÔMICOS DIFERENTES!",
+    "items": [
+      {
+        "name": "Vacina dT (dupla adulto) — ou dTpa se gestante",
+        "via": "IM",
+        "qty": "0,5 mL (1 dose)",
+        "poso": "Aplicar IM em deltoide (em sítio anatômico diferente da IGHAT/SAT, se ambas indicadas). Orientar completar o esquema de 3 doses quando incerto ou incompleto."
+      },
+      {
+        "name": "Imunoglobulina antitetânica humana (IGHAT) 250 UI (preferencial)",
+        "via": "IM",
+        "qty": "250 UI (1 dose)",
+        "poso": "Indicada nos ferimentos de alto risco com esquema vacinal incerto/< 3 doses ou última dose >= 10 anos (e em imunodeprimidos graves). Na falta de IGHAT, usar SAT 5.000 UI IM (sítio diferente da vacina)."
+      },
+      {
+        "name": "Cuidados locais com a ferida",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Lavagem abundante com SF 0,9%/água corrente e sabão, retirada de corpos estranhos e debridamento de tecido desvitalizado. Não fechar primariamente feridas muito contaminadas."
+      }
+    ]
+  },
+  {
+    "id": "tpl_leptospirose_leve",
+    "name": "Leptospirose — forma leve / ambulatorial (MS Brasil)",
+    "type": "comum",
+    "obs": "INICIAR TRATAMENTO EMPÍRICO diante da suspeita clínica + epidemiologia (enchentes, lama, esgoto, roedores) — NÃO aguardar sorologia!\n• FORMA LEVE (sem icterícia, sem IRA, sem dispneia/hemoptise, sem sangramento, estável e hidratado).\n• CORREÇÃO CRÍTICA: Amoxicilina é de 8/8 HORAS (500 mg VO 8/8h), NUNCA a cada 8 dias!\n• Gestantes/lactantes e < 8–9 anos: EVITAR doxiciclina -> usar Amoxicilina. Profilaxia pós-exposição de alto risco (ex. resgate em enchente): doxiciclina 200 mg VO dose única (ou 200 mg/semana se exposição contínua). Doença de NOTIFICAÇÃO COMPULSÓRIA. Receita em 2 vias (RDC 471/2021).",
+    "items": [
+      {
+        "name": "Doxiciclina 100 mg (1ª escolha em adultos não gestantes)",
+        "via": "VO",
+        "qty": "10 a 14 comprimidos (2 vias)",
+        "poso": "Tomar 1 comprimido (100 mg) VO de 12/12h por 5 a 7 dias (com bastante água e sem deitar por 30 min). EVITAR em gestantes, lactantes e menores de 8–9 anos."
+      },
+      {
+        "name": "Amoxicilina 500 mg (alternativa / gestantes)",
+        "via": "VO",
+        "qty": "15 a 21 cápsulas (2 vias)",
+        "poso": "Tomar 1 cápsula (500 mg) VO de 8/8h por 5 a 7 dias (ideal na gestação ou intolerância à doxiciclina)."
+      },
+      {
+        "name": "Paracetamol 750 mg (ou Dipirona 500 mg) — EVITAR AAS/AINEs!",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Tomar 1 cp VO de 6/6h se febre ou mialgia intensa. PROIBIDO usar AAS e AINEs (risco de hemorragia e lesão renal aguda!)."
+      },
+      {
+        "name": "Hidratação e sinais de alarme obrigatórios",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Repouso e hidratação oral generosa. Retornar IMEDIATAMENTE se icterícia (olhos/pele amarelos), redução da urina, falta de ar, tosse com sangue, sangramentos, vômitos persistentes, tontura ou confusão mental. Reavaliar clinicamente em 48–72 h."
+      }
+    ]
+  },
+  {
+    "id": "tpl_leptospirose_grave",
+    "name": "Leptospirose — forma grave / síndrome de Weil (MS Brasil)",
+    "type": "internamento",
+    "obs": "INTERNAÇÃO IMEDIATA (enfermaria ou UTI se disfunção orgânica): icterícia rubínica, IRA/oligúria, hemorragia pulmonar/hemoptise, plaquetopenia, arritmias, hipotensão ou alteração mental.\n• Tratamento empírico precoce — NÃO aguardar sorologia/PCR! Notificação compulsória imediata.\n• Atenção para reação de Jarisch-Herxheimer nas primeiras horas após antibiótico (monitorar sinais vitais).",
+    "items": [
+      {
+        "name": "Ceftriaxona 1 g (1ª opção prática — escolha 1 esquema EV)",
+        "via": "EV",
+        "qty": "1 a 2 g 24/24h por 7 dias",
+        "poso": "Diluir 1 a 2 g em 100 mL SF 0,9% e infundir EV em 30 min 1x/dia por 7 dias. Alternativas equivalentes (MS Brasil): Penicilina G cristalina 1,5 milhão UI EV 6/6h, Ampicilina 1 g EV 6/6h ou Cefotaxima 1 g EV 6/6h. Alergia grave a beta-lactâmico: Azitromicina 500 mg EV 24/24h."
+      },
+      {
+        "name": "Hidratação venosa e monitorização renal/respiratória",
+        "via": "EV",
+        "qty": "SF 0,9% ou RL conforme volemia",
+        "poso": "Hidratar com cautela (risco de edema/hemorragia pulmonar!). Vigiar diurese horária (alerta se oligúria/IRA não oligúrica com hipocalemia — avaliar diálise precoce!) e SatO2 (suporte ventilatório protetor se síndrome hemorrágica pulmonar)."
+      },
+      {
+        "name": "Exames seriados e cuidados",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma (plaquetas!), ureia, creatinina, Na, K, bilirrubinas, TGO/TGP, CPK, gasometria/lactato, Rx de tórax e ECG. Evitar AAS/AINEs e aminoglicosídeos. Coletar sorologia ELISA IgM (a partir do 7º dia) ou PCR na fase aguda + notificação SINAN."
+      }
+    ]
+  },
+  {
+    "id": "tpl_pe_diabetico_leve",
+    "name": "Pé diabético infectado — infecção leve (IWGDF/IDSA 2023)",
+    "type": "comum",
+    "obs": "CRITÉRIO DE LEVE (IWGDF/IDSA 2023): acometimento apenas de pele/subcutâneo, eritema > 0,5 cm até <= 2 cm ao redor da úlcera, SEM sinais sistêmicos (SIRS), sem isquemia crítica ou suspeita de osteomielite.\n• Cobertura empírica focada em cocos Gram-positivos (S. aureus e estreptococos) por 1 a 2 semanas.\n• Sempre avaliar perfusão arterial (pulsos/ITB) e aliviar carga (offloading)! Não colher swab superficial da ferida. Receita em 2 vias (RDC 471/2021).",
+    "items": [
+      {
+        "name": "Cefalexina 500 mg (escolha 1 opção oral)",
+        "via": "VO",
+        "qty": "28 a 56 cápsulas (2 vias)",
+        "poso": "Tomar 1 cápsula (500 mg) VO de 6/6h por 7 a 14 dias. Alternativas: Amoxicilina + Clavulanato 875/125 mg VO 12/12h (preferir se dúvida de flora mista/uso recente de ATB) ou Clindamicina 300 mg VO 8/8h (alergia a beta-lactâmico ou suspeita de MRSA comunitário)."
+      },
+      {
+        "name": "Cuidados locais, offloading e reavaliação",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Limpeza diária com SF 0,9% e curativo estéril conforme protocolo de feridas. Retirar pressão sobre a úlcera (calçado terapêutico/descarga). Controle glicêmico rigoroso. Reavaliação obrigatória em 48–72 h — retornar antes se eritema > 2 cm, dor intensa, odor fétido, febre ou necrose."
+      }
+    ]
+  },
+  {
+    "id": "tpl_pe_diabetico_grave",
+    "name": "Pé diabético infectado — moderado a grave (IWGDF/IDSA 2023)",
+    "type": "internamento",
+    "obs": "CRITÉRIO (IWGDF/IDSA 2023): MODERADO = eritema > 2 cm ou estruturas profundas (abscesso, fáscia, músculo, tendão, articulação, osso), sem SIRS; GRAVE = sinais sistêmicos/sepse/instabilidade hemodinâmica.\n• INTERNAR + avaliação cirúrgica/vascular urgente (drenagem/debridamento + revascularização se DAP crítica!).\n• CULTURA: colher tecido profundo ou aspirado APÓS limpeza (NUNCA swab superficial!).\n• Cobertura para Pseudomonas APENAS se fator de risco (clima quente, ferida macerada/úmidas crônica, exposição a água ou isolamento prévio). Cobertura para MRSA (vancomicina/linezolida) se alto risco ou choque.",
+    "items": [
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g (1ª escolha em grave/risco Gram- e anaeróbio)",
+        "via": "EV",
+        "qty": "1 frasco de 6/6h",
+        "poso": "Diluir 4,5 g em 100 mL SF 0,9% e infundir EV em 30 min de 6/6h. Alternativas: Cefepime 2 g EV 8/8h + Metronidazol 500 mg EV 8/8h (ou Meropenem 1 g EV 8/8h se choque/ESBL). Se moderado estável sem risco de Pseudomonas: Ceftriaxona 2 g EV 24/24h + Metronidazol 500 mg EV 8/8h (ou Ampicilina-sulbactam)."
+      },
+      {
+        "name": "Vancomicina 500 mg (SE risco de MRSA ou choque séptico)",
+        "via": "EV",
+        "qty": "15–20 mg/kg/dose 12/12h",
+        "poso": "Diluir em 250 mL SF 0,9% e infundir EV em >= 2 h de 12/12h (ajustar por função renal). Alternativa: Linezolida 600 mg EV/VO 12/12h (se IRA grave/nefrotoxicidade)."
+      },
+      {
+        "name": "Propedêutica e suporte cirúrgico",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemoculturas (2 pares) + cultura de tecido profundo no debridamento + Rx do pé (gás/osteomielite) e Doppler arterial. Controle glicêmico basal-bolus (meta 140–180 mg/dL), profilaxia de TEV e hidratação. Duração: 10–14 dias pós-debridamento (até 4–6 semanas se osteomielite sem ressecção completa)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_impetigo_localizado",
+    "name": "Impetigo não bolhoso localizado — tratamento tópico",
+    "type": "comum",
+    "obs": "Indicado para lesões POUCAS e localizadas (sem febre ou comprometimento sistêmico). Crostas melicéricas típicas (S. aureus e S. pyogenes).\n• Descrostamento suave com água morna/sabonete neutro antes de aplicar a pomada.",
+    "items": [
+      {
+        "name": "Mupirocina pomada 2%",
+        "via": "Tópico",
+        "qty": "1 bisnaga (15 g)",
+        "poso": "Aplicar camada fina sobre as lesões limpas 2 a 3x/dia por 5 a 7 dias (alternativa: ácido fusídico creme/pomada 2%)."
+      },
+      {
+        "name": "Higiene e controle de transmissão",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Lavar mãos com frequência, cortar unhas, não coçar/arrancar crostas e não compartilhar toalhas ou fronhas. Afastamento de creche/escola até 24 h após início do tratamento. Retornar se espalhamento rápido, febre ou bolhas extensas."
+      }
+    ]
+  },
+  {
+    "id": "tpl_impetigo_extenso",
+    "name": "Impetigo extenso / bolhoso — antibiótico oral",
+    "type": "comum",
+    "obs": "Indicado para lesões extensas, múltiplas, recorrentes, impetigo bolhoso ou ectima. Receita de antimicrobiano em 2 vias (RDC 471/2021).",
+    "items": [
+      {
+        "name": "Cefalexina 500 mg",
+        "via": "VO",
+        "qty": "28 cápsulas (2 vias)",
+        "poso": "Tomar 1 cápsula (500 mg) VO de 6/6h por 7 dias. Alternativas: Amoxicilina + Clavulanato 875/125 mg VO 12/12h por 7 dias ou, se alergia a beta-lactâmico/suspeita de MRSA comunitário, Clindamicina 300 mg VO 8/8h (ou SMX-TMP 800/160 mg VO 12/12h) por 7 dias."
+      },
+      {
+        "name": "Cuidados locais e sinais de alarme",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Limpeza diária com água morna e sabonete suave; manter lesões cobertas se drenagem. Retornar se febre, eritema expansivo (celulite), dor desproporcional ou falta de melhora em 48–72 h."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tinea_corporis_alta",
+    "name": "Tinea corporis (dermatofitose) — tópico ou sistêmico",
+    "type": "comum",
+    "obs": "Placa eritemato-descamativa anular com borda ativa elevada e clareamento central.\n• ATENÇÃO: NÃO prescrever corticoide tópico isolado ou combinado (causa tinea incognito e piora/mascara a infecção!).\n• Tratamento oral reservado para lesões extensas, múltiplas, foliculares, imunossuprimidos ou refratárias ao tópico.",
+    "items": [
+      {
+        "name": "Terbinafina creme 1% (1ª escolha tópica — localizada)",
+        "via": "Tópico",
+        "qty": "1 bisnaga (20 g)",
+        "poso": "Aplicar camada fina sobre a lesão e 2 cm ao redor da borda 1 a 2x/dia por 2 a 4 semanas (manter por cerca de 1 semana após desaparecimento visível). Alternativa: clotrimazol/miconazol creme 2x/dia por 2–4 semanas."
+      },
+      {
+        "name": "Terbinafina 250 mg (APENAS se extensa, múltipla ou refratária)",
+        "via": "VO",
+        "qty": "14 a 28 comprimidos",
+        "poso": "Tomar 1 comprimido (250 mg) VO 1x/dia por 2 a 4 semanas (alternativa: itraconazol 100–200 mg VO/dia por 1–2 semanas). Avaliar hepatopatia prévia e interações."
+      },
+      {
+        "name": "Orientações de prevenção",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Manter a pele seca, usar roupas leves e evitar compartilhar toalhas/roupas de cama. Investigar contato com animais domésticos (cães/gatos) ou tinea pedis concomitante. Evitar cremes com corticoide!"
+      }
+    ]
+  },
+  {
+    "id": "tpl_dermatite_atopica_alta",
+    "name": "Dermatite atópica — controle de crise e barreira (AAD 2024)",
+    "type": "comum",
+    "obs": "DIRETRIZ AAD 2024:\n• BASE DO TRATAMENTO (uso diário contínuo): hidratação generosa com emolientes sem fragrância logo após banho morno curto.\n• CRISE: corticoide tópico ajustado à região anatômica (baixa potência em face/dobras; média/alta potência em tronco/membros — NUNCA usar corticoide potente na face, pálpebras ou dobras!).\n• Se crises frequentes/face/poupador de corticoide: tacrolimo tópico (terapia proativa 2x/semana). Casos moderados-graves refratários: encaminhar dermatologia (biológicos como dupilumabe).",
+    "items": [
+      {
+        "name": "Emoliente / hidratante neutro sem fragrância",
+        "via": "Tópico",
+        "qty": "1 frasco (400–500 mL)",
+        "poso": "Aplicar generosamente em todo o corpo pelo menos 2x/dia e imediatamente (até 3 min) após o banho morno curto com sabonete syndet/suave."
+      },
+      {
+        "name": "Hidrocortisona creme 1% (face, pescoço e dobras)",
+        "via": "Tópico",
+        "qty": "1 bisnaga (20 g)",
+        "poso": "Aplicar camada fina nas lesões ativas de pele fina (face, axilas, virilha, dobras) 1 a 2x/dia por 7 a 14 dias na crise. Alternativa sem risco de atrofia: Tacrolimo pomada 0,03% ou 0,1% 2x/dia."
+      },
+      {
+        "name": "Furoato de mometasona creme 0,1% (tronco e membros)",
+        "via": "Tópico",
+        "qty": "1 bisnaga (20 g)",
+        "poso": "Aplicar camada fina nas placas ativas de tronco/extremidades 1x/dia por 7 a 14 dias (NÃO aplicar em face/genitália/dobras). Reduzir gradualmente ao melhorar."
+      },
+      {
+        "name": "Hidroxizina 25 mg (adjuvante apenas se prurido noturno intenso)",
+        "via": "VO",
+        "qty": "20 comprimidos",
+        "poso": "Tomar 1 comprimido (25 mg) VO à noite se prurido impedir o sono (anti-histamínico sedativo; não trata a inflamação da dermatite — cautela em idosos)."
+      },
+      {
+        "name": "Sinais de infecção secundária e prevenção",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "Evitar banhos quentes/demorados, buchas, amaciantes perfumados e roupas de lã/sintéticas direto na pele. Retornar se crostas amareladas, pus, vesículas agrupadas dolorosas (eczema herpético!) ou febre."
+      }
+    ]
+  },
+  {
+    "id": "tpl_pitiriase_versicolor_alta",
+    "name": "Pitiríase versicolor — tópico e opção sistêmica",
+    "type": "comum",
+    "obs": "Micose superficial recorrente (Malassezia spp.) com máculas hipocrômicas, hipercrômicas ou eritematosas com descamação furfurácea (sinal de Zireli positivo).\n• AVISAR O PACIENTE: a normalização da cor da pele (repigmentação das manchas claras) leva SEMANAS A MESES após o fim do fungo — não significa falha terapêutica!",
+    "items": [
+      {
+        "name": "Cetoconazol xampu 2% (1ª escolha tópica)",
+        "via": "Tópico / banho",
+        "qty": "1 frasco (100 mL)",
+        "poso": "Aplicar sobre as áreas acometidas (tronco, ombros, pescoço, braços) durante o banho, deixar agir por 5 a 10 minutos e enxaguar, 1x/dia por 3 a 5 dias. Alternativa: Sulfeto de selênio 2,5% loção/xampu por 10 min/dia x 7 dias."
+      },
+      {
+        "name": "Itraconazol 100 mg (ou Fluconazol 150 mg — se extensa ou refratária)",
+        "via": "VO",
+        "qty": "10 cápsulas (itraconazol) ou 2–4 cápsulas (fluconazol)",
+        "poso": "Itraconazol: 200 mg (2 cápsulas) VO 1x/dia por 5 a 7 dias junto à refeição. Alternativa: Fluconazol 300 mg VO 1x/semana por 2 semanas (ou 400 mg dose única). Checar interações medicamentosas."
+      },
+      {
+        "name": "Orientações de manutenção e pigmentação",
+        "via": "Orientações",
+        "qty": "-",
+        "poso": "A cor da pele demora semanas a meses para uniformizar mesmo após cura da infecção. Em caso de recidiva frequente (clima quente/oleosidade), usar cetoconazol 2% xampu 1x/semana como manutenção profilática. Evitar óleos corporais gordurosos."
       }
     ]
   }
