@@ -1603,11 +1603,12 @@
     }
 
     function escapeHtml(str = '') {
-      return String(str)
+      return String(str ?? '')
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
     }
 
     function refreshIcons() {
@@ -1655,12 +1656,29 @@
       return data;
     }
 
+    const SEEN_KEY = 'prontim_repo_seen_v1';
+    const REPO_SOURCES = [['medications', 'remedios'], ['templates', 'receitas'], ['diseases', 'pathos']];
+
+    function seedRepoSeen(sourceArrays) {
+      const seen = {};
+      REPO_SOURCES.forEach(([key]) => {
+        const arr = sourceArrays[key];
+        if (!Array.isArray(arr)) return;
+        arr
+          .filter((x) => x && typeof x.name === 'string' && typeof x.id === 'string' && /^[\w-]+$/.test(x.id))
+          .forEach((item) => {
+            seen[key + ':' + item.id] = JSON.stringify(item);
+          });
+      });
+      try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (_) {}
+    }
+
     async function loadExternalDataJson() {
-      if (window.location.protocol === 'file:') return false;
+      if (window.location.protocol === 'file:') return { loaded: false, seeded: false };
       const fetchJson = async (paths) => {
         for (const p of paths) {
           try {
-            const res = await fetch(p, { cache: 'no-store' });
+            const res = await fetch(p, { cache: 'no-cache' });
             if (res.ok) return await res.json();
           } catch (_) {}
         }
@@ -1681,16 +1699,20 @@
           diseases
         });
         saveData();
-        return true;
+        const allLoaded = Array.isArray(meds) && Array.isArray(tpls) && Array.isArray(diseases);
+        if (allLoaded) {
+          seedRepoSeen({ medications: meds, templates: tpls, diseases });
+        }
+        return { loaded: true, seeded: allLoaded };
       }
 
       const legacy = await fetchJson(['./dados/data.json', './data.json']);
       if (legacy) {
         state.data = normalizeData(legacy);
         saveData();
-        return true;
+        return { loaded: true, seeded: false };
       }
-      return false;
+      return { loaded: false, seeded: false };
     }
 
     // Traz para o navegador os itens novos ou alterados de dados/*.json.
@@ -1698,34 +1720,56 @@
     async function syncRepoData() {
       const result = { added: 0, updated: 0 };
       if (window.location.protocol === 'file:') return result;
-      const SEEN_KEY = 'prontim_repo_seen_v1';
       let seen = {};
       try { seen = JSON.parse(localStorage.getItem(SEEN_KEY) || '{}') || {}; } catch (_) {}
-      const sources = [['medications', 'remedios'], ['templates', 'receitas'], ['diseases', 'pathos']];
-      for (const [key, file] of sources) {
-        let repo;
-        try {
-          const res = await fetch('./dados/' + file + '.json', { cache: 'no-store' });
-          if (!res.ok) continue;
-          repo = await res.json();
-        } catch (_) { continue; }
-        if (!Array.isArray(repo)) continue;
+      let seenChanged = false;
+
+      const fetched = await Promise.all(
+        REPO_SOURCES.map(async ([key, file]) => {
+          try {
+            const res = await fetch('./dados/' + file + '.json', { cache: 'no-cache' });
+            if (!res.ok) return [key, null];
+            const repo = await res.json();
+            return [key, Array.isArray(repo) ? repo : null];
+          } catch (_) {
+            return [key, null];
+          }
+        })
+      );
+
+      for (const [key, repo] of fetched) {
+        if (!repo) continue;
         const local = state.data[key];
+        const indexById = new Map();
+        for (let i = 0; i < local.length; i++) {
+          const id = local[i] && local[i].id;
+          if (id) indexById.set(id, i);
+        }
         repo
           .filter((x) => x && typeof x.name === 'string' && typeof x.id === 'string' && /^[\w-]+$/.test(x.id))
           .forEach((item) => {
             const sig = JSON.stringify(item);
             const mark = key + ':' + item.id;
-            const idx = local.findIndex((x) => x.id === item.id);
+            const idx = indexById.has(item.id) ? indexById.get(item.id) : -1;
             if (idx === -1) {
-              if (seen[mark] === undefined) { local.push(item); result.added++; }
+              if (seen[mark] === undefined) {
+                indexById.set(item.id, local.length);
+                local.push(item);
+                result.added++;
+              }
             } else if (seen[mark] !== undefined && seen[mark] !== sig && JSON.stringify(local[idx]) === seen[mark]) {
-              local[idx] = item; result.updated++;
+              local[idx] = item;
+              result.updated++;
             }
-            seen[mark] = sig;
+            if (seen[mark] !== sig) {
+              seen[mark] = sig;
+              seenChanged = true;
+            }
           });
       }
-      try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (_) {}
+      if (seenChanged) {
+        try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (_) {}
+      }
       if (result.added || result.updated) saveData();
       return result;
     }
@@ -1742,8 +1786,8 @@
             }
           } catch (_) {}
         } else {
-          const loaded = await loadExternalDataJson();
-          if (!loaded) {
+          const ext = await loadExternalDataJson();
+          if (!ext.loaded) {
             state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
           }
           const deprecatedIds = new Set([
@@ -1782,7 +1826,9 @@
             }
           } catch (_) {}
           saveData();
-          try { await syncRepoData(); } catch (_) {}
+          if (!ext.seeded) {
+            try { await syncRepoData(); } catch (_) {}
+          }
         }
       } catch (e) {
         state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
@@ -4608,10 +4654,11 @@
         grid.innerHTML = '<div class="col-span-full text-center text-xs text-slate-400 py-8">Nenhum protocolo encontrado.</div>';
         return;
       }
+      const tplById = new Map((state.data.templates || []).map((t) => [t.id, t]));
       grid.innerHTML = list.map((d) => {
         const tids = getDiseaseTemplateIds(d);
         const linkedBadges = RX_CATEGORIES.map((cat) => {
-          const tpl = tids[cat] ? (state.data.templates || []).find((t) => t.id === tids[cat]) : null;
+          const tpl = tids[cat] ? tplById.get(tids[cat]) : null;
           if (!tpl) return '';
           return `<span class="text-[11px] font-semibold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">${escapeHtml(RX_CATEGORY_LABELS[cat])}: ${(tpl.items || []).length} item(ns)</span>`;
         }).filter(Boolean).join('');

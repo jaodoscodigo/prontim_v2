@@ -1,5 +1,5 @@
 // Service worker do Prontim: permite instalar como app e abrir sem internet depois do 1º acesso.
-const VERSION = 'prontim-v5';
+const VERSION = 'prontim-v6';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 // Só estes hosts externos (scripts e fontes do app) são guardados no cache.
 const CACHEABLE_HOSTS = ['cdn.tailwindcss.com', 'unpkg.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
@@ -23,7 +23,12 @@ function isCacheableExternal(url) {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
-  const url = new URL(req.url);
+  let url;
+  try {
+    url = new URL(req.url);
+  } catch {
+    return;
+  }
   if (url.origin === self.location.origin && url.pathname.includes('/api/')) return;
 
   if (url.origin !== self.location.origin) {
@@ -32,7 +37,7 @@ self.addEventListener('fetch', (event) => {
       caches.open(VERSION).then(async (cache) => {
         const cached = await cache.match(req);
         const network = fetch(req)
-          .then((res) => { if (res && (res.ok || res.type === 'opaque')) cache.put(req, res.clone()); return res; })
+          .then((res) => { if (res && (res.status === 200 || res.type === 'opaque')) cache.put(req, res.clone()); return res; })
           .catch(() => cached);
         return cached || network;
       })
@@ -44,7 +49,10 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(req)
       .then((res) => {
-        if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
+        if (res && res.status === 200 && res.type === 'basic') {
+          const copy = res.clone();
+          caches.open(VERSION).then((c) => c.put(req, copy));
+        }
         return res;
       })
       .catch(() => caches.match(req).then((r) => r || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error())))

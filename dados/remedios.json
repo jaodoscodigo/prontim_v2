@@ -1640,14 +1640,6 @@
     "poso": "50 g (1 g/kg) VO ou por SNG, dose única."
   },
   {
-    "id": "m_ciprofloxacino_500",
-    "name": "Ciprofloxacino 500 mg",
-    "via": "VO",
-    "qty": "6 comprimidos",
-    "cls": "Antibiótico (quinolona)",
-    "poso": "500 mg VO de 12/12h por 3 a 5 dias."
-  },
-  {
     "id": "m_racecadotrila_100",
     "name": "Racecadotrila 100 mg",
     "via": "VO",
@@ -1670,14 +1662,6 @@
     "qty": "1 caixa",
     "cls": "Antiflatulento",
     "poso": "125 mg (1 comprimido) VO 1x/dia por até 5 dias."
-  },
-  {
-    "id": "m_sro",
-    "name": "Sais de reidratação oral (SRO)",
-    "via": "VO",
-    "qty": "10 sachês",
-    "cls": "Reidratação",
-    "poso": "Diluir 1 sachê em 1 L de água; ingerir aos poucos, repondo 1,5 a 2x o volume perdido nas fezes em 24 h."
   },
   {
     "id": "m_pralidoxima_200",
@@ -2814,5 +2798,205 @@
     "qty": "1 frasco (120 mL)",
     "cls": "Antifúngico/queratolítico tópico",
     "poso": "Pitiríase versicolor (alternativa ao cetoconazol 2%): aplicar nas lesões, deixar agir por 10 minutos e enxaguar bem, 1x/dia por 7 dias. Evitar mucosas e genitália."
+  },
+  {
+    "id": "m_icatibanto_30",
+    "name": "Icatibanto 30 mg/3 mL (seringa preenchida)",
+    "via": "SC",
+    "qty": "1 seringa (30 mg)",
+    "cls": "Antagonista de receptor B2 da bradicinina",
+    "poso": "Angioedema hereditário (1ª linha) ou IECA-AE grave (off-label/resgate): 30 mg SC lento no abdome. Pode repetir após ≥ 6 h se necessário (máx. 3 doses/24 h)."
+  },
+  {
+    "id": "m_c1_inh_ev",
+    "name": "Concentrado de inibidor de C1 (C1-INH)",
+    "via": "EV",
+    "qty": "20 UI/kg",
+    "cls": "Repositor de inibidor de C1-esterase",
+    "poso": "Crise aguda de angioedema hereditário (1ª linha, especialmente laríngeo): 20 UI/kg EV lento."
+  },
+  {
+    "id": "m_fexofenadina_180",
+    "name": "Fexofenadina 180 mg",
+    "via": "VO",
+    "qty": "7 comprimidos",
+    "cls": "Anti-histamínico H1 de 2ª geração",
+    "poso": "1 comprimido VO 1x/dia por 5 a 7 dias (urticária/angioedema histaminérgico sem anafilaxia)."
+  },
+  {
+    "id": "m_cloroquina_150",
+    "name": "Cloroquina 150 mg base",
+    "via": "VO",
+    "qty": "10 comprimidos",
+    "cls": "Antimalárico (4-aminoquinolina)",
+    "poso": "Malária por P. vivax (≥ 60 kg): 600 mg base (4 comp) D1, 450 mg (3 comp) D2 e 450 mg (3 comp) D3, após refeição."
+  },
+  {
+    "id": "m_tafenoquina_150",
+    "name": "Tafenoquina 150 mg",
+    "via": "VO",
+    "qty": "2 comprimidos (300 mg)",
+    "cls": "Antimalárico (8-aminoquinolina — dose única)",
+    "poso": "P. vivax c/ G6PD alta (≥ 6,1 UI/gHb) e ≥ 35 kg: 300 mg VO dose única no D1/D2 com cloroquina (Guia MS 2026). Contraindicada em gestantes/lactantes (< 1 mês) e G6PD < 6,1."
+  },
+  {
+    "id": "m_primaquina_15",
+    "name": "Primaquina 15 mg",
+    "via": "VO",
+    "qty": "14 comp (7 d) ou 24 comp (8 sem)",
+    "cls": "Antimalárico (8-aminoquinolina)",
+    "poso": "P. vivax conforme G6PD (MS 2026): intermediária (4,1–6,0) 0,5 mg/kg/dia x 7 d; baixa (≤ 4,0) 0,75 mg/kg/sem x 8 sem. Proibida em gestantes."
+  },
+  {
+    "id": "m_artemeter_lumefantrina",
+    "name": "Artemeter 20 mg + Lumefantrina 120 mg",
+    "via": "VO",
+    "qty": "24 comprimidos",
+    "cls": "Antimalárico (ACT)",
+    "poso": "P. falciparum não complicada (≥ 35 kg): 4 comp VO em 0h, 8h, 24h, 36h, 48h e 60h com alimento gorduroso."
+  },
+  {
+    "id": "m_artesunato_60_ev",
+    "name": "Artesunato 60 mg (pó p/ injeção)",
+    "via": "EV / IM",
+    "qty": "2,4 mg/kg/dose",
+    "cls": "Antimalárico parenteral (malária grave)",
+    "poso": "1ª linha malária grave (Guia MS 2026): 2,4 mg/kg EV em 0h, 12h e 24h, depois 1x/dia até melhora/VO (seguido de ACT completo por 3 d)."
+  },
+  {
+    "id": "m_concentrado_hemacias",
+    "name": "Concentrado de hemácias (CH)",
+    "via": "EV (equipo c/ filtro)",
+    "qty": "1 unidade (~250–300 mL)",
+    "cls": "Hemocomponente eritrocitário",
+    "poso": "Estratégia restritiva (AABB 2023/MS): Hb < 7,0 g/dL (geral/UTI), < 7,5 g/dL (cardíaca), < 8,0 g/dL (cardiopata/ortopédico). Infundir em 60–120 min (máx. 4 h), acesso exclusivo. Eleva Hb em ~1–1,5 g/dL."
+  },
+  {
+    "id": "m_concentrado_plaquetas",
+    "name": "Concentrado de plaquetas (CP)",
+    "via": "EV (equipo c/ filtro)",
+    "qty": "1 U/10 kg (ou 1 aférese)",
+    "cls": "Hemocomponente plaquetário",
+    "poso": "Limiares AABB/ICTMG 2025: < 10.000/mm³ (profilaxia/CVC compressível), < 20.000/mm³ (punção lombar/febre), < 50.000/mm³ (sangramento GI/GU ou cirurgia maior), < 100.000/mm³ (SNC/neuro/oftalmo). Infundir em 20–30 min."
+  },
+  {
+    "id": "m_crioprecipitado",
+    "name": "Crioprecipitado (Crio)",
+    "via": "EV (equipo c/ filtro)",
+    "qty": "1 U/10 kg (pool 8–10 U)",
+    "cls": "Hemocomponente (fibrinogênio/fator VIII)",
+    "poso": "Sangramento ativo com fibrinogênio < 150 mg/dL (HPP < 200 mg/dL), CIVD ou transfusão maciça. Infundir em 15–30 min após descongelar."
+  },
+  {
+    "id": "m_plasma_fresco_congelado",
+    "name": "Plasma fresco congelado (PFC)",
+    "via": "EV (equipo c/ filtro)",
+    "qty": "10 a 15 mL/kg",
+    "cls": "Hemocomponente plasmático",
+    "poso": "Sangramento ativo/procedimento invasivo com INR > 1,5 ou TTPa > 1,5×, transfusão maciça (1:1:1), PTT ou varfarina apenas se PCC 4F indisponível. Não usar como expansor volêmico."
+  },
+  {
+    "id": "m_atropina_colirio_1",
+    "name": "Atropina 1% colírio oftálmico (10 mg/mL — uso SL paliativo)",
+    "via": "Sublingual (SL)",
+    "qty": "1 frasco (5 mL)",
+    "cls": "Anticolinérgico (paliativos)",
+    "poso": "Broncorreia / hipersalivação / sororoca (cuidados paliativos): pingar 1 a 2 gotas sublingual ou na mucosa jugal de 4/4h a 6/6h."
+  },
+  {
+    "id": "m_morfina_vo_10",
+    "name": "Morfina 10 mg (comprimido liberação imediata)",
+    "via": "VO",
+    "qty": "Conforme receita amarela",
+    "cls": "Opioide forte",
+    "poso": "Cuidados paliativos (virgem de opioide): 5 a 10 mg VO de 4/4h (resgate 10–15% da dose diária). Sempre associar laxativo profilático. Cautela/evitar em ClCr < 30 mL/min."
+  },
+  {
+    "id": "m_doxilamina_piridoxina",
+    "name": "Doxilamina 10 mg + Piridoxina 10 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Antiemético (1ª linha na gestação)",
+    "poso": "Náuseas e vômitos da gestação / hiperêmese leve (ACOG/FEBRASGO): 2 comprimidos VO ao deitar (ajustar até 4 comp/dia: 1 manhã, 1 tarde, 2 noite)."
+  },
+  {
+    "id": "m_fomepizol_1_5g",
+    "name": "Fomepizol 1,5 g/1,5 mL (1.000 mg/mL)",
+    "via": "EV",
+    "qty": "1 frasco (1,5 g/1,5 mL) em 100 mL SF 0,9% ou SG 5%",
+    "cls": "Antídoto (inibidor da ADH — metanol/etilenoglicol)",
+    "poso": "Ataque: 15 mg/kg EV em 30 min (concentração final diluída: 15 mg/mL). Manutenção: 10 mg/kg EV 12/12h por 4 doses; se > 48 h, 15 mg/kg EV 12/12h. Hemodiálise: 1 mg/kg/h em infusão contínua OU 10 mg/kg EV 4/4h durante a sessão (repetir se > 1–3 h desde a última dose)."
+  },
+  {
+    "id": "m_etanol_ev_10",
+    "name": "Etanol absoluto 99,5% (solução EV a 10%)",
+    "via": "EV",
+    "qty": "100 mL (10 amp de 10 mL) + 900 mL SG 5%",
+    "cls": "Antídoto alternativo (metanol/etilenoglicol)",
+    "poso": "Ataque: 8 mL/kg da solução a 10% (800 mg/kg) EV em 30–60 min. Manutenção contínua: 0,8–1,3 mL/kg/h (não alcoolista), 1,5 mL/kg/h (etilista crônico) ou 2,5–3,5 mL/kg/h em hemodiálise. Alvo: etanolemia 100–150 mg/dL. Monitorar glicemia capilar horária e nível de consciência."
+  },
+  {
+    "id": "m_acido_folinico_ev_50",
+    "name": "Ácido folínico (leucovorina) 50 mg EV",
+    "via": "EV",
+    "qty": "50 mg (ou 1 mg/kg) de 4/4h",
+    "cls": "Cofator (intoxicação por metanol)",
+    "poso": "50 mg (ou 1 mg/kg; máx. 50 mg) EV de 4/4h por 24–48 h (acelera a conversão hepática do ácido fórmico em CO2 e água). Alternativa se indisponível: ácido fólico 50 mg EV 4/4h."
+  },
+  {
+    "id": "m_piridoxina_ev_50",
+    "name": "Piridoxina (Vitamina B6) 50 mg EV",
+    "via": "EV",
+    "qty": "50 mg de 6/6h",
+    "cls": "Cofator (intoxicação por etilenoglicol)",
+    "poso": "50 mg EV de 6/6h até resolução da acidose e queda do etilenoglicol < 20 mg/dL (desvia o metabolismo do glicoxilato para vias menos tóxicas). Associar à tiamina 100 mg EV 6/6h."
+  },
+  {
+    "id": "m_buprenorfina_sl_2",
+    "name": "Buprenorfina 2 mg sublingual",
+    "via": "SL",
+    "qty": "Comprimidos sublinguais de 2 mg",
+    "cls": "Agonista opioide parcial (abstinência de opioides)",
+    "poso": "INICIAR SOMENTE COM COWS >= 8–12 (risco de abstinência precipitada!). Opioides de ação curta: aguardar >= 12 h; metadona: aguardar >= 36–72 h. Dose inicial: 2–4 mg SL (até 8 mg se grave); repetir 2–4 mg em 1–2 h se sintomas persistentes (habitual dia 1: 8–16 mg SL)."
+  },
+  {
+    "id": "m_metadona_vo_10",
+    "name": "Metadona 10 mg",
+    "via": "VO",
+    "qty": "Comprimidos de 10 mg (uso hospitalar/controlado)",
+    "cls": "Agonista opioide total de ação longa (abstinência)",
+    "poso": "Inicial: 5–10 mg VO (ou 10–20 mg se moderada/grave e tolerância confirmada). Reavaliar em 2–4 h (pode repetir 5–10 mg; máx. habitual dia 1: 30–40 mg/dia). Atenção: meia-vida longa (risco de acúmulo e depressão respiratória tardia), checar ECG/QTc e evitar benzodiazepínicos."
+  },
+  {
+    "id": "m_fenilefrina_10",
+    "name": "Fenilefrina 10 mg/mL (preparo intracavernoso — priapismo)",
+    "via": "Intracavernosa",
+    "qty": "1 mL (10 mg) diluído em 99 mL SF 0,9% (100 mcg/mL)",
+    "cls": "Agonista alfa-1 (priapismo isquêmico)",
+    "poso": "AUA/SMSNA: diluir 1 mL (10 mg) em 99 mL SF 0,9% (= 100 mcg/mL; faixa aceita 100–500 mcg/mL). Injetar 100–200 mcg (1–2 mL da solução de 100 mcg/mL) no corpo cavernoso a cada 3–5 min após aspiração/irrigação; máx. 1 mg em 1 hora. Monitorar PA, FC e ECG durante e por >= 60 min após!"
+  },
+  {
+    "id": "m_lidocaina_geleia_2",
+    "name": "Lidocaína geleia 2% (estéril)",
+    "via": "Tópico / uretral",
+    "qty": "1 bisnaga (30 g)",
+    "cls": "Anestésico local / lubrificante",
+    "poso": "Aplicar topicamente na glande/prepúcio (parafimose) ou na uretra antes de sondagem vesical delicada (aguardar 3–5 min para analgesia local)."
+  },
+  {
+    "id": "m_famotidina_20",
+    "name": "Famotidina 20 mg",
+    "via": "VO",
+    "qty": "20 a 30 comprimidos",
+    "cls": "Antagonista H2 (seguro na gestação)",
+    "poso": "DRGE/dispepsia na gestação (2ª linha): 20 mg VO de 12/12h antes das refeições ou ao deitar. Ajustar se DRC grave (ClCr < 50 mL/min)."
+  },
+  {
+    "id": "m_rasburicase_3",
+    "name": "Rasburicase (urate-oxidase recombinante)",
+    "via": "EV",
+    "qty": "3 mg (dose fixa) ou 0,15–0,2 mg/kg em 50 mL SF 0,9%",
+    "cls": "Hipouricemiante enzimático (síndrome de lise tumoral)",
+    "poso": "Infundir EV em 30 min (não misturar com outras drogas). Dose única fixa de 3 mg (eficaz na maioria dos adultos) ou 0,15–0,2 mg/kg; repetir apenas se ácido úrico permanecer elevado. CONTRAINDICADA EM DEFICIÊNCIA DE G6PD! Coletar ácido úrico em tubo resfriado/gelo (evita falso-baixo in vitro)."
   }
 ]
