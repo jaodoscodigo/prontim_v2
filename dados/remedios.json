@@ -397,7 +397,7 @@
     "via": "EV",
     "qty": "125 a 250 mL (12,5–25 g)",
     "cls": "Solução glicosada",
-    "poso": "Hipoglicemia no adulto (1ª escolha — menor risco de hiperglicemia rebote e necrose por extravasamento que D50W): 125–250 mL EV (12,5–25 g). Reavaliar HGT em 15 min. Em etilistas/desnutridos, associar tiamina EV/IM sem atrasar o resgate glicêmico."
+    "poso": "Hipoglicemia no adulto (1ª escolha): 125–250 mL EV (12,5–25 g). Reavaliar HGT em 15 min. Em etilistas/desnutridos, associar tiamina EV/IM sem atrasar o resgate glicêmico."
   },
   {
     "id": "m_metoprolol_ev_5",
@@ -2605,7 +2605,7 @@
     "via": "VO",
     "qty": "1 comprimido/dia durante o tratamento",
     "cls": "Vitamina / profilaxia de neuropatia por isoniazida",
-    "poso": "50 mg VO 1x/dia (MS Brasil — NI nº 16/2024): indicada em TB-HIV, gestantes, diabetes, desnutrição, etilismo e TPT com isoniazida. Na neuropatia já instalada: 50 a 100 mg/dia conforme resposta."
+    "poso": "50 mg VO 1x/dia: indicada em TB-HIV, gestantes, diabetes, desnutrição, etilismo e TPT com isoniazida. Na neuropatia já instalada: 50 a 100 mg/dia conforme resposta."
   },
   {
     "id": "m_rifaximina_550",
@@ -2632,12 +2632,20 @@
     "poso": "Crise hemorroidária aguda: 2 cp (1.000 mg) VO 8/8h por 4 dias; depois 2 cp (1.000 mg) VO 12/12h por 3 dias (ou 1 cp 12/12h na manutenção). Recomendação condicional (ASCRS 2024)."
   },
   {
-    "id": "m_lidocaina_hidrocort_pomada",
-    "name": "Policresuleno 50 mg/g + Cinchocaína 10 mg/g (ou Lidocaína 5% + Hidrocortisona 0,25–1%)",
+    "id": "m_policresuleno_cinchocaina_pomada",
+    "name": "Policresuleno 50 mg/g + Cinchocaína 10 mg/g",
     "via": "Tópico retal",
     "qty": "1 bisnaga",
-    "cls": "Pomada proctológica (anestésico local +/- corticoide)",
-    "poso": "Aplicar pequena quantidade (1 polpa digital) na região perianal 2 a 3x/dia. Se contiver corticoide tópico: limitar a no máximo 7 dias (risco de atrofia/maceração perianal!)."
+    "cls": "Pomada proctológica",
+    "poso": "Aplicar pequena quantidade (1 polpa digital) na região perianal 2 a 3x/dia."
+  },
+  {
+    "id": "m_lidocaina_hidrocort_pomada",
+    "name": "Lidocaína 5% + Hidrocortisona 0,25–1%",
+    "via": "Tópico retal",
+    "qty": "1 bisnaga",
+    "cls": "Pomada proctológica (anestésico local + corticoide)",
+    "poso": "Aplicar pequena quantidade (1 polpa digital) na região perianal 2 a 3x/dia por no máximo 7 dias (risco de atrofia/maceração perianal)."
   },
   {
     "id": "m_norfloxacino_400",
@@ -2669,7 +2677,7 @@
     "via": "EV",
     "qty": "1 a 2 frascos (500 a 1.000 mg)",
     "cls": "Ferro parenteral",
-    "poso": "Reposição rápida (máx. 1.000 mg ou 20 mg/kg por semana): diluir 500–1.000 mg em 100–250 mL SF 0,9% e infundir EV em 15 min. ALERTA (AGA 2024): risco de hipofosfatemia mediada por FGF-23 — monitorar fosfato sérico, sobretudo em doses repetidas."
+    "poso": "Reposição rápida (máx. 1.000 mg ou 20 mg/kg por semana): diluir 500–1.000 mg em 100–250 mL SF 0,9% e infundir EV em 15 min. ALERTA: risco de hipofosfatemia mediada por FGF-23 — monitorar fosfato sérico, sobretudo em doses repetidas."
   },
   {
     "id": "m_sacarato_ferrico_100",
@@ -2693,7 +2701,7 @@
     "via": "SC",
     "qty": "Frasco 10 mL ou caneta 3 mL",
     "cls": "Insulina de ação intermediária (basal)",
-    "poso": "Controle glicêmico hospitalar (ADA 2024): cerca de 50% da dose total diária (0,2–0,5 UI/kg/dia), dividida em 1 a 2 aplicações SC (antes do café e ao deitar). Evitar esquema isolado de correção (sliding scale)."
+    "poso": "Controle glicêmico hospitalar: cerca de 50% da dose total diária (0,2–0,5 UI/kg/dia), dividida em 1 a 2 aplicações SC (antes do café e ao deitar). Evitar esquema isolado de correção (sliding scale)."
   },
   {
     "id": "m_insulina_glargina_100",
@@ -2701,7 +2709,7 @@
     "via": "SC",
     "qty": "Caneta 3 mL ou frasco 10 mL",
     "cls": "Insulina análoga de ação longa (basal)",
-    "poso": "Controle glicêmico hospitalar (ADA 2024): cerca de 50% da dose total diária (0,2–0,5 UI/kg/dia) SC 1x/dia no mesmo horário (reduz risco de hipoglicemia noturna vs NPH). Alvo internado: 140–180 mg/dL."
+    "poso": "Controle glicêmico hospitalar: cerca de 50% da dose total diária (0,2–0,5 UI/kg/dia) SC 1x/dia no mesmo horário (reduz risco de hipoglicemia noturna vs NPH). Alvo internado: 140–180 mg/dL."
   },
   {
     "id": "m_bicarbonato_sodio_po",
@@ -2725,7 +2733,7 @@
     "via": "VO",
     "qty": "30 comprimidos (receita de controle especial C1)",
     "cls": "Antidepressivo tetracíclico (antagonista 5-HT2A)",
-    "poso": "Acatisia induzida por antipsicóticos (1ª linha em meta-análises recentes): 15 mg VO à noite (dose baixa). CUIDADO: doses > 30 mg/dia podem paradoxalmente piorar a acatisia!"
+    "poso": "Acatisia induzida por antipsicóticos (1ª linha): 15 mg VO à noite (dose baixa). CUIDADO: doses > 30 mg/dia podem paradoxalmente piorar a acatisia!"
   },
   {
     "id": "m_soro_antitetanico_5000",
@@ -2837,7 +2845,7 @@
     "via": "VO",
     "qty": "2 comprimidos (300 mg)",
     "cls": "Antimalárico (8-aminoquinolina — dose única)",
-    "poso": "P. vivax c/ G6PD alta (≥ 6,1 UI/gHb) e ≥ 35 kg: 300 mg VO dose única no D1/D2 com cloroquina (Guia MS 2026). Contraindicada em gestantes/lactantes (< 1 mês) e G6PD < 6,1."
+    "poso": "P. vivax c/ G6PD alta (≥ 6,1 UI/gHb) e ≥ 35 kg: 300 mg VO dose única no D1/D2 com cloroquina. Contraindicada em gestantes/lactantes (< 1 mês) e G6PD < 6,1."
   },
   {
     "id": "m_primaquina_15",
@@ -2845,7 +2853,7 @@
     "via": "VO",
     "qty": "14 comp (7 d) ou 24 comp (8 sem)",
     "cls": "Antimalárico (8-aminoquinolina)",
-    "poso": "P. vivax conforme G6PD (MS 2026): intermediária (4,1–6,0) 0,5 mg/kg/dia x 7 d; baixa (≤ 4,0) 0,75 mg/kg/sem x 8 sem. Proibida em gestantes."
+    "poso": "P. vivax conforme G6PD: intermediária (4,1–6,0) 0,5 mg/kg/dia x 7 d; baixa (≤ 4,0) 0,75 mg/kg/sem x 8 sem. Proibida em gestantes."
   },
   {
     "id": "m_artemeter_lumefantrina",
@@ -2861,7 +2869,7 @@
     "via": "EV / IM",
     "qty": "2,4 mg/kg/dose",
     "cls": "Antimalárico parenteral (malária grave)",
-    "poso": "1ª linha malária grave (Guia MS 2026): 2,4 mg/kg EV em 0h, 12h e 24h, depois 1x/dia até melhora/VO (seguido de ACT completo por 3 d)."
+    "poso": "1ª linha malária grave: 2,4 mg/kg EV em 0h, 12h e 24h, depois 1x/dia até melhora/VO (seguido de ACT completo por 3 d)."
   },
   {
     "id": "m_concentrado_hemacias",
@@ -2869,7 +2877,7 @@
     "via": "EV (equipo c/ filtro)",
     "qty": "1 unidade (~250–300 mL)",
     "cls": "Hemocomponente eritrocitário",
-    "poso": "Estratégia restritiva (AABB 2023/MS): Hb < 7,0 g/dL (geral/UTI), < 7,5 g/dL (cardíaca), < 8,0 g/dL (cardiopata/ortopédico). Infundir em 60–120 min (máx. 4 h), acesso exclusivo. Eleva Hb em ~1–1,5 g/dL."
+    "poso": "Estratégia restritiva: Hb < 7,0 g/dL (geral/UTI), < 7,5 g/dL (cardíaca), < 8,0 g/dL (cardiopata/ortopédico). Infundir em 60–120 min (máx. 4 h), acesso exclusivo. Eleva Hb em ~1–1,5 g/dL."
   },
   {
     "id": "m_concentrado_plaquetas",
@@ -2877,7 +2885,7 @@
     "via": "EV (equipo c/ filtro)",
     "qty": "1 U/10 kg (ou 1 aférese)",
     "cls": "Hemocomponente plaquetário",
-    "poso": "Limiares AABB/ICTMG 2025: < 10.000/mm³ (profilaxia/CVC compressível), < 20.000/mm³ (punção lombar/febre), < 50.000/mm³ (sangramento GI/GU ou cirurgia maior), < 100.000/mm³ (SNC/neuro/oftalmo). Infundir em 20–30 min."
+    "poso": "Limiares: < 10.000/mm³ (profilaxia/CVC compressível), < 20.000/mm³ (punção lombar/febre), < 50.000/mm³ (sangramento GI/GU ou cirurgia maior), < 100.000/mm³ (SNC/neuro/oftalmo). Infundir em 20–30 min."
   },
   {
     "id": "m_crioprecipitado",
@@ -2917,7 +2925,7 @@
     "via": "VO",
     "qty": "1 caixa",
     "cls": "Antiemético (1ª linha na gestação)",
-    "poso": "Náuseas e vômitos da gestação / hiperêmese leve (ACOG/FEBRASGO): 2 comprimidos VO ao deitar (ajustar até 4 comp/dia: 1 manhã, 1 tarde, 2 noite)."
+    "poso": "Náuseas e vômitos da gestação / hiperêmese leve: 2 comprimidos VO ao deitar (ajustar até 4 comp/dia: 1 manhã, 1 tarde, 2 noite)."
   },
   {
     "id": "m_fomepizol_1_5g",
@@ -2973,7 +2981,7 @@
     "via": "Intracavernosa",
     "qty": "1 mL (10 mg) diluído em 99 mL SF 0,9% (100 mcg/mL)",
     "cls": "Agonista alfa-1 (priapismo isquêmico)",
-    "poso": "AUA/SMSNA: diluir 1 mL (10 mg) em 99 mL SF 0,9% (= 100 mcg/mL; faixa aceita 100–500 mcg/mL). Injetar 100–200 mcg (1–2 mL da solução de 100 mcg/mL) no corpo cavernoso a cada 3–5 min após aspiração/irrigação; máx. 1 mg em 1 hora. Monitorar PA, FC e ECG durante e por >= 60 min após!"
+    "poso": "Diluir 1 mL (10 mg) em 99 mL SF 0,9% (= 100 mcg/mL; faixa aceita 100–500 mcg/mL). Injetar 100–200 mcg (1–2 mL da solução de 100 mcg/mL) no corpo cavernoso a cada 3–5 min após aspiração/irrigação; máx. 1 mg em 1 hora. Monitorar PA, FC e ECG durante e por >= 60 min após!"
   },
   {
     "id": "m_lidocaina_geleia_2",

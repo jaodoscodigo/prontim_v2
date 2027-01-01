@@ -363,6 +363,9 @@
         <button id="tab-atb" onclick="switchTab('atb')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
           Antibioticoterapia
         </button>
+        <button id="tab-modelos" onclick="switchTab('modelos')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:bg-slate-800 whitespace-nowrap transition">
+          Modelos Bônus
+        </button>
       </div>
       <button type="button" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Alternar modo noturno" title="Alternar modo noturno" class="shrink-0 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold flex items-center gap-1.5 whitespace-nowrap transition">
         <span id="theme-toggle-icon-wrap" class="inline-flex"><i data-lucide="moon" class="w-4 h-4 text-teal-400"></i></span>
@@ -1010,6 +1013,69 @@
             </div>
           </div>
           <div id="exame-live-preview" class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm text-slate-900 min-h-[420px]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA: MODELOS BÔNUS -->
+    <section id="view-modelos" class="hidden space-y-5">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <h2 class="text-base font-extrabold text-slate-900 flex items-center gap-2">
+              <i data-lucide="clipboard-list" class="w-5 h-5 text-teal-600"></i>
+              Modelos Bônus de Prontuário
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">Estruturas prontas para copiar, editar e colar no prontuário eletrônico — com preenchimento opcional dos dados do Atendimento.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="fillBonusModelFromAtendimento()" class="px-3.5 py-2 rounded-xl border border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-bold flex items-center gap-1.5 transition">
+              <i data-lucide="wand-2" class="w-3.5 h-3.5"></i>
+              Preencher do Atendimento
+            </button>
+            <button type="button" onclick="resetActiveBonusModel()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold flex items-center gap-1.5 transition">
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+              Restaurar padrão
+            </button>
+            <button type="button" onclick="copyActiveBonusModel()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-extrabold shadow flex items-center gap-1.5 transition">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              Copiar modelo
+            </button>
+          </div>
+        </div>
+
+        <div id="bonus-models-selector" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-5"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-start">
+        <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h3 id="bonus-model-title" class="text-sm font-extrabold text-slate-900"></h3>
+              <p id="bonus-model-subtitle" class="text-xs text-slate-500 mt-0.5"></p>
+            </div>
+          </div>
+          <label for="bonus-model-editor" class="sr-only">Texto do modelo</label>
+          <textarea id="bonus-model-editor" rows="24" oninput="onBonusModelInput()" spellcheck="false" class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 text-xs leading-relaxed font-mono text-slate-900 focus:ring-2 focus:ring-teal-500 focus:outline-none"></textarea>
+        </div>
+
+        <div class="space-y-4">
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+            <h3 class="text-sm font-extrabold text-slate-900 flex items-center gap-2">
+              <i data-lucide="check-square" class="w-4 h-4 text-teal-600"></i>
+              Checklist rápido
+            </h3>
+            <ul id="bonus-model-tips" class="space-y-2 text-xs text-slate-600 leading-relaxed"></ul>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+            <h3 class="text-sm font-extrabold text-slate-900 flex items-center gap-2">
+              <i data-lucide="info" class="w-4 h-4 text-teal-600"></i>
+              Como aproveitar melhor
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">As alterações feitas aqui ficam salvas automaticamente no seu navegador. Use <strong>Preencher do Atendimento</strong> para importar nome, idade, sinais vitais, hipótese diagnóstica, HDA, exame físico e conduta da aba principal.</p>
+            <p class="text-xs text-slate-600 leading-relaxed">No modelo de <strong>Prescrição Hospitalar</strong>, confira sempre alergias, função renal, peso e contraindicações antes de validar a prescrição real.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -1957,7 +2023,7 @@
     }
 
     function switchTab(tab) {
-      const views = ['atendimento', 'atestados', 'exames', 'templates', 'meds', 'diseases', 'atb'];
+      const views = ['atendimento', 'atestados', 'exames', 'templates', 'meds', 'diseases', 'atb', 'modelos'];
       views.forEach((v) => {
         const viewEl = document.getElementById(`view-${v}`);
         if (viewEl) viewEl.classList.toggle('hidden', v !== tab);
@@ -1978,6 +2044,10 @@
       if (tab === 'exames') {
         syncExamesFromAtendimento(false);
         renderExamesPreview();
+        refreshIcons();
+      }
+      if (tab === 'modelos') {
+        renderBonusModelsUI();
         refreshIcons();
       }
     }
@@ -4911,6 +4981,366 @@
         localStorage.setItem(THEME_KEY, nextIsDark ? 'dark' : 'light');
       } catch (_) {}
       applyTheme(nextIsDark);
+    }
+
+    // Aba: Modelos Bônus (Admissão, Evolução, Passagem de Caso SBAR e Prescrição Hospitalar)
+    const BONUS_MODELS_STORAGE_KEY = 'prontim_bonus_models_v1';
+    const BONUS_MODELS = [
+      {
+        id: 'admissao',
+        title: 'Admissão Hospitalar',
+        shortTitle: 'Admissão',
+        subtitle: 'Enfermaria / AIH — história completa, avaliação e plano inicial',
+        icon: 'file-plus-2',
+        tips: [
+          'Registrar alergias medicamentosas em destaque logo no topo (ou "Nega alergias conhecidas").',
+          'Incluir peso estimado/real e função renal basal para ajuste seguro de doses.',
+          'Listar medicações de uso contínuo (MUC) e reconciliar quais manter ou suspender.',
+          'Definir metas claras de internação, profilaxias (TEV/gástrica quando indicada) e pendências.',
+          'Informar plano de reanimação/diretivas antecipadas quando aplicável.'
+        ],
+        template: `ADMISSÃO HOSPITALAR — {{DATA_HORA}}
+Leito / Setor: [___] | Convênio/SUS: [___]
+
+1. IDENTIFICAÇÃO
+Paciente: {{PACIENTE}} | Idade: {{IDADE}} | Sexo: {{SEXO}}
+Peso: [___ kg] | Procedência: [Pronto Socorro / Transferência / Ambulatório]
+Acompanhante / Contato de referência: [Nome — telefone]
+
+2. ALERGIAS MEDICAMENTOSAS
+[Nega alergias medicamentosas conhecidas / Especificar droga e reação]
+
+3. QUEIXA PRINCIPAL / MOTIVO DA INTERNAÇÃO
+[Descrever motivo objetivo da internação e tempo de evolução]
+
+4. HISTÓRIA DA DOENÇA ATUAL (HDA)
+{{HDA}}
+
+5. ANTECEDENTES PESSOAIS, HÁBITOS E MEDICAÇÕES EM USO
+- Comorbidades: [HAS, DM2, IC, DRC, DPOC, hepatopatia, neoplasia, outras]
+- Cirurgias / internações prévias: [___]
+- Hábitos: Tabagismo [___] | Etilismo [___] | Outras substâncias [___]
+- Medicações de uso contínuo (MUC): [Droga — dose — frequência — última tomada]
+- Vacinação relevante / internações recentes ou uso de ATB (< 90 dias): [___]
+
+6. EXAME FÍSICO NA ADMISSÃO
+SSVV: {{SSVV}}
+{{EF}}
+
+7. EXAMES COMPLEMENTARES DA ADMISSÃO
+- Laboratório (data/hora): [Hb/Ht | Leuco | Plaq | Cr/Ur | Na/K | PCR | Lactato | INR/TTPa | Gasometria]
+- Imagem / ECG (data/hora): [Laudo resumido]
+- Culturas coletadas: [Hemoculturas / Urocultura / Outras — pendentes]
+
+8. HIPÓTESE DIAGNÓSTICA (CID-10)
+- Principal: {{HD}} (CID: [___])
+- Secundários / ativos: [___]
+
+9. CONDUTA E PLANO TERAPÊUTICO INICIAL
+{{CONDUTA}}
+- Dieta / via: [Oral / Enteral / Zero]
+- Antibiótico(s) — D0: [Droga, dose, indicação, data prevista de reavaliação]
+- Profilaxias: TEV [Enoxaparina / HNF / Mecânica / Contraindicada — motivo] | Úlcera de estresse [Indicada por: ___ / Não indicada]
+- Suporte / dispositivos: [AVP, SVD, O2, SNG — justificar necessidade]
+
+10. PENDÊNCIAS E REAVALIAÇÃO
+- [Reavaliar exames / culturas / parecer de especialidade / meta clínica]`
+      },
+      {
+        id: 'evolucao',
+        title: 'Evolução Médica (SOAP)',
+        shortTitle: 'Evolução',
+        subtitle: 'Evolução diária de enfermaria estruturada por problemas',
+        icon: 'stethoscope',
+        tips: [
+          'Atualizar sempre o dia de internação (DIH) e o dia de cada antibiótico (ex.: D3/7).',
+          'Registrar intercorrências das últimas 24 h (febre, dor, sangramento, vômitos, delirium).',
+          'Checar dispositivos invasivos diariamente: ainda há indicação de manter SVD ou CVC?',
+          'Usar checklist rápido: Alimentação, Analgesia, Sedação, TEV, Cabeceira, Glicemia, ATB.',
+          'Fechar a evolução com metas claras e critérios objetivos para desospitalização/alta.'
+        ],
+        template: `EVOLUÇÃO MÉDICA — {{DATA_HORA}}
+Paciente: {{PACIENTE}} | Idade: {{IDADE}} | Sexo: {{SEXO}} | Leito: [___]
+DIH: [D___] | Alergias: [Nega / Especificar]
+
+DIAGNÓSTICOS ATIVOS
+1. {{HD}}
+2. [Comorbidade / problema ativo 2]
+
+INTERCORRÊNCIAS (últimas 24 h)
+[Sem intercorrências / Descrever febre, pico hipertensivo, hipotensão, dor, náuseas, dessaturação, sangramento, confusão mental]
+
+S — SUBJETIVO
+{{HDA}}
+Queixas atuais: [Dor, dispneia, aceitação da dieta, eliminações vesicais/intestinais, sono]
+
+O — OBJETIVO
+- SSVV (últimas 24 h / atuais): {{SSVV}} | Tmáx: [___ °C] | PAs/PAd (faixa): [___]
+- Diurese / Balanço hídrico (24 h): [___ mL (___ mL/kg/h) | BH: +/- ___ mL | Evacuação: presente/ausente]
+- Dispositivos / dias: [AVP / CVC D___ | SVD D___ | SNE D___ | O2 ___ L/min]
+- ATB em uso: [Droga — D___/___ (indicação) | Antibiograma: pendente/resultado]
+- Exame físico:
+{{EF}}
+- Exames recentes (data): [Hb/Ht | Leuco | Plaq | Cr/Ur | Na/K | PCR | Glicemia | Imagem]
+
+A — AVALIAÇÃO
+[Resumo clínico evolutivo: estável / em melhora / estacionário / em piora — justificar por sistema/problema]
+
+P — PLANO TERAPÊUTICO
+{{CONDUTA}}
+- Manter / suspender / ajustar medicações: [___]
+- Descalonamento de ATB / retirada de dispositivos: [___]
+- Profilaxia TEV: [Mantida / Ajustada] | Controle glicêmico: [Alvo 140–180 mg/dL se hiperglicemia]
+- Pendências (exames / pareceres / família): [___]
+- Previsão / critérios para alta: [___]`
+      },
+      {
+        id: 'passagem',
+        title: 'Passagem de Caso no PS (SBAR)',
+        shortTitle: 'Passagem PS',
+        subtitle: 'Transferência segura de plantão ou leito com plano de contingência',
+        icon: 'arrow-left-right',
+        tips: [
+          'Começar pelo paciente mais grave ou com maior risco de deterioração nas próximas horas.',
+          'Separar claramente o que JÁ foi feito do que está PENDENTE (com horário!).',
+          'Sempre incluir plano de contingência ("se piorar X, fazer Y").',
+          'Confirmar verbalmente leitura-retorno (read-back) com quem está recebendo o caso.',
+          'Informar status de acompanhante/família e eventual vaga de UTI/transferência.'
+        ],
+        template: `PASSAGEM DE CASO — PRONTO SOCORRO (SBAR) — {{DATA_HORA}}
+Leito / Box: [___] | Classificação / Gravidade: [Estável / Vigilância / Crítico]
+Paciente: {{PACIENTE}} | Idade: {{IDADE}} | Sexo: {{SEXO}} | Alergias: [___]
+
+S — SITUAÇÃO
+- Diagnóstico principal / suspeita: {{HD}}
+- Motivo pelo qual está no PS / status atual: [Em observação / Aguardando leito enfermaria / Aguardando UTI / Aguardando cirurgia]
+
+B — BACKGROUND (ANTECEDENTES E RESUMO)
+- Comorbidades / MUC / cirurgias relevantes: [___]
+- Resumo objetivo do quadro:
+{{HDA}}
+
+A — AVALIAÇÃO ATUAL
+- SSVV atuais: {{SSVV}}
+- Exame físico relevante:
+{{EF}}
+- Exames alterados / principais achados: [Lab, ECG, gasometria, lactato, imagem]
+- Estabilidade: [Em ar ambiente ou O2 ___ L/min | DVA: não/qual dose | Débito urinário: ___]
+
+R — RECOMENDAÇÕES E PLANO
+- Condutas JÁ realizadas (com horário):
+{{CONDUTA}}
+- Pendências ATIVAS (checar com horário!):
+  [ ] Exames pendentes: [Ex.: troponina 2ª amostra às __:__ / culturas / TC]
+  [ ] Parecer / regulação: [Especialidade / número da vaga CROSS/SISREG]
+  [ ] Reavaliação clínica programada: [Ex.: gasometria / glicemia / SSVV em ___ h]
+- CONTINGÊNCIA ("se acontecer X, fazer Y"):
+  [Ex.: se PAS < 90 mmHg ou lactato em alta -> iniciar noradrenalina / reavaliar volemia; se SpO2 < 92% -> escalonar O2/VNI/TOT]
+- Família / acompanhante informado? [Sim / Não — contato]`
+      },
+      {
+        id: 'prescricao',
+        title: 'Prescrição Hospitalar (Exemplo)',
+        shortTitle: 'Prescrição',
+        subtitle: 'Estrutura padrão de enfermaria adulto em ordem de segurança',
+        icon: 'file-check-2',
+        tips: [
+          'Evitar abreviações perigosas (escrever "unidades", nunca "U"; "mcg", nunca "µg").',
+          'Sempre conferir peso, função renal (ClCr) e alergias antes de prescrever.',
+          'Indicar profilaxia de úlcera de estresse apenas se houver fator de risco real.',
+          'Deixar explícitos limites numéricos para comunicar o médico (PA, FC, FR, SpO2, Tax, HGT).',
+          'Revisar este modelo didático e substituir TODOS os exemplos antes de usar em paciente real.'
+        ],
+        template: `PRESCRIÇÃO HOSPITALAR — MODELO EXEMPLO (ADULTO / ENFERMARIA)
+Data: {{DATA_HORA}} | Validade: 24 horas
+Paciente: {{PACIENTE}} | Idade: {{IDADE}} | Sexo: {{SEXO}} | Leito: [___]
+Peso: [___ kg] | ALERGIAS: [Nega alergias conhecidas / ESPECIFICAR!]
+Diagnóstico: {{HD}}
+
+1. DIETA
+- Dieta [livre / branda / hipossódica / para diabético / pastosa / zero], via [oral / SNE], conforme aceitação e nível de consciência. (Exemplo: manter cabeceira elevada a 30–45° durante e por 30 min após refeições.)
+
+2. HIDRATAÇÃO VENOSA (se indicada)
+- [Exemplo: Soro Fisiológico 0,9% 500 mL EV — correr em 8 h (ou conforme balanço hídrico e volemia). Se boa aceitação VO, preferir acesso salinizado.]
+
+3. MEDICAÇÕES PROGRAMADAS (revisar e ajustar para o caso real!)
+- [Exemplo ATB: Ceftriaxona 2 g + 100 mL SF 0,9%, EV em 30 min, de 24/24h (D1/___)]
+- [Exemplo MUC reconciliada: Losartana 50 mg VO de 12/12h — suspender se PAS < 100 mmHg]
+- [Ajustar / reconciliar demais medicações crônicas conforme estabilidade e função renal]
+
+4. PROFILAXIAS
+- Profilaxia de TEV: [Exemplo: Enoxaparina 40 mg SC, 1x/dia às 18:00 — checar ClCr >= 30 mL/min, plaquetas >= 50.000 e ausência de sangramento! Se ClCr < 30: preferir HNF 5.000 UI SC 12/12h.]
+- Profilaxia de úlcera de estresse: [Somente se indicada — ex.: VM > 48 h, coagulopatia, sangramento GI prévio ou corticoide em alta dose: Pantoprazol 40 mg EV/VO 1x/dia.]
+
+5. MEDICAÇÕES SE NECESSÁRIO (ACM / SINTOMÁTICOS)
+- Dor ou febre (Tax >= 37,8 °C): Dipirona 1 g (2 mL) EV lento diluído ou VO, até de 6/6h, se necessário. (Alternativa se alergia: Paracetamol 500 mg VO de 6/6h.)
+- Náuseas ou vômitos: Ondansetrona 4 mg EV lento (ou 8 mg), até de 8/8h, se necessário. (Evitar associar com tramadol e vigiar QTc.)
+- [Se hiperglicemia/DM: Insulina regular SC conforme glicemia capilar (esquema institucional — evitar hipoglicemia; ex.: 181–220 = 2 unidades; 221–260 = 4 unidades; 261–300 = 6 unidades; > 300 = 8 unidades e comunicar médico!).]
+
+6. CUIDADOS DE ENFERMAGEM
+- Sinais vitais (PA, FC, FR, Tax, SpO2) de 6/6h (ou conforme gravidade).
+- Glicemia capilar (HGT) antes das refeições e ao deitar (se diabético ou em corticoide).
+- Controle de diurese e evacuações (balanço hídrico se indicado).
+- Cabeceira elevada a 30°; mudança de decúbito de 2/2h se acamado; cuidados com acessos venosos e curativos.
+- Estimular deambulação assistida / fisioterapia precoce conforme tolerância.
+
+7. COMUNICAR MÉDICO PLANTONISTA IMEDIATAMENTE SE:
+- PAS < 90 ou >= 180 mmHg | PAD >= 110 mmHg
+- FC < 50 ou >= 120 bpm | FR < 10 ou >= 24 irpm | SpO2 < 92%
+- Tax >= 38,0 °C ou < 35,5 °C
+- HGT < 70 mg/dL (hipoglicemia — agir imediatamente!) ou > 300 mg/dL
+- Diurese < 0,5 mL/kg/h (ou anúria >= 4 h), alteração do nível de consciência, dor torácica ou sangramento.`
+      }
+    ];
+
+    let activeBonusModelId = 'admissao';
+
+    function loadBonusDrafts() {
+      try {
+        const raw = localStorage.getItem(BONUS_MODELS_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === 'object' ? parsed : {};
+      } catch (_) {
+        return {};
+      }
+    }
+
+    function saveBonusDrafts(drafts) {
+      try {
+        localStorage.setItem(BONUS_MODELS_STORAGE_KEY, JSON.stringify(drafts));
+      } catch (_) {}
+    }
+
+    function getActiveBonusModel() {
+      return BONUS_MODELS.find((m) => m.id === activeBonusModelId) || BONUS_MODELS[0];
+    }
+
+    function getCurrentAtendimentoVars() {
+      const val = (id) => (document.getElementById(id)?.value || '').trim();
+      const now = new Date();
+      const pad = (n) => String(n).padStart(2, '0');
+      const dataHora = `${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+      const pa = val('sv-pa');
+      const fc = val('sv-fc');
+      const fr = val('sv-fr');
+      const tax = val('sv-tax');
+      const spo2 = val('sv-spo2');
+      const hgt = val('sv-hgt');
+      const ssvv = [pa && `PA ${pa}`, fc && `FC ${fc}`, fr && `FR ${fr}`, tax && `Tax ${tax}`, spo2 && `SpO2 ${spo2}`, hgt && `HGT ${hgt}`].filter(Boolean).join(' | ');
+      return {
+        DATA_HORA: dataHora,
+        PACIENTE: val('pat-name') || '[Nome completo]',
+        IDADE: val('pat-age') || '[___ anos]',
+        SEXO: val('pat-sex') || '[F/M]',
+        SSVV: ssvv || 'PA [___] | FC [___] | FR [___] | Tax [___] | SpO2 [___] | HGT [___]',
+        HD: val('atend-disease-select') || '[Hipótese diagnóstica]',
+        HDA: val('atend-hda') || '[Descrever início, duração, sintomas associados, fatores de melhora/piora]',
+        EF: val('atend-ef') || 'Geral: [BEG/REG/MEG, LOTE, corado, hidratado, acianótico, anictérico, afebril]\nACV: [RCR em 2T, BNF, sopros]\nAR: [MV+, ruídos adventícios]\nAbdome: [Inspeção, palpação, RHA, sinais de peritonite]\nExtremidades: [Perfusão, edema, panturrilhas]',
+        CONDUTA: val('atend-conduta') || '[Descrever condutas e intervenções realizadas]'
+      };
+    }
+
+    function applyVarsToBonusTemplate(tpl, useAtendimento) {
+      const now = new Date();
+      const pad = (n) => String(n).padStart(2, '0');
+      const vars = useAtendimento ? getCurrentAtendimentoVars() : {
+        DATA_HORA: `${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()} ${pad(now.getHours())}:${pad(now.getMinutes())}`,
+        PACIENTE: '[Nome completo]',
+        IDADE: '[___ anos]',
+        SEXO: '[F/M]',
+        SSVV: 'PA [___] | FC [___] | FR [___] | Tax [___] | SpO2 [___] | HGT [___]',
+        HD: '[Hipótese diagnóstica]',
+        HDA: '[Descrever início, duração, sintomas associados, fatores de melhora/piora]',
+        EF: 'Geral: [BEG/REG/MEG, LOTE, corado, hidratado, acianótico, anictérico, afebril]\nACV: [RCR em 2T, BNF, sopros]\nAR: [MV+, ruídos adventícios]\nAbdome: [Inspeção, palpação, RHA, sinais de peritonite]\nExtremidades: [Perfusão, edema, panturrilhas]',
+        CONDUTA: '[Descrever condutas e intervenções realizadas]'
+      };
+      return tpl.replace(/\{\{([A-Z_]+)\}\}/g, (_, key) => vars[key] ?? '');
+    }
+
+    function selectBonusModel(id) {
+      if (!BONUS_MODELS.some((m) => m.id === id)) return;
+      activeBonusModelId = id;
+      renderBonusModelsUI();
+      refreshIcons();
+    }
+
+    function renderBonusModelsUI() {
+      const selector = document.getElementById('bonus-models-selector');
+      const editor = document.getElementById('bonus-model-editor');
+      const titleEl = document.getElementById('bonus-model-title');
+      const subEl = document.getElementById('bonus-model-subtitle');
+      const tipsEl = document.getElementById('bonus-model-tips');
+      if (!selector || !editor) return;
+
+      selector.innerHTML = BONUS_MODELS.map((m) => {
+        const active = m.id === activeBonusModelId;
+        return `
+          <button type="button" onclick="selectBonusModel('${m.id}')" class="text-left p-3.5 rounded-xl border transition flex items-start gap-3 ${active ? 'bg-teal-600 border-teal-600 text-white shadow-sm' : 'bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100'}">
+            <span class="p-2 rounded-lg shrink-0 ${active ? 'bg-white/20 text-white' : 'bg-white border border-slate-200 text-teal-700'}">
+              <i data-lucide="${m.icon}" class="w-4 h-4"></i>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-xs font-extrabold leading-tight">${escapeHtml(m.shortTitle)}</span>
+              <span class="block text-[11px] mt-0.5 leading-snug ${active ? 'text-teal-50' : 'text-slate-500'}">${escapeHtml(m.subtitle)}</span>
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      const model = getActiveBonusModel();
+      const drafts = loadBonusDrafts();
+      if (titleEl) titleEl.textContent = model.title;
+      if (subEl) subEl.textContent = model.subtitle;
+      if (tipsEl) {
+        tipsEl.innerHTML = model.tips.map((tip) => `
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 text-teal-600 font-bold shrink-0">•</span>
+            <span>${escapeHtml(tip)}</span>
+          </li>
+        `).join('');
+      }
+      editor.value = typeof drafts[model.id] === 'string'
+        ? drafts[model.id]
+        : applyVarsToBonusTemplate(model.template, false);
+    }
+
+    function onBonusModelInput() {
+      const editor = document.getElementById('bonus-model-editor');
+      if (!editor) return;
+      const drafts = loadBonusDrafts();
+      drafts[activeBonusModelId] = editor.value;
+      saveBonusDrafts(drafts);
+    }
+
+    function fillBonusModelFromAtendimento() {
+      const model = getActiveBonusModel();
+      const filled = applyVarsToBonusTemplate(model.template, true);
+      const editor = document.getElementById('bonus-model-editor');
+      if (editor) editor.value = filled;
+      const drafts = loadBonusDrafts();
+      drafts[model.id] = filled;
+      saveBonusDrafts(drafts);
+      showToast('Modelo preenchido com os dados do Atendimento!');
+    }
+
+    function resetActiveBonusModel() {
+      const model = getActiveBonusModel();
+      const drafts = loadBonusDrafts();
+      delete drafts[model.id];
+      saveBonusDrafts(drafts);
+      const editor = document.getElementById('bonus-model-editor');
+      if (editor) editor.value = applyVarsToBonusTemplate(model.template, false);
+      showToast('Modelo restaurado ao padrão.');
+    }
+
+    function copyActiveBonusModel() {
+      const editor = document.getElementById('bonus-model-editor');
+      const text = (editor?.value || '').trim();
+      if (!text) {
+        showToast('Nada para copiar.', 'error');
+        return;
+      }
+      copyText(text, 'Modelo copiado!');
     }
 
     window.addEventListener('DOMContentLoaded', () => {
