@@ -1316,7 +1316,7 @@
         "poso": "Liberar quando acordado e sem vômitos."
       },
       {
-        "name": "Insulina regular ou análoga SC",
+        "name": "Insulina regular 100 UI/mL",
         "via": "SC",
         "qty": "Conforme esquema",
         "poso": "Iniciar insulina basal + prandial por peso e ingestão. Só desligar a bomba EV 1 a 2h depois da 1ª dose SC."
@@ -1342,13 +1342,19 @@
     "obs": "Alta só com cetoacidose resolvida, dieta tolerada e insulina SC ajustada. Orientar: nunca omitir a insulina basal, mesmo sem comer; medir glicemia 4x/dia e procurar atendimento se glicemia > 250 mg/dL persistente com cetonúria, vômitos, dor abdominal, respiração rápida ou sonolência. Suspender iSGLT2 se foi a causa. Seguimento precoce com endocrinologia e educação em diabetes.",
     "items": [
       {
-        "name": "Insulina basal (NPH ou glargina)",
+        "name": "Insulina glargina 100 UI/mL",
         "via": "SC",
-        "qty": "1 frasco ou caneta",
-        "poso": "__ UI às __h. Dose definida na internação (peso e ingestão)."
+        "qty": "Conforme peso/protocolo",
+        "poso": "Opção 1 (menor risco de hipoglicemia): 0,2–0,3 UI/kg SC 1x/dia em horário fixo (ou 50% da dose total diária)."
       },
       {
-        "name": "Insulina prandial (regular ou análogo rápido)",
+        "name": "Insulina NPH humana 100 UI/mL",
+        "via": "SC",
+        "qty": "Conforme peso/protocolo",
+        "poso": "Opção 2 (SUS/disponibilidade): 0,2–0,5 UI/kg/dia SC dividida em 2 tomadas (2/3 manhã e 1/3 noite) ou ao deitar."
+      },
+      {
+        "name": "Insulina regular 100 UI/mL",
         "via": "SC",
         "qty": "1 frasco ou caneta",
         "poso": "__ UI antes do café, __ UI antes do almoço e __ UI antes do jantar, mais correção conforme glicemia."
@@ -1706,10 +1712,10 @@
         "poso": "500 mg em 20 min, de 8/8h."
       },
       {
-        "name": "OU Piperacilina-tazobactam 4,5 g (no lugar dos dois acima)",
+        "name": "Piperacilina + Tazobactam 4,5 g",
         "via": "EV",
         "qty": "1 frasco",
-        "poso": "4,5 g de 6/6h (1ª dose em 30 min; manutenção prolongada)."
+        "poso": "4,5 g de 6/6h (1ª dose em 30 min; manutenção prolongada). (Alternativa em monoterapia substituindo ceftriaxona + metronidazol.)"
       }
     ]
   },
@@ -5046,10 +5052,16 @@
     "obs": "Manual Laranja/Vermelha págs. 262–263 e PCDT Acidentes Escorpiônicos MS 2025 (CID T63.2).\n• CLASSIFICAÇÃO (mesma dose de soro para adulto e criança!):\n  – Sem clínica na admissão: observar por no mínimo 4 h; se mantiver assintomático, alta com orientações.\n  – LEVE (dor, eritema, parestesia, sudorese local ± náusea/vômito/taquicardia discretos pela dor): SEM SORO! Observar por 6–12 h, analgesia adequada (local + sistêmica) e compressa morna.\n  – MODERADO (local + manifestações sistêmicas leves: sudorese, náuseas, alguns vômitos, alteração leve FC/PA, agitação, sem choque): 3 frascos-ampolas EV de SAEsc ou SAA.\n  – GRAVE (vômitos incoercíveis, sudorese profusa, sialorreia, agitação/sonolência/coma, taquidispneia, convulsões, priapismo, choque cardiogênico, EAP): 6 frascos-ampolas EV de SAEsc ou SAA (MÁXIMO TOTAL = 6 frascos!) + CTI.\n• EXAMES: Leves = hemograma, glicemia, K+, Na+, CPK, amilase e ECG. Graves = associar gasometria venosa + lactato, troponina, radiografia de tórax e ecocardiograma (ou POCUS).\n• ALERTA CRÍTICO: EVITAR excesso de volume IV (risco de edema agudo de pulmão!). Reavaliar continuamente e ficar atento a reação anafilática ao soro (adrenalina IM pronta).\n• Não aplicar gelo, não fazer torniquete, sucção ou corte. Avaliar vacinação antitetânica e realizar NOTIFICAÇÃO COMPULSÓRIA (SINAN).\nReferências: Manual Laranja/Vermelha págs. 262–263; PCDT Acidentes Escorpiônicos MS 2025.",
     "items": [
       {
-        "name": "Soro antiescorpiônico (SAEsc) ou Soro antiaracnídico (SAA)",
+        "name": "Soro antiescorpiônico (SAEsc)",
         "via": "EV",
-        "qty": "3 ou 6 frascos-ampolas",
-        "poso": "MODERADO: 3 frascos-ampolas EV. GRAVE: 6 frascos-ampolas EV (MÁXIMO total: 6 frascos). LEVE: NÃO indicar. Diluir em SF 0,9% ou SG 5% (proporção 1:1 a 1:5; usual 1:2 a 1:5) e infundir em 10–15 min sob monitorização contínua."
+        "qty": "2–6 ampolas",
+        "poso": "Moderado: 2–3 amp EV | Grave: 4–6 amp EV em 100–250 mL SF 0,9% (20–60 min). Sem teste prévio; manter adrenalina pronta."
+      },
+      {
+        "name": "Soro antiaracnídico (SAA)",
+        "via": "EV",
+        "qty": "2–6 ampolas (alternativa)",
+        "poso": "Alternativa equivalente na indisponibilidade de SAEsc (mesmas doses por gravidade)."
       },
       {
         "name": "Lidocaína 2% SEM vasoconstritor (bloqueio/infiltração local)",
@@ -5088,10 +5100,16 @@
         "poso": "Nos casos GRAVES com disfunção ventricular/choque cardiogênico/EAP: iniciar em BIC (2,5 a 20 mcg/kg/min) conforme monitorização hemodinâmica/POCUS. EVITAR sobrecarga volêmica!"
       },
       {
-        "name": "Vacina dT / dTpa (conforme situação vacinal)",
+        "name": "Vacina dT (dupla adulto)",
         "via": "IM",
-        "qty": "1 dose (se indicada)",
-        "poso": "Checar esquema antitetânico e atualizar conforme calendário do Ministério da Saúde."
+        "qty": "0,5 mL",
+        "poso": "0,5 mL IM no deltoide conforme situação vacinal e tipo de ferimento (sítio diferente de IGHAT/SAT)."
+      },
+      {
+        "name": "Vacina dTpa (tríplice bacteriana acelular)",
+        "via": "IM",
+        "qty": "0,5 mL (se gestante)",
+        "poso": "0,5 mL IM no deltoide em gestantes (a partir da 20ª semana, substituindo dT) conforme PNI/MS."
       },
       {
         "name": "Monitorização, medidas locais e notificação",
@@ -5140,10 +5158,16 @@
     "obs": "Manual Laranja/Vermelha págs. 264–265 e Ministério da Saúde (CID T63.3).\n• IDENTIFICAÇÃO CLÍNICA (Manual pág. 264):\n  – Phoneutria (armadeira): aranha grande, MUITA dor imediata. Leve = sem soro (observar até 6 h). Moderado (sudorese/vômitos/agitação/HAS) = SAA 2–4 amp EV (MS: 3 amp). Grave (priapismo, convulsão, coma, IC, bradicardia, EAP) = SAA 5–10 amp EV (MS: 6 amp) + CTI.\n  – Loxosceles (aranha-marrom): aranha pequena, picada INICIALMENTE INDOLOR (evolui com dor em queimação e placa marmórea em 12–48 h!). Leve = sem soro. Moderado (lesão < 3 cm, sem hemólise) = SALox ou SAA 5 amp EV + Prednisona 40 mg/dia VO por 5 dias. Grave (lesão > 3 cm ou hemólise/cutâneo-visceral) = 5 amp EV (cutânea) ou 10 amp EV (cutâneo-visceral) + Prednisona 40 mg/dia VO por 7 dias + hidratação adequada.\n  – Latrodectus (viúva-negra): dor intensa, contraturas/espasmos, fácies latrodectísmica. Moderado = sintomáticos + benzodiazepínico ± SALatr 1 amp IM. Grave = idem ± SALatr 2 amp IM. ATENÇÃO: NÃO há produção regular de SALatr no Brasil — manejo é majoritariamente sintomático/suporte!\n  – Lycosa (aranha de jardim) e Caranguejeira: quadros leves, apenas sintomáticos.\n• EXAMES NA SUSPEITA DE LOXOSCELES MODERADO/GRAVE: hemograma, reticulócitos, bilirrubinas totais e frações, DHL, ureia, creatinina, EAS (hemoglobinúria), TP/TTPa.\n• PREPARO DO SORO (Manual pág. 265): EV puro ou diluído (1:2 a 1:5 em SF 0,9% ou SG 5%) em 20–60 min (8–12 mL/min se puro) — EXCETO SALatr que é IM! Vigilância para anafilaxia (adrenalina IM pronta).\n• Notificação compulsória obrigatória no SINAN + avaliação da vacina antitetânica.\nReferências: Manual Laranja/Vermelha págs. 264–265; Guia de Vigilância em Saúde / MS.",
     "items": [
       {
-        "name": "Soro antiloxoscélico (SALox) ou Soro antiaracnídico (SAA)",
+        "name": "Soro antiloxoscélico (SALox)",
         "via": "EV",
-        "qty": "Conforme espécie e gravidade",
-        "poso": "PHONEUTRIA: moderado 2–4 amp EV (MS: 3), grave 5–10 amp EV (MS: 6) de SAA. LOXOSCELES: moderado ou grave cutânea (> 3 cm) = 5 amp EV; grave cutâneo-visceral/hemolítica = 10 amp EV de SALox/SAA. Diluir 1:2 a 1:5 em SF 0,9% ou SG 5% e infundir em 20–60 min."
+        "qty": "5–10 ampolas",
+        "poso": "Loxosceles moderado: 5 amp EV | Grave (cutâneo-visceral/hemolítico): 10 amp EV em 100–250 mL SF 0,9% (20–60 min)."
+      },
+      {
+        "name": "Soro antiaracnídico (SAA)",
+        "via": "EV",
+        "qty": "2–10 ampolas",
+        "poso": "Phoneutria moderado: 2–4 amp | grave: 5–10 amp EV; alternativa ao SALox em Loxosceles."
       },
       {
         "name": "Soro antilatrodéctico (SALatr — indisponível de rotina no BR)",
@@ -5194,10 +5218,16 @@
         "poso": "SOMENTE se reação anafilática ao soro: 0,5 mg IM no vasto lateral da coxa imediatamente e suspender infusão."
       },
       {
-        "name": "Vacina dT / dTpa (conforme situação vacinal)",
+        "name": "Vacina dT (dupla adulto)",
         "via": "IM",
-        "qty": "1 dose (se indicada)",
-        "poso": "Atualizar profilaxia antitetânica conforme carteira de vacinação."
+        "qty": "0,5 mL",
+        "poso": "0,5 mL IM no deltoide conforme situação vacinal e tipo de ferimento (sítio diferente de IGHAT/SAT)."
+      },
+      {
+        "name": "Vacina dTpa (tríplice bacteriana acelular)",
+        "via": "IM",
+        "qty": "0,5 mL (se gestante)",
+        "poso": "0,5 mL IM no deltoide em gestantes (a partir da 20ª semana, substituindo dT) conforme PNI/MS."
       },
       {
         "name": "Cuidados locais, hidratação e notificação",
@@ -7736,74 +7766,6 @@
     ]
   },
   {
-    "id": "tpl_ectopica_abortamento_ps",
-    "name": "Gravidez ectópica / abortamento — internamento/PS",
-    "type": "internamento",
-    "obs": "EMERGÊNCIA OBSTÉTRICA DO 1º TRIMESTRE — SEMPRE EXCLUIR INSTABILIDADE HEMODINÂMICA / ROTURA!\n• GRAVIDEZ ECTÓPICA (CID O00.9):\n  - Rota / instável (hipotensão, taquicardia, irritação peritoneal, líquido livre volumoso na USG): 2 acessos calibrosos + RL/SF aquecido + tipagem/prova cruzada + protocolo de transfusão + LAPAROTOMIA/LAPAROSCOPIA DE EMERGÊNCIA (salpingectomia!).\n  - Íntegra / estável: avaliar METOTREXATO 50 mg/m² IM dose única SE critérios preenchidos (estável, sem BCF embrionário, massa < 3,5–4 cm, beta-HCG preferencialmente < 5.000 mUI/mL, sem contraindicação renal/hepática/hematológica e garantia de retorno!). Dosar beta-HCG nos dias 4 e 7 (queda esperada ≥ 15%).\n• ABORTAMENTO (ameaça O20.0 / incompleto O03.4 / inevitável / retido O02.1 / infectado O03.0):\n  - Hemorragia intensa ou instável: estabilização + esvaziamento uterino imediato (AMIU ou curetagem).\n  - Incompleto/retido estável: expectante, medicamentoso (Misoprostol) ou AMIU/curetagem conforme idade gestacional e protocolo institucional.\n  - Abortamento INFECTADO (febre, secreção fétida, útero doloroso, leucocitose/sepse): ATB EV de amplo espectro IMEDIATO (Clindamicina 900 mg EV 8/8h + Gentamicina 5 mg/kg EV 24/24h — associar Ampicilina se grave/suspeita de enterococo!) + esvaziamento uterino após estabilização/1ª dose de ATB.\n• IMUNOGLOBULINA ANTI-D (SEMPRE CHECAR TIPAGEM Rh!): paciente Rh negativo não sensibilizada com sangramento/ectópica/abortamento → Anti-D 300 mcg IM até 72 h (dose de 50 mcg aceita < 12 sem se disponível).\n• ORIENTAÇÕES DE ALARME NA ALTA: sangramento intenso (> 2 absorventes/hora), dor abdominal forte/súbita, dor no ombro (hemoperitônio!), febre, tontura/síncope ou mal-estar → retorno imediato!\n• Referências: ACOG Practice Bulletins 193 & 200; FEBRASGO; Ministério da Saúde.",
-    "items": [
-      {
-        "name": "Dieta oral zero",
-        "via": "Oral",
-        "qty": "-",
-        "poso": "Dieta zero até definição de conduta cirúrgica (AMIU, curetagem ou laparotomia)."
-      },
-      {
-        "name": "Ringer lactato ou SF 0,9% (2 acessos calibrosos 16–18G se sangramento)",
-        "via": "EV",
-        "qty": "500 a 1.000 mL",
-        "poso": "500–1.000 mL EV (aquecido se choque hemorrágico); titular conforme PA/FC/perfusão e transfundir precocemente se instável."
-      },
-      {
-        "name": "Metotrexato 50 mg/2 mL (SOMENTE ectópica íntegra estável c/ critérios)",
-        "via": "IM",
-        "qty": "50 mg/m² (dose única)",
-        "poso": "50 mg/m² IM em dose única (confirmar beta-HCG, hemograma, Cr, TGO/TGP antes; evitar AINEs e ácido fólico)."
-      },
-      {
-        "name": "Misoprostol 200 mcg (abortamento retido/incompleto — protocolo institucional)",
-        "via": "Vaginal / SL",
-        "qty": "3 a 4 comprimidos",
-        "poso": "600–800 mcg vaginal ou SL em dose única/repetição conforme idade gestacional e protocolo obstétrico."
-      },
-      {
-        "name": "Clindamicina 600 mg/4 mL (se abortamento infectado / sepse)",
-        "via": "EV",
-        "qty": "900 mg (6 mL) + 100 mL SF 0,9%",
-        "poso": "900 mg EV de 8/8h."
-      },
-      {
-        "name": "Gentamicina 80 mg/2 mL (se abortamento infectado / sepse)",
-        "via": "EV",
-        "qty": "5 mg/kg + 100 mL SF 0,9%",
-        "poso": "5 mg/kg EV de 24/24h (ajustar conforme função renal)."
-      },
-      {
-        "name": "Imunoglobulina anti-D humana 300 mcg (SE Rh negativo não sensibilizada!)",
-        "via": "IM",
-        "qty": "1 frasco-ampola (300 mcg)",
-        "poso": "300 mcg IM em dose única até 72 h após o evento obstétrico."
-      },
-      {
-        "name": "Dipirona 1 g (500 mg/mL — dor/febre)",
-        "via": "EV",
-        "qty": "1 ampola (2 mL) ACM",
-        "poso": "1 g EV até de 6/6h ACM."
-      },
-      {
-        "name": "Ondansetrona 4–8 mg (náuseas/vômitos)",
-        "via": "EV",
-        "qty": "1 ampola ACM",
-        "poso": "4–8 mg EV até de 8/8h ACM."
-      },
-      {
-        "name": "Cuidados e exames imediatos",
-        "via": "Cuidados",
-        "qty": "-",
-        "poso": "Monitorização de SSVV (índice de choque = FC/PAS; ≥ 0,9 alerta para sangramento oculto!); beta-HCG quantitativo, tipagem sanguínea ABO/Rh + Coombs indireto, hemograma, coagulograma, prova cruzada (se sangramento/ectópica rota), lactato (se sepse/choque); USG transvaginal/pélvica imediata; SVD se instabilidade; acionar cirurgia/obstetrícia se ectópica rota ou abortamento infectado/hemorrágico."
-      }
-    ]
-  },
-  {
     "id": "tpl_hpp_ps",
     "name": "Hemorragia pós-parto (HPP) — emergência obstétrica / código vermelho",
     "type": "internamento",
@@ -8366,10 +8328,16 @@
         "poso": "4,5 g EV de 8/8h (substitui cefazolina+gentamicina em contaminação grave/rural)."
       },
       {
-        "name": "Vacina dT / dTpa (profilaxia antitetânica)",
+        "name": "Vacina dT (dupla adulto)",
         "via": "IM",
         "qty": "0,5 mL",
-        "poso": "0,5 mL IM em dose única (se última dose ≥ 5 anos ou esquema incompleto/desconhecido)."
+        "poso": "0,5 mL IM no deltoide conforme situação vacinal e tipo de ferimento (sítio diferente de IGHAT/SAT)."
+      },
+      {
+        "name": "Vacina dTpa (tríplice bacteriana acelular)",
+        "via": "IM",
+        "qty": "0,5 mL (se gestante)",
+        "poso": "0,5 mL IM no deltoide em gestantes (a partir da 20ª semana, substituindo dT) conforme PNI/MS."
       },
       {
         "name": "Imunoglobulina antitetânica humana 250 UI (se vacinação < 3 doses / desconhecida)",
@@ -10166,10 +10134,16 @@
         "poso": "Titular 2 a 4 mg EV lento se dor refratária (evitar AINEs/AAS)."
       },
       {
-        "name": "Vacina dT / dTpa (profilaxia antitetânica)",
+        "name": "Vacina dT (dupla adulto)",
         "via": "IM",
         "qty": "0,5 mL",
-        "poso": "0,5 mL IM se reforço atrasado (avaliar imunoglobulina se esquema < 3 doses e ferimento grave; evitar IM se incoagulabilidade até correção!)."
+        "poso": "0,5 mL IM no deltoide conforme situação vacinal e tipo de ferimento (sítio diferente de IGHAT/SAT)."
+      },
+      {
+        "name": "Vacina dTpa (tríplice bacteriana acelular)",
+        "via": "IM",
+        "qty": "0,5 mL (se gestante)",
+        "poso": "0,5 mL IM no deltoide em gestantes (a partir da 20ª semana, substituindo dT) conforme PNI/MS."
       },
       {
         "name": "Cuidados críticos e exames",
@@ -10260,10 +10234,16 @@
         "poso": "Camada fina (~1–2 mm) após limpeza suave com SF 0,9%, 1 a 2x/dia (evitar na face e em alergia a sulfa!)."
       },
       {
-        "name": "Vacina dT / dTpa (profilaxia antitetânica)",
+        "name": "Vacina dT (dupla adulto)",
         "via": "IM",
         "qty": "0,5 mL",
-        "poso": "0,5 mL IM se última dose ≥ 5 anos ou esquema incompleto (+ imunoglobulina 250 UI IM se < 3 doses!)."
+        "poso": "0,5 mL IM no deltoide conforme situação vacinal e tipo de ferimento (sítio diferente de IGHAT/SAT)."
+      },
+      {
+        "name": "Vacina dTpa (tríplice bacteriana acelular)",
+        "via": "IM",
+        "qty": "0,5 mL (se gestante)",
+        "poso": "0,5 mL IM no deltoide em gestantes (a partir da 20ª semana, substituindo dT) conforme PNI/MS."
       },
       {
         "name": "Cuidados críticos e prevenção de hipotermia",
@@ -11106,10 +11086,16 @@
         "poso": "500 mg EV de 8/8h em 30–60 min."
       },
       {
-        "name": "Vacina dT / dTpa (profilaxia antitetânica)",
+        "name": "Vacina dT (dupla adulto)",
         "via": "IM",
         "qty": "0,5 mL",
-        "poso": "0,5 mL IM se última dose ≥ 5 anos (ferimento sujo/profundo) ou esquema incompleto/desconhecido."
+        "poso": "0,5 mL IM no deltoide conforme situação vacinal e tipo de ferimento (sítio diferente de IGHAT/SAT)."
+      },
+      {
+        "name": "Vacina dTpa (tríplice bacteriana acelular)",
+        "via": "IM",
+        "qty": "0,5 mL (se gestante)",
+        "poso": "0,5 mL IM no deltoide em gestantes (a partir da 20ª semana, substituindo dT) conforme PNI/MS."
       },
       {
         "name": "Imunoglobulina antitetânica humana 250 UI (se < 3 doses / desconhecido)",
@@ -11124,10 +11110,16 @@
         "poso": "0,5 ou 1 mL IM no deltoide nos dias D0, D3, D7 e D14 (se indicada — cão/gato não observável, silvestre, morcego ou alteração na observação de 10 dias)."
       },
       {
-        "name": "Soro antirrábico (SAR) / IGHAR (se acidente grave s/ observação, silvestre ou morcego)",
+        "name": "Imunoglobulina humana antirrábica (IGHAR)",
         "via": "Infiltração local / IM",
-        "qty": "SAR 40 UI/kg | IGHAR 20 UI/kg",
-        "poso": "Dose única no D0: infiltrar o máximo possível na ferida e bordas; aplicar o restante IM em local diferente da vacina."
+        "qty": "20 UI/kg (preferencial)",
+        "poso": "20 UI/kg em dose única (infiltrar o máximo na ferida; restante IM em músculo distinto da vacina)."
+      },
+      {
+        "name": "Soro antirrábico heterólogo (SAR)",
+        "via": "Infiltração local / IM",
+        "qty": "40 UI/kg (alternativa)",
+        "poso": "40 UI/kg em dose única se IGHAR indisponível (infiltrar na ferida; restante IM distinto da vacina)."
       },
       {
         "name": "Cuidados e exames",
@@ -11616,62 +11608,6 @@
         "via": "VO",
         "qty": "28 comprimidos",
         "poso": "Tomar 1 comprimido (50 mg) VO 1x/dia, junto com o TDF/3TC, por 28 dias. (Afastar de antiácidos/Fe/Ca/Mg!)"
-      }
-    ]
-  },
-  {
-    "id": "tpl_hiv_oportunistas_ps",
-    "name": "HIV — infecções oportunistas graves (PCP / Neurotoxo / Criptococo)",
-    "type": "internamento",
-    "obs": "INFECÇÕES OPORTUNISTAS EM PVHA — IDENTIFICAR PELA SÍNDROME + CD4!\n• 1) PNEUMOCISTOSE — PCP (CD4 < 200): tosse seca + dispneia progressiva + hipoxemia desproporcional + infiltrado intersticial bilateral / vidro fosco + LDH alto → SMX-TMP 15–20 mg/kg/dia (TMP) EV/VO 6/6–8/8h × 21 dias! Prednisona se PaO2 < 70 mmHg ou A-a ≥ 35 mmHg: 40 mg 12/12h (D1–5) → 40 mg 1x/dia (D6–10) → 20 mg 1x/dia (D11–21)!\n• 2) NEUROTOXOPLASMOSE (CD4 < 100, IgG +): déficit focal, convulsão, cefaleia + lesões com realce anelar na TC/RM → Sulfadiazina 1–1,5 g VO 6/6h + Pirimetamina 200 mg ataque → 50–75 mg/dia + Ácido folínico 10–15 mg/dia × 6 semanas (alternativa prática se falta de pirimetamina: SMX-TMP 10 mg/kg/dia TMP EV/VO!). Corticoide apenas se efeito de massa/edema grave!\n• 3) MENINGITE CRIPTOCÓCICA (CD4 < 100): cefaleia subaguda + hipertensão intracraniana (PA > 25 cmH2O → PL de alívio diária!) + tinta da china / CrAg (+) → Indução (14 d): Anfotericina B lipossomal 3–4 mg/kg/dia EV (+ flucitosina se disponível, ou Fluconazol 800–1.200 mg/dia EV/VO!) → Consolidação: Fluconazol 400–800 mg/dia × 8 sem!\n• ATENÇÃO À SIRI: NÃO iniciar TARV imediatamente na criptococose! (Aguardar 4–6 sem na criptococose e ~2 sem na PCP/neurotoxo!)\n• SEMPRE rastrear TB ativa (TRM-TB / escarro / Rx) em PVHA grave!\n• Referências: PCDT Manejo da Infecção pelo HIV / MS Brasil; NIH/CDC OI Guidelines.",
-    "items": [
-      {
-        "name": "Sulfametoxazol + Trimetoprim 400/80 mg (PCP — 1ª escolha EV!)",
-        "via": "EV",
-        "qty": "15 a 20 mg/kg/dia de TMP",
-        "poso": "PCP: 15–20 mg/kg/dia (TMP) EV divididos de 6/6h ou 8/8h em 60–90 min por 21 dias (pode converter para VO após melhora clínica). Neurotoxo (alternativa): 10 mg/kg/dia (TMP) divididos 12/12h."
-      },
-      {
-        "name": "Prednisona 20 mg (PCP moderada/grave: PaO2 < 70 ou A-a ≥ 35!)",
-        "via": "VO",
-        "qty": "Conforme esquema de 21 dias",
-        "poso": "D1–5: 40 mg VO 12/12h; D6–10: 40 mg VO 1x/dia; D11–21: 20 mg VO 1x/dia (iniciar junto ou em até 72 h do SMX-TMP!)."
-      },
-      {
-        "name": "Sulfadiazina 500 mg (Neurotoxoplasmose — 1ª escolha)",
-        "via": "VO / SNE",
-        "qty": "Conforme peso",
-        "poso": "1.000 mg (< 60 kg) a 1.500 mg (≥ 60 kg) VO/SNE de 6/6h por 6 semanas (associar pirimetamina + ácido folínico!)."
-      },
-      {
-        "name": "Pirimetamina 25 mg (Neurotoxoplasmose — 1ª escolha)",
-        "via": "VO / SNE",
-        "qty": "Conforme peso",
-        "poso": "Ataque: 200 mg VO no D1. Manutenção: 50 mg (< 60 kg) a 75 mg (≥ 60 kg) VO 1x/dia por 6 semanas."
-      },
-      {
-        "name": "Ácido folínico 15 mg (OBRIGATÓRIO com pirimetamina!)",
-        "via": "VO / SNE",
-        "qty": "42 comprimidos",
-        "poso": "10 a 15 mg VO 1x/dia durante todo o tratamento com pirimetamina (previne mielotoxicidade!)."
-      },
-      {
-        "name": "Anfotericina B lipossomal 50 mg (Meningite criptocócica — indução)",
-        "via": "EV",
-        "qty": "3 a 4 mg/kg/dia",
-        "poso": "3 a 4 mg/kg/dia EV em SG 5% por 1–2 h durante 14 dias (vigiar Cr, K+ e Mg2+ diariamente!)."
-      },
-      {
-        "name": "Fluconazol 200 mg/100 mL (Criptococose — associar na indução se s/ flucitosina)",
-        "via": "EV",
-        "qty": "4 a 6 bolsas/dia (indução)",
-        "poso": "Indução: 800–1.200 mg/dia EV (se flucitosina indisponível). Consolidação: 400–800 mg/dia VO/EV × 8 sem. (Candidíase esofágica: 200–400 mg/dia × 14–21 d!)"
-      },
-      {
-        "name": "Cuidados e exames imediatos",
-        "via": "Cuidados",
-        "qty": "-",
-        "poso": "Colher CD4, carga viral HIV, hemograma, ureia/Cr, eletrólitos (K+, Mg2+), gasometria arterial (PCP!), LDH, IgG toxoplasmose, TRM-TB + BAAR e hemoculturas. Na suspeita de SNC: TC/RM crânio c/ contraste ANTES da PL → LCR (tinta da china, CrAg, cultura fúngica, PCR!). Criptococose: se PA > 25 cmH2O → PL terapêutica diária até PA < 20 cmH2O! (Atrasar início da TARV para prevenir SIRI!)"
       }
     ]
   },
@@ -12200,10 +12136,16 @@
         "poso": "Preserva tônus simpático no paciente hipovolêmico (ex. 70 kg: 35–70 mg = 0,7–1,4 mL EV lento; se choque grave, reduzir dose). Nunca confundir 1 mL = 50 mg com 5 mg!"
       },
       {
-        "name": "Ringer Lactato aquecido + Hemocomponentes (se choque/sangramento ativo)",
+        "name": "Ringer lactato",
         "via": "EV",
-        "qty": "Conforme resposta hemodinâmica",
-        "poso": "Ressuscitação hemostática ATLS 11: limitar cristaloide (máx. ~1 L inicial) e priorizar protocolo de transfusão maciça 1:1:1 (CH: PFC: Plaquetas) + cálcio se transfusão maciça. Evitar hipotermia!"
+        "qty": "Aquecido conforme choque",
+        "poso": "Reposição volêmica inicial aquecida e criteriosa (evitar hemodiluição excessiva no choque hemorrágico traumático)."
+      },
+      {
+        "name": "Concentrado de hemácias (PTM)",
+        "via": "EV",
+        "qty": "Conforme sangramento/choque",
+        "poso": "Acionar protocolo de transfusão maciça se instabilidade hemodinâmica persistente ou sangramento ativo grave."
       },
       {
         "name": "Dipirona 1 g/2 mL (analgesia pós-drenagem)",
@@ -12652,10 +12594,16 @@
     "obs": "DIRETRIZ ADA/EASD 2024–2026:\n• META GLICÊMICA (maioria dos pacientes não críticos): 140–180 mg/dL (em casos selecionados sem risco de hipoglicemia, 110–140 mg/dL).\n• NÃO USAR insulina de correção isolada (sliding scale) como esquema único em diabéticos ou hiperglicemia persistente (>= 2 medidas > 180 mg/dL)!\n• Esquema preferencial: BASAL-BOLUS (0,2–0,5 UI/kg/dia): 50% basal (NPH ou glargina) + 50% prandial (regular ou ultrarrápida dividida em 3 refeições) + escala de correção. Em dieta zero/baixa ingesta: basal-plus (basal + correção 6/6h).",
     "items": [
       {
-        "name": "Insulina basal — Glargina 100 UI/mL (ou NPH 100 UI/mL)",
+        "name": "Insulina glargina 100 UI/mL",
         "via": "SC",
-        "qty": "50% da dose total diária",
-        "poso": "Calcular dose total 0,2–0,5 UI/kg/dia (0,2–0,3 se idoso, DRC ou frágil; 0,4–0,5 se obeso/corticoide). Ex. 70 kg com 0,3 UI/kg = 21 UI/dia -> 10 UI glargina SC 1x/dia no mesmo horário (ou NPH 7 UI antes do café + 3–4 UI às 22h)."
+        "qty": "Conforme peso/protocolo",
+        "poso": "Opção 1 (menor risco de hipoglicemia): 0,2–0,3 UI/kg SC 1x/dia em horário fixo (ou 50% da dose total diária)."
+      },
+      {
+        "name": "Insulina NPH humana 100 UI/mL",
+        "via": "SC",
+        "qty": "Conforme peso/protocolo",
+        "poso": "Opção 2 (SUS/disponibilidade): 0,2–0,5 UI/kg/dia SC dividida em 2 tomadas (2/3 manhã e 1/3 noite) ou ao deitar."
       },
       {
         "name": "Insulina prandial — Regular 100 UI/mL (se dieta VO)",
@@ -12926,10 +12874,16 @@
     "obs": "TABELA DE PROFILAXIA ANTITETÂNICA (MS Brasil):\n• FERIMENTO DE RISCO MÍNIMO (superficial, limpo, sem corpo estranho ou tecido desvitalizado):\n  - Incerto ou < 3 doses: Vacina dT = SIM | SAT/IGHAT = NÃO\n  - >= 3 doses (< 5 anos): NÃO | NÃO\n  - >= 3 doses (5 a 10 anos): NÃO | NÃO\n  - >= 3 doses (>= 10 anos): Vacina dT = SIM | SAT/IGHAT = NÃO\n• FERIMENTO DE ALTO RISCO (profundo, sujo, terra/fezes, corpo estranho, necrose, queimadura, puntura, mordedura, fratura exposta, politrauma):\n  - Incerto ou < 3 doses: Vacina dT = SIM | SAT/IGHAT = SIM\n  - >= 3 doses (< 5 anos): NÃO | NÃO\n  - >= 3 doses (5 a 10 anos): Vacina dT = SIM | SAT/IGHAT = NÃO\n  - >= 3 doses (>= 10 anos): Vacina dT = SIM | SAT/IGHAT = SIM\n• ATENÇÃO: em imunossuprimidos graves, desnutridos graves ou idosos com alto risco, preferir IGHAT sempre que indicada. Aplicar vacina e IGHAT/SAT em LOCAIS ANATÔMICOS DIFERENTES!",
     "items": [
       {
-        "name": "Vacina dT (dupla adulto) — ou dTpa se gestante",
+        "name": "Vacina dT (dupla adulto)",
         "via": "IM",
-        "qty": "0,5 mL (1 dose)",
-        "poso": "Aplicar IM em deltoide (em sítio anatômico diferente da IGHAT/SAT, se ambas indicadas). Orientar completar o esquema de 3 doses quando incerto ou incompleto."
+        "qty": "0,5 mL",
+        "poso": "0,5 mL IM no deltoide conforme situação vacinal e tipo de ferimento (sítio diferente de IGHAT/SAT)."
+      },
+      {
+        "name": "Vacina dTpa (tríplice bacteriana acelular)",
+        "via": "IM",
+        "qty": "0,5 mL (se gestante)",
+        "poso": "0,5 mL IM no deltoide em gestantes (a partir da 20ª semana, substituindo dT) conforme PNI/MS."
       },
       {
         "name": "Imunoglobulina antitetânica humana (IGHAT) 250 UI (preferencial)",
@@ -13884,10 +13838,16 @@
         "poso": "Tomar 2 comprimidos VO ao deitar (se persistirem sintomas: 1 comp pela manhã, 1 à tarde e 2 à noite — máx. 4 comp/dia). Pode causar sonolência."
       },
       {
-        "name": "Dimenidrinato 50 mg (ou Meclizina 25 mg — alternativa VO)",
+        "name": "Dimenidrinato 50 mg",
         "via": "VO",
         "qty": "1 caixa",
-        "poso": "Dimenidrinato 50 mg VO de 6/6h a 8/8h se náuseas (ou Meclizina 25 mg VO de 12/12h a 24/24h)."
+        "poso": "50 mg VO de 6/6h a 8/8h se náuseas (máx. 400 mg/dia; pode causar sonolência)."
+      },
+      {
+        "name": "Meclizina 25 mg",
+        "via": "VO",
+        "qty": "1 caixa (alternativa)",
+        "poso": "25 mg VO 1x/dia a 12/12h se náuseas (menos sedativa que dimenidrinato)."
       },
       {
         "name": "Metoclopramida 10 mg (2ª linha se falha inicial)",
@@ -14854,6 +14814,1544 @@
         "via": "Cuidados",
         "qty": "Acionar Hematologia",
         "poso": "PTT (microangiopatia + esquizócitos): plasmaférese urgente + corticoide (NÃO atrasar!). TIH (pós-heparina): suspender TODA heparina (inclusive flush!) + anticoagulante não heparínico. PTI grave (sangramento mucoso/visceral): Prednisona 1 mg/kg/dia ou Dexametasona 40 mg/dia x 4 dias +- IGIV 1 g/kg/dia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_pcr_acls_ps",
+    "name": "PCR / Parada Cardiorrespiratória — ACLS (AHA 2025)",
+    "type": "internamento",
+    "obs": "Manter RCP de alta qualidade (100–120/min, 5–6 cm, retorno total, mínimas interrupções, troca de socorrista a cada 2 min). Capnografia contínua (ETCO2 < 10 mmHg indica compressão ineficaz; elevação abrupta sugere RCE). Tratar causas reversíveis (5H e 5T).",
+    "items": [
+      {
+        "name": "Adrenalina 1 mg/mL (1:1.000)",
+        "via": "EV / IO",
+        "qty": "1 ampola (1 mg) a cada 3–5 min",
+        "poso": "Administrar 1 mg EV/IO seguido de flush de 20 mL SF 0,9% e elevação do membro. AESP/Assistolia: primeira dose o mais precoce possível. FV/TVsp refratária: após o 2º choque. Repetir a cada 3 a 5 min."
+      },
+      {
+        "name": "Amiodarona 150 mg/3 mL (FV/TVsp refratária)",
+        "via": "EV / IO",
+        "qty": "300 mg (1ª dose) | 150 mg (2ª dose)",
+        "poso": "Na FV/TVsp refratária aos choques: 1ª dose 300 mg EV/IO em bólus (2 ampolas); 2ª dose 150 mg EV/IO (1 ampola) se persistir."
+      },
+      {
+        "name": "Lidocaína 2% sem vasoconstritor (alternativa à amiodarona)",
+        "via": "EV / IO",
+        "qty": "1–1,5 mg/kg (1ª dose)",
+        "poso": "Alternativa à amiodarona na FV/TVsp refratária: 1ª dose 1 a 1,5 mg/kg EV/IO; doses subsequentes 0,5 a 0,75 mg/kg a cada 5–10 min (máx. 3 mg/kg)."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (somente se Torsades de Pointes)",
+        "via": "EV / IO",
+        "qty": "4 mL (2 g) diluído em 10–20 mL SF 0,9%",
+        "poso": "Indicado em TV polimórfica tipo Torsades de Pointes ou hipomagnesemia suspeita: 1 a 2 g EV/IO em 5–20 min."
+      },
+      {
+        "name": "Bicarbonato de sódio 8,4% (somente indicações específicas)",
+        "via": "EV / IO",
+        "qty": "1 mEq/kg",
+        "poso": "Não usar de rotina. Reservar para hipercalemia grave conhecida, acidose metabólica grave preexistente ou intoxicação por antidepressivo tricíclico: 1 mEq/kg EV/IO."
+      },
+      {
+        "name": "Gluconato de cálcio 10% (somente se hipercalemia/hipocalcemia/BCC)",
+        "via": "EV / IO",
+        "qty": "10–30 mL (1–3 g)",
+        "poso": "Não usar de rotina. Reservar para PCR associada a hipercalemia grave, hipocalcemia ou intoxicação por bloqueador de canal de cálcio: 10–30 mL EV lento."
+      },
+      {
+        "name": "Cuidados pós-RCE imediatos (após retorno da circulação)",
+        "via": "Cuidados",
+        "qty": "Imediato",
+        "poso": "Alvo SpO2 92–98% (evitar hiperóxia) e PaCO2 35–45 mmHg; manter PAS >= 90 mmHg / PAM >= 65 mmHg (noradrenalina/cristaloide se necessário); ECG 12 derivações imediato (CATE se supra de ST ou suspeita de IAM); controle de temperatura (prevenir febre, alvo 32–37,5 °C por >= 24 h se não obedecer comandos); evitar hipoglicemia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_isr_via_aerea_ps",
+    "name": "Intubação de Sequência Rápida (ISR) e Via Aérea Difícil",
+    "type": "internamento",
+    "obs": "7 Ps da ISR: Preparo, Pré-oxigenação (3–5 min O2 100%, manter cânula nasal 15 L/min para oxigenação apneica), Pré-otimização hemodinâmica (ressuscitar antes de intubar — push-dose/noradrenalina se choque!), Paralisia com indução, Posicionamento, Passagem do tubo com confirmação (capnografia em onda!), Pós-intubação (analgossedação imediata!).",
+    "items": [
+      {
+        "name": "Fentanil 50 mcg/mL (pré-tratamento seletivo — opcional)",
+        "via": "EV",
+        "qty": "1–3 mcg/kg (ex.: 70 kg = 1,5–4 mL)",
+        "poso": "Opcional em hipertensão intracraniana, dissecção de aorta ou SCA (evitar se hipotensão/choque): 1 a 3 mcg/kg EV lento 3 min antes da indução."
+      },
+      {
+        "name": "Etomidato 2 mg/mL (indução — estável hemodinamicamente)",
+        "via": "EV",
+        "qty": "0,3 mg/kg (ex.: 70 kg = 10 mL)",
+        "poso": "Administrar 0,3 mg/kg EV em bólus (reduzir para 0,15–0,2 mg/kg se choque grave). Mínimo impacto cardiovascular."
+      },
+      {
+        "name": "Cetamina (Ketamina) 50 mg/mL (indução — choque/broncoespasmo)",
+        "via": "EV",
+        "qty": "1–2 mg/kg (ex.: 70 kg = 1,5–3 mL)",
+        "poso": "1 a 2 mg/kg EV lento (reduzir para 0,5–1 mg/kg em choque descompensado/depleção catecolaminérgica). Nunca confundir 50 mg/mL com 5 mg/mL!"
+      },
+      {
+        "name": "Propofol 10 mg/mL (indução — normotenso/convulsão/status)",
+        "via": "EV",
+        "qty": "1–2 mg/kg (ex.: 70 kg = 7–14 mL)",
+        "poso": "1 a 2 mg/kg EV (evitar em hipotensão, choque ou idoso frágil pelo alto risco de colapso hemodinâmico)."
+      },
+      {
+        "name": "Succinilcolina (Suxametônio) 100 mg (bloqueio neuromuscular — 1ª opção rápida)",
+        "via": "EV",
+        "qty": "1–1,5 mg/kg (ex.: 70 kg = 70–105 mg)",
+        "poso": "1 a 1,5 mg/kg EV em bólus (início em 45–60 s; duração 6–10 min). Contraindicada em hipercalemia suspeita/K+ >= 5,5, queimadura/esmagamento > 24 h, imobilidade prolongada, doença neuromuscular desmielinizante/miopatia ou história de hipertermia maligna."
+      },
+      {
+        "name": "Rocurônio 10 mg/mL (bloqueio neuromuscular — alternativa segura sem hipercalemia)",
+        "via": "EV",
+        "qty": "1,2 mg/kg (ex.: 70 kg = 8,4 mL)",
+        "poso": "1,2 mg/kg EV em bólus (início em ~60 s; duração 45–60 min — iniciar analgossedação imediatamente após IOT para evitar despertar paralisado!)."
+      },
+      {
+        "name": "Noradrenalina 4 mg/4 mL (pré-otimização hemodinâmica / choque)",
+        "via": "EV em BIC",
+        "qty": "4 ampolas + 234 mL SG 5% (64 mcg/mL)",
+        "poso": "Iniciar antes da indução se PAS < 90–100 mmHg ou índice de choque >= 0,9 (titular para PAM >= 65 mmHg). Reduz risco de PCR peri-intubação."
+      },
+      {
+        "name": "Plano de resgate — Via Aérea Difícil / Não intubo, não ventilo",
+        "via": "Procedimento",
+        "qty": "Imediato",
+        "poso": "Limitar laringoscopia a no máximo 2–3 tentativas com otimização (videolaringoscópio, bougie, mudança de posição/operador). Se falha: inserir dispositivo supraglótico (máscara laríngea) para oxigenar. Se impossível intubar e impossível oxigenar (CICO): cricotireoidostomia cirúrgica imediata (técnica bisturi-bougie-tubo 6,0)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_celulite_pre_septal_alta",
+    "name": "Celulite Pré-Septal Leve — Alta (2 vias)",
+    "type": "especial",
+    "obs": "APENAS se adulto imunocompetente, estável, SEM febre alta, SEM toxicidade e com exame ocular 100% normal (acuidade visual preservada, pupilas normais, motilidade ocular livre e indolor, sem proptose). Reavaliação obrigatória em 24–48 h!",
+    "items": [
+      {
+        "name": "Amoxicilina + Clavulanato 875/125 mg",
+        "via": "VO",
+        "qty": "14 a 20 comprimidos",
+        "poso": "1 comprimido VO de 12/12h por 7 a 10 dias (junto às refeições). Se risco de MRSA comunitário, associar SMX + TMP ou clindamicina."
+      },
+      {
+        "name": "Clindamicina 300 mg (alternativa em alergia a penicilina / MRSA)",
+        "via": "VO",
+        "qty": "21 a 30 comprimidos",
+        "poso": "300 mg VO de 8/8h por 7 a 10 dias (ou associada se risco de MRSA)."
+      },
+      {
+        "name": "Sinais de alarme obrigatórios",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Retorno imediato ao PS se dor ao mexer os olhos, visão dupla ou borrada, olho saltado (proptose), febre persistente, cefaleia intensa ou piora do inchaço em 24–48 h."
+      }
+    ]
+  },
+  {
+    "id": "tpl_oacr_ps",
+    "name": "Oclusão de Artéria Central da Retina (OACR)",
+    "type": "internamento",
+    "obs": "Emergência neuro-oftalmológica (\"AVC ocular\"). Perda visual monocular súbita e indolor com defeito pupilar aferente relativo (DPAR) e retina pálida com \"mácula em cereja\". Ensaios randomizados recentes (THEIA 2025 e TenCRAOS 2026) NÃO demonstraram benefício da trombólise EV de rotina frente ao AAS na OACR não arterítica, com maior risco hemorrágico — priorizar exclusão de arterite de células gigantes (ACG) e prevenção secundária imediata de AVC!",
+    "items": [
+      {
+        "name": "Metilprednisolona 1 g (SOMENTE se suspeita de arterite de células gigantes!)",
+        "via": "EV",
+        "qty": "1 frasco (500–1.000 mg/dia)",
+        "poso": "Se idade >= 50 anos com cefaleia temporal, claudicação de mandíbula, polimialgia ou VHS/PCR muito elevados: iniciar IMEDIATAMENTE 500 a 1.000 mg EV/dia por 3 dias para proteger o olho contralateral (não esperar biópsia!)."
+      },
+      {
+        "name": "AAS 100 mg (OACR não arterítica — prevenção secundária)",
+        "via": "VO",
+        "qty": "3 comprimidos (ataque 300 mg)",
+        "poso": "Descartadas hemorragia intracraniana e ACG: ataque 300 mg VO mastigado, mantendo 100 mg VO 1x/dia após investigação."
+      },
+      {
+        "name": "Atorvastatina 80 mg (prevenção secundária vascular)",
+        "via": "VO",
+        "qty": "1 comprimido/dia",
+        "poso": "80 mg VO à noite (estatina de alta potência)."
+      },
+      {
+        "name": "Exames e encaminhamento imediato (protocolo de evento isquêmico)",
+        "via": "Cuidados",
+        "qty": "Emergência",
+        "poso": "Colher VHS e PCR IMEDIATOS (descartar ACG!), hemograma, glicemia, perfil lipídico e coagulograma. Avaliação oftalmológica urgente. Investigar fonte embólica igual a AVCi: RM de crânio com difusão (alto risco de infarto cerebral silencioso concomitante!), angio-TC/Doppler de carótidas, ECG/telemetria (FA) e ecocardiograma. Não usar manobras sem eficácia comprovada (como paracentese ou massagem vigorosa de rotina) atrasando a investigação vascular."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sindrome_compartimental_ps",
+    "name": "Síndrome Compartimental Aguda — Emergência Cirúrgica",
+    "type": "internamento",
+    "obs": "Emergência cirúrgica com risco de necrose muscular, rabdomiólise, LRA e amputação. O sinal mais precoce e sensível é dor desproporcional ao exame e à piora com estiramento passivo do compartimento! Não esperar os \"5 Ps\" tardios (ausência de pulso é tardia!).",
+    "items": [
+      {
+        "name": "Descompressão externa imediata e posicionamento neutro",
+        "via": "Procedimento",
+        "qty": "Imediato",
+        "poso": "REMOVER/ABRIR imediatamente qualquer gesso, tala apertada, faixa ou curativo circunferencial até a pele (alivia até 65–85% da pressão!). Manter o membro na ALTURA DO CORAÇÃO (nunca elevar acima do coração, pois reduz a pressão de perfusão arterial!)."
+      },
+      {
+        "name": "Morfina 10 mg/mL (diluída — analgesia titulada)",
+        "via": "EV",
+        "qty": "1 mL + 9 mL SF 0,9% (1 mg/mL)",
+        "poso": "Titular 2 a 4 mg EV lento ACM (analgesia não mascara síndrome compartimental quando acompanhada por exame seriado — evita sofrimento!)."
+      },
+      {
+        "name": "Ringer lactato ou SF 0,9% (prevenção de LRA por rabdomiólise)",
+        "via": "EV",
+        "qty": "1.000 mL inicial + manutenção",
+        "poso": "Manter boa hidratação e pressão arterial normal visando diurese de 1 a 2 mL/kg/h (se suspeita de rabdomiólise associada)."
+      },
+      {
+        "name": "Dieta zero + acionamento imediato de Ortopedia / Cirurgia Vascular",
+        "via": "Cuidados",
+        "qty": "Emergência (< 6 h)",
+        "poso": "Jejum absoluto para fasciotomia descompressiva de emergência (idealmente < 6 h de isquemia). Solicitar CPK, creatinina, ureia, eletrólitos (atenção a K+!), gasometria/lactato, hemograma, coagulograma e tipagem sanguínea. Reavaliar dor, tensão e perfusão a cada 15–30 min se dúvida clínica."
+      }
+    ]
+  },
+  {
+    "id": "tpl_luxacoes_agudas_ps",
+    "name": "Luxações Agudas (Ombro, Patela, Cotovelo, Quadril)",
+    "type": "internamento",
+    "obs": "Sempre documentar exame neurovascular DISTAL (pulsos, enchimento capilar, sensibilidade e motricidade) ANTES e DEPOIS da redução! Luxação de quadril e joelho são emergências (risco de necrose avascular e lesão de artéria poplítea). Realizar radiografia pré e pós-redução (salvo comprometimento neurovascular ameaçando membro -> reduzir imediatamente!).",
+    "items": [
+      {
+        "name": "Cetamina (Ketamina) 50 mg/mL (sedoanalgesia para redução)",
+        "via": "EV",
+        "qty": "0,5–1 mg/kg",
+        "poso": "0,5 a 1 mg/kg EV lento em 60 s sob monitorização contínua (SpO2, ECG, PA e capnografia se disponível) + oxigênio e material de via aérea pronto. Preserva drive respiratório."
+      },
+      {
+        "name": "Propofol 10 mg/mL (alternativa de sedação rápida para redução)",
+        "via": "EV",
+        "qty": "0,5–1 mg/kg inicial",
+        "poso": "0,5 a 1 mg/kg EV lento (titular alíquotas de 10–20 mg conforme resposta; excelente relaxamento muscular para quadril/ombro). Vigiar apneia e hipotensão."
+      },
+      {
+        "name": "Fentanil 50 mcg/mL (analgesia antes da sedação/manobra)",
+        "via": "EV",
+        "qty": "0,5–1 mcg/kg",
+        "poso": "Titular 0,5 a 1 mcg/kg EV lento antes do procedimento (reduzir dose se associar sedativo)."
+      },
+      {
+        "name": "Lidocaína 2% sem vasoconstritor (bloqueio intra-articular no ombro)",
+        "via": "Intra-articular",
+        "qty": "10–20 mL (máx. 4,5 mg/kg)",
+        "poso": "Alternativa à sedação venosa na luxação anterior do ombro: técnica estéril, infiltrar 10–20 mL no espaço articular e aguardar 10–15 min antes da redução suave (ex.: tração-contratração, Cunningham ou Milch)."
+      },
+      {
+        "name": "Dipirona 1 g (analgesia pós-redução)",
+        "via": "EV / VO",
+        "qty": "1 ampola ou 20 comprimidos",
+        "poso": "1 g EV/VO até de 6/6h se dor após redução."
+      },
+      {
+        "name": "Imobilização e cuidados pós-redução",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Repetir radiografia pós-redução para confirmar congruência e descartar fraturas associadas. Reavaliar status neurovascular distal (ombro: nervo axilar; cotovelo: artéria braquial/nervos mediano e ulnar; joelho: angio-TC se suspeita de lesão poplítea!; quadril: nervo ciático). Imobilizar e encaminhar à Ortopedia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_aaa_roto_ps",
+    "name": "Aneurisma de Aorta Abdominal (AAA) Roto / Sintomático",
+    "type": "internamento",
+    "obs": "Tríade clássica: dor abdominal/lombar súbita + massa pulsátil + hipotensão/choque. Paciente instável com alta suspeita (POCUS à beira do leito confirma aneurisma >= 3 cm!): NÃO levar para TC — encaminhar direto para centro cirúrgico/hemodinâmica com Cirurgia Vascular! Aplicar hipotensão permissiva (PAS 70–90 mmHg se consciente/sem isquemia grave).",
+    "items": [
+      {
+        "name": "Dieta zero + 2 acessos calibrosos + acionamento imediato Cirurgia Vascular",
+        "via": "Cuidados",
+        "qty": "Emergência",
+        "poso": "Monitorização contínua, 2 acessos periféricos calibrosos (14G–16G), sondagem vesical de demora, tipagem + prova cruzada + reserva imediata de hemocomponentes (PTM 1:1:1). Jejum absoluto e acionamento imediato da Cirurgia Vascular / Centro Cirúrgico."
+      },
+      {
+        "name": "Ringer lactato ou SF 0,9% (restrição volêmica — hipotensão permissiva!)",
+        "via": "EV",
+        "qty": "Alíquotas pequenas (250 mL)",
+        "poso": "EVITAR ressuscitação vigorosa com cristaloides (elevação súbita da PA rompe coágulo tampão!). Titular apenas para manter paciente consciente / PAS alvo 70–90 mmHg (ou maior se TCE/isquemia coronariana grave) até controle cirúrgico."
+      },
+      {
+        "name": "Concentrado de hemácias (PTM se choque hemorrágico)",
+        "via": "EV",
+        "qty": "Protocolo transfusão maciça 1:1:1",
+        "poso": "Priorizar hemocomponentes (CH + PFC + plaquetas) na hipotensão grave ou queda aguda de Hb, evitando hemodiluição e hipotermia."
+      },
+      {
+        "name": "Esmolol 2500 mg/10 mL (SOMENTE se AAA sintomático hipertenso, NÃO roto/choque!)",
+        "via": "EV em BIC",
+        "qty": "10 mL + 240 mL SG 5%",
+        "poso": "Apenas se AAA sintomático sem ruptura e hipertensão: reduzir estresse de parede (FC ~60 bpm e PAS 100–120 mmHg). Ataque 500 mcg/kg em 1 min; manutenção 25–50 mcg/kg/min."
+      },
+      {
+        "name": "Fentanil 50 mcg/mL (analgesia titulada — mínima hipotensão)",
+        "via": "EV",
+        "qty": "0,5–1 mcg/kg ACM",
+        "poso": "Titular 0,5 a 1 mcg/kg EV lento para alívio da dor intensa (reduz descarga adrenérgica sem deprimir tanto a PA)."
+      },
+      {
+        "name": "Exames e imagem (conforme estabilidade!)",
+        "via": "Cuidados",
+        "qty": "Imediato",
+        "poso": "POCUS abdominal imediato à beira do leito (aorta >= 3 cm + líquido livre!). Angio-TC de abdome/pelve APENAS se estável hemodinamicamente (planejamento EVAR/aberto). Coletar hemograma, coagulograma, fibrinogênio, ureia/Cr, lactato, gasometria e ECG."
+      }
+    ]
+  },
+  {
+    "id": "tpl_ait_ps",
+    "name": "Ataque Isquêmico Transitório (AIT) — Investigação e Prevenção",
+    "type": "internamento",
+    "obs": "Estratificar risco com ABCD2 (Idade >= 60 [+1], PA >= 140/90 [+1], Clínica: fraqueza unilateral [+2] ou fala sem fraqueza [+1], Duração: >= 60 min [+2] ou 10–59 min [+1], Diabetes [+1]). ALTO RISCO (ABCD2 >= 4, sintomas recorrentes/em crescendo, estenose carotídea >= 50%, FA ou evento cardioembólico): internação ou clínica de AIT em < 24 h + dupla antiagregação por 21 dias! (AHA/ASA 2026).",
+    "items": [
+      {
+        "name": "AAS 100 mg (início imediato após TC sem hemorragia)",
+        "via": "VO",
+        "qty": "3 comprimidos (ataque 300 mg)",
+        "poso": "Ataque 160–300 mg VO no PS após descartar hemorragia na TC; manter 100 mg VO 1x/dia continuamente."
+      },
+      {
+        "name": "Clopidogrel 75 mg (DAPT por 21 dias se alto risco / ABCD2 >= 4)",
+        "via": "VO",
+        "qty": "4 cp (ataque 300 mg) + 21 dias",
+        "poso": "Se AIT não cardioembólico de alto risco (ABCD2 >= 4): ataque 300 mg VO (4 comp) e manutenção 75 mg VO 1x/dia por 21 dias junto ao AAS; após 21 dias, suspender clopidogrel e manter apenas AAS!"
+      },
+      {
+        "name": "Atorvastatina 80 mg (alta intensidade)",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "80 mg VO à noite de forma contínua (alvo LDL < 55–70 mg/dL conforme risco vascular)."
+      },
+      {
+        "name": "Investigação etiológica urgente (nas primeiras 24 h)",
+        "via": "Cuidados",
+        "qty": "Urgente (< 24 h)",
+        "poso": "TC de crânio sem contraste imediata (idealmente RM com difusão para descartar AVCi pequeno!). Angio-TC de vasos cervicais/intracranianos ou Doppler de carótidas (estenose >= 50% -> avaliar endarterectomia/stent em até 2 semanas). ECG + monitorização cardíaca/Holter (descartar FA -> se FA, substituir antiagregante por anticoagulação oral!). Ecocardiograma, HGT, HbA1c, perfil lipídico, hemograma, eletrólitos, ureia/Cr e coagulograma."
+      }
+    ]
+  },
+  {
+    "id": "tpl_ait_alta",
+    "name": "Ataque Isquêmico Transitório (AIT) — Alta / Prevenção",
+    "type": "comum",
+    "obs": "APENAS se baixo risco, investigação inicial sem hemorragia, sem FA, sem estenose carotídea crítica e com garantia de retorno neurológico/cardiovascular em 24–72 h. Retornar imediatamente se qualquer retorno de fraqueza, formigamento, dificuldade de fala, desvio de boca ou perda visual.",
+    "items": [
+      {
+        "name": "AAS 100 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Tomar 1 comprimido (100 mg) VO 1x/dia após o almoço, continuamente."
+      },
+      {
+        "name": "Clopidogrel 75 mg (se alto risco ABCD2 >= 4 por 21 dias)",
+        "via": "VO",
+        "qty": "21 comprimidos",
+        "poso": "Se indicado DAPT: tomar 1 comprimido (75 mg) VO 1x/dia por exatamente 21 dias junto ao AAS; depois suspender e manter apenas o AAS."
+      },
+      {
+        "name": "Atorvastatina 80 mg",
+        "via": "VO",
+        "qty": "30 comprimidos",
+        "poso": "Tomar 1 comprimido (80 mg) VO à noite, continuamente."
+      }
+    ]
+  },
+  {
+    "id": "tpl_encefalite_aguda_ps",
+    "name": "Encefalite Aguda (Herpética / Viral) — PS / Internamento",
+    "type": "internamento",
+    "obs": "Emergência neurológica/infectológica. Iniciar aciclovir EV empírico IMEDIATAMENTE sem aguardar TC ou LCR. Manter hidratação venosa vigorosa e monitorar função renal. Realizar TC antes da PL se sinal focal, rebaixamento, papiledema ou imunossupressão.",
+    "items": [
+      {
+        "name": "Aciclovir 250 mg",
+        "via": "EV",
+        "qty": "Conforme peso",
+        "poso": "10 mg/kg EV de 8/8h (peso ideal se obesidade), diluído em 100–250 mL SF 0,9%, infundir em 60 min. Ajustar em DRC."
+      },
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "2 frascos por dose",
+        "poso": "2 g EV de 12/12h (cobertura empírica associada se meningite bacteriana não excluída)."
+      },
+      {
+        "name": "Vancomicina 500 mg",
+        "via": "EV",
+        "qty": "Conforme peso",
+        "poso": "Ataque 25–30 mg/kg EV e manutenção 15–20 mg/kg EV de 8/8h–12/12h (se suspeita bacteriana resistente até exclusão)."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL",
+        "via": "EV",
+        "qty": "Se crise convulsiva",
+        "poso": "Ataque 20–60 mg/kg EV (máx. 4.500 mg) em 15 min se crise; manutenção 500–1.000 mg EV de 12/12h."
+      },
+      {
+        "name": "Exames e vigilância",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "TC/RM encéfalo, PL com celularidade/proteína/glicose + PCR HSV-1/2, VZV e enterovírus, hemoculturas, função renal diária e considerar EEG."
+      }
+    ]
+  },
+  {
+    "id": "tpl_guillain_barre_ps",
+    "name": "Síndrome de Guillain-Barré — PS / UTI",
+    "type": "internamento",
+    "obs": "Monitorar mecânica respiratória seriamente (regra 20-30-40). EVITAR SUCCINILCOLINA na intubação (risco de hipercalemia fatal!). NÃO usar corticoide (sem benefício!). Escolher apenas UMA imunoterapia (IVIG ou plasmaférese).",
+    "items": [
+      {
+        "name": "Imunoglobulina humana intravenosa (IVIG) 5 g",
+        "via": "EV",
+        "qty": "Dose total 2 g/kg (5 dias)",
+        "poso": "0,4 g/kg/dia EV por 5 dias consecutivos. Infusão lenta inicial e titulação progressiva conforme tolerância; checar função renal."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 seringa/dia",
+        "poso": "40 mg SC 1x/dia (profilaxia TEV; ajustar para 20 mg SC 1x/dia se ClCr < 30 mL/min)."
+      },
+      {
+        "name": "Gabapentina 300 mg",
+        "via": "VO",
+        "qty": "ACM / dor neuropática",
+        "poso": "300 mg VO 1x/dia a 8/8h conforme resposta e tolerância (ajustar em DRC)."
+      },
+      {
+        "name": "Monitorização e exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Monitor cardíaco contínuo (disautonomia), CVF/PImáx seriadas, cabeceira elevada, fisioterapia precoce, punção lombar (dissociação albuminocitológica) e ENMG."
+      }
+    ]
+  },
+  {
+    "id": "tpl_crise_miastenica_ps",
+    "name": "Crise Miastênica — PS / UTI",
+    "type": "internamento",
+    "obs": "EVITAR SUCCINILCOLINA na intubação (se rocurônio, reduzir dose!). SUSPENDER piridostigmina durante ventilação mecânica. PROIBIDOS: aminoglicosídeos, fluoroquinolonas, macrolídeos, sulfato de magnésio, betabloqueadores e D-penicilamina.",
+    "items": [
+      {
+        "name": "Imunoglobulina humana intravenosa (IVIG) 5 g",
+        "via": "EV",
+        "qty": "Dose total 2 g/kg (5 dias)",
+        "poso": "0,4 g/kg/dia EV por 5 dias consecutivos (alternativa: plasmaférese 5 sessões)."
+      },
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "1–2 frascos por dose",
+        "poso": "1–2 g EV de 12/12h ou 24/24h (antibiótico seguro se infecção gatilho)."
+      },
+      {
+        "name": "Piridostigmina 60 mg",
+        "via": "VO",
+        "qty": "Suspender em VM",
+        "poso": "Suspender durante ventilação mecânica; retomar 60 mg VO de 4/4h–6/6h gradualmente apenas no desmame."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 seringa/dia",
+        "poso": "40 mg SC 1x/dia (profilaxia TEV; ajustar se ClCr < 30 mL/min)."
+      },
+      {
+        "name": "Monitorização e rastreio de gatilho",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "CVF e PImáx seriadas, gasometria, RX de tórax, hemoculturas, EAS/urocultura e avaliação conjunta com Neurologia/UTI."
+      }
+    ]
+  },
+  {
+    "id": "tpl_trombose_venosa_cerebral_ps",
+    "name": "Trombose Venosa Cerebral (TVC) — PS / Internamento",
+    "type": "internamento",
+    "obs": "Confirmar com angio-TC ou angio-RM venosa. Anticoagulação imediata (HBPM preferida) MESMO NA PRESENÇA DE HEMORRAGIA INTRACRANIANA VENOSA SECUNDÁRIA! Em gestantes/lactantes, manter HBPM (DOACs contraindicados).",
+    "items": [
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 mg/kg por dose",
+        "poso": "1 mg/kg SC de 12/12h (ajustar para 1 mg/kg 1x/dia se ClCr < 30 mL/min)."
+      },
+      {
+        "name": "Heparina não fracionada (5.000 UI/mL)",
+        "via": "EV",
+        "qty": "Alternativa à HBPM",
+        "poso": "Ataque 80 UI/kg EV + infusão contínua 18 UI/kg/h (ajustar por TTPa 1,5–2,5x controle) se DRC grave ou procedimento iminente."
+      },
+      {
+        "name": "Levetiracetam 500 mg/5 mL",
+        "via": "EV",
+        "qty": "Apenas se crise epiléptica",
+        "poso": "Ataque 20–60 mg/kg EV se crise; manutenção 500–1.000 mg EV/VO de 12/12h."
+      },
+      {
+        "name": "Cuidados e investigação",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Suspender ACO combinado imediatamente, fundoscopia (papiledema), avaliar causa pró-trombótica/infecciosa e acionar Neurologia (considerar Neurocirurgia se piora/herniação)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_trombose_venosa_cerebral_alta",
+    "name": "Trombose Venosa Cerebral (TVC) — Alta / Manutenção Oral",
+    "type": "comum",
+    "obs": "SOMENTE para pacientes estáveis, não gestantes e não lactantes, após fase aguda hospitalar e definição pela Neurologia. Suspender anticoncepcional oral combinado definitivamente! Em SAF de alto risco, neoplasia ativa ou DRC grave, preferir varfarina ou HBPM.",
+    "items": [
+      {
+        "name": "Rivaroxabana 20 mg",
+        "via": "VO",
+        "qty": "30 comprimidos/mês",
+        "poso": "20 mg VO 1x/dia junto com a principal refeição (alternativa: apixabana ou dabigatrana conforme prescrição da Neurologia). Duração habitual 3–6 meses (provocada) ou 6–12 meses (idiopática)."
+      },
+      {
+        "name": "Sinais de alarme e retorno",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Retornar imediatamente ao PS se piora da cefaleia, vômitos persistentes, alterações visuais, crise convulsiva, fraqueza, sonolência ou sangramento importante. Manter retorno regular com Neurologia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_violencia_sexual_ps",
+    "name": "Violência Sexual — Acolhimento e Profilaxia Imediata no PS",
+    "type": "internamento",
+    "obs": "Atendimento prioritário e humanizado em sala reservada (Lei do Minuto Seguinte — sem exigir BO!). Notificação compulsória SINAN obrigatória (Conselho Tutelar se menor de idade). Janela <= 72 h para PEP HIV e anticoncepção de emergência.",
+    "items": [
+      {
+        "name": "Penicilina G benzatina 1.200.000 UI",
+        "via": "IM",
+        "qty": "2 frascos (2,4 milhões UI)",
+        "poso": "2.400.000 UI IM em dose única (1.200.000 UI em cada glúteo — profilaxia de sífilis)."
+      },
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "IM",
+        "qty": "500 mg (0,5 frasco)",
+        "poso": "500 mg IM em dose única (profilaxia de gonorreia)."
+      },
+      {
+        "name": "Azitromicina 500 mg",
+        "via": "VO",
+        "qty": "2 comprimidos (1 g)",
+        "poso": "1 g VO em dose única (profilaxia de clamídia)."
+      },
+      {
+        "name": "Metronidazol 500 mg",
+        "via": "VO",
+        "qty": "4 comprimidos (2 g)",
+        "poso": "2 g VO em dose única (profilaxia de tricomoníase; evitar álcool por 72 h e avaliar adiar no 1º trimestre)."
+      },
+      {
+        "name": "Levonorgestrel 1,5 mg",
+        "via": "VO",
+        "qty": "1 comprimido",
+        "poso": "1,5 mg VO em dose única (anticoncepção de emergência <= 72 h; repetir se vômito em até 2 h)."
+      },
+      {
+        "name": "Tenofovir (TDF) 300 mg + Lamivudina (3TC) 300 mg",
+        "via": "VO",
+        "qty": "28 comprimidos",
+        "poso": "1ª dose IMEDIATA no PS; manter 1 cp VO 1x/dia por 28 dias (exposição <= 72 h)."
+      },
+      {
+        "name": "Dolutegravir (DTG) 50 mg",
+        "via": "VO",
+        "qty": "28 comprimidos",
+        "poso": "1ª dose IMEDIATA no PS; manter 50 mg VO 1x/dia por 28 dias (liberado em gestantes em qualquer IG)."
+      },
+      {
+        "name": "Vacina hepatite B recombinante (adulto)",
+        "via": "IM",
+        "qty": "1 dose inicial",
+        "poso": "1 mL IM no deltoide se não vacinada/status desconhecido (avaliar IGHAHB no CRIE em até 14 dias)."
+      },
+      {
+        "name": "Exames basais e notificação",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Beta-HCG + TR HIV, sífilis, HBsAg, anti-HCV + TGO/TGP, ureia e creatinina. Preencher ficha SINAN e acionar apoio psicossocial."
+      }
+    ]
+  },
+  {
+    "id": "tpl_violencia_sexual_alta",
+    "name": "Violência Sexual — Orientações de Alta e PEP (28 dias)",
+    "type": "comum",
+    "obs": "Manter PEP HIV por 28 dias completos sem interrupções (afastar dolutegravir de antiácidos, cálcio, ferro e magnésio!). Retornos programados em 48–72 h, 14 dias (adesão), 30 e 90 dias (sorologias).",
+    "items": [
+      {
+        "name": "Tenofovir (TDF) 300 mg + Lamivudina (3TC) 300 mg",
+        "via": "VO",
+        "qty": "28 comprimidos (SICLOM)",
+        "poso": "1 comprimido VO 1x/dia por 28 dias (preferencialmente no mesmo horário)."
+      },
+      {
+        "name": "Dolutegravir (DTG) 50 mg",
+        "via": "VO",
+        "qty": "28 comprimidos (SICLOM)",
+        "poso": "50 mg VO 1x/dia por 28 dias (liberado em gestantes em qualquer idade gestacional). Afastar de antiácidos, Ca, Fe e Mg."
+      },
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "4–8 mg VO até de 8/8h se náusea pelos antirretrovirais."
+      },
+      {
+        "name": "Seguimento e cuidados",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Usar preservativo até conclusão do seguimento, não doar sangue, completar doses da vacina de hepatite B (1 e 6 meses) e comparecer aos retornos em 30 e 90 dias + acompanhamento psicológico."
+      }
+    ]
+  },
+  {
+    "id": "tpl_febre_maculosa_ps",
+    "name": "Febre Maculosa (Rickettsiose) — PS / Internamento",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA INFECTOLÓGICA: iniciar doxiciclina IMEDIATAMENTE na suspeita clínica-epidemiológica, sem aguardar confirmação laboratorial! Notificação compulsória imediata no SINAN. Evitar AINEs pelo risco de plaquetopenia.",
+    "items": [
+      {
+        "name": "Doxiciclina 100 mg",
+        "via": "VO",
+        "qty": "14 a 20 comprimidos",
+        "poso": "100 mg VO (ou EV em casos graves/vômitos) de 12/12h por no mínimo 7 dias ou até 3 dias após término da febre."
+      },
+      {
+        "name": "Cloranfenicol succinato sódico 1 g",
+        "via": "EV",
+        "qty": "Alternativa grave EV",
+        "poso": "1 g EV de 6/6h somente se contraindicação/intolerância à doxiciclina até recuperação clínica; depois 500 mg VO 6/6h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "1 g EV lento de 6/6h se febre ou dor."
+      },
+      {
+        "name": "Exames e notificação",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma (plaquetas!), TGO/TGP, bilirrubinas, ureia/Cr, PCR, lactato, coagulograma + coleta para PCR/sorologia pareada (1ª amostra agora e 2ª em 14–21 dias). Notificar SINAN imediatamente!"
+      }
+    ]
+  },
+  {
+    "id": "tpl_febre_maculosa_alta",
+    "name": "Febre Maculosa — Alta Estável (Casos Leves / Precoce)",
+    "type": "comum",
+    "obs": "Somente se bom estado geral, sem plaquetopenia grave, sem hipotensão, sem vômitos, sem confusão e com garantia de reavaliação médica em 24–48 h! Retornar imediatamente ao PS se piora clínica, petéquias, vômitos ou sonolência.",
+    "items": [
+      {
+        "name": "Doxiciclina 100 mg",
+        "via": "VO",
+        "qty": "14 comprimidos",
+        "poso": "100 mg VO de 12/12h por no mínimo 7 dias ou até 3 dias após término da febre. Tomar com bastante água e não deitar por 30 min."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "1 cp VO de 6/6h se febre ou dor. NÃO usar anti-inflamatórios (ibuprofeno, diclofenaco) nem AAS!"
+      },
+      {
+        "name": "Seguimento obrigatório",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Retornar em 24–48 h para reavaliação e nova coleta de sorologia em 14–21 dias. Em caso de manchas roxas, sangramentos, falta de ar, vômitos ou tontura, procurar emergência imediatamente."
+      }
+    ]
+  },
+  {
+    "id": "tpl_covid_srag_ps",
+    "name": "COVID-19 / SRAG — Hospitalar (com necessidade de O2)",
+    "type": "internamento",
+    "obs": "Notificação obrigatória no SIVEP-Gripe! Dexametasona SOMENTE para pacientes com necessidade de O2 suplementar ou ventilação mecânica. NÃO prescrever antibiótico de rotina sem suspeita de coinfecção bacteriana.",
+    "items": [
+      {
+        "name": "Dexametasona 10 mg (4 mg/mL)",
+        "via": "EV",
+        "qty": "6 mg/dia até 10 dias",
+        "poso": "6 mg EV (ou VO) 1x/dia por até 10 dias ou até alta hospitalar."
+      },
+      {
+        "name": "Enoxaparina",
+        "via": "SC",
+        "qty": "1 seringa/dia",
+        "poso": "40 mg SC 1x/dia (profilaxia TEV; ajustar para 20 mg SC 1x/dia se ClCr < 30 mL/min)."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "1 g EV lento de 6/6h se febre ou dor."
+      },
+      {
+        "name": "Suporte respiratório e exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "O2 titulado (alvo SpO2 92–96%; 88–92% se DPOC retentor), considerar CNAF/VNI ou IOT protetora/prona se piora. Painel viral/Influenza (oseltamivir se suspeita), RX/TC tórax, gasometria, hemograma, PCR, função renal e D-dímero."
+      }
+    ]
+  },
+  {
+    "id": "tpl_covid_alta",
+    "name": "COVID-19 Leve/Moderada (Alto Risco) — Alta Ambulatorial",
+    "type": "comum",
+    "obs": "NÃO usar dexametasona/corticoide em pacientes sem necessidade de O2! Antiviral oral (Nirmatrelvir + Ritonavir) somente se <= 5 dias de sintomas, sem O2 e grupo elegível (>= 65 anos ou imunossuprimido >= 18 anos). Checar interações medicamentosas!",
+    "items": [
+      {
+        "name": "Nirmatrelvir 150 mg + Ritonavir 100 mg",
+        "via": "VO",
+        "qty": "1 caixa (5 dias)",
+        "poso": "300 mg de nirmatrelvir + 100 mg de ritonavir VO de 12/12h por 5 dias. Ajustar se TFG 30–59 mL/min; contraindicado se TFG < 30 mL/min ou Child-Pugh C."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "1 cp VO de 6/6h se febre ou mialgia."
+      },
+      {
+        "name": "Isolamento e sinais de alarme",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hidratação oral, uso de máscara/isolamento respiratório conforme orientação vigente. Retornar imediatamente se falta de ar, dor/aperto no peito, SpO2 < 95%, sonolência ou febre persistente após o 5º dia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_corioamnionite_ps",
+    "name": "Corioamnionite (Infecção Intra-Amniótica) — PS / Obstetrícia",
+    "type": "internamento",
+    "obs": "Antibiótico EV imediato + programação do parto (corioamnionite isolada NÃO é indicação automática de cesárea!). Se cesárea, associar cobertura anaeróbia após clampeamento do cordão!",
+    "items": [
+      {
+        "name": "Ampicilina 2 g",
+        "via": "EV",
+        "qty": "1 frasco por dose",
+        "poso": "2 g EV de 6/6h."
+      },
+      {
+        "name": "Gentamicina 80 mg/2 mL",
+        "via": "EV",
+        "qty": "5 mg/kg/dia",
+        "poso": "5 mg/kg EV 1x/dia (ou 1,5 mg/kg EV 8/8h). Monitorar creatinina."
+      },
+      {
+        "name": "Clindamicina 600 mg/4 mL",
+        "via": "EV",
+        "qty": "Se cesárea",
+        "poso": "900 mg EV de 8/8h após clampeamento do cordão se cesárea."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "1 g EV lento de 6/6h se febre materna."
+      },
+      {
+        "name": "Exames e aviso neonatal",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma, PCR, creatinina, lactato, hemoculturas se sepse, CTG contínua e avisar Neonatologia antes do nascimento."
+      }
+    ]
+  },
+  {
+    "id": "tpl_endometrite_puerperal_ps",
+    "name": "Endometrite Puerperal — PS / Internamento",
+    "type": "internamento",
+    "obs": "Esquema padrão-ouro: clindamicina + gentamicina até 24–48 h afebril e melhora clínica. Se falha em 48–72 h, adicionar ampicilina e solicitar TC pélvica!",
+    "items": [
+      {
+        "name": "Clindamicina 600 mg/4 mL",
+        "via": "EV",
+        "qty": "900 mg por dose",
+        "poso": "900 mg EV de 8/8h."
+      },
+      {
+        "name": "Gentamicina 80 mg/2 mL",
+        "via": "EV",
+        "qty": "5 mg/kg/dia",
+        "poso": "5 mg/kg EV 1x/dia (monitorar função renal)."
+      },
+      {
+        "name": "Ampicilina 2 g",
+        "via": "EV",
+        "qty": "Se falha em 48–72 h",
+        "poso": "2 g EV de 6/6h (adicionar se suspeita de enterococo ou má resposta)."
+      },
+      {
+        "name": "Exames e vigilância",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma, PCR, creatinina, lactato, hemoculturas se febre alta, EAS/urocultura e USG pélvica se suspeita de restos placentários."
+      }
+    ]
+  },
+  {
+    "id": "tpl_tpp_ps",
+    "name": "Trabalho de Parto Prematuro (TPP) — Obstetrícia / PS",
+    "type": "internamento",
+    "obs": "Descartar contraindicações à tocólise (corioamnionite, DPP, sofrimento fetal, IG >= 34 sem). Não realizar tocólise de manutenção além de 48 h!",
+    "items": [
+      {
+        "name": "Betametasona (5 mg + 2 mg/mL)",
+        "via": "IM",
+        "qty": "2 doses",
+        "poso": "12 mg IM de 24/24h por 2 doses (24–34 semanas)."
+      },
+      {
+        "name": "Nifedipino 10 mg",
+        "via": "VO",
+        "qty": "Tocólise até 48 h",
+        "poso": "Ataque 10–20 mg VO (máx. 40 mg na 1ª h); manutenção 10–20 mg VO de 6/6h–8/8h."
+      },
+      {
+        "name": "Sulfato de magnésio 50% (5 g/10 mL)",
+        "via": "EV",
+        "qty": "Se < 32 sem e parto iminente",
+        "poso": "Ataque 4 g EV em 20–30 min + 1 g/h contínuo até o parto (máx. 24 h)."
+      },
+      {
+        "name": "Ampicilina 2 g",
+        "via": "EV",
+        "qty": "Profilaxia GBS",
+        "poso": "2 g EV ataque, depois 1 g EV de 4/4h até o parto."
+      },
+      {
+        "name": "Monitorização materno-fetal",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "CTG/BCF, PA/FC materna, dinâmica uterina, FR/diurese/reflexo patelar se MgSO4 e transferência para centro com UTI neonatal."
+      }
+    ]
+  },
+  {
+    "id": "tpl_rpmo_ps",
+    "name": "RPMO — Conduta Expectante / Latência (< 34 sem)",
+    "type": "internamento",
+    "obs": "Exame especular estéril obrigatório; EVITAR toques vaginais seriados! Se corioamnionite, DPP ou sofrimento fetal, interromper gestação imediatamente.",
+    "items": [
+      {
+        "name": "Betametasona (5 mg + 2 mg/mL)",
+        "via": "IM",
+        "qty": "2 doses",
+        "poso": "12 mg IM de 24/24h por 2 doses (24–34 semanas)."
+      },
+      {
+        "name": "Ampicilina 2 g",
+        "via": "EV",
+        "qty": "Fase EV (48 h)",
+        "poso": "2 g EV de 6/6h por 48 h."
+      },
+      {
+        "name": "Azitromicina 500 mg",
+        "via": "VO",
+        "qty": "2 comprimidos (1 g)",
+        "poso": "1 g VO em dose única na admissão."
+      },
+      {
+        "name": "Amoxicilina 500 mg",
+        "via": "VO",
+        "qty": "15 cápsulas (5 dias)",
+        "poso": "500 mg VO de 8/8h por 5 dias após fase venosa."
+      },
+      {
+        "name": "Eritromicina 500 mg",
+        "via": "VO",
+        "qty": "15 comprimidos (5 dias)",
+        "poso": "500 mg VO de 8/8h por 5 dias após fase venosa (conforme protocolo)."
+      },
+      {
+        "name": "Imunoglobulina anti-D humana 300 mcg",
+        "via": "IM",
+        "qty": "Se Rh negativa",
+        "poso": "300 mcg IM dose única se Rh negativa não sensibilizada."
+      },
+      {
+        "name": "Vigilância infecciosa",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Curva térmica 4/4h–6/6h, BCF/CTG, hemograma e PCR seriados; não realizar toques digitais de rotina."
+      }
+    ]
+  },
+  {
+    "id": "tpl_torcao_anexial_ps",
+    "name": "Torção Anexial — Emergência Ginecológica (PS)",
+    "type": "internamento",
+    "obs": "Beta-HCG OBRIGATÓRIO! Doppler normal NÃO exclui torção anexial — acionar Ginecologia imediatamente se suspeita clínica forte!",
+    "items": [
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "1 g EV lento de 6/6h."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "Resgate dor intensa",
+        "poso": "2–4 mg EV diluídos e titulados lentamente."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "4–8 mg EV de 8/8h se náuseas/vômitos."
+      },
+      {
+        "name": "Preparo cirúrgico imediato",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Dieta zero, beta-HCG, USG transvaginal com Doppler e avaliação imediata da Ginecologia para laparoscopia/destorção."
+      }
+    ]
+  },
+  {
+    "id": "tpl_cisto_ovariano_roto_ps",
+    "name": "Cisto Ovariano Roto / Hemorrágico — PS",
+    "type": "internamento",
+    "obs": "Beta-HCG OBRIGATÓRIO (excluir ectópica rota!). Estável = observação + Hb seriada 4–6 h. Instável ou hemoperitônio volumoso = reanimação + cirurgia urgente!",
+    "items": [
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "500–1.000 mL",
+        "poso": "Reposição volêmica conforme PA/FC."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "1 g EV lento de 6/6h."
+      },
+      {
+        "name": "Morfina 10 mg/mL",
+        "via": "EV",
+        "qty": "Resgate dor intensa",
+        "poso": "2–4 mg EV diluídos lentamente conforme dor."
+      },
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola",
+        "poso": "4–8 mg EV de 8/8h se náuseas/vômitos."
+      },
+      {
+        "name": "Conduta e exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Beta-HCG, tipagem sanguínea/prova cruzada (se hemoperitônio), Hb/Ht seriada em 4–6 h, USG transvaginal e avaliação ginecológica."
+      }
+    ]
+  },
+  {
+    "id": "tpl_mastoidite_aguda_ps",
+    "name": "Mastoidite Aguda — PS / Internamento",
+    "type": "internamento",
+    "obs": "TC de ossos temporais com contraste urgente + avaliação ORL! Associar vancomicina se grave, risco de MRSA ou suspeita intracraniana.",
+    "items": [
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "2 frascos por dose",
+        "poso": "2 g EV de 12/12h."
+      },
+      {
+        "name": "Vancomicina 500 mg",
+        "via": "EV",
+        "qty": "Se grave/MRSA",
+        "poso": "Ataque 25–30 mg/kg EV e manutenção 15–20 mg/kg EV de 8/8h–12/12h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "1 g EV lento de 6/6h."
+      },
+      {
+        "name": "Exames e interconsulta",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "TC de ossos temporais com contraste (RM se suspeita intracraniana), hemograma, PCR, hemoculturas e interconsulta ORL urgente."
+      }
+    ]
+  },
+  {
+    "id": "tpl_otite_externa_maligna_ps",
+    "name": "Otite Externa Maligna (Necrotizante) — PS / Internamento",
+    "type": "internamento",
+    "obs": "Principal agente: Pseudomonas aeruginosa (4–6 semanas de ATB!). Controle glicêmico rigoroso + biópsia/cultura do conduto (excluir neoplasia!) + ORL e Infectologia.",
+    "items": [
+      {
+        "name": "Cefepime 1 g",
+        "via": "EV",
+        "qty": "2 frascos por dose",
+        "poso": "2 g EV de 8/8h (1ª linha antipseudomonas; ajustar por ClCr)."
+      },
+      {
+        "name": "Piperacilina + Tazobactam 4,5 g",
+        "via": "EV",
+        "qty": "Alternativa EV",
+        "poso": "4,5 g EV de 6/6h."
+      },
+      {
+        "name": "Ceftazidima 1 g",
+        "via": "EV",
+        "qty": "2 frascos (alternativa EV)",
+        "poso": "2 g EV de 8/8h."
+      },
+      {
+        "name": "Dipirona 1 g (500 mg/mL)",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "1 g EV lento de 6/6h."
+      },
+      {
+        "name": "Exames e controle glicêmico",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "TC de ossos temporais com contraste (+ RM/cintilografia), biópsia/cultura de granulação, hemograma, PCR, VHS, glicemia/HbA1c e creatinina."
+      }
+    ]
+  },
+  {
+    "id": "tpl_giardiase_alta",
+    "name": "Giardíase — Alta Ambulatorial",
+    "type": "comum",
+    "obs": "Escolher apenas UM dos esquemas abaixo. Abstinência alcoólica com nitroimidazólicos (metronidazol/secnidazol) por pelo menos 72 h após!",
+    "items": [
+      {
+        "name": "Metronidazol 250 mg",
+        "via": "VO",
+        "qty": "15 a 21 comprimidos",
+        "poso": "250 mg VO de 8/8h por 5–7 dias (1ª escolha)."
+      },
+      {
+        "name": "Secnidazol 1.000 mg",
+        "via": "VO",
+        "qty": "2 comprimidos (alternativa)",
+        "poso": "2 g VO em dose única à noite após refeição."
+      },
+      {
+        "name": "Nitazoxanida 500 mg",
+        "via": "VO",
+        "qty": "6 comprimidos (alternativa)",
+        "poso": "500 mg VO de 12/12h com alimento por 3 dias."
+      },
+      {
+        "name": "Albendazol 400 mg",
+        "via": "VO",
+        "qty": "5 comprimidos (alternativa)",
+        "poso": "400 mg VO 1x/dia por 5 dias com alimento."
+      },
+      {
+        "name": "Orientações",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Água filtrada/fervida, lavagem rigorosa de mãos/alimentos e retorno se diarreia persistente."
+      }
+    ]
+  },
+  {
+    "id": "tpl_amebiase_alta",
+    "name": "Amebíase Intestinal — Alta Ambulatorial",
+    "type": "comum",
+    "obs": "Na amebíase invasiva/disenteria, associar SEMPRE amebicida luminal (teclosan) após o metronidazol! Abstinência alcoólica por 72 h após.",
+    "items": [
+      {
+        "name": "Metronidazol 500 mg",
+        "via": "VO",
+        "qty": "21 a 30 comprimidos",
+        "poso": "500–750 mg VO de 8/8h por 7–10 dias."
+      },
+      {
+        "name": "Teclosan 500 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "500 mg VO de 8/8h por 1 dia (3 doses) após o término do metronidazol."
+      },
+      {
+        "name": "Sinais de alarme",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Retornar imediatamente se febre alta, dor intensa em hipocôndrio direito (abscesso hepático), sangue persistente nas fezes ou desidratação."
+      }
+    ]
+  },
+  {
+    "id": "tpl_estrongiloidiase_alta",
+    "name": "Estrongiloidíase — Alta / Profilaxia Pré-Corticoide",
+    "type": "comum",
+    "obs": "Tratamento essencial antes de corticoterapia prolongada ou imunossupressão. Se imunossuprimido com sintomas sistêmicos/pulmonares (hiperinfecção), INTERNAR imediatamente!",
+    "items": [
+      {
+        "name": "Ivermectina 6 mg",
+        "via": "VO",
+        "qty": "Conforme peso (1–2 dias)",
+        "poso": "200 mcg/kg/dia VO por 1–2 dias (1ª escolha)."
+      },
+      {
+        "name": "Albendazol 400 mg",
+        "via": "VO",
+        "qty": "3 comprimidos (alternativa)",
+        "poso": "400 mg VO 1x/dia por 3 dias (alternativa profilática)."
+      },
+      {
+        "name": "Orientações",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Uso de calçados, higiene das mãos, água tratada e retorno em caso de recorrência ou uso futuro de imunossupressores."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hepatites_virais_ps",
+    "name": "Hepatite Viral Aguda com Sinais de Alarme — PS / Internamento",
+    "type": "internamento",
+    "obs": "Rastrear insuficiência hepática aguda (INR >= 1,5 + encefalopatia hepática -> UTI / centro de transplante!). Proibir álcool e hepatotóxicos!",
+    "items": [
+      {
+        "name": "Ondansetrona 8 mg",
+        "via": "EV",
+        "qty": "1 ampola ACM",
+        "poso": "4–8 mg EV de 8/8h se vômitos (máx. 8 mg/dia em hepatopatia grave)."
+      },
+      {
+        "name": "Exames e vigilância",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "TGO/TGP, FA/GGT, bilirrubinas, INR/TAP, glicemia capilar seriada, ureia/Cr + sorologias anti-HAV IgM, HBsAg, anti-HBc IgM, anti-HBs, anti-HCV. Notificar SINAN."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hepatites_virais_alta",
+    "name": "Hepatite Viral Aguda Leve — Orientações de Alta",
+    "type": "comum",
+    "obs": "Somente se hidratado, sem vômitos incoercíveis, INR < 1,5 e sem sonolência/confusão! Abstinência total de álcool e automedicação (inclusive chás!).",
+    "items": [
+      {
+        "name": "Ondansetrona 4 mg",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "4 mg VO de 8/8h se náuseas (máx. 8 mg/dia se disfunção hepática)."
+      },
+      {
+        "name": "Dipirona 1 g",
+        "via": "VO",
+        "qty": "10 comprimidos",
+        "poso": "500 mg a 1 g VO de 6/6h se dor ou febre."
+      },
+      {
+        "name": "Sinais de alarme",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Retornar imediatamente se vômitos persistentes, sonolência, confusão mental, sangramentos ou piora da icterícia. Seguimento com Infectologia/Hepatologia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_profilaxia_hepatite_b_ps",
+    "name": "Profilaxia Pós-Exposição de Hepatite B — PS / CRIE",
+    "type": "internamento",
+    "obs": "Aplicar em exposto não vacinado, esquema incompleto ou anti-HBs < 10 UI/L após fonte HBsAg positiva ou desconhecida. Vacina e IGHAHB em grupos musculares DISTINTOS!",
+    "items": [
+      {
+        "name": "Vacina hepatite B recombinante (adulto)",
+        "via": "IM",
+        "qty": "1 dose inicial",
+        "poso": "1 mL IM no deltoide (completar esquema 0–1–6 meses)."
+      },
+      {
+        "name": "Imunoglobulina humana anti-hepatite B (IGHAHB)",
+        "via": "IM",
+        "qty": "1 dose (0,06 mL/kg)",
+        "poso": "0,06 mL/kg IM em dose única (até 7 d percutâneo ou 14 d sexual), em músculo diferente da vacina."
+      },
+      {
+        "name": "Exames e notificação",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "HBsAg, anti-HBs, anti-HBc (+ rastreio HIV/HCV/sífilis). Se ocupacional: emitir CAT e notificar SINAN. Checar anti-HBs 30–60 d após esquema."
+      }
+    ]
+  },
+  {
+    "id": "tpl_reacao_hansenica_tipo1_alta",
+    "name": "Reação Hansênica Tipo 1 (Reversa / Neurite) — Especial",
+    "type": "especial",
+    "obs": "NÃO SUSPENDER A PQT-U! Desmame lento da prednisona (mínimo ~6 meses). Fazer profilaxia obrigatória de estrongiloidíase antes da corticoterapia!",
+    "items": [
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "Uso contínuo com desmame",
+        "poso": "1 mg/kg/dia VO pela manhã; reduzir 10 mg/15 d até 20 mg; depois 5 mg/15 d até 5 mg; 5 mg/d x 15 d; 5 mg dias alternados x 15 d."
+      },
+      {
+        "name": "Albendazol 400 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "400 mg VO 1x/dia por 3 dias (profilaxia obrigatória de estrongiloidíase)."
+      },
+      {
+        "name": "Seguimento",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Manter PQT-U, repouso do membro com neurite, controle glicêmico/PA e retorno regular no centro de referência."
+      }
+    ]
+  },
+  {
+    "id": "tpl_reacao_hansenica_tipo1_ps",
+    "name": "Reação Hansênica Tipo 1 / Neurite Grave — Internamento",
+    "type": "internamento",
+    "obs": "Indicado se neurite aguda progressiva ou incapacidade funcional aguda. Manter PQT-U e iniciar profilaxia de estrongiloidíase!",
+    "items": [
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "1 mg/kg/dia",
+        "poso": "1 mg/kg/dia VO pela manhã (se intolerância oral, metilprednisolona EV equivalente)."
+      },
+      {
+        "name": "Albendazol 400 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "400 mg VO 1x/dia por 3 dias."
+      },
+      {
+        "name": "Cuidados",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Imobilização/repouso de nervo inflamado, analgesia, glicemia capilar 6/6h e avaliação Dermatologia/Infectologia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_reacao_hansenica_tipo2_alta",
+    "name": "Reação Hansênica Tipo 2 (ENH) — Especial / Talidomida",
+    "type": "especial",
+    "obs": "NÃO SUSPENDER A PQT-U! ALERTA ABSOLUTO: talidomida é extremamente teratogênica — seguir rigorosamente o Programa de Controle da Talidomida (termo + notificação especial!).",
+    "items": [
+      {
+        "name": "Talidomida 100 mg",
+        "via": "VO",
+        "qty": "Notificação/Termo especial",
+        "poso": "100 a 400 mg/dia VO à noite com desmame gradual."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "Se neurite/irite associada",
+        "poso": "1 mg/kg/dia VO pela manhã com desmame gradual."
+      },
+      {
+        "name": "Pentoxifilina 400 mg",
+        "via": "VO",
+        "qty": "Alternativa ENH",
+        "poso": "400 mg VO de 8/8h com refeições (se contraindicação à talidomida)."
+      },
+      {
+        "name": "Seguimento",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Manter PQT-U, proteção ocular se irite, vigilância de neuropatia e retorno na referência de hanseníase."
+      }
+    ]
+  },
+  {
+    "id": "tpl_reacao_hansenica_tipo2_ps",
+    "name": "Reação Hansênica Tipo 2 Grave (ENH / Lúcio) — Internamento",
+    "type": "internamento",
+    "obs": "Indicado se febre alta/toxemia, iridociclite, orquite grave, necrose cutânea (fenômeno de Lúcio) ou nefrite. Manter PQT-U!",
+    "items": [
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "1 mg/kg/dia",
+        "poso": "1 mg/kg/dia VO pela manhã (associar talidomida se elegível após avaliação especializada)."
+      },
+      {
+        "name": "Albendazol 400 mg",
+        "via": "VO",
+        "qty": "3 comprimidos",
+        "poso": "400 mg VO 1x/dia por 3 dias antes de corticoterapia prolongada."
+      },
+      {
+        "name": "Cuidados e interconsultas",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Analgesia, hidratação, exame ocular diário (Oftalmologia se iridociclite) e avaliação Dermatologia/Infectologia."
+      }
+    ]
+  },
+  {
+    "id": "tpl_sjs_net_ps",
+    "name": "Síndrome de Stevens-Johnson / NET — UTI / Queimados",
+    "type": "internamento",
+    "obs": "Suspender IMEDIATAMENTE todos os fármacos suspeitos! Manejo tipo grande queimado (SEM antibiótico profilático de rotina!). Acionar Oftalmologia urgentemente.",
+    "items": [
+      {
+        "name": "Ciclosporina 100 mg (cápsula / solução EV)",
+        "via": "VO / EV",
+        "qty": "3–5 mg/kg/dia",
+        "poso": "Uso especializado precoce: 3–5 mg/kg/dia 12/12h por 7–10 d com desmame (vigiar Cr, PA, K+)."
+      },
+      {
+        "name": "Etanercepte 50 mg (uso especializado)",
+        "via": "SC",
+        "qty": "50 mg dose única",
+        "poso": "Uso hospitalar especializado: 50 mg SC dose única."
+      },
+      {
+        "name": "Pomada oftálmica lubrificante (dexpantenol ou petrolato/lanolina)",
+        "via": "Oftálmica",
+        "qty": "1 bisnaga",
+        "poso": "Aplicar a cada 2–4 h (prevenção de sinéquias oculares)."
+      },
+      {
+        "name": "Suporte de queimados",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Calcular %SCQ e SCORTEN, reposição volêmica por diurese (0,5–1 mL/kg/h), sala aquecida, curativos não aderentes e Oftalmologia urgente."
+      }
+    ]
+  },
+  {
+    "id": "tpl_dress_ps",
+    "name": "DRESS — Farmacodermia Grave Sistêmica (PS / Internamento)",
+    "type": "internamento",
+    "obs": "Suspender imediatamente o fármaco suspeito (início 2–8 sem após exposição!). Desmame de corticoide LENTO em 8–12 semanas para evitar recidiva!",
+    "items": [
+      {
+        "name": "Metilprednisolona 40 mg",
+        "via": "EV",
+        "qty": "0,5–1 mg/kg/dia",
+        "poso": "0,5–1 mg/kg/dia EV na fase aguda com acometimento visceral."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "Desmame 8–12 semanas",
+        "poso": "0,5–1 mg/kg/dia VO com desmame gradual por 8–12 semanas."
+      },
+      {
+        "name": "Rastreio orgânico (RegiSCAR)",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Hemograma (eosinofilia/linfócitos atípicos), TGO/TGP/bilirrubinas, ureia/Cr, EAS, troponina/ECG (miocardite!) e RX tórax."
+      }
+    ]
+  },
+  {
+    "id": "tpl_celulite_orbitaria_ps",
+    "name": "Celulite Orbitária — PS / Internamento",
+    "type": "internamento",
+    "obs": "EMERGÊNCIA: internação imediata + TC de órbitas/seios com contraste + Oftalmologia/ORL! Cobertura EV para MRSA, estreptococos, Gram-negativos e anaeróbios.",
+    "items": [
+      {
+        "name": "Vancomicina 500 mg",
+        "via": "EV",
+        "qty": "Conforme peso",
+        "poso": "15–20 mg/kg EV de 8/8h–12/12h (ataque 25–30 mg/kg se grave)."
+      },
+      {
+        "name": "Ampicilina + Sulbactam 3 g (2 g + 1 g)",
+        "via": "EV",
+        "qty": "1 frasco 6/6h",
+        "poso": "3 g EV de 6/6h em 15–30 min."
+      },
+      {
+        "name": "Ceftriaxona 1 g",
+        "via": "EV",
+        "qty": "2 frascos (alternativa SNC)",
+        "poso": "2 g EV de 12/12h (associar metronidazol se anaeróbios)."
+      },
+      {
+        "name": "Metronidazol 500 mg/100 mL",
+        "via": "EV",
+        "qty": "1 bolsa 8/8h",
+        "poso": "500 mg EV de 8/8h quando associado à ceftriaxona."
+      },
+      {
+        "name": "Exames e interconsultas",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "2 pares de hemoculturas, TC órbitas/seios com contraste, monitorar pupilas/acuidade visual seriadas e acionar Oftalmologia + ORL."
+      }
+    ]
+  },
+  {
+    "id": "tpl_gravidez_ectopica_ps",
+    "name": "Gravidez Ectópica — Emergência Obstétrica (PS)",
+    "type": "internamento",
+    "obs": "Rota/instável = ressuscitação + cirurgia IMEDIATA! Íntegra/estável = avaliar critérios estritos para Metotrexato IM. Profilaxia anti-D obrigatória se Rh negativo!",
+    "items": [
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "500–1.000 mL",
+        "poso": "Reposição volêmica conforme PA/FC."
+      },
+      {
+        "name": "Metotrexato 50 mg/2 mL",
+        "via": "IM",
+        "qty": "50 mg/m² (dose única)",
+        "poso": "50 mg/m² IM dose única (SOMENTE se íntegra, estável e todos os critérios!)."
+      },
+      {
+        "name": "Imunoglobulina anti-D humana 300 mcg",
+        "via": "IM",
+        "qty": "Se Rh negativa",
+        "poso": "300 mcg IM dose única até 72 h se Rh negativo não sensibilizada."
+      },
+      {
+        "name": "Exames e preparo",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Beta-HCG quantitativo, tipagem ABO/Rh + Coombs indireto, hemograma, prova cruzada (se rota) e USG transvaginal."
+      }
+    ]
+  },
+  {
+    "id": "tpl_abortamento_ps",
+    "name": "Abortamento (Hemorragia / Infectado / Retido) — PS / Obstetrícia",
+    "type": "internamento",
+    "obs": "Infectado = ATB EV imediato + esvaziamento uterino! Profilaxia anti-D obrigatória se Rh negativo não sensibilizada!",
+    "items": [
+      {
+        "name": "Ringer lactato",
+        "via": "EV",
+        "qty": "500–1.000 mL",
+        "poso": "Reposição volêmica conforme perda sanguínea."
+      },
+      {
+        "name": "Misoprostol 200 mcg",
+        "via": "Vaginal / SL",
+        "qty": "3 a 4 comprimidos",
+        "poso": "600–800 mcg vaginal/SL conforme protocolo (retido/incompleto estável)."
+      },
+      {
+        "name": "Clindamicina 600 mg/4 mL",
+        "via": "EV",
+        "qty": "Se infectado",
+        "poso": "900 mg EV de 8/8h (abortamento infectado)."
+      },
+      {
+        "name": "Gentamicina 80 mg/2 mL",
+        "via": "EV",
+        "qty": "Se infectado",
+        "poso": "5 mg/kg EV 1x/dia (abortamento infectado)."
+      },
+      {
+        "name": "Imunoglobulina anti-D humana 300 mcg",
+        "via": "IM",
+        "qty": "Se Rh negativa",
+        "poso": "300 mcg IM dose única até 72 h se Rh negativo não sensibilizada."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Beta-HCG, tipagem ABO/Rh + Coombs indireto, hemograma, USG transvaginal (+ lactato e hemoculturas se infectado)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hiv_pcp_ps",
+    "name": "Pneumocistose (PCP) em PVHA — PS / Internamento",
+    "type": "internamento",
+    "obs": "Rastrear TB ativa! Associar prednisona SE PaO2 < 70 mmHg ou gradiente A-a >= 35 mmHg. Iniciar TARV ~2 semanas após início do tratamento.",
+    "items": [
+      {
+        "name": "Sulfametoxazol + Trimetoprim 400/80 mg (5 mL)",
+        "via": "EV",
+        "qty": "15–20 mg/kg/dia TMP",
+        "poso": "15–20 mg/kg/dia de TMP EV/VO de 6/6h–8/8h por 21 dias."
+      },
+      {
+        "name": "Prednisona 20 mg",
+        "via": "VO",
+        "qty": "Se PaO2 < 70 mmHg",
+        "poso": "40 mg 12/12h (D1–5) -> 40 mg 1x/dia (D6–10) -> 20 mg 1x/dia (D11–21)."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "Gasometria arterial (A-a), LDH, RX/TC tórax e rastreio de TB ativa (escarro/TRM-TB)."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hiv_neurotoxoplasmose_ps",
+    "name": "Neurotoxoplasmose em PVHA — PS / Internamento",
+    "type": "internamento",
+    "obs": "Ácido folínico obrigatório com pirimetamina! Reavaliar clínica e imagem em 10–14 dias. Corticoide somente se efeito de massa/edema grave.",
+    "items": [
+      {
+        "name": "Sulfadiazina 500 mg",
+        "via": "VO / SNE",
+        "qty": "Esquema 6 semanas",
+        "poso": "1.000–1.500 mg VO/SNE de 6/6h por 6 semanas."
+      },
+      {
+        "name": "Pirimetamina 25 mg",
+        "via": "VO / SNE",
+        "qty": "Esquema 6 semanas",
+        "poso": "Ataque 200 mg no D1; depois 50–75 mg VO 1x/dia por 6 semanas."
+      },
+      {
+        "name": "Ácido folínico (leucovorina) 15 mg",
+        "via": "VO / SNE",
+        "qty": "42 comprimidos",
+        "poso": "10–15 mg VO 1x/dia por todo o tratamento."
+      },
+      {
+        "name": "Exames",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "TC/RM crânio com contraste, IgG toxoplasmose, hemograma semanal (mielotoxicidade) e rastreio de TB."
+      }
+    ]
+  },
+  {
+    "id": "tpl_hiv_criptococose_ps",
+    "name": "Meningite Criptocócica em PVHA — PS / Internamento",
+    "type": "internamento",
+    "obs": "Se PA > 25 cmH2O, fazer PL terapêutica de alívio diária! NÃO iniciar TARV imediatamente (aguardar 4–6 sem para evitar SIRI fatal!).",
+    "items": [
+      {
+        "name": "Anfotericina B lipossomal 50 mg",
+        "via": "EV",
+        "qty": "Indução 14 dias",
+        "poso": "3–4 mg/kg/dia EV em SG 5% por 1–2 h durante 14 dias."
+      },
+      {
+        "name": "Fluconazol 200 mg/100 mL",
+        "via": "EV",
+        "qty": "4 a 6 bolsas/dia",
+        "poso": "Indução: 800–1.200 mg/dia EV (se s/ flucitosina). Consolidação: 400–800 mg/dia por 8 sem."
+      },
+      {
+        "name": "Monitorização",
+        "via": "Cuidados",
+        "qty": "-",
+        "poso": "PL com manometria (PA > 25 cmH2O = alívio!), tinta da china/CrAg/cultura, creatinina, K+ e Mg2+ diários."
       }
     ]
   }

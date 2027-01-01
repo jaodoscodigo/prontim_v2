@@ -640,14 +640,6 @@
     "poso": "0,25 a 1 g/kg EV em 5–15 min; repetir a cada 4–6 h conforme indicação."
   },
   {
-    "id": "m_dtpa",
-    "name": "Vacina dT / dTpa",
-    "via": "IM",
-    "qty": "0,5 mL",
-    "cls": "Imunização (tétano)",
-    "poso": "1 dose (0,5 mL) IM."
-  },
-  {
     "id": "m_imunoglobulina_antitetanica",
     "name": "Imunoglobulina antitetânica humana 250 UI",
     "via": "IM",
@@ -1584,28 +1576,12 @@
     "poso": "Aplicar fina camada na pálpebra afetada até 3x/dia por até 7 dias."
   },
   {
-    "id": "m_saesc_saa",
-    "name": "Soro antiescorpiônico (SAEsc) ou Soro antiaracnídico (SAA)",
-    "via": "EV",
-    "qty": "3 ou 6 frascos-ampolas",
-    "cls": "Antiveneno heterólogo (imunoglobulinas equinas)",
-    "poso": "Moderado: 3 frascos-ampolas EV; Grave: 6 frascos-ampolas EV. Diluir em SF 0,9% ou SG 5% (1:2 a 1:5) e infundir em 10 a 15 min."
-  },
-  {
     "id": "m_lidocaina_2_local_sv",
     "name": "Lidocaína 2% SEM vasoconstritor (bloqueio/infiltração local)",
     "via": "Local (SC/infiltração)",
     "qty": "1 frasco-ampola (máx. 4,5 mg/kg)",
     "cls": "Anestésico local",
     "poso": "Infiltração/bloqueio local ao redor da lesão (máx. 4,5 mg/kg; ~300 mg em adulto)."
-  },
-  {
-    "id": "m_salox_saa",
-    "name": "Soro antiloxoscélico (SALox) ou Soro antiaracnídico (SAA)",
-    "via": "EV",
-    "qty": "Conforme espécie e gravidade",
-    "cls": "Antiveneno heterólogo (imunoglobulinas equinas)",
-    "poso": "Armadeira: moderado 3 amp EV, grave 6 amp EV. Aranha-marrom: moderado/cutâneo 5 amp EV, cutâneo-visceral 10 amp EV. Infundir puro ou diluído (1:2 a 1:5 em SF 0,9% ou SG 5%) em 20 a 60 min."
   },
   {
     "id": "m_salatr",
@@ -2448,14 +2424,6 @@
     "poso": "0,5 ou 1 mL (conforme fabricante) IM no deltoide nos dias D0, D3, D7 e D14."
   },
   {
-    "id": "m_soro_antirrabico_ighar",
-    "name": "Soro antirrábico (SAR) / IGHAR",
-    "via": "Infiltração local / IM",
-    "qty": "SAR: 40 UI/kg | IGHAR: 20 UI/kg",
-    "cls": "Imunização passiva (raiva)",
-    "poso": "SAR 40 UI/kg ou IGHAR 20 UI/kg (dose única no D0): infiltrar o máximo possível na ferida e ao redor; aplicar o restante IM em local diferente da vacina."
-  },
-  {
     "id": "m_gabapentina_300",
     "name": "Gabapentina 300 mg",
     "via": "VO",
@@ -3006,5 +2974,213 @@
     "qty": "3 mg (dose fixa) ou 0,15–0,2 mg/kg em 50 mL SF 0,9%",
     "cls": "Hipouricemiante enzimático (síndrome de lise tumoral)",
     "poso": "Infundir EV em 30 min (não misturar com outras drogas). Dose única fixa de 3 mg (eficaz na maioria dos adultos) ou 0,15–0,2 mg/kg; repetir apenas se ácido úrico permanecer elevado. CONTRAINDICADA EM DEFICIÊNCIA DE G6PD! Coletar ácido úrico em tubo resfriado/gelo (evita falso-baixo in vitro)."
+  },
+  {
+    "id": "m_ciclosporina_100",
+    "name": "Ciclosporina 100 mg (cápsula / solução EV)",
+    "via": "VO / EV",
+    "qty": "3–5 mg/kg/dia",
+    "cls": "Imunossupressor (inibidor de calcineurina)",
+    "poso": "SJS/NET (esquema precoce especializado): 3 a 5 mg/kg/dia divididos de 12/12h por 7–10 dias com desmame (vigiar creatinina, PA e K+). DRESS refratário a corticoide: avaliar com dermatologia/alergia."
+  },
+  {
+    "id": "m_etanercepte_50",
+    "name": "Etanercepte 50 mg (uso especializado)",
+    "via": "SC",
+    "qty": "1 seringa (50 mg)",
+    "cls": "Biológico (anti-TNF-alfa)",
+    "poso": "SJS/NET (uso hospitalar especializado): 50 mg SC em dose única (ou repetir conforme evolução/protocolo institucional). Triar infecção ativa/TB."
+  },
+  {
+    "id": "m_ampicilina_sulbactam_3g",
+    "name": "Ampicilina + Sulbactam 3 g (2 g + 1 g)",
+    "via": "EV",
+    "qty": "1 frasco por dose",
+    "cls": "Antibiótico (betalactâmico + inibidor de betalactamase)",
+    "poso": "Reconstituir e diluir em 50–100 mL SF 0,9%; infundir em 15–30 min. Adulto: 3 g EV de 6/6h (ajustar se ClCr < 30 mL/min)."
+  },
+  {
+    "id": "m_imunoglobulina_humana_ivig",
+    "name": "Imunoglobulina humana intravenosa (IVIG) 5 g",
+    "via": "EV",
+    "qty": "Dose total 2 g/kg (em 5 dias)",
+    "cls": "Imunomodulador (hemoderivado)",
+    "poso": "0,4 g/kg/dia EV por 5 dias consecutivos (dose total 2 g/kg). Iniciar infusão lenta (ex.: 0,5 mL/kg/h) e titular conforme tolerância e bula do fabricante. Checar função renal, hidratação e risco tromboembólico."
+  },
+  {
+    "id": "m_piridostigmina_60",
+    "name": "Piridostigmina 60 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Anticolinesterásico",
+    "poso": "60 mg VO de 4/4h a 6/6h conforme controle dos sintomas miastênicos (ajustar dose em idosos/DRC). Na crise miastênica em ventilação mecânica, suspender temporariamente para reduzir secreções e bradicardia."
+  },
+  {
+    "id": "m_levonorgestrel_1_5",
+    "name": "Levonorgestrel 1,5 mg",
+    "via": "VO",
+    "qty": "1 comprimido",
+    "cls": "Anticoncepção de emergência (progestagênio)",
+    "poso": "1,5 mg VO em dose única, o mais precocemente possível (preferencialmente em até 72 h após relação/violência sexual). Se vômito em até 2 h, repetir a dose."
+  },
+  {
+    "id": "m_eritromicina_500",
+    "name": "Eritromicina 500 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Antibiótico (macrolídeo)",
+    "poso": "500 mg VO de 6/6h ou 8/8h (ou 250 mg VO de 6/6h no esquema de latência da RPMO conforme formulação disponível). Atenção a interações e prolongamento de QT."
+  },
+  {
+    "id": "m_vacina_hep_b",
+    "name": "Vacina hepatite B recombinante (adulto)",
+    "via": "IM",
+    "qty": "1 dose (esquema 0–1–6 meses)",
+    "cls": "Imunizante (vacina inativada)",
+    "poso": "1 mL (20 mcg) IM no deltoide (não aplicar no glúteo). Esquema completo de 3 doses (0, 1 e 6 meses); em imunossuprimidos ou DRC, dobrar dose conforme PNI/CRIE."
+  },
+  {
+    "id": "m_cloranfenicol_500",
+    "name": "Cloranfenicol 500 mg",
+    "via": "VO",
+    "qty": "28 cápsulas",
+    "cls": "Antibiótico (anfenicol)",
+    "poso": "500 mg VO de 6/6h por no mínimo 7 dias ou até 3 dias após término da febre (alternativa à doxiciclina se intolerância/contraindicação). Monitorar hemograma pelo risco de mielotoxicidade."
+  },
+  {
+    "id": "m_cloranfenicol_1g_ev",
+    "name": "Cloranfenicol succinato sódico 1 g",
+    "via": "EV",
+    "qty": "1 frasco por dose",
+    "cls": "Antibiótico (anfenicol)",
+    "poso": "1 g EV de 6/6h em casos graves com intolerância à doxiciclina, até melhora clínica e recuperação da consciência; depois migrar para 500 mg VO 6/6h. Monitorar hemograma."
+  },
+  {
+    "id": "m_ighahb_im",
+    "name": "Imunoglobulina humana anti-hepatite B (IGHAHB)",
+    "via": "IM",
+    "qty": "1 dose (0,06 mL/kg)",
+    "cls": "Imunoglobulina específica (profilaxia HBV)",
+    "poso": "0,06 mL/kg IM em dose única (até 7 dias pós-exposição percutânea ou até 14 dias pós-exposição sexual). Aplicar em grupo muscular diferente da vacina hepatite B."
+  },
+  {
+    "id": "m_nirmatrelvir_ritonavir",
+    "name": "Nirmatrelvir 150 mg + Ritonavir 100 mg",
+    "via": "VO",
+    "qty": "1 caixa (tratamento de 5 dias)",
+    "cls": "Antiviral (inibidor de protease SARS-CoV-2)",
+    "poso": "300 mg de nirmatrelvir (2 cp de 150 mg) + 100 mg de ritonavir (1 cp de 100 mg) VO de 12/12h por 5 dias. Iniciar em até 5 dias dos sintomas. Ajustar se TFG 30–59 mL/min (150 mg + 100 mg 12/12h); contraindicado se TFG < 30 mL/min ou Child-Pugh C. Checar rigorosamente interações medicamentosas!"
+  },
+  {
+    "id": "m_talidomida_100",
+    "name": "Talidomida 100 mg",
+    "via": "VO",
+    "qty": "Receita especial com notificação própria",
+    "cls": "Imunomodulador (reação hansênica tipo 2)",
+    "poso": "100 a 400 mg/dia VO (preferencialmente à noite pela sonolência), com desmame gradual após controle clínico. ALERTA ABSOLUTO: extremamente teratogênica; proibir gestação e seguir rigorosamente o Programa de Controle da Talidomida."
+  },
+  {
+    "id": "m_pentoxifilina_400",
+    "name": "Pentoxifilina 400 mg",
+    "via": "VO",
+    "qty": "1 caixa",
+    "cls": "Imunomodulador / hemorreológico",
+    "poso": "400 mg VO de 8/8h junto com refeições (alternativa no eritema nodoso hansênico em contraindicação à talidomida, especialmente mulheres em idade fértil)."
+  },
+  {
+    "id": "m_albendazol_400",
+    "name": "Albendazol 400 mg",
+    "via": "VO",
+    "qty": "3 a 5 comprimidos",
+    "cls": "Antiparasitário (benzimidazol)",
+    "poso": "400 mg VO 1x/dia por 3 dias (profilaxia de estrongiloidíase antes de corticoterapia prolongada) ou por 5 dias (giardíase). Tomar com alimento gorduroso para maior absorção."
+  },
+  {
+    "id": "m_nitazoxanida_500",
+    "name": "Nitazoxanida 500 mg",
+    "via": "VO",
+    "qty": "6 comprimidos",
+    "cls": "Antiparasitário (tiazolida)",
+    "poso": "500 mg VO de 12/12h com alimento por 3 dias consecutivos (giardíase e outros protozoários/helmintos)."
+  },
+  {
+    "id": "m_secnidazol_1000",
+    "name": "Secnidazol 1.000 mg",
+    "via": "VO",
+    "qty": "2 comprimidos (2 g)",
+    "cls": "Antiparasitário (nitroimidazólico)",
+    "poso": "2 g (2 cp) VO em dose única à noite após refeição (giardíase ou amebíase intestinal). Evitar bebidas alcoólicas durante e por pelo menos 72 h após."
+  },
+  {
+    "id": "m_teclosan_500",
+    "name": "Teclosan 500 mg",
+    "via": "VO",
+    "qty": "3 comprimidos",
+    "cls": "Antiparasitário (amebicida luminal)",
+    "poso": "500 mg VO de 8/8h por 1 dia (total 1,5 g em 24 h), imediatamente após curso de metronidazol na amebíase invasiva/hepática para erradicação de cistos luminais."
+  },
+  {
+    "id": "m_ceftazidima_1g",
+    "name": "Ceftazidima 1 g",
+    "via": "EV",
+    "qty": "2 frascos por dose",
+    "cls": "Antibiótico (cefalosporina de 3ª geração antipseudomonas)",
+    "poso": "2 g EV de 8/8h em otite externa maligna/infecções graves por Pseudomonas (infundir em 30 min; ajustar conforme ClCr)."
+  },
+  {
+    "id": "m_saesc",
+    "name": "Soro antiescorpiônico (SAEsc)",
+    "via": "EV",
+    "qty": "Conforme gravidade (2 a 6 ampolas)",
+    "cls": "Soro heterólogo / antiveneno",
+    "poso": "Diluir em 100–250 mL SF 0,9% e infundir EV em 20–60 min (sem teste de sensibilidade prévio; manter adrenalina pronta). Moderado: 2–3 ampolas | Grave: 4–6 ampolas (dose igual adulto/criança)."
+  },
+  {
+    "id": "m_salox",
+    "name": "Soro antiloxoscélico (SALox)",
+    "via": "EV",
+    "qty": "Conforme gravidade (5 a 10 ampolas)",
+    "cls": "Soro heterólogo / antiveneno",
+    "poso": "Diluir em 100–250 mL SF 0,9% e infundir EV em 20–60 min (sem teste prévio). Cutâneo moderado: 5 ampolas | Cutâneo-visceral/hemolítico grave: 10 ampolas."
+  },
+  {
+    "id": "m_saa",
+    "name": "Soro antiaracnídico (SAA)",
+    "via": "EV",
+    "qty": "Conforme gravidade (2 a 10 ampolas)",
+    "cls": "Soro heterólogo / antiveneno",
+    "poso": "Alternativa ao SAEsc/SALox e indicado para Phoneutria (aranha-armadeira). Diluir em 100–250 mL SF 0,9% EV em 20–60 min: moderado 2–4 amp (escorpião/Phoneutria) ou 5 amp (Loxosceles); grave 4–6 ou 10 amp."
+  },
+  {
+    "id": "m_soro_antirrabico",
+    "name": "Soro antirrábico heterólogo (SAR)",
+    "via": "Infiltração local / IM",
+    "qty": "40 UI/kg",
+    "cls": "Soro heterólogo (profilaxia antirrábica)",
+    "poso": "40 UI/kg em dose única (na indisponibilidade de IGHAR). Infiltrar o máximo possível ao redor das lesões; restante IM profundo em região glútea ou músculo diferente da vacina antirrábica."
+  },
+  {
+    "id": "m_ighar",
+    "name": "Imunoglobulina humana antirrábica (IGHAR)",
+    "via": "Infiltração local / IM",
+    "qty": "20 UI/kg",
+    "cls": "Imunoglobulina específica (profilaxia antirrábica)",
+    "poso": "20 UI/kg em dose única (preferencial sobre SAR se alergia prévia/anafilaxia). Infiltrar o máximo possível nas feridas; aplicar restante IM em músculo distinto da vacina antirrábica."
+  },
+  {
+    "id": "m_vacina_dt",
+    "name": "Vacina dT (dupla adulto)",
+    "via": "IM",
+    "qty": "0,5 mL",
+    "cls": "Imunizante (toxoides diftérico e tetânico)",
+    "poso": "0,5 mL IM no deltoide (esquema básico 3 doses + reforço a cada 10 anos, ou 5 anos em ferimentos graves). Aplicar em sítio anatômico diferente de IGHAT/SAT."
+  },
+  {
+    "id": "m_vacina_dtpa",
+    "name": "Vacina dTpa (tríplice bacteriana acelular)",
+    "via": "IM",
+    "qty": "0,5 mL",
+    "cls": "Imunizante (difteria, tétano e coqueluche acelular)",
+    "poso": "0,5 mL IM no deltoide. Indicada em gestantes a cada gestação (a partir da 20ª semana) e profissionais de saúde conforme PNI/MS."
   }
 ]
